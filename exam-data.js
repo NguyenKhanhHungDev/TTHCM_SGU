@@ -14,6 +14,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-102",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản đề thi Cuối kỳ thật SGU — HK1 năm học 2022–2023 (Đề số 01, Mã đề 102).",
       code: "TTHCM 102",
       shortTitle: "Mã đề 102 (Đề thật HK1 2022–2023)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -311,6 +315,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-101",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Khôi phục nguyên bản đề thi Cuối kỳ thật SGU — Mã đề 101 (từ ảnh chép tay đợt 2022–2023, đủ 6 câu P1 + 3 bài đọc + tự luận).",
       code: "TTHCM 101",
       shortTitle: "Mã đề 101 (Đề thật SGU — Khôi phục đủ 3 bài đọc)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -610,6 +618,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-202",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Đề thi Cuối kỳ thật SGU năm 2022 (Mã đề 202 — giữ nguyên 6 câu P1 & Bài đọc 1–2 gốc, bổ sung Bài đọc 3 chuẩn giáo trình cho đủ cấu trúc 3 bài đọc).",
       code: "TTHCM 202",
       shortTitle: "Mã đề 202 (Đề 2 cuối kỳ SGU — 3 bài đọc)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -899,6 +911,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-304",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU (không phải tờ đề in sẵn của trường) — tập trung các cặp khái niệm hay nhầm & bài đọc thật/giáo trình.",
       code: "TTHCM 304",
       shortTitle: "Mã đề 304 (Chuyên sâu — Bẫy khái niệm)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -1193,6 +1209,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-305",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — ghép từ câu hỏi thật SGU 2020–2024 (Thầy bói xem voi, Thời kỳ quá độ, Trường Dục Thanh, Biển đảo).",
       code: "TTHCM 305",
       shortTitle: "Mã đề 305 (Thực chiến SGU — Biển đảo & Quá độ)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -1487,6 +1507,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-306",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — ghép từ câu hỏi thật SGU (lý luận gắn thực tiễn, Ưu điểm CN Mác, Cần Vương 1858, CNH–HĐH) & bài đọc giáo trình.",
       code: "TTHCM 306",
       shortTitle: "Mã đề 306 (Thực chiến SGU — CNH–HĐH & Văn hóa)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -1785,6 +1809,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-307",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — ghép từ câu hỏi thật SGU (Đảng cầm quyền 1945–1969, Ưu điểm Nho giáo, Tuyên ngôn Độc lập) & dàn ý ôn tập.",
       code: "TTHCM 307",
       shortTitle: "Mã đề 307 (Thực chiến SGU — Đảng, Nho giáo & Nhân tố chủ quan)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -2074,6 +2102,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-308",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — kết hợp câu hỏi ôn trắc nghiệm SGU, bài đọc thật & câu tự luận slide giảng viên SGU Chương 4.",
       code: "TTHCM 308",
       shortTitle: "Mã đề 308 (Thực chiến SGU — Đảng, Nhà nước & Đa đảng)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -2373,6 +2405,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-309",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — kết hợp câu hỏi ôn tập SGU, bài đọc thật & câu tự luận slide giảng viên SGU Chương 5.",
       code: "TTHCM 309",
       shortTitle: "Mã đề 309 (Thực chiến SGU — Đại đoàn kết & Quốc tế)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -2672,6 +2708,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-310",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — kết hợp câu hỏi ôn tập SGU, bài đọc thật & câu tự luận slide giảng viên SGU Chương 6.",
       code: "TTHCM 310",
       shortTitle: "Mã đề 310 (Thực chiến SGU — Thế hệ trẻ & Công dân toàn cầu)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -2971,6 +3011,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-311",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng biên soạn bám sát Giáo trình TTHCM (2021) & đề cương SGU 2023–2024 (bài đọc Cần–kiệm–liêm–chính, Đại đoàn kết, Nhà nước của dân–do dân–vì dân).",
       code: "TTHCM 311",
       shortTitle: "Mã đề 311 (Luyện SGU 2324 — Đạo đức Cần Kiệm & Mặt trận)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -3270,6 +3314,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "ck-312",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng",
+      originNote:
+        "Đề luyện tập mô phỏng biên soạn bám sát Giáo trình TTHCM (2021) & đề cương SGU 2023–2024 (Di chúc 1969, Phật giáo, Đảng là đạo đức văn minh & slide tự luận UNESCO 1987).",
       code: "TTHCM 312",
       shortTitle: "Mã đề 312 (Luyện SGU 2324 — UNESCO, Di chúc & NNPQ)",
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -3569,6 +3617,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-01",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 01 (khoảng 2021–2023).",
       code: "TTHCM 01 (GK)",
       shortTitle: "Mã đề GK-01 (Đề Giữa kỳ thật SGU — 30 phút)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",
@@ -3785,6 +3837,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-02",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 02 (khoảng 2021–2023).",
       code: "TTHCM 02 (GK)",
       shortTitle: "Mã đề GK-02 (Đề Giữa kỳ thật SGU — 30 phút)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",
@@ -3996,6 +4052,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-03",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 03 (khoảng 2021–2023).",
       code: "TTHCM 03 (GK)",
       shortTitle: "Mã đề GK-03 (Đề Giữa kỳ thật SGU — 30 phút)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",
@@ -4202,6 +4262,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-04",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 04 (khoảng 2021–2023).",
       code: "TTHCM 04 (GK)",
       shortTitle: "Mã đề GK-04 (Đề Giữa kỳ thật SGU — 30 phút)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",
@@ -4413,6 +4477,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-05",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — HK1 năm học 2024–2025 (ảnh chụp ngày 12/11/2024).",
       code: "TTHCM 2024 (GK)",
       shortTitle: "Mã đề GK-05 (Đề Giữa kỳ thật SGU 11/2024 — 30 phút)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",
@@ -4626,6 +4694,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-06",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — bản phổ biến trên Studocu & ảnh đề giấy (khoảng 2021–2023).",
       code: "TTHCM 06 (GK)",
       shortTitle: "Mã đề GK-06 (Đề Giữa kỳ thật SGU — Bản Studocu)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",
@@ -4836,6 +4908,10 @@ window.TTHCM_EXAM_BANK = {
     // =========================================================================
     {
       id: "gk-07",
+      origin: "real",
+      originBadge: "Đề thật SGU",
+      originNote:
+        "Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — bản đề giấy #2 (khoảng 2021–2023, tự luận Ưu điểm nguồn nhân lực).",
       code: "TTHCM 07 (GK)",
       shortTitle: "Mã đề GK-07 (Đề Giữa kỳ thật SGU — Ưu điểm nhân lực)",
       examHeader: "ĐỀ KIỂM TRA GIỮA KÌ",

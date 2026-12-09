@@ -364,6 +364,8 @@ textarea {
   border-radius: var(--radius-md);
   background-color: var(--color-desk-subtle);
   flex-shrink: 0;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .strip-tab {
@@ -409,6 +411,9 @@ textarea {
 }
 
 .exam-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   height: 30px;
   padding: 0 10px;
   border: 1px solid var(--color-border);
@@ -422,6 +427,92 @@ textarea {
   flex-shrink: 0;
   cursor: pointer;
   transition: border-color 120ms ease, background-color 120ms ease, color 120ms ease;
+}
+
+.origin-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.origin-dot--real {
+  background-color: var(--color-correct);
+}
+
+.origin-dot--simulated {
+  background-color: var(--color-warn);
+}
+
+.exam-chip--active .origin-dot {
+  background-color: var(--color-accent-contrast);
+}
+
+/* Origin Disclosure Banner directly above A4 sheet (hidden on print) */
+.exam-sheet-col {
+  min-width: 0;
+}
+
+.origin-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-bottom: var(--space-3);
+  padding: 9px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.origin-banner--real {
+  border-color: var(--color-correct);
+  background-color: var(--color-correct-soft);
+}
+
+.origin-banner--simulated {
+  border-color: var(--color-warn);
+  background-color: var(--color-warn-soft);
+}
+
+.origin-banner--random {
+  border-color: var(--color-accent);
+  background-color: var(--color-pen-blue-soft);
+}
+
+.origin-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.origin-pill--real {
+  background-color: var(--color-correct);
+  color: var(--color-accent-contrast);
+}
+
+.origin-pill--simulated {
+  background-color: var(--color-warn);
+  color: var(--color-accent-contrast);
+}
+
+.origin-pill--random {
+  background-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+.origin-banner__note {
+  color: var(--color-ink);
+  min-width: 0;
 }
 
 .exam-chip:hover {
@@ -1826,6 +1917,18 @@ textarea {
   color: var(--color-warn);
 }
 
+.meta-pill--real {
+  background-color: var(--color-correct-soft);
+  border-color: var(--color-correct);
+  color: var(--color-correct);
+}
+
+.meta-pill--simulated {
+  background-color: var(--color-warn-soft);
+  border-color: var(--color-warn);
+  color: var(--color-warn);
+}
+
 .exam-card-option__desc {
   margin: 0;
   font-size: 0.8rem;
@@ -2025,6 +2128,7 @@ textarea {
 
   .proctor-bar,
   .exam-strip,
+  .origin-banner,
   .result-banner,
   .exam-rail,
   .highlighter-notice,

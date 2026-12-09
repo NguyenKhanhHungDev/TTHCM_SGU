@@ -97,14 +97,20 @@
   <nav class="exam-strip" aria-label="Chuyển nhanh bộ đề thi">
     <div class="exam-strip__inner">
       <div class="exam-strip__tabs" role="tablist" aria-label="Phân loại đề thi">
-        <button type="button" class="strip-tab strip-tab--active" data-strip-filter="final" role="tab" aria-selected="true">
-          Cuối kỳ (<span id="count-final">7</span>)
+        <button type="button" class="strip-tab strip-tab--active" data-strip-filter="real" role="tab" aria-selected="true">
+          Đề thật SGU (<span id="count-real">10</span>)
+        </button>
+        <button type="button" class="strip-tab" data-strip-filter="simulated" role="tab" aria-selected="false">
+          Mô phỏng (<span id="count-sim">9</span>)
+        </button>
+        <button type="button" class="strip-tab" data-strip-filter="final" role="tab" aria-selected="false">
+          Cuối kỳ (<span id="count-final">12</span>)
         </button>
         <button type="button" class="strip-tab" data-strip-filter="midterm" role="tab" aria-selected="false">
-          Giữa kỳ (<span id="count-midterm">5</span>)
+          Giữa kỳ (<span id="count-midterm">7</span>)
         </button>
         <button type="button" class="strip-tab" data-strip-filter="all" role="tab" aria-selected="false">
-          Tất cả (<span id="count-all">12</span>)
+          Tất cả (<span id="count-all">19</span>)
         </button>
       </div>
 
@@ -155,8 +161,15 @@
        ===================================================================== -->
   <main class="exam-workspace">
     <div class="exam-workspace__grid">
-      <!-- THE OFFICIAL SGU PRINTED EXAM PAPER (A4 PROPORTION) -->
-      <article class="exam-sheet" id="exam-sheet" aria-label="Tờ đề thi Tư tưởng Hồ Chí Minh">
+      <!-- LEFT COLUMN: ORIGIN DISCLOSURE STRIP + OFFICIAL SGU A4 SHEET -->
+      <div class="exam-sheet-col">
+        <div class="origin-banner origin-banner--real" id="exam-origin-banner" role="status">
+          <span class="origin-pill origin-pill--real" id="origin-banner-badge">Đề thật SGU</span>
+          <span class="origin-banner__note" id="origin-banner-note"></span>
+        </div>
+
+        <!-- THE OFFICIAL SGU PRINTED EXAM PAPER (A4 PROPORTION) -->
+        <article class="exam-sheet" id="exam-sheet" aria-label="Tờ đề thi Tư tưởng Hồ Chí Minh">
         <!-- 1. Official Exam Header -->
         <div class="paper-header">
           <h1 class="paper-header__title" id="paper-exam-header">ĐỀ THI KẾT THÚC HỌC PHẦN</h1>
@@ -311,7 +324,8 @@
           <div class="paper-footer__line">--- HẾT ---</div>
           <div class="paper-footer__note">Cán bộ coi thi không giải thích gì thêm.</div>
         </footer>
-      </article>
+        </article>
+      </div>
 
       <!-- QUIET NAVIGATOR RAIL (Desktop sidebar / Mobile compact drawer below) -->
       <aside class="exam-rail" aria-label="Phiếu theo dõi tiến độ làm bài">

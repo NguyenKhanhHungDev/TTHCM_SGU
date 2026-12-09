@@ -23,7 +23,7 @@
   let timerPaused = false;
   let timerInterval = null;
   let elapsedOnSubmit = 0;
-  let stripFilter = "final"; // "final" | "midterm" | "all"
+  let stripFilter = "real"; // "real" | "simulated" | "final" | "midterm" | "all"
 
   // =========================================================================
   // DOM REFERENCES
@@ -44,9 +44,14 @@
 
     examStripChips: document.getElementById("exam-strip-chips"),
     quickRandomBtn: document.getElementById("quick-random-btn"),
+    countReal: document.getElementById("count-real"),
+    countSim: document.getElementById("count-sim"),
     countFinal: document.getElementById("count-final"),
     countMidterm: document.getElementById("count-midterm"),
     countAll: document.getElementById("count-all"),
+    originBanner: document.getElementById("exam-origin-banner"),
+    originBannerBadge: document.getElementById("origin-banner-badge"),
+    originBannerNote: document.getElementById("origin-banner-note"),
 
     resultBanner: document.getElementById("result-banner"),
     bannerTotalScore: document.getElementById("banner-total-score"),
@@ -408,6 +413,10 @@
     return {
       id: `rnd-${Date.now()}`,
       isGenerated: true,
+      origin: "random",
+      originBadge: "Đề trộn ngẫu nhiên",
+      originNote:
+        "Đề thi thử tạo tự động (trộn ngẫu nhiên từ kho câu hỏi thật SGU và câu luyện bám sát Giáo trình TTHCM 2021, tự đảo đáp án A/B/C/D).",
       code: `TTHCM ${randomCodeNum}`,
       shortTitle: `Đề ngẫu nhiên ${randomCodeNum} (Chuẩn Cuối kỳ SGU)`,
       examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
@@ -995,9 +1004,43 @@
     el.part3LimitLabel.textContent = `(Viết đoạn văn — giới hạn trong ${currentExam.essayWordLimit} từ)`;
   }
 
+  function renderOriginBanner() {
+    const origin = currentExam.origin || (currentExam.isGenerated ? "random" : "simulated");
+    const badgeText =
+      currentExam.originBadge ||
+      (origin === "real"
+        ? "Đề thật SGU"
+        : origin === "random"
+          ? "Đề trộn ngẫu nhiên"
+          : "Đề luyện mô phỏng");
+    const noteText =
+      currentExam.originNote || currentExam.description || "";
+
+    el.originBanner.classList.remove(
+      "origin-banner--real",
+      "origin-banner--simulated",
+      "origin-banner--random"
+    );
+    el.originBanner.classList.add(`origin-banner--${origin}`);
+
+    el.originBannerBadge.classList.remove(
+      "origin-pill--real",
+      "origin-pill--simulated",
+      "origin-pill--random"
+    );
+    el.originBannerBadge.classList.add(`origin-pill--${origin}`);
+    el.originBannerBadge.textContent = badgeText;
+    el.originBannerNote.textContent = noteText;
+  }
+
   function renderExamStrip() {
+    const reals = BANK.exams.filter((e) => e.origin === "real");
+    const sims = BANK.exams.filter((e) => e.origin === "simulated");
     const finals = BANK.exams.filter((e) => e.type === "final");
     const midterms = BANK.exams.filter((e) => e.type === "midterm");
+
+    el.countReal.textContent = String(reals.length);
+    el.countSim.textContent = String(sims.length);
     el.countFinal.textContent = String(finals.length);
     el.countMidterm.textContent = String(midterms.length);
     el.countAll.textContent = String(BANK.exams.length);
@@ -1011,18 +1054,26 @@
     const visible =
       stripFilter === "all"
         ? BANK.exams
-        : BANK.exams.filter((e) => e.type === stripFilter);
+        : stripFilter === "real" || stripFilter === "simulated"
+          ? BANK.exams.filter((e) => e.origin === stripFilter)
+          : BANK.exams.filter((e) => e.type === stripFilter);
 
     el.examStripChips.innerHTML = visible
       .map((ex) => {
         const active = currentExam && currentExam.id === ex.id;
+        const dotClass =
+          ex.origin === "real" ? "origin-dot--real" : "origin-dot--simulated";
+        const tagText = ex.origin === "real" ? "Đề thật SGU" : "Mô phỏng";
         return `
           <button
             type="button"
             class="exam-chip ${active ? "exam-chip--active" : ""}"
             data-strip-exam-id="${ex.id}"
-            title="${escapeHtml(ex.shortTitle)}"
-          >${escapeHtml(ex.code)}</button>
+            title="[${tagText}] ${escapeHtml(ex.shortTitle)}"
+          >
+            <span class="origin-dot ${dotClass}" aria-hidden="true"></span>
+            <span>${escapeHtml(ex.code)}</span>
+          </button>
         `;
       })
       .join("");
@@ -1030,6 +1081,7 @@
 
   function renderAll() {
     renderPaperMeta();
+    renderOriginBanner();
     renderExamStrip();
     renderAnswerMatrix();
     renderPart1();
@@ -1161,8 +1213,16 @@
       elapsedOnSubmit = restoredState.elapsedOnSubmit || 0;
     }
 
-    if (!exam.isGenerated && stripFilter !== "all" && exam.type !== stripFilter) {
-      stripFilter = exam.type;
+    if (!exam.isGenerated && stripFilter !== "all") {
+      const matchesOrigin =
+        (stripFilter === "real" || stripFilter === "simulated") &&
+        exam.origin === stripFilter;
+      const matchesType =
+        (stripFilter === "final" || stripFilter === "midterm") &&
+        exam.type === stripFilter;
+      if (!matchesOrigin && !matchesType) {
+        stripFilter = exam.origin || "all";
+      }
     }
 
     renderAll();
@@ -1245,6 +1305,10 @@
     el.examListContainer.innerHTML = BANK.exams
       .map((ex) => {
         const active = currentExam && currentExam.id === ex.id;
+        const originBadge =
+          ex.origin === "real"
+            ? `<span class="meta-pill meta-pill--real">Đề thật SGU</span>`
+            : `<span class="meta-pill meta-pill--simulated">Đề luyện mô phỏng</span>`;
         const typeBadge =
           ex.type === "midterm"
             ? `<span class="meta-pill meta-pill--midterm">Giữa kỳ · ${ex.durationMinutes} phút</span>`
@@ -1259,11 +1323,12 @@
             <div class="exam-card-option__top">
               <span class="exam-card-option__title">${escapeHtml(ex.shortTitle)}</span>
               <div class="exam-card-option__badges">
+                ${originBadge}
                 <span class="meta-pill">${escapeHtml(ex.code)}</span>
                 ${typeBadge}
               </div>
             </div>
-            <p class="exam-card-option__desc">${escapeHtml(ex.description)}</p>
+            <p class="exam-card-option__desc">${escapeHtml(ex.originNote || ex.description)}</p>
           </button>
         `;
       })
