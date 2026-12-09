@@ -1,0 +1,140 @@
+# Chương 1: Khái niệm, Đối tượng, Phương pháp nghiên cứu và Ý nghĩa học tập môn TTHCM
+
+> **Thống kê:** 13 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+
+---
+
+## I. Câu hỏi Trắc nghiệm khách quan (4 đáp án)
+
+### Câu 1: Môn học tư tưởng Hồ Chí Minh nghiên cứu về vấn đề gì?
+- *Nguồn xuất hiện:* TTHCM 102
+  - A. Cuộc đời và sự nghiệp của Hồ Chí Minh
+  - **B. Tư tưởng Hồ Chí Minh** ✓
+  - C. Phong cách Hồ Chí Minh
+  - D. Đạo đức Hồ Chí Minh
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đối tượng nghiên cứu của môn học là toàn bộ hệ thống các quan điểm toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam (tư tưởng Hồ Chí Minh) và quá trình vận động trong thực tiễn.
+
+### Câu 2: Trong quá trình nghiên cứu, nhà nghiên cứu phải dựa trên cơ sở những thành tựu đã có để sáng tạo ra những thành tựu mới, đó là nguyên tắc phương pháp luận nào?
+- *Nguồn xuất hiện:* TTHCM 101
+  - A. Thống nhất tính đảng và tính khoa học
+  - B. Thống nhất lý luận và thực tiễn
+  - C. Quan điểm toàn diện và hệ thống
+  - **D. Quan điểm kế thừa và phát triển** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Quan điểm kế thừa và phát triển yêu cầu nghiên cứu tư tưởng Hồ Chí Minh không chỉ kế thừa, vận dụng mà còn phải biết phát triển sáng tạo trên cơ sở những thành tựu đã có trong điều kiện lịch sử mới.
+
+### Câu 3: Khái niệm tư tưởng Hồ Chí Minh được Đảng ta chính thức sử dụng vào năm nào?
+- *Nguồn xuất hiện:* TTHCM 202
+  - A. 1945
+  - B. 1986
+  - C. 1969
+  - **D. 1991** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Tại Đại hội đại biểu toàn quốc lần thứ VII (tháng 6/1991), Đảng ta chính thức sử dụng khái niệm tư tưởng Hồ Chí Minh làm nền tảng tư tưởng cùng với chủ nghĩa Mác – Lênin.
+
+### Câu 4: Đâu là hạt nhân cốt lõi xuyên suốt toàn bộ hệ thống tư tưởng Hồ Chí Minh?
+- *Nguồn xuất hiện:* TTHCM 304
+  - A. Xây dựng nền văn hóa đậm đà bản sắc dân tộc
+  - **B. Độc lập dân tộc gắn liền với chủ nghĩa xã hội** ✓
+  - C. Xây dựng nhà nước pháp quyền của dân, do dân, vì dân
+  - D. Đoàn kết quốc tế trên cơ sở có lý, có tình
+- **Đáp án đúng:** **B**
+- **Giải thích:** Độc lập dân tộc gắn liền với chủ nghĩa xã hội là hạt nhân cốt lõi, sợi chỉ đỏ xuyên suốt toàn bộ tư tưởng Hồ Chí Minh.
+
+### Câu 5: Trong câu chuyện “Thầy bói xem voi”, các thầy bói đã vi phạm nguyên tắc phương pháp luận nào?
+- *Nguồn xuất hiện:* TTHCM 305
+  - A. Sự thống nhất giữa tính đảng và tính khoa học
+  - B. Quan điểm lịch sử – cụ thể
+  - **C. Quan điểm toàn diện và hệ thống** ✓
+  - D. Quan điểm kế thừa và phát triển
+- **Đáp án đúng:** **C**
+- **Giải thích:** Các thầy bói chỉ sờ một bộ phận rồi kết luận phiến diện về toàn thể con voi — vi phạm trực tiếp Quan điểm toàn diện và hệ thống trong nghiên cứu.
+
+### Câu 6: Cơ sở phương pháp luận nào sau đây nếu thực hiện tốt sẽ không mắc khuyết điểm “chủ quan”, “mù quáng”, “lý luận suông” khi nghiên cứu học tập môn học tư tưởng Hồ Chí Minh?
+- *Nguồn xuất hiện:* TTHCM 306, TTHCM 04 (GK)
+  - **A. Quan điểm thực tiễn và nguyên tắc lý luận gắn với thực tiễn** ✓
+  - B. Bảo đảm sự thống nhất nguyên tắc tính đảng và tính khoa học
+  - C. Quan điểm toàn diện và hệ thống
+  - D. Quan điểm lịch sử – cụ thể
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh nhấn mạnh "thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, lý luận mà không liên hệ với thực tiễn là lý luận suông" — thể hiện nguyên tắc thống nhất lý luận và thực tiễn.
+
+### Câu 7: Đối tượng nghiên cứu môn học tư tưởng Hồ Chí Minh là gì?
+- *Nguồn xuất hiện:* TTHCM 307, TTHCM 2024 (GK)
+  - A. Tiểu sử Hồ Chí Minh
+  - B. Tác phẩm Hồ Chí Minh
+  - **C. Hệ thống các quan điểm lý luận của Hồ Chí Minh** ✓
+  - D. Cuộc đời, sự nghiệp Hồ Chí Minh
+- **Đáp án đúng:** **C**
+- **Giải thích:** Đối tượng nghiên cứu cốt lõi của môn học là toàn bộ hệ thống các quan điểm lý luận toàn diện, sâu sắc của Hồ Chí Minh về cách mạng Việt Nam và quá trình hiện thực hóa trong thực tiễn.
+
+### Câu 8: Đối với sinh viên, một trong những ý nghĩa thiết thực nhất của việc học tập môn Tư tưởng Hồ Chí Minh là:
+- *Nguồn xuất hiện:* TTHCM 308, Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Góp phần nâng cao năng lực tư duy lý luận, trau dồi tình cảm cách mạng và bồi dưỡng lòng yêu nước** ✓
+  - B. Chỉ nhằm ghi nhớ các mốc niên đại lịch sử thế giới
+  - C. Thay thế hoàn toàn việc học các môn chuyên ngành kỹ thuật
+  - D. Chỉ phục vụ cho sinh viên khối ngành khoa học xã hội
+- **Đáp án đúng:** **A**
+- **Giải thích:** Ý nghĩa học tập môn TTHCM gồm: nâng cao năng lực tư duy lý luận; giáo dục đạo đức cách mạng, trau dồi tình cảm cách mạng, bồi dưỡng lòng yêu nước; và xây dựng phương pháp, phong cách công tác.
+
+### Câu 9: Đại hội đại biểu toàn quốc lần thứ XI của Đảng xác định: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự … chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta”. Cụm từ đúng điền vào chỗ trống là:
+- *Nguồn xuất hiện:* TTHCM 309
+  - A. Phát triển và vận dụng sáng tạo
+  - **B. Vận dụng và phát triển sáng tạo** ✓
+  - C. Phát triển và sáng tạo
+  - D. Vận dụng và sáng tạo
+- **Đáp án đúng:** **B**
+- **Giải thích:** Định nghĩa chuẩn tại Đại hội XI (2011) sử dụng chính xác cụm từ "vận dụng và phát triển sáng tạo".
+
+### Câu 10: Theo Hồ Chí Minh, phương pháp luận nghiên cứu gắn lý luận với thực tiễn giúp người học tránh được căn bệnh nào?
+- *Nguồn xuất hiện:* TTHCM 310
+  - **A. Lý luận suông và thực tiễn mù quáng** ✓
+  - B. Thiếu tự tin khi trình bày trước đám đông
+  - C. Lệ thuộc vào tài liệu nước ngoài
+  - D. Chỉ chú trọng vào nghiên cứu lịch sử cổ đại
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nguyên tắc thống nhất lý luận và thực tiễn giúp tránh cả "lý luận suông" (xa rời thực tiễn) lẫn "thực tiễn mù quáng" (thiếu lý luận soi đường).
+
+### Câu 11: Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức sử dụng từ khi nào?
+- *Nguồn xuất hiện:* TTHCM 03 (GK)
+  - A. Năm 1945
+  - B. Năm 1986
+  - **C. Năm 1991** ✓
+  - D. Năm 1969
+- **Đáp án đúng:** **C**
+- **Giải thích:** Đảng ta chính thức sử dụng khái niệm Tư tưởng Hồ Chí Minh tại Đại hội đại biểu toàn quốc lần thứ VII năm 1991.
+
+### Câu 12: Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?
+- *Nguồn xuất hiện:* TTHCM 2024 (GK)
+  - A. Độc lập dân tộc
+  - B. Dân giàu, nước mạnh
+  - **C. Độc lập dân tộc gắn với chủ nghĩa xã hội** ✓
+  - D. Cả ba phương án kia đều đúng
+- **Đáp án đúng:** **C**
+- **Giải thích:** Độc lập dân tộc gắn liền với chủ nghĩa xã hội là hạt nhân cốt lõi xuyên suốt toàn bộ hệ thống tư tưởng Hồ Chí Minh.
+
+### Câu 13: Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
+- *Nguồn xuất hiện:* TTHCM 2024 (GK)
+  - **A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964** ✓
+  - B. Bác Hồ với miền Nam – miền Nam với Bác Hồ
+  - C. Hồ Chí Minh và học tập suốt đời
+  - D. Phòng tưởng niệm Chủ tịch Hồ Chí Minh
+- **Đáp án đúng:** **A**
+- **Giải thích:** Tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), chiếc xe ôtô Peugeot 404 do kiều bào gửi tặng năm 1964 được trưng bày ở tầng trệt, không phải tầng 1 (lầu 1 — nơi đặt Phòng tưởng niệm và các chuyên đề).
+
+---
+
+## II. Câu hỏi Hỏi–Đáp ôn nhanh (từ tài liệu Ôn tập & Ôn trắc nghiệm SGU)
+
+### Ôn nhanh 1: Chủ nghĩa Mác – Lênin có vị trí, vai trò như thế nào đối với việc hình thành tư tưởng Hồ Chí Minh?
+- *Nguồn:* ÔN TRẮC NGHIỆM (2).pdf — Chương 1
+- **Trả lời chuẩn:** Chủ nghĩa Mác – Lênin là cơ sở thế giới quan, phương pháp luận, nguồn gốc tư tưởng, lý luận trực tiếp quyết định bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh.
+
+### Ôn nhanh 2: Kể tên 5 nguyên tắc và quan điểm phương pháp luận trong nghiên cứu tư tưởng Hồ Chí Minh?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 1
+- **Trả lời chuẩn:** (1) Thống nhất tính đảng và tính khoa học; (2) Thống nhất lý luận và thực tiễn; (3) Quan điểm lịch sử – cụ thể; (4) Quan điểm toàn diện và hệ thống; (5) Quan điểm kế thừa và phát triển.
+
+### Ôn nhanh 3: 3 ý nghĩa cốt lõi của việc học tập môn học Tư tưởng Hồ Chí Minh là gì?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 1
+- **Trả lời chuẩn:** (1) Góp phần nâng cao năng lực tư duy lý luận; (2) Giáo dục và định hướng thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn với trau dồi tình cảm cách mạng, bồi dưỡng lòng yêu nước; (3) Xây dựng, rèn luyện phương pháp và phong cách công tác.

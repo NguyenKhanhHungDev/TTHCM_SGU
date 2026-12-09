@@ -1,0 +1,189 @@
+# Phần 2 — Bài đọc hiểu Nhóm 3: Đảng, Nhà nước, Đại đoàn kết, Văn hóa & Đạo đức (Chương 4–6)
+
+> **Thống kê:** 6 bộ bài đọc hiểu (18 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+
+---
+
+## Bài đọc 1 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 102, TTHCM 308
+
+> Hồ Chí Minh đặc biệt coi trọng công tác cán bộ, vì Người cho rằng: “Cán bộ là những người đem chính sách của Đảng, của Chính phủ giải thích cho dân chúng hiểu rõ và thi hành. Đồng thời đem tình hình của dân chúng báo cáo cho Đảng, cho Chính phủ hiểu rõ, để đặt chính sách cho đúng”; cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại, đều do cán bộ tốt hoặc kém”. Trong công tác cán bộ, Hồ Chí Minh yêu cầu: phải hiểu và đánh giá đúng cán bộ; phải chú trọng huấn luyện cán bộ, huấn luyện một cách thiết thực, có hiệu quả; phải đề bạt đúng cán bộ; phải sắp xếp, sử dụng cán bộ cho đúng; phải kết hợp cán bộ cấp trên phái đến và cán bộ địa phương; phải chống bệnh địa phương cục bộ; phải kết hợp cán bộ trẻ với cán bộ cũ; phải phòng và chống các tiêu cực trong công tác cán bộ; phải thường xuyên kiểm tra, giúp đỡ cán bộ.
+
+### Câu 1 *(Mức: Nhận biết)*: Nhân tố nào dưới đây có vai trò quyết định đối với sự trong sạch và vững mạnh của Đảng Cộng sản Việt Nam?
+- A. Chủ trương, đường lối của Đảng
+- B. Hệ thống tổ chức, bộ máy của Đảng
+- C. Các nguyên tắc hoạt động và kỷ luật của Đảng
+- **D. Năng lực và phẩm chất của Đảng viên** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Theo Hồ Chí Minh, cán bộ, đảng viên là "gốc của mọi công việc"; năng lực và phẩm chất của đội ngũ đảng viên quyết định trực tiếp sự trong sạch, vững mạnh của Đảng.
+
+### Câu 2 *(Mức: Thông hiểu)*: Trong công tác cán bộ, biện pháp nào giúp phát hiện các tiêu cực của cán bộ?
+- **A. Thường xuyên kiểm tra cán bộ** ✓
+- B. Phái cán bộ cấp trên đến kết hợp cán bộ địa phương
+- C. Kết hợp cán bộ trẻ và cán bộ cũ
+- D. Phải phòng và chống các tiêu cực trong công tác cán bộ
+- **Đáp án đúng:** **A**
+- **Giải thích:** Kiểm tra thường xuyên là biện pháp trực tiếp giúp phát hiện kịp thời các khuyết điểm, tiêu cực và giúp đỡ cán bộ sửa chữa.
+
+### Câu 3 *(Mức: Vận dụng)*: Để sử dụng và phát huy tối đa năng lực của cán bộ thì phải:
+- A. Đề bạt đúng cán bộ, chú ý đến những người có bằng cấp cao
+- **B. Hiểu, đánh giá và sử dụng đúng cán bộ** ✓
+- C. Sắp xếp cán bộ phù hợp với bằng cấp
+- D. Huấn luyện và đào tạo cán bộ hiệu quả
+- **Đáp án đúng:** **B**
+- **Giải thích:** Yêu cầu bao trùm trong công tác cán bộ là hiểu đúng, đánh giá đúng để sắp xếp, sử dụng đúng người đúng việc, phát huy tối đa năng lực cán bộ.
+
+---
+
+## Bài đọc 2 (Chương 5)
+- *Xuất hiện trong mã đề:* TTHCM 102, TTHCM 309
+
+> Trong kháng chiến chống thực dân Pháp và chống đế quốc Mỹ, bằng hoạt động ngoại giao không mệt mỏi, Hồ Chí Minh đã nâng cao vị thế của Việt Nam trên trường quốc tế, tranh thủ được sự đồng tình, ủng hộ của các nước xã hội chủ nghĩa, của bạn bè quốc tế và nhân loại tiến bộ, trong đó có cả nhân dân yêu chuộng hòa bình Pháp trong kháng chiến chống Pháp và cả nhân dân yêu chuộng hòa bình Mỹ trong kháng chiến chống Mỹ, hình thành Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược. Như vậy, tư tưởng đoàn kết vì thắng lợi của cách mạng Việt Nam đã định hướng cho việc hình thành bốn tầng mặt trận: Mặt trận đại đoàn kết dân tộc, Mặt trận đoàn kết Việt Nam – Lào – Campuchia, Mặt trận nhân dân Á – Phi đoàn kết với Việt Nam, Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược. Đây thực sự là sự phát triển rực rỡ nhất và thắng lợi to lớn nhất của tư tưởng Hồ Chí Minh về đại đoàn kết.
+
+### Câu 1 *(Mức: Nhận biết)*: Lực lượng chính trị nào lên tiếng phản đối Chính phủ Mỹ xâm lược Việt Nam?
+- A. Các nước XHCN
+- **B. Nhân dân Mỹ yêu chuộng hòa bình** ✓
+- C. Nhân dân yêu chuộng hòa bình khắp thế giới
+- D. Nhân dân Pháp yêu chuộng hòa bình
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đoạn trích nêu rõ "và cả nhân dân yêu chuộng hòa bình Mỹ trong kháng chiến chống Mỹ" — phản ánh nghệ thuật phân hóa kẻ thù, tranh thủ nhân dân tiến bộ ngay trong lòng nước Mỹ.
+
+### Câu 2 *(Mức: Thông hiểu)*: Mặt trận quốc tế nào dưới đây đã góp phần quan trọng tạo nên sức mạnh cho thắng lợi của cách mạng Việt Nam trong kháng chiến chống Pháp và chống Mỹ?
+- A. Mặt trận nhân dân Á – Phi
+- B. Mặt trận đoàn kết Việt Nam – Lào – Campuchia
+- **C. Mặt trận nhân dân thế giới** ✓
+- D. Mặt trận đại đoàn kết dân tộc
+- **Đáp án đúng:** **C**
+- **Giải thích:** Đoạn trích nhấn mạnh việc hình thành "Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược" — tầng mặt trận quốc tế rộng lớn nhất.
+
+### Câu 3 *(Mức: Vận dụng)*: Mục tiêu của việc đoàn kết quốc tế trong kháng chiến chống Pháp và chống Mỹ là:
+- A. Tranh thủ sự ủng hộ của các nước trên thế giới
+- **B. Tạo nên chiến thắng cho cách mạng Việt Nam** ✓
+- C. Tạo ra mặt trận cho đế quốc xâm lược trên toàn thế giới
+- D. Tranh thủ sự ủng hộ của nhân dân yêu chuộng hòa bình trên thế giới
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đoạn văn khẳng định rõ "tư tưởng đoàn kết vì thắng lợi của cách mạng Việt Nam" — kết hợp sức mạnh dân tộc với sức mạnh thời đại để giành thắng lợi.
+
+---
+
+## Bài đọc 3 (Chương 6)
+- *Xuất hiện trong mã đề:* TTHCM 202, TTHCM 308
+
+> Hồ Chí Minh khẳng định đạo đức là gốc, là nền tảng tinh thần của người cách mạng: “Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân”. Để xây dựng nền đạo đức mới, Người đề ra ba nguyên tắc cơ bản: nói đi đôi với làm, phải nêu gương về đạo đức; xây đi đôi với chống; và phải tu dưỡng đạo đức suốt đời. Theo Người, đạo đức cách mạng không phải trên trời sa xuống, mà do đấu tranh, rèn luyện bền bỉ hằng ngày mà phát triển và củng cố, cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích, Hồ Chí Minh coi đạo đức giữ vai trò như thế nào đối với người cách mạng?
+- A. Là điều kiện phụ trợ cho tài năng
+- **B. Là gốc, là nền tảng tinh thần của người cách mạng** ✓
+- C. Là yếu tố chỉ cần thiết đối với cán bộ lãnh đạo
+- D. Là sản phẩm tự nhiên có sẵn khi tham gia cách mạng
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đạo đức là gốc, là nền tảng tinh thần của người cách mạng như nguồn của sông, gốc của cây.
+
+### Câu 2 *(Mức: Thông hiểu)*: Trong ba nguyên tắc xây dựng đạo đức mới, nguyên tắc nào được Hồ Chí Minh coi là quan trọng bậc nhất?
+- **A. Nói đi đôi với làm, phải nêu gương về đạo đức** ✓
+- B. Xây đi đôi với chống
+- C. Tu dưỡng đạo đức suốt đời
+- D. Tự phê bình và phê bình nghiêm khắc
+- **Đáp án đúng:** **A**
+- **Giải thích:** "Nói đi đôi với làm, phải nêu gương về đạo đức" là nguyên tắc quan trọng bậc nhất trong xây dựng nền đạo đức mới.
+
+### Câu 3 *(Mức: Vận dụng)*: Trong mối quan hệ giữa “đức” và “tài” của con người Việt Nam mới, Hồ Chí Minh quan niệm như thế nào?
+- A. Chỉ cần có đức, không cần chú trọng tài năng chuyên môn
+- B. Tài năng quyết định tất cả, đạo đức có thể bồi dưỡng sau
+- **C. Đức là gốc nhưng phải thống nhất giữa đức và tài, hồng và chuyên** ✓
+- D. Đức và tài tồn tại tách rời, không tác động qua lại lẫn nhau
+- **Đáp án đúng:** **C**
+- **Giải thích:** "Có tài mà không có đức là người vô dụng, có đức mà không có tài thì làm việc gì cũng khó" — phải kết hợp chặt chẽ đức và tài, trong đó đức là gốc.
+
+---
+
+## Bài đọc 4 (Chương 6)
+- *Xuất hiện trong mã đề:* TTHCM 304, TTHCM 309
+
+> Trong tư tưởng Hồ Chí Minh, văn hóa giữ vị trí đặc biệt quan trọng đối với sự phát triển bền vững của đất nước. Người khẳng định văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị; văn hóa phải phục vụ nhiệm vụ chính trị và thúc đẩy xây dựng, phát triển kinh tế. Đồng thời, văn hóa là mục tiêu và động lực của sự nghiệp cách mạng: là mục tiêu vì hướng tới giá trị chân – thiện – mỹ, nâng cao đời sống tinh thần và giải phóng con người; là động lực vì khơi dậy lòng yêu nước, ý chí tự cường, soi đường cho quốc dân đi, nâng cao dân trí và bồi dưỡng phẩm chất đạo đức cách mạng cho nhân dân.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo Hồ Chí Minh, mối quan hệ giữa văn hóa với kinh tế và chính trị là:
+- A. Văn hóa đứng ngoài và hoàn toàn độc lập với kinh tế, chính trị
+- **B. Văn hóa không đứng ngoài mà ở trong kinh tế và chính trị** ✓
+- C. Văn hóa chỉ phục vụ giải trí sau khi kinh tế đã phát triển xong
+- D. Văn hóa chỉ gắn với lĩnh vực nghệ thuật và văn học
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh nêu rõ: "Văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị".
+
+### Câu 2 *(Mức: Thông hiểu)*: Câu nói nổi tiếng “Văn hóa soi đường cho quốc dân đi” của Hồ Chí Minh phản ánh vai trò nào của văn hóa?
+- A. Văn hóa là một mặt trận phụ trợ
+- **B. Văn hóa là động lực định hướng tinh thần, trí tuệ và hành động cho dân tộc** ✓
+- C. Văn hóa thay thế hoàn toàn vai trò của kinh tế
+- D. Văn hóa chỉ dành cho tầng lớp trí thức
+- **Đáp án đúng:** **B**
+- **Giải thích:** Tại Hội nghị Văn hóa toàn quốc (11/1946), Hồ Chí Minh khẳng định "Văn hóa soi đường cho quốc dân đi", nhấn mạnh vai trò động lực định hướng tinh thần của văn hóa.
+
+### Câu 3 *(Mức: Vận dụng)*: Trong xây dựng chuẩn mực đạo đức mới, nội dung nào được Hồ Chí Minh xác định là “nội dung cốt lõi”, gắn bó mật thiết với hoạt động hằng ngày của mỗi người?
+- A. Trung với nước, hiếu với dân
+- **B. Cần, kiệm, liêm, chính, chí công vô tư** ✓
+- C. Yêu thương con người, sống có tình có nghĩa
+- D. Tinh thần quốc tế trong sáng
+- **Đáp án đúng:** **B**
+- **Giải thích:** "Trung với nước, hiếu với dân" là phẩm chất BAO TRÙM; còn "Cần, kiệm, liêm, chính, chí công vô tư" là nội dung CỐT LÕI gắn với công việc hằng ngày.
+
+---
+
+## Bài đọc 5 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 304
+
+> Hồ Chí Minh khẳng định Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước. Đảng vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân. Để giữ vững vai trò lãnh đạo, Đảng phải luôn tự đổi mới, tự chỉnh đốn; giữ gìn sự đoàn kết thống nhất trong Đảng như giữ gìn con ngươi của mắt mình; liên hệ mật thiết với nhân dân; và đặc biệt, mỗi cán bộ, đảng viên phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư, giữ gìn Đảng ta thật trong sạch, xứng đáng với niềm tin của nhân dân.
+
+### Câu 1 *(Mức: Nhận biết)*: Điểm sáng tạo nổi bật của Hồ Chí Minh về quy luật ra đời của Đảng Cộng sản Việt Nam so với các nước phương Tây là sự bổ sung yếu tố nào?
+- A. Chủ nghĩa Mác – Lênin
+- B. Phong trào công nhân
+- **C. Phong trào yêu nước** ✓
+- D. Phong trào nông dân tự phát
+- **Đáp án đúng:** **C**
+- **Giải thích:** Ở Việt Nam (nước thuộc địa), Hồ Chí Minh sáng tạo chỉ ra quy luật 3 yếu tố: Chủ nghĩa Mác – Lênin + phong trào công nhân + phong trào yêu nước.
+
+### Câu 2 *(Mức: Thông hiểu)*: Luận điểm “Đảng là người đầy tớ thật trung thành của nhân dân” theo Hồ Chí Minh có nghĩa là:
+- A. Đảng chạy theo mọi yêu cầu tự phát của quần chúng
+- **B. Cán bộ, đảng viên phải tận tâm, tận lực phụng sự nhân dân, đặt lợi ích của nhân dân lên trên hết** ✓
+- C. Đảng từ bỏ vai trò lãnh đạo và định hướng chính trị
+- D. Nhân dân không cần tuân thủ pháp luật của Nhà nước
+- **Đáp án đúng:** **B**
+- **Giải thích:** "Người đầy tớ thật trung thành" thể hiện tinh thần tận tụy phục vụ, đặt lợi ích của nhân dân lên trên hết.
+
+### Câu 3 *(Mức: Vận dụng)*: Tại sao Hồ Chí Minh căn dặn phải “giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình”?
+- **A. Vì đoàn kết trong Đảng là cơ sở, hạt nhân để xây dựng khối đại đoàn kết toàn dân tộc** ✓
+- B. Vì đoàn kết trong Đảng đồng nghĩa với việc không được phê bình nhau
+- C. Vì chỉ cần đoàn kết trong Đảng là đủ, không cần đoàn kết nhân dân
+- D. Vì đó là quy định hành chính bắt buộc trong thời chiến
+- **Đáp án đúng:** **A**
+- **Giải thích:** Đoàn kết thống nhất trong Đảng là hạt nhân nòng cốt để tập hợp, củng cố khối đại đoàn kết toàn dân tộc.
+
+---
+
+## Bài đọc 6 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 306, TTHCM 310
+
+> Xây dựng Nhà nước trong sạch, vững mạnh theo tư tưởng Hồ Chí Minh đòi hỏi phải kiểm soát chặt chẽ quyền lực nhà nước và kiên quyết phòng, chống tiêu cực trong bộ máy nhà nước. Hồ Chí Minh đặc biệt lên án ba căn bệnh nguy hiểm mà Người gọi là “giặc nội xâm”, “giặc ở trong lòng” — đó là tham ô, lãng phí và quan liêu. Người chỉ rõ: quan liêu là mảnh đất màu mỡ dung dưỡng cho tham ô và lãng phí phát sinh; tham ô là hành động ăn cắp của công làm của tư, còn lãng phí tuy không lấy của công đút túi nhưng nhiều khi còn gây thiệt hại lớn hơn cả tham ô. Bên cạnh xử lý nghiêm minh theo pháp luật, Hồ Chí Minh nhấn mạnh phải xây dựng Nhà nước pháp quyền nhân nghĩa, tôn trọng và bảo đảm quyền con người, lấy đức trị kết hợp với pháp trị.
+
+### Câu 1 *(Mức: Nhận biết)*: Ba căn bệnh nào được Hồ Chí Minh gọi là “giặc nội xâm”, “giặc ở trong lòng”?
+- A. Đặc quyền, đặc lợi và chia rẽ bè phái
+- **B. Tham ô, lãng phí và quan liêu** ✓
+- C. Chủ quan, bảo thủ và giáo điều
+- D. Bệnh thành tích, hình thức và cục bộ
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh chỉ đích danh tham ô, lãng phí và quan liêu là ba thứ "giặc nội xâm", phá hoại từ bên trong.
+
+### Câu 2 *(Mức: Thông hiểu)*: Theo đoạn trích, mối quan hệ giữa quan liêu với tham ô, lãng phí là gì?
+- A. Quan liêu là hệ quả của việc xử lý quá nghiêm minh
+- **B. Quan liêu là mảnh đất dung dưỡng cho tham ô và lãng phí phát sinh** ✓
+- C. Tham ô và lãng phí hoàn toàn không liên quan đến bệnh quan liêu
+- D. Lãng phí chỉ là lỗi nhỏ, không gây thiệt hại bằng quan liêu
+- **Đáp án đúng:** **B**
+- **Giải thích:** Quan liêu — xa rời thực tế, thiếu kiểm tra giám sát — tạo kẽ hở dung dưỡng tham ô và lãng phí phát sinh.
+
+### Câu 3 *(Mức: Vận dụng)*: Đặc điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về Nhà nước pháp quyền là:
+- A. Chỉ dùng đạo đức để giáo dục, không cần chế tài pháp luật
+- **B. Nhà nước pháp quyền nhân nghĩa: pháp luật nghiêm minh nhưng mang tính nhân văn, khuyến thiện, vì con người** ✓
+- C. Áp dụng hình phạt hà khắc tuyệt đối với mọi sai phạm
+- D. Tách rời quyền lập pháp và phủ nhận vai trò lãnh đạo của Đảng
+- **Đáp án đúng:** **B**
+- **Giải thích:** Pháp quyền nhân nghĩa là điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về Nhà nước pháp quyền — thượng tôn pháp luật gắn liền với tính nhân văn, khuyến thiện và quyền con người.

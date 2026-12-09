@@ -1,0 +1,344 @@
+# Phần 2 — Bài đọc hiểu Nhóm 1: Khái niệm, Phương pháp luận, Cơ sở & Quá trình hình thành (Chương 1–2)
+
+> **Thống kê:** 11 bộ bài đọc hiểu (33 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+
+---
+
+## Bài đọc 1 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 102, TTHCM 309
+
+> “Chỉ có giai cấp công nhân là dũng cảm nhất, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”. Phong trào công nhân và các phong trào yêu nước Việt Nam đầu thế kỉ XX tạo điều kiện thuận lợi để chủ nghĩa Mác – Lênin xâm nhập, truyền bá vào đất nước ta. Hồ Chí Minh là một người dày công truyền bá chủ nghĩa Mác – Lênin vào phong trào công nhân và phong trào yêu nước Việt Nam, chuẩn bị về lý luận chính trị, tư tưởng và tổ chức, sáng lập Đảng Cộng sản Việt Nam, chấm dứt sự khủng hoảng về đường lối cách mạng Việt Nam, đánh dấu bước hình thành cơ bản tư tưởng Hồ Chí Minh về cách mạng Việt Nam.
+
+### Câu 1 *(Mức: Nhận biết)*: Tại sao giai cấp công nhân là dũng cảm, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân?
+- A. Vì giai cấp công nhân bị giai cấp tư sản áp bức, bóc lột
+- **B. Vì giai cấp công nhân chịu 3 tầng áp bức, bóc lột** ✓
+- C. Vì giai cấp không có gì để mất ngoài xiềng xích nô lệ
+- D. Vì họ là giai cấp cách mạng nhất, tiêu biểu, hiện đại nhất
+- **Đáp án đúng:** **B**
+- **Giải thích:** Giai cấp công nhân Việt Nam chịu 3 tầng áp bức, bóc lột nặng nề (đế quốc, phong kiến, tư sản bản xứ) nên mang tinh thần cách mạng triệt để và gan góc nhất.
+
+### Câu 2 *(Mức: Thông hiểu)*: Con đường cách mạng Việt Nam theo tư tưởng của Hồ Chí Minh là:
+- A. Con đường cách mạng vô sản giải phóng nhân loại
+- B. Con đường cách mạng vô sản giải phóng giai cấp
+- **C. Con đường cách mạng vô sản giải phóng dân tộc** ✓
+- D. Con đường cách mạng vô sản giải phóng giai cấp và giải phóng dân tộc
+- **Đáp án đúng:** **C**
+- **Giải thích:** Sáng tạo của Hồ Chí Minh là đặt nhiệm vụ giải phóng dân tộc lên hàng đầu theo lập trường giai cấp công nhân: con đường cách mạng vô sản giải phóng dân tộc.
+
+### Câu 3 *(Mức: Vận dụng)*: Chủ nghĩa Mác – Lênin truyền bá vào Việt Nam thuận lợi là nhờ phong trào đấu tranh của giai cấp công nhân và yếu tố nào?
+- **A. Hồ Chí Minh đã dày công truyền bá** ✓
+- B. Giai cấp công nhân luôn luôn gan góc đương đầu với bọn đế quốc thực dân
+- C. Sự ra đời và phát triển không ngừng của Đảng Cộng sản Việt Nam
+- D. Cách mạng Việt Nam đang trong tình trạng khủng hoảng, bế tắc
+- **Đáp án đúng:** **A**
+- **Giải thích:** Cùng với điều kiện khách quan từ phong trào công nhân và phong trào yêu nước, nhân tố trực tiếp quyết định là công lao dày công truyền bá của Hồ Chí Minh.
+
+---
+
+## Bài đọc 2 (Chương 1 & 2)
+- *Xuất hiện trong mã đề:* TTHCM 101
+
+> “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
+
+### Câu 1 *(Mức: Nhận biết)*: Nguồn gốc lý luận giữ vai trò quyết định trong việc tạo nên những nét đặc sắc và sáng tạo của tư tưởng Hồ Chí Minh về cách mạng Việt Nam là:
+- A. Chủ nghĩa Mác – Lênin
+- **B. Các giá trị truyền thống tốt đẹp của dân tộc** ✓
+- C. Tinh hoa văn hóa nhân loại
+- D. Truyền thống của quê hương và gia đình
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trong khi chủ nghĩa Mác – Lênin quyết định bản chất cách mạng và khoa học, các giá trị truyền thống tốt đẹp của dân tộc tạo nên nét đặc sắc và sáng tạo mang bản sắc Việt Nam.
+
+### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh sáng tạo ra con đường cách mạng Việt Nam trên nền tảng lý luận của chủ nghĩa Mác – Lênin về:
+- A. Con đường cách mạng vô sản
+- **B. Con đường cách mạng vô sản giải phóng dân tộc** ✓
+- C. Con đường cách mạng giải phóng dân tộc
+- D. Con đường cách mạng vô sản giải phóng giai cấp
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh vận dụng sáng tạo học thuyết cách mạng vô sản vào điều kiện nước thuộc địa thành con đường cách mạng vô sản giải phóng dân tộc.
+
+### Câu 3 *(Mức: Vận dụng)*: Tư tưởng Hồ Chí Minh chứa đựng giá trị tư tưởng của những giai cấp nào dưới đây?
+- A. Giai cấp công nhân
+- **B. Giai cấp công nhân, tư sản, phong kiến** ✓
+- C. Giai cấp tư sản
+- D. Giai cấp phong kiến và giai cấp vô sản
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trên lập trường giai cấp công nhân, Hồ Chí Minh tiếp thu có chọn lọc những giá trị tích cực trong lịch sử tư tưởng phong kiến (Nho giáo, truyền thống dân tộc) và tư sản (Tuyên ngôn Độc lập, Tam dân).
+
+---
+
+## Bài đọc 3 (Chương 1 & 2)
+- *Xuất hiện trong mã đề:* TTHCM 202
+
+> Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại. Trong đó, chủ nghĩa Mác – Lênin là cơ sở thế giới quan và phương pháp luận quyết định bản chất cách mạng, khoa học; còn các giá trị truyền thống tốt đẹp của dân tộc tạo nên nét đặc sắc riêng biệt. Trên nền tảng con đường cách mạng vô sản giải phóng dân tộc, Hồ Chí Minh đã chắt lọc những giá trị tư tưởng tiến bộ trong lịch sử nhân loại — từ tinh hoa văn hóa phương Đông thời phong kiến, tư tưởng dân chủ tự do của giai cấp tư sản cho đến lập trường triệt để của giai cấp công nhân — để phụng sự độc lập dân tộc và hạnh phúc của nhân dân.
+
+### Câu 1 *(Mức: Nhận biết)*: Tiền đề lý luận tạo nên nét đặc sắc của tư tưởng Hồ Chí Minh là:
+- A. Chủ nghĩa Mác – Lênin
+- B. Truyền thống quê hương đất nước, gia đình
+- C. Tinh hoa văn hóa nhân loại
+- **D. Các giá trị truyền thống dân tộc** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Các giá trị truyền thống tốt đẹp của dân tộc Việt Nam là tiền đề lý luận trực tiếp tạo nên nét đặc sắc, bản sắc riêng của tư tưởng Hồ Chí Minh.
+
+### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh sáng tạo ra con đường Cách mạng Việt Nam trên nền tảng:
+- A. Con đường Cách mạng vô sản
+- **B. Con đường Cách mạng vô sản giải phóng dân tộc** ✓
+- C. Con đường giải phóng dân tộc
+- D. Con đường Cách mạng vô sản giải phóng giai cấp
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh xây dựng con đường Cách mạng vô sản giải phóng dân tộc phù hợp với điều kiện nước thuộc địa nửa phong kiến.
+
+### Câu 3 *(Mức: Vận dụng)*: Tư tưởng Hồ Chí Minh chứa đựng giá trị tư tưởng của giai cấp nào dưới đây?
+- A. Công nhân
+- **B. Công nhân, tư sản, phong kiến** ✓
+- C. Tư sản
+- D. Giai cấp phong kiến và giai cấp vô sản
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đứng trên lập trường giai cấp công nhân, Hồ Chí Minh tiếp thu có chọn lọc những giá trị tiến bộ thời phong kiến và tư sản.
+
+---
+
+## Bài đọc 4 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 304
+
+> Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
+
+### Câu 1 *(Mức: Nhận biết)*: Nguồn gốc lý luận nào quyết định những nét đặc sắc và sáng tạo của Tư tưởng Hồ Chí Minh về cách mạng Việt Nam?
+- A. Chủ nghĩa Mác – Lênin
+- B. Tinh hoa văn hóa của Ấn Độ
+- C. Tinh hoa văn hóa của Trung Quốc
+- **D. Các giá trị truyền thống tốt đẹp của dân tộc** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Các giá trị truyền thống tốt đẹp của dân tộc Việt Nam tạo nên nét đặc sắc và bản sắc riêng trong tư tưởng Hồ Chí Minh.
+
+### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh chịu ảnh hưởng sớm và sâu sắc nhất bởi tư tưởng nào của phương Đông?
+- **A. Tư tưởng Nho giáo** ✓
+- B. Tư tưởng Phật giáo
+- C. Chủ nghĩa Tam dân
+- D. Chủ nghĩa Găngđi
+- **Đáp án đúng:** **A**
+- **Giải thích:** Xuất thân từ gia đình nhà Nho yêu nước, Hồ Chí Minh chịu ảnh hưởng sớm và sâu sắc nhất bởi những giá trị tích cực của Nho giáo.
+
+### Câu 3 *(Mức: Vận dụng)*: Nhà tư tưởng nào được Hồ Chí Minh tán đồng và ủng hộ nhất?
+- **A. Tôn Trung Sơn** ✓
+- B. Găngđi
+- C. Khổng Tử
+- D. Phật Thích Ca
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh đánh giá Chủ nghĩa Tam dân của Tôn Trung Sơn có nhiều điểm phù hợp với điều kiện thực tế nước ta và phát triển sáng tạo thành Độc lập – Tự do – Hạnh phúc.
+
+---
+
+## Bài đọc 5 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 305, TTHCM 01 (GK)
+
+> Tiếp thu truyền thống tốt đẹp của quê hương, gia đình, được theo học các vị túc nho và tiếp xúc với nhiều loại sách, báo tiến bộ ở các trường, lớp tại Vinh, tại kinh đô Huế, hiểu rõ tình cảnh nước nhà bị giặc ngoại xâm đô hộ, Hồ Chí Minh sớm có tư tưởng yêu nước và thể hiện rõ trong hành động. Hồ Chí Minh đã tham gia phong trào chống thuế ở Trung Kỳ (năm 1908). Là Thầy giáo ở Trường Dục Thanh, Phan Thiết, khi dạy học cũng như trong sinh hoạt, Hồ Chí Minh thường dành hết tâm huyết truyền thụ cho học sinh lòng yêu nước và những suy nghĩ về vận mệnh nước nhà.
+
+### Câu 1 *(Mức: Nhận biết)*: Truyền thống quý báu nhất của dân tộc Việt Nam được Hồ Chí Minh kế thừa và phát triển là:
+- A. Lòng nhân ái
+- B. Tinh thần hiếu học
+- C. Cần cù lao động
+- **D. Chủ nghĩa yêu nước** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Chủ nghĩa yêu nước là giá trị xuyên suốt, truyền thống quý báu nhất của dân tộc Việt Nam được Hồ Chí Minh kế thừa và phát triển lên tầm cao mới.
+
+### Câu 2 *(Mức: Thông hiểu)*: Tư tưởng yêu nước và chí hướng cứu nước của Hồ Chí Minh được hình thành từ đâu?
+- **A. Gia đình, quê hương, đất nước** ✓
+- B. Tình cảnh xã hội thuộc địa
+- C. Giá trị đoàn kết, yêu nước, nhân nghĩa
+- D. Truyền thống yêu nước, thương dân
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trong thời kỳ trước năm 1911, Hồ Chí Minh tiếp thu truyền thống tốt đẹp từ gia đình, quê hương và bối cảnh đất nước để hình thành tư tưởng yêu nước và chí hướng cứu nước.
+
+### Câu 3 *(Mức: Vận dụng)*: Đặc điểm nổi bật tuổi trẻ của Hồ Chí Minh (trước 1911) là:
+- A. Sớm nhận thức sâu sắc về chủ nghĩa Mác – Lênin
+- B. Có học thức uyên thâm, học rộng biết nhiều
+- C. Trung với nước, hiếu với dân
+- **D. Suy ngẫm sâu sắc về Tổ quốc và thời cuộc** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trước năm 1911, Hồ Chí Minh chưa tiếp xúc với chủ nghĩa Mác – Lênin; nét đặc trưng nổi bật tuổi trẻ của Người là sớm suy ngẫm sâu sắc về Tổ quốc và thời cuộc để đi tìm con đường cứu nước mới.
+
+---
+
+## Bài đọc 6 (Chương 1)
+- *Xuất hiện trong mã đề:* TTHCM 305, TTHCM 310
+
+> Hồ Chí Minh nhìn sự vật và hiện tượng trong một tổng thể vận động với những cái chung và cả những cái riêng, trong sự vận động cụ thể của điều kiện hoàn cảnh nhất định nào đó và xem xét chúng trong xu thế chung. Vì coi tính bao quát là một nguyên tắc tư duy và hành động, Hồ Chí Minh luôn xem xét cách mạng Việt Nam trong quan hệ tổng thể với cách mạng thế giới. Trong nghiên cứu tư tưởng Hồ Chí Minh trên bình diện tổng thể hay từng bộ phận, phải luôn luôn quán triệt mối liên hệ qua lại của các yếu tố, các nội dung khác nhau trong hệ thống tư tưởng đó và phải lấy hạt nhân cốt lõi là tư tưởng độc lập, tự do, dân chủ và chủ nghĩa xã hội.
+
+### Câu 1 *(Mức: Nhận biết)*: Đoạn trích trên đề cập đến nguyên tắc phương pháp luận nào trong nghiên cứu môn học Tư tưởng Hồ Chí Minh?
+- A. Thống nhất tính đảng và tính khoa học
+- **B. Quan điểm toàn diện và hệ thống** ✓
+- C. Thống nhất giữa lý luận và thực tiễn
+- D. Quan điểm lịch sử – cụ thể
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đoạn trích trang 24 giáo trình trình bày nguyên tắc Quan điểm toàn diện và hệ thống (nhìn sự vật trong tổng thể vận động và mối liên hệ qua lại).
+
+### Câu 2 *(Mức: Thông hiểu)*: Yếu tố nào được Hồ Chí Minh xác định là nguyên tắc tư duy và hành động để xem xét cách mạng Việt Nam trong quan hệ tổng thể với cách mạng thế giới?
+- A. Tư duy và hành động
+- **B. Tính bao quát** ✓
+- C. Tính kế thừa
+- D. Tính giai cấp
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đoạn trích chỉ rõ: vì coi "tính bao quát" là nguyên tắc tư duy và hành động nên Hồ Chí Minh luôn xem xét cách mạng Việt Nam trong quan hệ tổng thể với cách mạng thế giới.
+
+### Câu 3 *(Mức: Vận dụng)*: Phương pháp luận này yêu cầu khi nghiên cứu tư tưởng Hồ Chí Minh trên bình diện tổng thể hay từng bộ phận phải:
+- **A. Giải quyết biện chứng các mối quan hệ trong suốt tiến trình cách mạng, lấy hạt nhân cốt lõi là độc lập dân tộc gắn liền với CNXH** ✓
+- B. Chỉ tách riêng từng câu nói của Hồ Chí Minh để phân tích độc lập
+- C. Chỉ tập trung nghiên cứu giai đoạn trước năm 1945
+- D. Coi mọi nội dung đều ngang nhau, không cần xác định hạt nhân cốt lõi
+- **Đáp án đúng:** **A**
+- **Giải thích:** Quan điểm toàn diện và hệ thống đòi hỏi nắm vững mối liên hệ biện chứng giữa các bộ phận và bám sát hạt nhân cốt lõi là độc lập dân tộc gắn liền với chủ nghĩa xã hội.
+
+---
+
+## Bài đọc 7 (Chương 1)
+- *Xuất hiện trong mã đề:* TTHCM 306, TTHCM 2024 (GK)
+
+> “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
+
+### Câu 1 *(Mức: Nhận biết)*: Đoạn văn trên đề cập đến nội dung gì?
+- A. Nội dung tư tưởng Hồ Chí Minh
+- **B. Khái niệm tư tưởng Hồ Chí Minh** ✓
+- C. Giá trị tư tưởng Hồ Chí Minh
+- D. Bản chất tư tưởng Hồ Chí Minh
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đây là nguyên văn định nghĩa (khái niệm) Tư tưởng Hồ Chí Minh được Đảng ta thông qua tại Đại hội đại biểu toàn quốc lần thứ XI (năm 2011).
+
+### Câu 2 *(Mức: Thông hiểu)*: Những vấn đề cơ bản của cách mạng Việt Nam trong định nghĩa trên bao gồm những vấn đề nào?
+- A. Con đường cách mạng
+- B. Lực lượng cách mạng
+- C. Phương pháp cách mạng
+- **D. Cả ba đáp án kia đều đúng** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Hệ thống quan điểm toàn diện về những vấn đề cơ bản của cách mạng Việt Nam bao gồm mục tiêu, con đường, lực lượng, phương pháp cách mạng và xây dựng đất nước.
+
+### Câu 3 *(Mức: Vận dụng)*: Tư tưởng Hồ Chí Minh hình thành trên những tiền đề lý luận nào?
+- A. Chủ nghĩa Mác – Lênin
+- B. Các giá trị truyền thống tốt đẹp của dân tộc
+- C. Tinh hoa văn hóa nhân loại
+- **D. Cả ba đáp án kia đều đúng** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Cả ba nguồn gốc (chủ nghĩa Mác – Lênin, truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại) hợp thành cơ sở lý luận của tư tưởng Hồ Chí Minh.
+
+---
+
+## Bài đọc 8 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 306, TTHCM 01 (GK), TTHCM 04 (GK)
+
+> Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc. Sau khi hoàn thành căn bản việc bình định Việt Nam về mặt quân sự, thực dân Pháp bắt tay vào khai thác thuộc địa Việt Nam mạnh mẽ và từng bước biến nước ta từ một nước phong kiến thành nước thuộc địa và phong kiến dẫn tới có sự biến đổi về cơ cấu giai cấp, tầng lớp trong xã hội.
+
+### Câu 1 *(Mức: Nhận biết)*: Hãy cho biết câu nói “Bao giờ Tây nhổ hết cỏ nước Nam mới hết người Nam đánh Tây” là của ai?
+- A. Trương Định
+- B. Nguyễn Thiện Thuật
+- C. Hoàng Hoa Thám
+- **D. Nguyễn Trung Trực** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Đây là câu nói bất hủ khẳng định khí phách kiên cường của Anh hùng dân tộc Nguyễn Trung Trực trước khi bị thực dân Pháp hành hình năm 1868.
+
+### Câu 2 *(Mức: Thông hiểu)*: Mâu thuẫn chủ yếu nhất ở nước ta dưới thời kỳ Pháp thuộc là:
+- A. Giai cấp nông dân với thực dân Pháp
+- **B. Toàn thể nhân dân Việt Nam với thực dân Pháp và tay sai** ✓
+- C. Giai cấp nông dân với địa chủ, phong kiến
+- D. Giai cấp công nhân với tư sản
+- **Đáp án đúng:** **B**
+- **Giải thích:** Dưới ách thống trị của thực dân Pháp, mâu thuẫn dân tộc — giữa toàn thể nhân dân Việt Nam với thực dân Pháp xâm lược và tay sai — nổi lên là mâu thuẫn cơ bản, chủ yếu nhất.
+
+### Câu 3 *(Mức: Vận dụng)*: Vấn đề cốt lõi của cách mạng Việt Nam cuối thế kỷ XIX đầu thế kỷ XX là gì?
+- **A. Phải đi theo một con đường mới** ✓
+- B. Phải có một giai cấp đủ mạnh để đứng ra lãnh đạo
+- C. Phải học tập các cuộc cách mạng đã thành công trên thế giới
+- D. Cần có một lãnh tụ vĩ đại
+- **Đáp án đúng:** **A**
+- **Giải thích:** Sự thất bại của cả khuynh hướng phong kiến lẫn dân chủ tư sản cho thấy khủng hoảng cốt lõi là đường lối cứu nước — cách mạng Việt Nam tất yếu phải tìm ra một con đường mới.
+
+---
+
+## Bài đọc 9 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 307, TTHCM 02 (GK), TTHCM 04 (GK)
+
+> Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo Hồ Chí Minh, ưu điểm lớn nhất của Nho giáo là:
+- A. Chính sách phù hợp với thực tiễn Việt Nam
+- **B. Sự tu dưỡng, rèn luyện đạo đức con người** ✓
+- C. Tinh thần bình đẳng, chống phân biệt đẳng cấp
+- D. Yêu thương con người
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh từng nhận xét ngắn gọn: "Học thuyết của Khổng Tử có ưu điểm của nó là sự tu dưỡng đạo đức cá nhân" (phân biệt với Tôn Trung Sơn có chính sách thích hợp với điều kiện nước ta).
+
+### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh chịu ảnh hưởng sớm và sâu sắc nhất bởi tư tưởng nào của phương Đông?
+- **A. Tư tưởng Nho giáo** ✓
+- B. Tư tưởng Phật giáo
+- C. Chủ nghĩa Tam dân
+- D. Chủ nghĩa Găngđi
+- **Đáp án đúng:** **A**
+- **Giải thích:** Sinh trưởng trong gia đình nhà Nho yêu nước, Hồ Chí Minh tiếp thu sớm và sâu sắc nhất các giá trị tích cực của Nho giáo.
+
+### Câu 3 *(Mức: Vận dụng)*: Nhà tư tưởng nào được Hồ Chí Minh tán đồng và ủng hộ nhất?
+- **A. Tôn Trung Sơn** ✓
+- B. Găngđi
+- C. Khổng Tử
+- D. Phật Thích Ca
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh tán đồng mạnh mẽ Chủ nghĩa Tam dân (Dân tộc, Dân quyền, Dân sinh) của Tôn Trung Sơn và cải biến sáng tạo cho cách mạng Việt Nam.
+
+---
+
+## Bài đọc 10 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 307, TTHCM 02 (GK), TTHCM 03 (GK)
+
+> Hồ Chí Minh đã tìm thấy và xác định rõ phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản qua nghiên cứu “Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin, và nhiều tài liệu liên quan đến Quốc tế Cộng sản vào tháng 7-1920. Cùng với việc tích cực tham gia các hoạt động thực tế trong Đảng Xã hội Pháp, Người hiểu biết sâu sắc hơn về chủ nghĩa Lênin, Quốc tế Cộng sản, về cách mạng vô sản, về phong trào giải phóng dân tộc trên thế giới. Với những nhận thức cách mạng mới, Hồ Chí Minh cùng những người phái tả trong Đảng Xã hội Pháp tại Đại hội Tua (từ ngày 25 đến ngày 30-12-1920), bỏ phiếu tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên. Đây là bước ngoặt quan trọng trong cuộc đời Hồ Chí Minh, bước ngoặt chủ nghĩa yêu nước kết hợp chặt chẽ với lập trường cách mạng vô sản.
+
+### Câu 1 *(Mức: Nhận biết)*: Hồ Chí Minh đã xác định “phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản” trong thời kỳ nào?
+- A. Trước năm 1911
+- B. Từ năm 1930 đến năm 1941
+- C. Từ năm 1921 đến năm 1930
+- **D. Từ năm 1911 đến năm 1920** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Giai đoạn 1911–1920 kết thúc bằng sự kiện 7/1920 (đọc Luận cương Lênin) và 12/1920 (Đại hội Tua), xác định rõ con đường cứu nước theo cách mạng vô sản.
+
+### Câu 2 *(Mức: Thông hiểu)*: Trước tháng 12/1920, Nguyễn Ái Quốc là thành viên của tổ chức nào?
+- A. Quốc tế Cộng sản
+- B. Không tham gia tổ chức nào
+- C. Đảng Cộng sản Pháp
+- **D. Đảng Xã hội Pháp** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trước Đại hội Tua (12/1920), Nguyễn Ái Quốc là thành viên tích cực của Đảng Xã hội Pháp.
+
+### Câu 3 *(Mức: Vận dụng)*: Với việc biểu quyết tán thành Quốc tế Cộng sản cho thấy:
+- **A. Nguyễn Ái Quốc, từ một người yêu nước trở thành một người cộng sản** ✓
+- B. Nguyễn Ái Quốc quyết tâm lên án tội ác của chủ nghĩa thực dân
+- C. Nguyễn Ái Quốc mới bắt đầu ra đi tìm đường cứu nước
+- D. Tư tưởng Hồ Chí Minh về xây dựng CNXH đã hoàn thiện đầy đủ
+- **Đáp án đúng:** **A**
+- **Giải thích:** Sự kiện Đại hội Tua (12/1920) đánh dấu bước chuyển biến về chất: Nguyễn Ái Quốc từ một người yêu nước trở thành người cộng sản Việt Nam đầu tiên.
+
+---
+
+## Bài đọc 11 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 03 (GK)
+
+> Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.
+
+### Câu 1 *(Mức: Nhận biết)*: Vị tướng nào ở Nam Kỳ đã chống lại lệnh bãi binh của Triều đình, cùng nhân dân chống quân xâm lược Pháp?
+- A. Nguyễn Trung Trực
+- B. Nguyễn Thiện Thuật
+- C. Hoàng Hoa Thám
+- **D. Trương Định** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trương Định được nhân dân suy tôn là "Bình Tây Đại Nguyên Soái", đã chống lại lệnh bãi binh của triều đình nhà Nguyễn sau Hiệp ước 1862 để cùng nhân dân Nam Kỳ kháng chiến.
+
+### Câu 2 *(Mức: Thông hiểu)*: Nhà Nguyễn đã có thái độ như thế nào trước cuộc xâm lược của Pháp?
+- **A. Chia rẽ, không quyết tâm chống giặc đến cùng** ✓
+- B. Lãnh đạo nhân dân chống Pháp
+- C. Đầu hàng giặc vô điều kiện
+- D. Bán nước cầu vinh
+- **Đáp án đúng:** **A**
+- **Giải thích:** Triều đình nhà Nguyễn nội bộ chia rẽ (chủ chiến – chủ hòa), không quyết tâm cùng nhân dân chống giặc đến cùng mà từng bước nhượng bộ, ký hiệp ước đầu hàng.
+
+### Câu 3 *(Mức: Vận dụng)*: Phong trào đấu tranh giải phóng dân tộc của nhân dân Việt Nam muốn thắng lợi thì cần phải có điều kiện gì?
+- **A. Cần một con đường cách mạng mới** ✓
+- B. Nhân dân phải có lòng yêu nước
+- C. Phải đi theo con đường cách mạng vô sản
+- D. Cần một lực lượng lãnh đạo mới
+- **Đáp án đúng:** **A**
+- **Giải thích:** Yêu cầu lịch sử bức thiết sau sự thất bại của khuynh hướng phong kiến là phải tìm ra một con đường cách mạng mới phù hợp với xu thế thời đại.

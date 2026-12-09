@@ -1,0 +1,118 @@
+# Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân
+
+> **Thống kê:** 9 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+
+---
+
+## I. Câu hỏi Trắc nghiệm khách quan (4 đáp án)
+
+### Câu 1: Nhà nước XHCN Việt Nam bảo vệ lợi ích của:
+- *Nguồn xuất hiện:* TTHCM 102
+  - A. Giai cấp công nhân
+  - B. Giai cấp vô sản
+  - **C. Nhân dân lao động và dân tộc Việt Nam** ✓
+  - D. Giai cấp công nhân và nông dân
+- **Đáp án đúng:** **C**
+- **Giải thích:** Nhà nước Việt Nam mang bản chất giai cấp công nhân, thống nhất với tính nhân dân và tính dân tộc; mục tiêu cao nhất là bảo vệ lợi ích của nhân dân lao động và toàn dân tộc Việt Nam.
+
+### Câu 2: Nhà nước CHXHCN Việt Nam mang bản chất giai cấp công nhân, phục vụ cho lợi ích của:
+- *Nguồn xuất hiện:* TTHCM 101
+  - A. Riêng giai cấp công nhân
+  - B. Giai cấp công nhân và giai cấp nông dân
+  - **C. Nhân dân lao động và toàn dân tộc Việt Nam** ✓
+  - D. Tầng lớp trí thức và doanh nhân
+- **Đáp án đúng:** **C**
+- **Giải thích:** Bản chất giai cấp công nhân của Nhà nước ta thống nhất với tính nhân dân và tính dân tộc, phục vụ lợi ích chính đáng của nhân dân lao động và toàn dân tộc Việt Nam.
+
+### Câu 3: Khi thực hiện nguyên tắc “Tự phê bình và phê bình” trong Đảng, Hồ Chí Minh lưu ý phương châm nào?
+- *Nguồn xuất hiện:* TTHCM 304
+  - A. Chỉ phê bình cán bộ cấp dưới, giữ uy tín cho lãnh đạo cấp trên
+  - B. Phê bình gay gắt con người để răn đe tuyệt đối
+  - **C. Phê bình việc làm chứ không phê bình người, phải có tình đồng chí thương yêu lẫn nhau** ✓
+  - D. Chỉ tiến hành tự phê bình khi có sai phạm nghiêm trọng xảy ra
+- **Đáp án đúng:** **C**
+- **Giải thích:** Hồ Chí Minh căn dặn phê bình phải trung thực, kiên quyết, "phê bình việc làm chứ không phê bình người" và phải có tình đồng chí thương yêu lẫn nhau.
+
+### Câu 4: Đảng Cộng sản Việt Nam trở thành Đảng cầm quyền vào năm nào?
+- *Nguồn xuất hiện:* TTHCM 305
+  - **A. 1945** ✓
+  - B. 1930
+  - C. 1954
+  - D. 1975
+- **Đáp án đúng:** **A**
+- **Giải thích:** Sau thắng lợi của Cách mạng Tháng Tám năm 1945 và sự ra đời của nước Việt Nam Dân chủ Cộng hòa, Đảng Cộng sản Việt Nam trở thành Đảng cầm quyền.
+
+### Câu 5: Theo tư tưởng Hồ Chí Minh, trong nguyên tắc tập trung dân chủ, mối quan hệ giữa tập trung và dân chủ là:
+- *Nguồn xuất hiện:* TTHCM 306
+  - A. Tập trung là dân chủ, dân chủ là tập trung
+  - **B. Tập trung trên nền tảng dân chủ, dân chủ phải đi tới tập trung** ✓
+  - C. Dân chủ trên nền tảng tập trung, tập trung dưới sự chỉ đạo của dân chủ
+  - D. Tập trung và dân chủ vận hành tách rời nhau
+- **Đáp án đúng:** **B**
+- **Giải thích:** Nguyên tắc tập trung dân chủ đòi hỏi: tập trung trên nền tảng dân chủ, và dân chủ phải đi tới tập trung (dân chủ dưới sự chỉ đạo của tập trung).
+
+### Câu 6: Tư tưởng Hồ Chí Minh về Đảng cầm quyền phát triển hoàn thiện trong thời gian nào?
+- *Nguồn xuất hiện:* TTHCM 307
+  - A. Trước năm 1911
+  - **B. Từ 1945 đến 1969** ✓
+  - C. Từ 1920 đến 1930
+  - D. Từ 1911 đến 1920
+- **Đáp án đúng:** **B**
+- **Giải thích:** Từ sau Cách mạng Tháng Tám 1945 đến 1969, khi Đảng chính thức trở thành Đảng cầm quyền, tư tưởng Hồ Chí Minh về xây dựng Đảng cầm quyền trong sạch, vững mạnh được phát triển hoàn thiện.
+
+### Câu 7: Hồ Chí Minh ví Đảng Cộng sản Việt Nam “như người cầm lái” cho con thuyền cách mạng nhằm khẳng định điều gì?
+- *Nguồn xuất hiện:* TTHCM 308, Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam** ✓
+  - B. Cơ cấu tổ chức hành chính của Nhà nước
+  - C. Phương pháp kiểm tra tài chính của Đảng
+  - D. Mối quan hệ đối ngoại với các đảng anh em
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hình ảnh "người cầm lái" trong Đường cách mệnh (1927) khẳng định tính tất yếu và vai trò lãnh đạo quyết định của Đảng Cộng sản Việt Nam.
+
+### Câu 8: Trong công tác xây dựng Đảng, Hồ Chí Minh coi nguyên tắc nào là “thang thuốc tốt nhất” để làm cho phần tốt trong mỗi tổ chức và mỗi con người nảy nở như hoa mùa xuân?
+- *Nguồn xuất hiện:* TTHCM 309, Ngân hàng Ôn trắc nghiệm SGU
+  - A. Tập trung dân chủ
+  - **B. Tự phê bình và phê bình** ✓
+  - C. Kỷ luật nghiêm minh, tự giác
+  - D. Đoàn kết quốc tế
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh coi "tự phê bình và phê bình" là thang thuốc tốt nhất để sửa chữa khuyết điểm và phát triển Đảng.
+
+### Câu 9: Theo tư tưởng Hồ Chí Minh, “Nhà nước vì nhân dân” có nghĩa là:
+- *Nguồn xuất hiện:* TTHCM 310
+  - **A. Nhà nước lấy lợi ích chính đáng của nhân dân làm mục tiêu phục vụ, không có đặc quyền đặc lợi** ✓
+  - B. Nhà nước chỉ phục vụ riêng nhóm công chức hành chính
+  - C. Nhà nước tách rời khỏi sự giám sát của nhân dân
+  - D. Nhà nước hoạt động thuần túy theo cơ chế thị trường tự phát
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nhà nước vì nhân dân là Nhà nước phục vụ lợi ích và nguyện vọng chính đáng của nhân dân, việc gì có lợi cho dân hết sức làm, việc gì có hại cho dân hết sức tránh.
+
+---
+
+## II. Câu hỏi Hỏi–Đáp ôn nhanh (từ tài liệu Ôn tập & Ôn trắc nghiệm SGU)
+
+### Ôn nhanh 1: Nội dung chủ yếu của một “Đảng văn minh” theo Hồ Chí Minh thể hiện ở những điểm nào?
+- *Nguồn:* ÔN TRẮC NGHIỆM (2).pdf — Chương 3–4
+- **Trả lời chuẩn:** (1) Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc; (2) Ra đời là tất yếu phù hợp quy luật; (3) Luôn trong sạch, vững mạnh, làm tròn sứ mệnh lịch sử; (4) Hoạt động trong khuôn khổ Hiến pháp và pháp luật; (5) Đội ngũ đảng viên gương mẫu; (6) Đảng có quan hệ quốc tế trong sáng.
+
+### Ôn nhanh 2: Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác – Lênin “làm cốt” có nghĩa là gì?
+- *Nguồn:* ÔN TRẮC NGHIỆM (2).pdf — Chương 3–4
+- **Trả lời chuẩn:** Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động (được khẳng định cùng với tư tưởng Hồ Chí Minh tại Đại hội VII năm 1991).
+
+### Ôn nhanh 3: Theo Hồ Chí Minh, Đảng thực hiện vai trò lãnh đạo chính trị của mình bằng những yếu tố nào?
+- *Nguồn:* ÔN TRẮC NGHIỆM (2).pdf — Chương 4
+- **Trả lời chuẩn:** Đề ra Cương lĩnh, đường lối chiến lược, phương hướng phát triển và mục tiêu phát triển lâu dài; tổ chức, giáo dục, vận động quần chúng và nêu gương của đội ngũ cán bộ, đảng viên.
+
+### Ôn nhanh 4: Luận điểm “Đảng là Đảng của giai cấp công nhân và nhân dân lao động...” khẳng định điều gì?
+- *Nguồn:* ÔN TRẮC NGHIỆM (2).pdf — Chương 4
+- **Trả lời chuẩn:** Khẳng định Đảng Cộng sản Việt Nam mang bản chất giai cấp công nhân, đồng thời là Đảng của nhân dân lao động và của cả dân tộc Việt Nam.
+
+### Ôn nhanh 5: Phân biệt nhanh: “Nhà nước của dân”, “Nhà nước do dân” và “Nhà nước vì dân”?
+- *Nguồn:* ÔN TRẮC NGHIỆM (2).pdf — Chương 4
+- **Trả lời chuẩn:** • Của dân: Mọi quyền lực trong Nhà nước và xã hội đều thuộc về nhân dân.
+• Do dân: Do nhân dân lập nên, tổ chức nên thông qua bầu cử dân chủ; nhân dân ủng hộ, đóng thuế, giám sát và kiểm soát.
+• Vì dân: Lấy lợi ích chính đáng của nhân dân làm mục tiêu phục vụ duy nhất, không có đặc quyền đặc lợi.
+
+### Ôn nhanh 6: Các tiêu cực cần phòng, chống trong quá trình xây dựng Nhà nước theo Hồ Chí Minh?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 4
+- **Trả lời chuẩn:** 3 nhóm lớn: (1) Đặc quyền, đặc lợi; (2) Tham ô, lãng phí, quan liêu (“giặc nội xâm”); (3) Tư túng, chia rẽ, kiêu ngạo.

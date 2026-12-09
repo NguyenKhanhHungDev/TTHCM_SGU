@@ -64,8 +64,14 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 .
 ├── index.html                         # Bố cục tờ đề thi A4 SGU và thanh điều khiển phòng thi
 ├── styles.css                         # Thiết kế giao diện giấy thi, mực bút xanh/đỏ, responsive & bản in A4
-├── exam-data.js                       # Ngân hàng 5 mã đề chuẩn SGU và bài đọc bổ sung cho bộ trộn đề
+├── exam-data.js                       # Ngân hàng 15 mã đề chuẩn SGU + 21 tủ tự luận Chương 1–6
 ├── app.js                             # Logic tô phiếu ×/⊗/■, đồng hồ, dạ quang, đếm từ, chấm điểm & lưu trữ
 ├── Cau_truc_de_thi_cuoi_ky_TTHCM.md   # Tài liệu tổng hợp cấu trúc đề thi cuối kỳ TTHCM SGU
+├── ngan-hang-cau-hoi/                 # Kho câu hỏi trích xuất & phân loại đầy đủ theo từng mục/chương
+│   ├── README.md                      # Mục lục tổng hợp toàn bộ kho câu hỏi
+│   ├── phan-1-trac-nghiem-theo-chuong/# 6 file trắc nghiệm + hỏi-đáp ôn nhanh (Chương 1 → Chương 6)
+│   ├── phan-2-doc-hieu-doan-van/      # 3 file bài đọc hiểu phân nhóm theo chương
+│   ├── phan-3-tu-luan-va-thao-luan/   # 6 file tự luận & slide thảo luận kèm Rubric + bài mẫu
+│   └── bo-de-thi-that-sgu/            # 2 file tổng hợp trọn bộ 10 đề Cuối kỳ & 5 đề Giữa kỳ SGU
 └── README.md
 ```

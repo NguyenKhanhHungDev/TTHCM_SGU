@@ -1,0 +1,113 @@
+# Chương 6: Tư tưởng Hồ Chí Minh về Văn hóa, Đạo đức, Con người
+
+> **Thống kê:** 10 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+
+---
+
+## I. Câu hỏi Trắc nghiệm khách quan (4 đáp án)
+
+### Câu 1: Theo Hồ Chí Minh, phẩm chất đạo đức nào là quan trọng nhất và chi phối các phẩm chất khác?
+- *Nguồn xuất hiện:* TTHCM 102
+  - A. Cần, kiệm, liêm, chính, chí công vô tư
+  - **B. Trung với nước, hiếu với dân** ✓
+  - C. Yêu thương con người
+  - D. Có tinh thần quốc tế trong sáng
+- **Đáp án đúng:** **B**
+- **Giải thích:** "Trung với nước, hiếu với dân" là phẩm chất đạo đức bao trùm, quan trọng nhất và chi phối các phẩm chất khác (phân biệt với "Cần, kiệm, liêm, chính, chí công vô tư" là nội dung cốt lõi).
+
+### Câu 2: Theo Hồ Chí Minh, nguyên tắc đầu tiên (quan trọng bậc nhất) trong xây dựng đạo đức cách mạng là:
+- *Nguồn xuất hiện:* TTHCM 101
+  - **A. Nói đi đôi với làm, nêu gương về đạo đức** ✓
+  - B. Xây đi đôi với chống
+  - C. Tu dưỡng đạo đức suốt đời
+  - D. Cần, kiệm, liêm, chính, chí công vô tư
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trong 3 nguyên tắc xây dựng đạo đức mới, "Nói đi đôi với làm, phải nêu gương về đạo đức" là nguyên tắc đầu tiên và quan trọng bậc nhất.
+
+### Câu 3: Theo Hồ Chí Minh, tính chất nền văn hóa Việt Nam là:
+- *Nguồn xuất hiện:* TTHCM 202
+  - A. Nhân dân, khoa học, đại cương
+  - B. Tiên tiến, đậm đà, bản sắc
+  - **C. Dân tộc, khoa học, đại chúng** ✓
+  - D. Nhân dân, khoa học, đại chúng
+- **Đáp án đúng:** **C**
+- **Giải thích:** Theo Hồ Chí Minh, nền văn hóa mới Việt Nam mang 3 tính chất: Dân tộc, khoa học và đại chúng.
+
+### Câu 4: Theo Hồ Chí Minh, biện pháp quan trọng nhất để xây dựng con người Việt Nam mới là:
+- *Nguồn xuất hiện:* TTHCM 304
+  - A. Tăng cường kỷ luật hành chính
+  - **B. Giáo dục** ✓
+  - C. Đẩy mạnh phát triển kinh tế thị trường
+  - D. Mở rộng giao lưu văn hóa quốc tế
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh khẳng định giáo dục là biện pháp quan trọng bậc nhất để xây dựng con người mới ("Hiền dữ phải đâu là tính sẵn, phần nhiều do giáo dục mà nên").
+
+### Câu 5: Quan điểm của Hồ Chí Minh về nền văn hóa mới Việt Nam được khái quát là nền văn hóa:
+- *Nguồn xuất hiện:* TTHCM 305
+  - **A. Toàn diện, giữ gìn cốt cách văn hóa dân tộc, bảo đảm tính khoa học, tiến bộ và nhân văn** ✓
+  - B. Thuần túy truyền thống, hạn chế giao lưu văn hóa bên ngoài
+  - C. Chỉ phục vụ tầng lớp trí thức và nghệ sĩ chuyên nghiệp
+  - D. Tách rời văn hóa khỏi nhiệm vụ kinh tế và chính trị
+- **Đáp án đúng:** **A**
+- **Giải thích:** Giáo trình trang 218 tổng kết: quan điểm Hồ Chí Minh về xây dựng nền văn hóa mới Việt Nam là một nền văn hóa toàn diện, giữ gìn cốt cách văn hóa dân tộc, bảo đảm tính khoa học, tiến bộ và nhân văn.
+
+### Câu 6: Năm 1987, tổ chức UNESCO đã ra Nghị quyết vinh danh Hồ Chí Minh với danh hiệu nào?
+- *Nguồn xuất hiện:* TTHCM 306
+  - **A. Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam** ✓
+  - B. Anh hùng giải phóng dân tộc và Danh nhân văn hóa thế giới
+  - C. Chiến sĩ cộng sản lỗi lạc và Nhà thơ lớn của nhân loại
+  - D. Anh hùng lực lượng vũ trang và Nhà tư tưởng kiệt xuất
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nghị quyết 24C/18.6.5 của Đại hội đồng UNESCO năm 1987 ghi nhận Chủ tịch Hồ Chí Minh là "Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam".
+
+### Câu 7: Theo Hồ Chí Minh, chuẩn mực đạo đức nào là nội dung cốt lõi, gắn liền với hoạt động hằng ngày của mỗi con người?
+- *Nguồn xuất hiện:* TTHCM 307
+  - A. Trung với nước, hiếu với dân
+  - **B. Cần, kiệm, liêm, chính, chí công vô tư** ✓
+  - C. Yêu thương con người, sống có tình có nghĩa
+  - D. Tinh thần quốc tế trong sáng
+- **Đáp án đúng:** **B**
+- **Giải thích:** "Cần, kiệm, liêm, chính, chí công vô tư" là nội dung cốt lõi của đạo đức cách mạng, gắn chặt với công việc hằng ngày của mỗi người.
+
+### Câu 8: Quan điểm “Văn hóa là một mặt trận” của Hồ Chí Minh có ý nghĩa nào sau đây?
+- *Nguồn xuất hiện:* TTHCM 308, Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Đấu tranh trên lĩnh vực văn hóa – tư tưởng cũng gay go, quyết liệt như trên mặt trận quân sự; văn nghệ sĩ là chiến sĩ trên mặt trận ấy** ✓
+  - B. Văn hóa chỉ tồn tại trong thời kỳ có chiến tranh
+  - C. Chỉ quân đội mới có quyền sáng tác văn học nghệ thuật
+  - D. Văn hóa đứng tách biệt với đời sống nhân dân lao động
+- **Đáp án đúng:** **A**
+- **Giải thích:** "Văn hóa nghệ thuật cũng là một mặt trận. Anh chị em là chiến sĩ trên mặt trận ấy" — nhấn mạnh tính chiến đấu xây dựng cái đẹp và đấu tranh chống cái xấu, lạc hậu.
+
+### Câu 9: Theo Hồ Chí Minh, con người giữ vai trò như thế nào trong sự nghiệp cách mạng?
+- *Nguồn xuất hiện:* TTHCM 309
+  - A. Chỉ là phương tiện để thực hiện mục tiêu kinh tế
+  - **B. Vừa là mục tiêu, vừa là động lực của cách mạng** ✓
+  - C. Chỉ là động lực trong thời kỳ kháng chiến
+  - D. Là yếu tố phụ thuộc hoàn toàn vào hoàn cảnh tự nhiên
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trong tư tưởng Hồ Chí Minh, con người vừa là mục tiêu (giải phóng con người, mang lại hạnh phúc) vừa là động lực quyết định của cách mạng.
+
+### Câu 10: Câu nói “Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người” của Hồ Chí Minh khẳng định:
+- *Nguồn xuất hiện:* TTHCM 310
+  - **A. Chiến lược trồng người là yêu cầu khách quan, vừa cấp bách vừa lâu dài của cách mạng** ✓
+  - B. Chỉ cần đầu tư phát triển lâm nghiệp trong mười năm đầu
+  - C. Công tác giáo dục chỉ quan trọng đối với bậc tiểu học
+  - D. Xây dựng con người là việc làm ngắn hạn trong vài năm
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh coi chiến lược "trồng người" — bồi dưỡng thế hệ trẻ và xây dựng con người mới — là nhiệm vụ trọng tâm, vừa cấp bách vừa lâu dài của cách mạng.
+
+---
+
+## II. Câu hỏi Hỏi–Đáp ôn nhanh (từ tài liệu Ôn tập & Ôn trắc nghiệm SGU)
+
+### Ôn nhanh 1: 3 vai trò lớn của văn hóa theo tư tưởng Hồ Chí Minh?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 6
+- **Trả lời chuẩn:** (1) Văn hóa là mục tiêu, động lực của sự nghiệp cách mạng; (2) Văn hóa là một mặt trận; (3) Văn hóa phục vụ quần chúng nhân dân.
+
+### Ôn nhanh 2: 4 chuẩn mực đạo đức cách mạng theo Hồ Chí Minh (và phân biệt phẩm chất bao trùm vs cốt lõi)?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 6
+- **Trả lời chuẩn:** (1) Trung với nước, hiếu với dân [phẩm chất bao trùm, quan trọng nhất]; (2) Cần, kiệm, liêm, chính, chí công vô tư [nội dung cốt lõi, gắn với hoạt động hằng ngày]; (3) Thương yêu con người, sống có tình có nghĩa; (4) Tinh thần quốc tế trong sáng.
+
+### Ôn nhanh 3: 3 nguyên tắc xây dựng đạo đức cách mạng theo Hồ Chí Minh?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 6
+- **Trả lời chuẩn:** (1) Nói đi đôi với làm, nêu gương về đạo đức [quan trọng bậc nhất]; (2) Xây đi đôi với chống; (3) Tu dưỡng đạo đức suốt đời.

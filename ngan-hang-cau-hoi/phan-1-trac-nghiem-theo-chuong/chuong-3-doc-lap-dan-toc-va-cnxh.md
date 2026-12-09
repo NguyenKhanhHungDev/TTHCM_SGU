@@ -1,0 +1,170 @@
+# Chương 3: Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội
+
+> **Thống kê:** 15 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+
+---
+
+## I. Câu hỏi Trắc nghiệm khách quan (4 đáp án)
+
+### Câu 1: Theo Hồ Chí Minh, cách mạng giải phóng dân tộc phải được tiến hành bằng phương pháp nào?
+- *Nguồn xuất hiện:* TTHCM 102
+  - **A. Bạo lực cách mạng** ✓
+  - B. Đàm phán hòa bình
+  - C. Bạo động vũ trang
+  - D. Ám sát cá nhân
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh khẳng định phải dùng bạo lực cách mạng của quần chúng (kết hợp đấu tranh chính trị và đấu tranh vũ trang) chống lại bạo lực phản cách mạng của kẻ thù.
+
+### Câu 2: Theo Hồ Chí Minh, mối quan hệ giữa cách mạng ở thuộc địa và cách mạng vô sản ở chính quốc là:
+- *Nguồn xuất hiện:* TTHCM 101
+  - A. Quan hệ lệ thuộc hoàn toàn vào chính quốc
+  - **B. Quan hệ bình đẳng, khăng khít, không lệ thuộc** ✓
+  - C. Quan hệ chính – phụ
+  - D. Quan hệ tách rời, không tác động lẫn nhau
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh khẳng định cách mạng thuộc địa và cách mạng vô sản ở chính quốc có quan hệ bình đẳng, mật thiết như "hai cánh của một con chim", không lệ thuộc nhau và cách mạng thuộc địa có thể giành thắng lợi trước.
+
+### Câu 3: Theo Hồ Chí Minh, mối quan hệ giữa Cách mạng thuộc địa và Cách mạng vô sản chính quốc là:
+- *Nguồn xuất hiện:* TTHCM 202
+  - A. Lệ thuộc
+  - **B. Bình đẳng** ✓
+  - C. Chính phụ
+  - D. Chủ yếu – Thứ yếu
+- **Đáp án đúng:** **B**
+- **Giải thích:** Cách mạng thuộc địa và cách mạng vô sản chính quốc có mối quan hệ bình đẳng, không lệ thuộc, tác động qua lại lẫn nhau như "hai cánh của một con chim".
+
+### Câu 4: Theo Hồ Chí Minh, động lực quan trọng và quyết định nhất trong xây dựng chủ nghĩa xã hội là:
+- *Nguồn xuất hiện:* TTHCM 304
+  - A. Nguồn viện trợ từ các nước xã hội chủ nghĩa anh em
+  - **B. Nội lực dân tộc, mà cốt lõi là sức mạnh của con người, của nhân dân lao động** ✓
+  - C. Hệ thống máy móc, trang thiết bị công nghiệp hiện đại
+  - D. Sự mở rộng giao thương với các nước tư bản phát triển
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh xác định nội lực dân tộc — đặc biệt là con người, nhân dân lao động — là động lực quan trọng và quyết định nhất.
+
+### Câu 5: Theo Hồ Chí Minh, đặc trưng nổi bật nhất về chính trị của chủ nghĩa xã hội là:
+- *Nguồn xuất hiện:* TTHCM 305
+  - A. Đảng Cộng sản lãnh đạo
+  - **B. Thực hiện một nền dân chủ triệt để** ✓
+  - C. Mọi người được hưởng các quyền tự do cá nhân tuyệt đối
+  - D. Nhà nước quản lý xã hội bằng mệnh lệnh hành chính
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đặc trưng tổng quát về chính trị của CNXH theo Hồ Chí Minh là xã hội có chế độ dân chủ — thực hiện một nền dân chủ triệt để, nhân dân là chủ và làm chủ.
+
+### Câu 6: Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải:
+- *Nguồn xuất hiện:* TTHCM 306, TTHCM 01 (GK)
+  - A. Dựa vào sự giúp đỡ của các nước có nền kinh tế phát triển
+  - B. Dựa vào thắng lợi của cách mạng vô sản ở chính quốc
+  - **C. Tiến hành một cách chủ động và sáng tạo** ✓
+  - D. Dựa vào thắng lợi của cách mạng vô sản ở các nước thuộc địa khác
+- **Đáp án đúng:** **C**
+- **Giải thích:** Quan điểm đặc biệt độc đáo, sáng tạo của Hồ Chí Minh là cách mạng giải phóng dân tộc cần chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.
+
+### Câu 7: Theo tư tưởng Hồ Chí Minh, mục tiêu về chính trị trong xây dựng chủ nghĩa xã hội ở Việt Nam là:
+- *Nguồn xuất hiện:* TTHCM 307, TTHCM 02 (GK)
+  - **A. Xây dựng chế độ dân chủ, thể hiện quyền là chủ và làm chủ của nhân dân** ✓
+  - B. Tăng cường vai trò lãnh đạo của Đảng mang bản chất giai cấp công nhân
+  - C. Đảm bảo tính nghiêm minh của pháp luật trong quản lý đời sống xã hội
+  - D. Thường xuyên xây dựng, chỉnh đốn Đảng Cộng sản Việt Nam trong sạch, vững mạnh
+- **Đáp án đúng:** **A**
+- **Giải thích:** Mục tiêu về chế độ chính trị trong xây dựng CNXH là phải xây dựng được chế độ dân chủ — nhân dân là chủ và nhân dân làm chủ.
+
+### Câu 8: Bạo lực cách mạng theo tư tưởng Hồ Chí Minh được tạo nên bởi sự kết hợp của hai hình thức đấu tranh nào?
+- *Nguồn xuất hiện:* TTHCM 308, Ngân hàng Ôn trắc nghiệm SGU
+  - A. Đấu tranh ngoại giao và đấu tranh kinh tế
+  - **B. Đấu tranh chính trị và đấu tranh vũ trang** ✓
+  - C. Đấu tranh nghị trường và bãi công tự phát
+  - D. Đấu tranh tư tưởng và đấu tranh văn hóa
+- **Đáp án đúng:** **B**
+- **Giải thích:** Bạo lực cách mạng là bạo lực của quần chúng nhân dân, kết hợp chặt chẽ hai hình thức: đấu tranh chính trị và đấu tranh vũ trang.
+
+### Câu 9: Hồ Chí Minh xác định thời kỳ quá độ lên CNXH là “thời kỳ cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ” thể hiện điều gì?
+- *Nguồn xuất hiện:* TTHCM 309, Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Tính chất của thời kỳ quá độ** ✓
+  - B. Nhiệm vụ kinh tế của thời kỳ quá độ
+  - C. Nguyên tắc xây dựng CNXH
+  - D. Mục tiêu văn hóa của CNXH
+- **Đáp án đúng:** **A**
+- **Giải thích:** Luận điểm này xác định rõ TÍNH CHẤT của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam.
+
+### Câu 10: Theo Hồ Chí Minh, cách mạng giải phóng dân tộc trong thời đại mới muốn giành được thắng lợi phải do lực lượng nào lãnh đạo?
+- *Nguồn xuất hiện:* TTHCM 310
+  - A. Giai cấp tư sản dân tộc
+  - B. Một cá nhân kiệt xuất
+  - C. Tầng lớp trí thức tiểu tư sản
+  - **D. Đảng Cộng sản lãnh đạo** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Cách mạng giải phóng dân tộc trong điều kiện Việt Nam muốn thắng lợi phải do Đảng Cộng sản Việt Nam — đội tiên phong của giai cấp công nhân — lãnh đạo.
+
+### Câu 11: Theo Hồ Chí Minh, mục tiêu về xã hội trong xây dựng chủ nghĩa xã hội ở Việt Nam là:
+- *Nguồn xuất hiện:* TTHCM 01 (GK)
+  - **A. Dân chủ, công bằng, văn minh** ✓
+  - B. Ấm no, tự do, hạnh phúc
+  - C. Dân tộc, dân chủ, văn minh
+  - D. Dân giàu, nước mạnh, xã hội công bằng
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trong 4 mục tiêu CNXH ở Việt Nam, mục tiêu về quan hệ xã hội là phải bảo đảm dân chủ, công bằng, văn minh.
+
+### Câu 12: Theo Hồ Chí Minh, khi nào thì sẽ dùng bạo lực cách mạng để chống lại bạo lực phản cách mạng của kẻ thù?
+- *Nguồn xuất hiện:* TTHCM 02 (GK), TTHCM 04 (GK)
+  - A. Khi kẻ thù sử dụng bạo lực
+  - **B. Khi kẻ thù buộc chúng ta phải sử dụng bạo lực** ✓
+  - C. Khi kẻ thù tấn công xâm lược
+  - D. Khi không thể đàm phán được
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh vốn yêu chuộng hòa bình, chỉ sử dụng bạo lực cách mạng "khi kẻ thù buộc chúng ta phải sử dụng bạo lực".
+
+### Câu 13: Đặc điểm (khó khăn lớn nhất) của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
+- *Nguồn xuất hiện:* TTHCM 03 (GK)
+  - A. Bị chiến tranh tàn phá
+  - B. Không trải qua chế độ tư bản chủ nghĩa
+  - C. Bị các nước tư bản bao vây cô lập
+  - **D. Xuất phát từ một nước nông nghiệp lạc hậu** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trong đề thi SGU, phương án nhấn mạnh xuất phát điểm từ một nước nông nghiệp lạc hậu (không qua TBCN) là khó khăn/đặc điểm lớn nhất của nước ta khi bước vào thời kỳ quá độ.
+
+### Câu 14: Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
+- *Nguồn xuất hiện:* TTHCM 03 (GK)
+  - A. Mang lại tự do cho nhân dân
+  - B. Mang lại quyền dân chủ
+  - C. Mang lại quyền bình đẳng cho dân tộc
+  - **D. Mang lại hạnh phúc cho nhân dân** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Mục tiêu cao nhất, cuối cùng của việc giành độc lập dân tộc là mang lại cuộc sống ấm no, hạnh phúc cho nhân dân.
+
+### Câu 15: Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là:
+- *Nguồn xuất hiện:* TTHCM 04 (GK)
+  - A. Liên minh giai cấp công nhân, nông dân và tầng lớp trí thức
+  - B. Những người yêu nước Việt Nam và những người yêu chuộng hòa bình trên thế giới
+  - **C. Toàn thể dân tộc Việt Nam nòng cốt là liên minh công – nông – trí thức** ✓
+  - D. Quân đội nhân dân Việt Nam
+- **Đáp án đúng:** **C**
+- **Giải thích:** Cách mạng giải phóng dân tộc là sự nghiệp của toàn thể dân tộc Việt Nam (đại đoàn kết toàn dân), trong đó nòng cốt/nền tảng là liên minh công – nông (và trí thức).
+
+---
+
+## II. Câu hỏi Hỏi–Đáp ôn nhanh (từ tài liệu Ôn tập & Ôn trắc nghiệm SGU)
+
+### Ôn nhanh 1: 4 nội dung cốt lõi về Độc lập dân tộc theo tư tưởng Hồ Chí Minh là gì?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 3
+- **Trả lời chuẩn:** (1) Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc; (2) Độc lập dân tộc phải gắn liền với tự do, hạnh phúc của nhân dân; (3) Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để; (4) Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ.
+
+### Ôn nhanh 2: Luận cương chính trị tháng 10/1930 do ai khởi thảo? (Phân biệt với Cương lĩnh 2/1930)
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 3
+- **Trả lời chuẩn:** Trần Phú khởi thảo Luận cương chính trị tháng 10/1930 (còn Nguyễn Ái Quốc / Hồ Chí Minh khởi thảo Cương lĩnh chính trị đầu tiên tháng 2/1930).
+
+### Ôn nhanh 3: Quan điểm nào thể hiện sự đặc biệt, độc đáo, sáng tạo nhất của Hồ Chí Minh về cách mạng giải phóng dân tộc?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 3
+- **Trả lời chuẩn:** Cách mạng giải phóng dân tộc cần chủ động, sáng tạo, có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.
+
+### Ôn nhanh 4: 4 nguyên tắc xây dựng CNXH trong thời kỳ quá độ theo Hồ Chí Minh là gì?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 3
+- **Trả lời chuẩn:** (1) Mọi tư tưởng, hành động phải thực hiện trên nền tảng chủ nghĩa Mác – Lênin; (2) Phải giữ vững độc lập dân tộc; (3) Phải đoàn kết, học tập kinh nghiệm của các nước anh em (chống giáo điều, máy móc); (4) Xây phải đi đôi với chống.
+
+### Ôn nhanh 5: Về kinh tế trong thời kỳ quá độ, Hồ Chí Minh xác định nhiệm vụ quan trọng nhất là gì?
+- *Nguồn:* ÔN TẬP TƯ TƯỞNG HCM.pdf — Chương 3
+- **Trả lời chuẩn:** Phải cải tạo nền kinh tế cũ, xây dựng nền kinh tế mới có công nghiệp và nông nghiệp hiện đại.
+
+### Ôn nhanh 6: Vì sao theo Hồ Chí Minh, cách mạng thuộc địa có thể nổ ra và giành thắng lợi trước cách mạng vô sản ở chính quốc?
+- *Nguồn:* IMG_20241231_082618.jpg — Vở ôn tập
+- **Trả lời chuẩn:** Vì thuộc địa là khâu yếu nhất trong hệ thống đế quốc chủ nghĩa; mâu thuẫn giữa các dân tộc thuộc địa với chủ nghĩa đế quốc cực kỳ gay gắt; tiềm năng, tinh thần đấu tranh giải phóng dân tộc của nhân dân thuộc địa hết sức to lớn và chủ động, không thụ động chờ thắng lợi ở chính quốc.
