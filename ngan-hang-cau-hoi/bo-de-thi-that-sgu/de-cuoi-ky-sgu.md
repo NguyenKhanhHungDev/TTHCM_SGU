@@ -1,6 +1,6 @@
-# Tổng hợp 10 Đề thi Cuối kỳ chuẩn SGU (60 phút — Đầy đủ đáp án)
+# Tổng hợp 12 Đề thi Cuối kỳ chuẩn SGU (60 phút — Đầy đủ đáp án)
 
-> **Tổng số:** 10 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU).
+> **Tổng số:** 12 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU).
 
 ---
 
@@ -1251,3 +1251,253 @@
 **PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
 
 > Tại sao Hồ Chí Minh lại đặc biệt quan tâm đến việc bồi dưỡng thế hệ trẻ? Theo anh/chị, để trở thành một công dân toàn cầu hiện nay, sinh viên nên thực hiện những điều gì?
+
+---
+
+## 11. TTHCM 311 — Mã đề 311 (Luyện SGU 2324 — Đạo đức Cần Kiệm & Mặt trận)
+- **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện chuẩn đề cương SGU 2023–2024 — Số 11
+- **Mô tả:** Bám sát đề cương SGU 2023–2024 với 2 bài đọc mới chuẩn giáo trình: Cần–kiệm–liêm–chính (tr.226) và Đại đoàn kết toàn dân tộc (tr.170–177), kèm tự luận Phòng chống tiêu cực.
+
+### Bảng đáp án nhanh
+
+| Phần | Câu | Đáp án | Điểm |
+| :--- | :--- | :---: | :---: |
+| Phần 1 (Chương 1) | Câu 1 | **B** | 0,5đ |
+| Phần 1 (Chương 2) | Câu 2 | **B** | 0,5đ |
+| Phần 1 (Chương 3) | Câu 3 | **A** | 0,5đ |
+| Phần 1 (Chương 4) | Câu 4 | **B** | 0,5đ |
+| Phần 1 (Chương 5) | Câu 5 | **B** | 0,5đ |
+| Phần 1 (Chương 6) | Câu 6 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 3 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 3 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 2 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 3 | **B** | 0,5đ |
+| Phần 3 (Chương 4) | Tự luận (~250 từ) | Xem dàn ý bên dưới | 2,5đ |
+
+### Nội dung chi tiết đề thi
+
+**PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
+
+- **Câu 1:** Đại hội đại biểu toàn quốc lần thứ IX (năm 2001) của Đảng có đóng góp quan trọng nào trong nhận thức về tư tưởng Hồ Chí Minh?
+  - A. Lần đầu tiên đưa khái niệm tư tưởng Hồ Chí Minh vào Văn kiện Đại hội
+  - **B. Bổ sung định nghĩa tương đối toàn diện, chỉ rõ bản chất khoa học, cách mạng và 3 nguồn gốc lý luận của tư tưởng Hồ Chí Minh** ✓
+  - C. Đề ra định nghĩa hoàn chỉnh nhất về tư tưởng Hồ Chí Minh
+  - D. Đổi tên môn học thành Lịch sử Đảng Cộng sản Việt Nam
+- **Câu 2:** Tác phẩm nào của Nguyễn Ái Quốc xuất bản năm 1927 đã tập hợp các bài giảng huấn luyện cán bộ cách mạng tại Quảng Châu (Trung Quốc)?
+  - A. Bản án chế độ thực dân Pháp
+  - **B. Đường cách mệnh** ✓
+  - C. Nhật ký trong tù
+  - D. Sửa đổi lối làm việc
+- **Câu 3:** Theo Hồ Chí Minh, để xây dựng chủ nghĩa xã hội thắng lợi ở Việt Nam, biện pháp cơ bản, quyết định và lâu dài là:
+  - **A. Đem của dân, tài dân, sức dân làm lợi cho dân dưới sự lãnh đạo của Đảng** ✓
+  - B. Dựa hoàn toàn vào nguồn vốn vay từ nước ngoài
+  - C. Chỉ phát triển công nghiệp nặng trong thời gian ngắn nhất
+  - D. Xóa bỏ ngay lập tức mọi thành phần kinh tế cá thể
+- **Câu 4:** Tác phẩm nào của Chủ tịch Hồ Chí Minh viết năm 1947 được coi là cẩm nang về xây dựng Đảng, công tác cán bộ và sửa chữa các căn bệnh tiêu cực?
+  - A. Đường cách mệnh
+  - **B. Sửa đổi lối làm việc** ✓
+  - C. Tuyên ngôn Độc lập
+  - D. Lời kêu gọi toàn quốc kháng chiến
+- **Câu 5:** Trong tư tưởng Hồ Chí Minh, câu nói “Đoàn kết, đoàn kết, đại đoàn kết / Thành công, thành công, đại thành công” nhấn mạnh điều gì?
+  - A. Đại đoàn kết là sách lược tạm thời trong thời chiến
+  - **B. Đại đoàn kết là vấn đề có ý nghĩa chiến lược, quyết định sự thành công của cách mạng** ✓
+  - C. Chỉ cần đoàn kết trong nội bộ cơ quan nhà nước
+  - D. Đoàn kết chỉ cần thiết khi xây dựng kinh tế
+- **Câu 6:** Trong chuẩn mực “Cần, kiệm, liêm, chính, chí công vô tư”, Hồ Chí Minh giải thích “Liêm” có nghĩa là gì?
+  - A. Siêng năng, chăm chỉ, có kế hoạch, sáng tạo
+  - B. Tiết kiệm, không xa xỉ, không hoang phí
+  - **C. Trong sạch, không tham lam địa vị, tiền tài, danh tiếng** ✓
+  - D. Thẳng thắn, đứng đắn, không tà
+
+**PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
+
+**Bài đọc 1:**
+> Hồ Chí Minh đặc biệt coi trọng chuẩn mực “Cần, kiệm, liêm, chính, chí công vô tư” và coi đó là nền tảng của đời sống mới, của thi đua ái quốc. Người giải thích: “Cần” tức là siêng năng, chăm chỉ, cố gắng dẻo dai, làm việc có kế hoạch, sáng tạo, có năng suất cao; “Kiệm” tức là tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân, không xa xỉ, không hoang phí; “Liêm” tức là trong sạch, không tham lam, luôn tôn trọng của công và của dân; “Chính” nghĩa là không tà, nghĩa là thẳng thắn, đứng đắn. Bốn đức tính ấy gắn bó chặt chẽ với nhau như bốn mùa của trời, bốn phương của đất: thiếu một mùa thì không thành trời, thiếu một phương thì không thành đất, thiếu một đức thì không thành người.
+
+- **Câu 1 (0,5đ):** Trong đoạn trích, Hồ Chí Minh ví bốn đức tính “Cần, kiệm, liêm, chính” với hình ảnh nào?
+  - **A. Bốn mùa của trời, bốn phương của đất** ✓
+  - B. Nguồn của sông, gốc của cây
+  - C. Hai cánh của một con chim
+  - D. Ngọc càng mài càng sáng
+- **Câu 2 (0,5đ):** Theo tư tưởng Hồ Chí Minh, “Kiệm” KHÔNG bao gồm biểu hiện nào sau đây?
+  - A. Tiết kiệm thì giờ và sức lao động
+  - B. Tiết kiệm tiền của của dân, của nước và bản thân
+  - **C. Bủn xỉn, keo kiệt, việc đáng làm cũng không chi tiêu** ✓
+  - D. Không xa xỉ, không hoang phí, không bừa bãi
+- **Câu 3 (0,5đ):** Cụm từ “Chí công vô tư” trong hệ thống chuẩn mực đạo đức Hồ Chí Minh có ý nghĩa cốt lõi là:
+  - A. Phủ nhận mọi lợi ích chính đáng của cá nhân
+  - **B. Hoàn toàn vì lợi ích chung, không vì tư lợi, công bằng, công tâm, quét sạch chủ nghĩa cá nhân** ✓
+  - C. Chỉ áp dụng đối với cán bộ giữ chức vụ lãnh đạo cấp cao
+  - D. Tách rời hoàn toàn khỏi bốn đức tính cần, kiệm, liêm, chính
+
+**Bài đọc 2:**
+> Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc không phải là khẩu hiệu chung chung mà phải được tổ chức thành một khối vững chắc trong Mặt trận dân tộc thống nhất. Chủ thể của khối đại đoàn kết là toàn thể nhân dân Việt Nam yêu nước, không phân biệt giai cấp, dân tộc, tôn giáo, đảng phái, trong nước hay kiều bào ở nước ngoài; trong đó, liên minh công nhân – nông dân – trí thức giữ vai trò là nền tảng. Mặt trận dân tộc thống nhất phải đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, hoạt động theo nguyên tắc hiệp thương dân chủ, đoàn kết lâu dài, chặt chẽ, chân thành, thân ái giúp đỡ nhau cùng tiến bộ.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích, hình thức tổ chức của khối đại đoàn kết toàn dân tộc là:
+  - **A. Mặt trận dân tộc thống nhất** ✓
+  - B. Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam
+  - C. Hệ thống tòa án nhân dân các cấp
+  - D. Các hiệp hội doanh nghiệp tư nhân
+- **Câu 2 (0,5đ):** Trong khối đại đoàn kết toàn dân tộc, sự khác nhau giữa “Chủ thể” và “Nền tảng” là:
+  - A. Chủ thể là liên minh công–nông–trí thức; Nền tảng là toàn thể nhân dân
+  - **B. Chủ thể là toàn thể nhân dân; Nền tảng là liên minh công–nông–trí thức** ✓
+  - C. Chủ thể và nền tảng đều chỉ bao gồm giai cấp công nhân
+  - D. Chủ thể là các đảng phái chính trị; Nền tảng là kiều bào ở nước ngoài
+- **Câu 3 (0,5đ):** Nguyên tắc “hiệp thương dân chủ” trong hoạt động của Mặt trận dân tộc thống nhất đòi hỏi:
+  - A. Đảng ra mệnh lệnh hành chính áp đặt trực tiếp cho mọi thành viên Mặt trận
+  - **B. Mọi vấn đề của Mặt trận phải được đem ra bàn bạc công khai, bình đẳng để đi đến nhất trí chung** ✓
+  - C. Chỉ lấy ý kiến của tầng lớp có đa số phiếu tuyệt đối và bỏ qua nhóm thiểu số
+  - D. Không cần sự lãnh đạo định hướng của Đảng Cộng sản
+
+**Bài đọc 3:**
+> Trong tư tưởng Hồ Chí Minh, Nhà nước Việt Nam mới là Nhà nước dân chủ — Nhà nước của nhân dân, do nhân dân và vì nhân dân. Nhà nước của nhân dân là Nhà nước mà tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân; nhân dân là chủ thể tối cao của quyền lực nhà nước. Nhà nước do nhân dân là Nhà nước do nhân dân lập nên sau thắng lợi của sự nghiệp cách mạng, do nhân dân bầu ra đại diện của mình, nhân dân ủng hộ, giúp đỡ, đóng thuế để Nhà nước hoạt động, đồng thời nhân dân có quyền kiểm soát, giám sát và bãi miễn nếu đại biểu không xứng đáng. Nhà nước vì nhân dân là Nhà nước lấy lợi ích chính đáng của nhân dân làm mục tiêu phục vụ duy nhất.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích, nội dung cốt lõi của “Nhà nước của nhân dân” là:
+  - **A. Tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân** ✓
+  - B. Cán bộ nhà nước được hưởng đặc quyền đặc lợi cao hơn nhân dân
+  - C. Nhân dân chỉ có nghĩa vụ đóng thuế mà không có quyền giám sát
+  - D. Quyền lực nhà nước thuộc về riêng một nhóm tầng lớp tinh hoa
+- **Câu 2 (0,5đ):** Quyền nào của nhân dân thể hiện rõ nhất bản chất “Nhà nước do nhân dân” trong đoạn trích?
+  - **A. Quyền bầu cử đại biểu, kiểm soát, giám sát và bãi miễn đại biểu không xứng đáng** ✓
+  - B. Quyền tự ý đặt ra luật riêng ở từng địa phương
+  - C. Quyền miễn trừ hoàn toàn trách nhiệm trước pháp luật
+  - D. Quyền phủ nhận vai trò quản lý xã hội của Nhà nước
+- **Câu 3 (0,5đ):** Trong Nhà nước vì nhân dân theo Hồ Chí Minh, mối quan hệ giữa cán bộ nhà nước với nhân dân được xác định là:
+  - A. Cán bộ là “quan cách mạng” đứng trên nhân dân
+  - **B. Cán bộ vừa là người lãnh đạo, hướng dẫn, vừa là “công bộc”, người đầy tớ trung thành của nhân dân** ✓
+  - C. Cán bộ làm việc theo cảm tính, không cần tuân theo pháp luật
+  - D. Cán bộ chỉ phục vụ lợi ích của cơ quan mình công tác
+
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+
+> Trình bày thực tế công tác phòng, chống các tiêu cực trong Đảng hiện nay (nêu ví dụ cụ thể từ báo chí chính thống) và rút ra bài học cho bản thân.
+
+---
+
+## 12. TTHCM 312 — Mã đề 312 (Luyện SGU 2324 — UNESCO, Di chúc & NNPQ)
+- **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện chuẩn đề cương SGU 2023–2024 — Số 12
+- **Mô tả:** Đề luyện phủ đủ 6 chương tổng hợp theo đề cương SGU 2023–2024 (Di chúc 1969, tinh hoa Phật giáo/Lão giáo, Mặt trận Liên Việt, Đảng là đạo đức văn minh) và tự luận UNESCO 1987.
+
+### Bảng đáp án nhanh
+
+| Phần | Câu | Đáp án | Điểm |
+| :--- | :--- | :---: | :---: |
+| Phần 1 (Chương 1) | Câu 1 | **A** | 0,5đ |
+| Phần 1 (Chương 2) | Câu 2 | **A** | 0,5đ |
+| Phần 1 (Chương 3) | Câu 3 | **A** | 0,5đ |
+| Phần 1 (Chương 4) | Câu 4 | **B** | 0,5đ |
+| Phần 1 (Chương 5) | Câu 5 | **B** | 0,5đ |
+| Phần 1 (Chương 6) | Câu 6 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 3 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 3 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 2 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 3 | **B** | 0,5đ |
+| Phần 3 (Chương 6) | Tự luận (~250 từ) | Xem dàn ý bên dưới | 2,5đ |
+
+### Nội dung chi tiết đề thi
+
+**PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
+
+- **Câu 1:** Nguyên tắc phương pháp luận nào đòi hỏi khi nghiên cứu tư tưởng Hồ Chí Minh phải đặt các quan điểm của Người vào đúng bối cảnh lịch sử, không gian và thời gian cụ thể?
+  - **A. Quan điểm lịch sử – cụ thể** ✓
+  - B. Quan điểm kế thừa và phát triển
+  - C. Thống nhất tính đảng và tính khoa học
+  - D. Quan điểm toàn diện và hệ thống
+- **Câu 2:** Trong quá trình tiếp thu tinh hoa văn hóa phương Đông, Hồ Chí Minh tiếp thu mặt tích cực nào từ Phật giáo?
+  - **A. Tư tưởng vị tha, từ bi, bác ái, cứu khổ cứu nạn, thương người như thể thương thân** ✓
+  - B. Chủ trương tuyệt đối thoát ly đời sống thực tiễn xã hội
+  - C. Hệ thống tam cương, ngũ thường phong kiến
+  - D. Học thuyết phân chia đẳng cấp xã hội cố định
+- **Câu 3:** Theo Hồ Chí Minh, yếu tố nào là điều kiện bảo đảm vững chắc nhất cho nền độc lập dân tộc thực sự và lâu dài?
+  - **A. Tiến lên chủ nghĩa xã hội** ✓
+  - B. Duy trì nền kinh tế tự cung tự cấp khép kín
+  - C. Phụ thuộc hoàn toàn vào liên minh quân sự nước ngoài
+  - D. Chỉ tập trung phát triển ngoại giao mà bỏ qua nội lực kinh tế
+- **Câu 4:** Câu nói nổi tiếng “Đảng ta là đạo đức, là văn minh” được Chủ tịch Hồ Chí Minh khẳng định nhân dịp nào?
+  - A. Hội nghị thành lập Đảng năm 1930
+  - **B. Lễ kỷ niệm 30 năm ngày thành lập Đảng năm 1960** ✓
+  - C. Lễ đọc Tuyên ngôn Độc lập năm 1945
+  - D. Đại hội đại biểu toàn quốc lần thứ II năm 1951
+- **Câu 5:** Tháng 3/1951, Mặt trận Việt Minh hợp nhất với Hội Liên hiệp Quốc dân Việt Nam thành tổ chức nào?
+  - A. Mặt trận Dân chủ Đông Dương
+  - **B. Mặt trận Liên Việt** ✓
+  - C. Mặt trận Dân tộc Giải phóng miền Nam Việt Nam
+  - D. Hội Phản đế đồng minh
+- **Câu 6:** Trong bản Di chúc (1969), Chủ tịch Hồ Chí Minh căn dặn công việc nào là “rất quan trọng và rất cần thiết” cho tương lai đất nước?
+  - **A. Bồi dưỡng thế hệ cách mạng cho đời sau** ✓
+  - B. Chỉ tập trung phát triển công nghiệp nặng trong 5 năm
+  - C. Xây dựng nhiều công trình tưởng niệm quy mô lớn
+  - D. Hạn chế giao lưu khoa học – kỹ thuật với thế giới
+
+**PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
+
+**Bài đọc 1:**
+> Hồ Chí Minh đặc biệt coi trọng chuẩn mực “Cần, kiệm, liêm, chính, chí công vô tư” và coi đó là nền tảng của đời sống mới, của thi đua ái quốc. Người giải thích: “Cần” tức là siêng năng, chăm chỉ, cố gắng dẻo dai, làm việc có kế hoạch, sáng tạo, có năng suất cao; “Kiệm” tức là tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân, không xa xỉ, không hoang phí; “Liêm” tức là trong sạch, không tham lam, luôn tôn trọng của công và của dân; “Chính” nghĩa là không tà, nghĩa là thẳng thắn, đứng đắn. Bốn đức tính ấy gắn bó chặt chẽ với nhau như bốn mùa của trời, bốn phương của đất: thiếu một mùa thì không thành trời, thiếu một phương thì không thành đất, thiếu một đức thì không thành người.
+
+- **Câu 1 (0,5đ):** Trong đoạn trích, Hồ Chí Minh ví bốn đức tính “Cần, kiệm, liêm, chính” với hình ảnh nào?
+  - **A. Bốn mùa của trời, bốn phương của đất** ✓
+  - B. Nguồn của sông, gốc của cây
+  - C. Hai cánh của một con chim
+  - D. Ngọc càng mài càng sáng
+- **Câu 2 (0,5đ):** Theo tư tưởng Hồ Chí Minh, “Kiệm” KHÔNG bao gồm biểu hiện nào sau đây?
+  - A. Tiết kiệm thì giờ và sức lao động
+  - B. Tiết kiệm tiền của của dân, của nước và bản thân
+  - **C. Bủn xỉn, keo kiệt, việc đáng làm cũng không chi tiêu** ✓
+  - D. Không xa xỉ, không hoang phí, không bừa bãi
+- **Câu 3 (0,5đ):** Cụm từ “Chí công vô tư” trong hệ thống chuẩn mực đạo đức Hồ Chí Minh có ý nghĩa cốt lõi là:
+  - A. Phủ nhận mọi lợi ích chính đáng của cá nhân
+  - **B. Hoàn toàn vì lợi ích chung, không vì tư lợi, công bằng, công tâm, quét sạch chủ nghĩa cá nhân** ✓
+  - C. Chỉ áp dụng đối với cán bộ giữ chức vụ lãnh đạo cấp cao
+  - D. Tách rời hoàn toàn khỏi bốn đức tính cần, kiệm, liêm, chính
+
+**Bài đọc 2:**
+> Trong tư tưởng Hồ Chí Minh, Nhà nước Việt Nam mới là Nhà nước dân chủ — Nhà nước của nhân dân, do nhân dân và vì nhân dân. Nhà nước của nhân dân là Nhà nước mà tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân; nhân dân là chủ thể tối cao của quyền lực nhà nước. Nhà nước do nhân dân là Nhà nước do nhân dân lập nên sau thắng lợi của sự nghiệp cách mạng, do nhân dân bầu ra đại diện của mình, nhân dân ủng hộ, giúp đỡ, đóng thuế để Nhà nước hoạt động, đồng thời nhân dân có quyền kiểm soát, giám sát và bãi miễn nếu đại biểu không xứng đáng. Nhà nước vì nhân dân là Nhà nước lấy lợi ích chính đáng của nhân dân làm mục tiêu phục vụ duy nhất.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích, nội dung cốt lõi của “Nhà nước của nhân dân” là:
+  - **A. Tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân** ✓
+  - B. Cán bộ nhà nước được hưởng đặc quyền đặc lợi cao hơn nhân dân
+  - C. Nhân dân chỉ có nghĩa vụ đóng thuế mà không có quyền giám sát
+  - D. Quyền lực nhà nước thuộc về riêng một nhóm tầng lớp tinh hoa
+- **Câu 2 (0,5đ):** Quyền nào của nhân dân thể hiện rõ nhất bản chất “Nhà nước do nhân dân” trong đoạn trích?
+  - **A. Quyền bầu cử đại biểu, kiểm soát, giám sát và bãi miễn đại biểu không xứng đáng** ✓
+  - B. Quyền tự ý đặt ra luật riêng ở từng địa phương
+  - C. Quyền miễn trừ hoàn toàn trách nhiệm trước pháp luật
+  - D. Quyền phủ nhận vai trò quản lý xã hội của Nhà nước
+- **Câu 3 (0,5đ):** Trong Nhà nước vì nhân dân theo Hồ Chí Minh, mối quan hệ giữa cán bộ nhà nước với nhân dân được xác định là:
+  - A. Cán bộ là “quan cách mạng” đứng trên nhân dân
+  - **B. Cán bộ vừa là người lãnh đạo, hướng dẫn, vừa là “công bộc”, người đầy tớ trung thành của nhân dân** ✓
+  - C. Cán bộ làm việc theo cảm tính, không cần tuân theo pháp luật
+  - D. Cán bộ chỉ phục vụ lợi ích của cơ quan mình công tác
+
+**Bài đọc 3:**
+> Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc không phải là khẩu hiệu chung chung mà phải được tổ chức thành một khối vững chắc trong Mặt trận dân tộc thống nhất. Chủ thể của khối đại đoàn kết là toàn thể nhân dân Việt Nam yêu nước, không phân biệt giai cấp, dân tộc, tôn giáo, đảng phái, trong nước hay kiều bào ở nước ngoài; trong đó, liên minh công nhân – nông dân – trí thức giữ vai trò là nền tảng. Mặt trận dân tộc thống nhất phải đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, hoạt động theo nguyên tắc hiệp thương dân chủ, đoàn kết lâu dài, chặt chẽ, chân thành, thân ái giúp đỡ nhau cùng tiến bộ.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích, hình thức tổ chức của khối đại đoàn kết toàn dân tộc là:
+  - **A. Mặt trận dân tộc thống nhất** ✓
+  - B. Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam
+  - C. Hệ thống tòa án nhân dân các cấp
+  - D. Các hiệp hội doanh nghiệp tư nhân
+- **Câu 2 (0,5đ):** Trong khối đại đoàn kết toàn dân tộc, sự khác nhau giữa “Chủ thể” và “Nền tảng” là:
+  - A. Chủ thể là liên minh công–nông–trí thức; Nền tảng là toàn thể nhân dân
+  - **B. Chủ thể là toàn thể nhân dân; Nền tảng là liên minh công–nông–trí thức** ✓
+  - C. Chủ thể và nền tảng đều chỉ bao gồm giai cấp công nhân
+  - D. Chủ thể là các đảng phái chính trị; Nền tảng là kiều bào ở nước ngoài
+- **Câu 3 (0,5đ):** Nguyên tắc “hiệp thương dân chủ” trong hoạt động của Mặt trận dân tộc thống nhất đòi hỏi:
+  - A. Đảng ra mệnh lệnh hành chính áp đặt trực tiếp cho mọi thành viên Mặt trận
+  - **B. Mọi vấn đề của Mặt trận phải được đem ra bàn bạc công khai, bình đẳng để đi đến nhất trí chung** ✓
+  - C. Chỉ lấy ý kiến của tầng lớp có đa số phiếu tuyệt đối và bỏ qua nhóm thiểu số
+  - D. Không cần sự lãnh đạo định hướng của Đảng Cộng sản
+
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+
+> Năm 1987, tại sao UNESCO vinh danh Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”? Liên hệ ý nghĩa đối với thế hệ trẻ hiện nay.

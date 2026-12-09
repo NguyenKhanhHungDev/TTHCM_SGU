@@ -1,6 +1,6 @@
 # Phần 3 — Tự luận & Thảo luận Chương 6 (Văn hóa, UNESCO 1987, Thế hệ trẻ & Nguồn nhân lực)
 
-> **Thống kê:** 5 chủ đề tự luận trọng tâm (giới hạn thi thật ~250 từ, thang điểm 2,5 điểm/câu), kèm biểu điểm 3 tiêu chí và bài viết mẫu chuẩn cấu trúc SGU.
+> **Thống kê:** 7 chủ đề tự luận trọng tâm (giới hạn thi thật ~250 từ, thang điểm 2,5 điểm/câu), kèm biểu điểm 3 tiêu chí và bài viết mẫu chuẩn cấu trúc SGU.
 
 ---
 
@@ -43,6 +43,25 @@ Trong kỷ nguyên hội nhập và chuyển đổi số hiện nay, để trở
 ---
 
 ## Đề 3
+- **Nguồn:** TTHCM 312
+
+**Đề bài:**
+> Năm 1987, tại sao UNESCO vinh danh Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”? Liên hệ ý nghĩa đối với thế hệ trẻ hiện nay.
+
+**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
+1. **(0,75đ)** Giải thích lý do vinh danh “Anh hùng giải phóng dân tộc” (cống hiến trọn đời cho độc lập Việt Nam và cổ vũ phong trào giải phóng các dân tộc thuộc địa trên thế giới).
+2. **(1đ)** Giải thích lý do vinh danh “Nhà văn hóa kiệt xuất” (kết tinh truyền thống văn hóa Việt Nam và tinh hoa nhân loại; đóng góp to lớn về tư tưởng, giáo dục, đạo đức, nghệ thuật mang giá trị nhân văn).
+3. **(0,75đ)** Liên hệ ý nghĩa với thế hệ trẻ hôm nay (tự hào dân tộc, giữ gìn bản sắc Việt Nam và hội nhập văn hóa thế giới), gọn trong ~250 từ.
+
+**Bài viết mẫu tham khảo (~220 từ):**
+
+Năm 1987, Đại hội đồng UNESCO thông qua Nghị quyết 24C/18.6.5 vinh danh Chủ tịch Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam” bởi những đóng góp to lớn của Người mang tầm vóc cả dân tộc lẫn nhân loại.
+
+Người là “Anh hùng giải phóng dân tộc” vì đã cống hiến trọn đời cho sự nghiệp giải phóng dân tộc Việt Nam, khai sinh nước Việt Nam Dân chủ Cộng hòa và góp phần quan trọng vào cuộc đấu tranh chung của các dân tộc bị áp bức trên thế giới vì hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội. Người là “Nhà văn hóa kiệt xuất” vì tư tưởng, cuộc đời và sự nghiệp của Người là sự kết tinh rực rỡ truyền thống văn hóa hàng nghìn năm của dân tộc Việt Nam hòa quyện với tinh hoa văn hóa phương Đông và phương Tây; những đóng góp về giáo dục, văn hóa, nghệ thuật và đạo đức của Người thấm đượm tinh thần nhân văn, khoan dung và khát vọng tự do cho con người. Sự tôn vinh của cộng đồng quốc tế khơi dậy trong tôi niềm tự hào sâu sắc và nhắc nhở thế hệ trẻ hôm nay phải biết trân trọng, giữ gìn bản sắc văn hóa dân tộc trong khi chủ động học hỏi tinh hoa nhân loại để quảng bá giá trị Việt Nam ra thế giới.
+
+---
+
+## Đề 4
 - **Nguồn:** TTHCM 01 (GK)
 
 **Đề bài:**
@@ -61,26 +80,45 @@ Liên hệ thực tiễn ngành học của tôi hiện nay, thị trường lao
 
 ---
 
-## Đề 4
-- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
+## Đề 5
+- **Nguồn:** TTHCM 06 (GK)
 
 **Đề bài:**
-> Năm 1987, tại sao UNESCO vinh danh Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”? Liên hệ ý nghĩa đối với thế hệ trẻ hiện nay.
+> Anh/Chị hãy trình bày ngắn gọn những hạn chế của nguồn nhân lực của nước ta hiện nay.
 
 **Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
-1. **(0,75đ)** Giải thích lý do vinh danh “Anh hùng giải phóng dân tộc” (cống hiến trọn đời cho sự nghiệp giải phóng dân tộc Việt Nam, góp phần cổ vũ phong trào giải phóng các dân tộc thuộc địa trên thế giới vì hòa bình, độc lập, tiến bộ).
-2. **(1đ)** Giải thích lý do vinh danh “Nhà văn hóa kiệt xuất” (kết tinh truyền thống văn hóa hàng nghìn năm của dân tộc Việt Nam và tinh hoa văn hóa nhân loại; để lại di sản tư tưởng, đạo đức, giáo dục, nghệ thuật thấm đượm giá trị nhân văn và khoan dung).
-3. **(0,75đ)** Liên hệ ý nghĩa với thế hệ trẻ hôm nay (niềm tự hào dân tộc, ý thức giữ gìn bản sắc văn hóa Việt Nam và tiếp thu có chọn lọc tinh hoa thế giới), gọn trong ~250 từ.
+1. **(1đ)** Nêu được 3–4 hạn chế nổi bật của nguồn nhân lực Việt Nam hiện nay (tỷ lệ đào tạo chuyên sâu thấp, yếu ngoại ngữ – kỹ năng mềm – tác phong công nghiệp, phân bố vùng miền chưa đều, chảy máu chất xám).
+2. **(0,75đ)** Phân tích ngắn gọn tác động của các hạn chế đó tới năng suất lao động và năng lực cạnh tranh quốc gia trong thời kỳ CNH–HĐH.
+3. **(0,75đ)** Đề xuất giải pháp và liên hệ trách nhiệm học tập của bản thân trong ~250 từ.
 
 **Bài viết mẫu tham khảo (~220 từ):**
 
-Năm 1987, Đại hội đồng UNESCO thông qua Nghị quyết 24C/18.6.5 vinh danh Chủ tịch Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam” bởi những đóng góp to lớn của Người mang tầm vóc cả dân tộc lẫn nhân loại.
+Bên cạnh ưu thế về quy mô dân số trẻ, nguồn nhân lực Việt Nam hiện nay vẫn tồn tại nhiều hạn chế lớn ảnh hưởng trực tiếp đến năng suất lao động và năng lực cạnh tranh quốc gia. Thứ nhất, tỷ lệ lao động qua đào tạo có bằng cấp, chứng chỉ chuyên sâu còn thấp, thiếu hụt nghiêm trọng chuyên gia và nhân lực chất lượng cao trong các ngành công nghệ mũi nhọn. Thứ hai, nhiều sinh viên tốt nghiệp còn yếu kỹ năng thực hành, ngoại ngữ, tư duy phản biện, kỹ năng làm việc nhóm và đặc biệt là tính kỷ luật, tác phong công nghiệp chưa cao. Thứ ba, cơ cấu phân bố nhân lực mất cân đối giữa đô thị lớn với vùng nông thôn, miền núi, đồng thời tình trạng “chảy máu chất xám” vẫn diễn ra đáng lo ngại.
 
-Người là “Anh hùng giải phóng dân tộc” vì đã cống hiến trọn đời cho sự nghiệp giải phóng dân tộc Việt Nam, khai sinh nước Việt Nam Dân chủ Cộng hòa và góp phần quan trọng vào cuộc đấu tranh chung của các dân tộc bị áp bức trên thế giới vì hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội. Người là “Nhà văn hóa kiệt xuất” vì tư tưởng, cuộc đời và sự nghiệp của Người là sự kết tinh rực rỡ truyền thống văn hóa hàng nghìn năm của dân tộc Việt Nam hòa quyện với tinh hoa văn hóa phương Đông và phương Tây; những đóng góp về giáo dục, văn hóa, nghệ thuật và đạo đức của Người thấm đượm tinh thần nhân văn, khoan dung và khát vọng tự do cho con người. Sự tôn vinh của cộng đồng quốc tế khơi dậy trong tôi niềm tự hào sâu sắc và nhắc nhở thế hệ trẻ hôm nay phải biết trân trọng, giữ gìn bản sắc văn hóa dân tộc trong khi chủ động học hỏi tinh hoa nhân loại để quảng bá giá trị Việt Nam ra thế giới.
+Vận dụng tư tưởng Hồ Chí Minh “Vì lợi ích trăm năm thì phải trồng người” và phương châm “học đi đôi với hành”, để khắc phục những hạn chế này cần đổi mới giáo dục gắn chặt với thực tiễn doanh nghiệp; còn bản thân mỗi sinh viên phải chủ động tự học suốt đời, trau dồi ngoại ngữ, tác phong chuyên nghiệp và đạo đức nghề nghiệp ngay từ trên ghế nhà trường.
 
 ---
 
-## Đề 5
+## Đề 6
+- **Nguồn:** TTHCM 07 (GK)
+
+**Đề bài:**
+> Anh/Chị hãy trình bày ngắn gọn những ưu điểm của nguồn nhân lực Việt Nam hiện nay. Liên hệ thực tế nguồn nhân lực thuộc ngành học của mình.
+
+**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
+1. **(1đ)** Trình bày rõ 3 ưu điểm nổi bật của nguồn nhân lực Việt Nam (cơ cấu dân số vàng dồi dào, cần cù ham học hỏi, tiếp cận nhanh với công nghệ số, được Đảng và Nhà nước quan tâm đào tạo).
+2. **(0,75đ)** Liên hệ cụ thể ưu điểm nguồn nhân lực trong ngành học của bản thân kèm ví dụ thực tiễn.
+3. **(0,75đ)** Định hướng phát huy ưu điểm của bản thân gắn với tinh thần tự học của Hồ Chí Minh trong ~250 từ.
+
+**Bài viết mẫu tham khảo (~220 từ):**
+
+Trong bối cảnh đẩy mạnh công nghiệp hóa, hiện đại hóa và hội nhập quốc tế, nguồn nhân lực Việt Nam đang sở hữu nhiều ưu điểm quan trọng. Thứ nhất, nước ta có lực lượng lao động dồi dào, trẻ trung thuộc giai đoạn cơ cấu “dân số vàng”, tạo động lực mạnh mẽ cho tăng trưởng kinh tế. Thứ hai, người lao động Việt Nam vốn có truyền thống cần cù, thông minh, linh hoạt, ham học hỏi và khả năng tiếp thu công nghệ mới rất nhanh. Thứ ba, trình độ học vấn và chuyên môn nghiệp vụ ngày càng được nâng cao nhờ sự quan tâm đầu tư giáo dục, chuyển đổi số của Đảng, Nhà nước và các trường đại học.
+
+Liên hệ thực tế với ngành học của tôi hiện nay, đội ngũ sinh viên và nhân lực trẻ Việt Nam rất năng động, chịu khó cập nhật công cụ số mới, có nền tảng tư duy logic tốt và nhiều bạn đã tự tin tham gia các dự án quốc tế ngay từ khi còn ngồi trên ghế nhà trường. Thấm nhuần tư tưởng Hồ Chí Minh về chiến lược “trồng người”, bản thân tôi sẽ tiếp tục phát huy thế mạnh sức trẻ và tinh thần cầu tiến bằng cách chủ động tự học chuyên sâu, trau dồi ngoại ngữ và rèn luyện đạo đức nghề nghiệp để đóng góp tích cực vào sự phát triển của ngành và đất nước.
+
+---
+
+## Đề 7
 - **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
 
 **Đề bài:**

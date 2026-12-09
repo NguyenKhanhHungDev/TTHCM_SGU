@@ -1,6 +1,6 @@
 # Chương 6: Tư tưởng Hồ Chí Minh về Văn hóa, Đạo đức, Con người
 
-> **Thống kê:** 10 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 12 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -95,6 +95,24 @@
   - D. Xây dựng con người là việc làm ngắn hạn trong vài năm
 - **Đáp án đúng:** **A**
 - **Giải thích:** Hồ Chí Minh coi chiến lược "trồng người" — bồi dưỡng thế hệ trẻ và xây dựng con người mới — là nhiệm vụ trọng tâm, vừa cấp bách vừa lâu dài của cách mạng.
+
+### Câu 11: Trong chuẩn mực “Cần, kiệm, liêm, chính, chí công vô tư”, Hồ Chí Minh giải thích “Liêm” có nghĩa là gì?
+- *Nguồn xuất hiện:* TTHCM 311
+  - A. Siêng năng, chăm chỉ, có kế hoạch, sáng tạo
+  - B. Tiết kiệm, không xa xỉ, không hoang phí
+  - **C. Trong sạch, không tham lam địa vị, tiền tài, danh tiếng** ✓
+  - D. Thẳng thắn, đứng đắn, không tà
+- **Đáp án đúng:** **C**
+- **Giải thích:** Hồ Chí Minh giải thích rõ: Cần (siêng năng, sáng tạo), Kiệm (tiết kiệm, không xa xỉ), Liêm (trong sạch, không tham lam), Chính (không tà, thẳng thắn, đứng đắn).
+
+### Câu 12: Trong bản Di chúc (1969), Chủ tịch Hồ Chí Minh căn dặn công việc nào là “rất quan trọng và rất cần thiết” cho tương lai đất nước?
+- *Nguồn xuất hiện:* TTHCM 312
+  - **A. Bồi dưỡng thế hệ cách mạng cho đời sau** ✓
+  - B. Chỉ tập trung phát triển công nghiệp nặng trong 5 năm
+  - C. Xây dựng nhiều công trình tưởng niệm quy mô lớn
+  - D. Hạn chế giao lưu khoa học – kỹ thuật với thế giới
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trong Di chúc, Bác căn dặn: "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết".
 
 ---
 

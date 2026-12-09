@@ -1,6 +1,6 @@
 # Chương 3: Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội
 
-> **Thống kê:** 15 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 17 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -96,7 +96,25 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Cách mạng giải phóng dân tộc trong điều kiện Việt Nam muốn thắng lợi phải do Đảng Cộng sản Việt Nam — đội tiên phong của giai cấp công nhân — lãnh đạo.
 
-### Câu 11: Theo Hồ Chí Minh, mục tiêu về xã hội trong xây dựng chủ nghĩa xã hội ở Việt Nam là:
+### Câu 11: Theo Hồ Chí Minh, để xây dựng chủ nghĩa xã hội thắng lợi ở Việt Nam, biện pháp cơ bản, quyết định và lâu dài là:
+- *Nguồn xuất hiện:* TTHCM 311
+  - **A. Đem của dân, tài dân, sức dân làm lợi cho dân dưới sự lãnh đạo của Đảng** ✓
+  - B. Dựa hoàn toàn vào nguồn vốn vay từ nước ngoài
+  - C. Chỉ phát triển công nghiệp nặng trong thời gian ngắn nhất
+  - D. Xóa bỏ ngay lập tức mọi thành phần kinh tế cá thể
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh khẳng định biện pháp cơ bản, quyết định và lâu dài trong xây dựng CNXH là "đem tài dân, sức dân, của dân làm lợi cho dân".
+
+### Câu 12: Theo Hồ Chí Minh, yếu tố nào là điều kiện bảo đảm vững chắc nhất cho nền độc lập dân tộc thực sự và lâu dài?
+- *Nguồn xuất hiện:* TTHCM 312
+  - **A. Tiến lên chủ nghĩa xã hội** ✓
+  - B. Duy trì nền kinh tế tự cung tự cấp khép kín
+  - C. Phụ thuộc hoàn toàn vào liên minh quân sự nước ngoài
+  - D. Chỉ tập trung phát triển ngoại giao mà bỏ qua nội lực kinh tế
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trong mối quan hệ biện chứng giữa độc lập dân tộc và CNXH: độc lập dân tộc là tiền đề tiến lên CNXH, còn CNXH là điều kiện bảo đảm vững chắc nhất cho độc lập dân tộc.
+
+### Câu 13: Theo Hồ Chí Minh, mục tiêu về xã hội trong xây dựng chủ nghĩa xã hội ở Việt Nam là:
 - *Nguồn xuất hiện:* TTHCM 01 (GK)
   - **A. Dân chủ, công bằng, văn minh** ✓
   - B. Ấm no, tự do, hạnh phúc
@@ -105,8 +123,8 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** Trong 4 mục tiêu CNXH ở Việt Nam, mục tiêu về quan hệ xã hội là phải bảo đảm dân chủ, công bằng, văn minh.
 
-### Câu 12: Theo Hồ Chí Minh, khi nào thì sẽ dùng bạo lực cách mạng để chống lại bạo lực phản cách mạng của kẻ thù?
-- *Nguồn xuất hiện:* TTHCM 02 (GK), TTHCM 04 (GK)
+### Câu 14: Theo Hồ Chí Minh, khi nào thì sẽ dùng bạo lực cách mạng để chống lại bạo lực phản cách mạng của kẻ thù?
+- *Nguồn xuất hiện:* TTHCM 02 (GK), TTHCM 04 (GK), TTHCM 07 (GK)
   - A. Khi kẻ thù sử dụng bạo lực
   - **B. Khi kẻ thù buộc chúng ta phải sử dụng bạo lực** ✓
   - C. Khi kẻ thù tấn công xâm lược
@@ -114,8 +132,8 @@
 - **Đáp án đúng:** **B**
 - **Giải thích:** Hồ Chí Minh vốn yêu chuộng hòa bình, chỉ sử dụng bạo lực cách mạng "khi kẻ thù buộc chúng ta phải sử dụng bạo lực".
 
-### Câu 13: Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
-- *Nguồn xuất hiện:* TTHCM 03 (GK)
+### Câu 15: Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
+- *Nguồn xuất hiện:* TTHCM 03 (GK), TTHCM 06 (GK)
   - A. Bị chiến tranh tàn phá
   - B. Không trải qua chế độ tư bản chủ nghĩa
   - C. Bị các nước tư bản bao vây cô lập
@@ -123,8 +141,8 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Lưu ý 2 biến thể câu hỏi SGU: khi hỏi "Khó khăn lớn nhất" chọn "Xuất phát từ một nước lạc hậu"; còn khi đề hỏi ngắn "Đặc điểm của Việt Nam trong thời kì quá độ lên CNXH là" (như bản Giải Đề E) thì nhiều lớp khoanh "Không trải qua chế độ tư bản chủ nghĩa" — cả hai đều là hai vế của câu kinh điển trong giáo trình.
 
-### Câu 14: Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
-- *Nguồn xuất hiện:* TTHCM 03 (GK)
+### Câu 16: Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
+- *Nguồn xuất hiện:* TTHCM 03 (GK), TTHCM 07 (GK)
   - A. Mang lại tự do cho nhân dân
   - B. Mang lại quyền dân chủ
   - C. Mang lại quyền bình đẳng cho dân tộc
@@ -132,7 +150,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Mục tiêu cao nhất, cuối cùng của việc giành độc lập dân tộc là mang lại cuộc sống ấm no, hạnh phúc cho nhân dân.
 
-### Câu 15: Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là:
+### Câu 17: Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là:
 - *Nguồn xuất hiện:* TTHCM 04 (GK)
   - A. Liên minh giai cấp công nhân, nông dân và tầng lớp trí thức
   - B. Những người yêu nước Việt Nam và những người yêu chuộng hòa bình trên thế giới

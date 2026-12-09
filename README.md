@@ -21,8 +21,8 @@
   - Đổi đáp án: ô cũ tự động **khoanh tròn (`⊗`)** để hủy chọn.
   - Chọn lại ô đã hủy: **tô đen cả ô (`■`)**.
   - Đồng bộ hai chiều giữa bảng tô phiếu ở đầu trang và từng câu hỏi bên dưới.
-- **Bộ 15 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm & Trộn đề ngẫu nhiên:**
-  - **10 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
+- **Bộ 19 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm & Trộn đề ngẫu nhiên:**
+  - **12 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
     - `TTHCM 102` — Đề thi thật HK1 2022–2023 SGU.
     - `TTHCM 101` — Khôi phục nguyên bản Mã đề 101 SGU (6 câu P1 gốc + 3 bài đọc gốc gồm CNXH, Khái niệm TTHCM, Chánh cương vắn tắt 1930 + tự luận gốc).
     - `TTHCM 202` — Tổng hợp Đề 2 cuối kỳ SGU đủ 3 bài đọc.
@@ -33,8 +33,10 @@
     - `TTHCM 308` — Thực chiến SGU #4 (Slide Tự luận Ch.4: Vai trò lãnh đạo duy nhất của ĐCSVN vs luận điệu đa đảng).
     - `TTHCM 309` — Thực chiến SGU #5 (Slide Tự luận Ch.5: Kết hợp sức mạnh dân tộc & sức mạnh thời đại).
     - `TTHCM 310` — Thực chiến SGU #6 (Slide Tự luận Ch.6: Bồi dưỡng thế hệ trẻ & công dân toàn cầu).
-  - **5 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — 4 câu P1 + 2 bài đọc P2 + 1 tự luận P3):**
-    - `TTHCM 01 (GK)`, `TTHCM 02 (GK)`, `TTHCM 03 (GK)`, `TTHCM 04 (GK)` và `TTHCM 2024 (GK)` (Đề thật tháng 11/2024).
+    - `TTHCM 311` — Luyện đề cương SGU 2023–2024 #1 (Bài đọc Cần–kiệm–liêm–chính, Đại đoàn kết, Nhà nước của dân/do dân/vì dân & tự luận Phòng chống tiêu cực).
+    - `TTHCM 312` — Luyện đề cương SGU 2023–2024 #2 (Di chúc 1969, Phật giáo, Đảng là đạo đức văn minh & tự luận UNESCO 1987).
+  - **7 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — 4 câu P1 + 2 bài đọc P2 + 1 tự luận P3):**
+    - `TTHCM 01 (GK)` → `TTHCM 04 (GK)`, `TTHCM 2024 (GK)` (11/2024), `TTHCM 06 (GK)` (bản Studocu phổ biến nhất), và `TTHCM 07 (GK)` (tự luận Ưu điểm nguồn nhân lực).
   - **Trọn bộ tủ Tự luận từ 3 slide thảo luận Chương 1–6 (có nút đổi câu Tự luận trực tiếp ngay trên Phần 3):** Đủ toàn bộ các câu hỏi thảo luận giảng viên SGU kèm Rubric 2,5đ và bài viết mẫu ~220 từ (Tâm đắc nhất, Khách quan vs Chủ quan, Phẩm chất cá nhân, So sánh xây dựng CNXH, Đa đảng đối lập, Suy thoái đạo đức, Phòng chống tiêu cực, Nhà nước pháp quyền, Biển đảo, Sức mạnh dân tộc & quốc tế, UNESCO 1987, Thế hệ trẻ & Công dân toàn cầu, Văn hóa nền tảng/động lực, Nguồn nhân lực).
   - **Tạo đề ngẫu nhiên (Chuẩn Cuối kỳ SGU):** Rút ngẫu nhiên từ toàn bộ kho câu hỏi Phần 1 đủ 6 chương, các bài đọc hiểu độc lập và toàn bộ kho đề tự luận, tự đảo thứ tự đáp án A/B/C/D (chọn 45 hoặc 60 phút).
 - **Hỗ trợ làm bài & tự chấm:**

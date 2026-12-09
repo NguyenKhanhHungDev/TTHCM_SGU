@@ -1,6 +1,6 @@
 # Chương 5: Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc và Đoàn kết quốc tế
 
-> **Thống kê:** 11 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 4 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 13 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 4 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -104,6 +104,24 @@
   - D. Dựa hoàn toàn vào viện trợ quân sự từ bên ngoài
 - **Đáp án đúng:** **A**
 - **Giải thích:** Tìm ra điểm tương đồng về mục tiêu và lợi ích, ứng xử có lý, có tình là nguyên tắc ưu tiên hàng đầu để quy tụ lực lượng quốc tế rộng rãi.
+
+### Câu 12: Trong tư tưởng Hồ Chí Minh, câu nói “Đoàn kết, đoàn kết, đại đoàn kết / Thành công, thành công, đại thành công” nhấn mạnh điều gì?
+- *Nguồn xuất hiện:* TTHCM 311
+  - A. Đại đoàn kết là sách lược tạm thời trong thời chiến
+  - **B. Đại đoàn kết là vấn đề có ý nghĩa chiến lược, quyết định sự thành công của cách mạng** ✓
+  - C. Chỉ cần đoàn kết trong nội bộ cơ quan nhà nước
+  - D. Đoàn kết chỉ cần thiết khi xây dựng kinh tế
+- **Đáp án đúng:** **B**
+- **Giải thích:** Luận điểm bất hủ này khẳng định đại đoàn kết không phải thủ đoạn chính trị nhất thời mà là vấn đề chiến lược, quyết định thành công của cách mạng.
+
+### Câu 13: Tháng 3/1951, Mặt trận Việt Minh hợp nhất với Hội Liên hiệp Quốc dân Việt Nam thành tổ chức nào?
+- *Nguồn xuất hiện:* TTHCM 312
+  - A. Mặt trận Dân chủ Đông Dương
+  - **B. Mặt trận Liên Việt** ✓
+  - C. Mặt trận Dân tộc Giải phóng miền Nam Việt Nam
+  - D. Hội Phản đế đồng minh
+- **Đáp án đúng:** **B**
+- **Giải thích:** Tháng 3/1951, Việt Minh và Liên Việt hợp nhất thành Mặt trận Liên Việt nhằm tăng cường khối đại đoàn kết toàn dân trong kháng chiến chống thực dân Pháp.
 
 ---
 

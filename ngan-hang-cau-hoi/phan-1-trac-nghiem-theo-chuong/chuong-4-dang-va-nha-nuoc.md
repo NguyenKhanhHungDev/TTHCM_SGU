@@ -1,6 +1,6 @@
 # Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân
 
-> **Thống kê:** 9 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 11 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -52,7 +52,7 @@
 - **Giải thích:** Nguyên tắc tập trung dân chủ đòi hỏi: tập trung trên nền tảng dân chủ, và dân chủ phải đi tới tập trung (dân chủ dưới sự chỉ đạo của tập trung).
 
 ### Câu 6: Tư tưởng Hồ Chí Minh về Đảng cầm quyền phát triển hoàn thiện trong thời gian nào?
-- *Nguồn xuất hiện:* TTHCM 307
+- *Nguồn xuất hiện:* TTHCM 307, TTHCM 07 (GK)
   - A. Trước năm 1911
   - **B. Từ 1945 đến 1969** ✓
   - C. Từ 1920 đến 1930
@@ -86,6 +86,24 @@
   - D. Nhà nước hoạt động thuần túy theo cơ chế thị trường tự phát
 - **Đáp án đúng:** **A**
 - **Giải thích:** Nhà nước vì nhân dân là Nhà nước phục vụ lợi ích và nguyện vọng chính đáng của nhân dân, việc gì có lợi cho dân hết sức làm, việc gì có hại cho dân hết sức tránh.
+
+### Câu 10: Tác phẩm nào của Chủ tịch Hồ Chí Minh viết năm 1947 được coi là cẩm nang về xây dựng Đảng, công tác cán bộ và sửa chữa các căn bệnh tiêu cực?
+- *Nguồn xuất hiện:* TTHCM 311
+  - A. Đường cách mệnh
+  - **B. Sửa đổi lối làm việc** ✓
+  - C. Tuyên ngôn Độc lập
+  - D. Lời kêu gọi toàn quốc kháng chiến
+- **Đáp án đúng:** **B**
+- **Giải thích:** Tác phẩm Sửa đổi lối làm việc (tháng 10/1947, bút danh X.Y.Z) trình bày hệ thống quan điểm sâu sắc của Hồ Chí Minh về xây dựng Đảng, đạo đức cách mạng và công tác cán bộ.
+
+### Câu 11: Câu nói nổi tiếng “Đảng ta là đạo đức, là văn minh” được Chủ tịch Hồ Chí Minh khẳng định nhân dịp nào?
+- *Nguồn xuất hiện:* TTHCM 312
+  - A. Hội nghị thành lập Đảng năm 1930
+  - **B. Lễ kỷ niệm 30 năm ngày thành lập Đảng năm 1960** ✓
+  - C. Lễ đọc Tuyên ngôn Độc lập năm 1945
+  - D. Đại hội đại biểu toàn quốc lần thứ II năm 1951
+- **Đáp án đúng:** **B**
+- **Giải thích:** Tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (1960), Hồ Chí Minh khẳng định: "Đảng ta là đạo đức, là văn minh, là thống nhất, độc lập, là hòa bình ấm no".
 
 ---
 

@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 3: Đảng, Nhà nước, Đại đoàn kết, Văn hóa & Đạo đức (Chương 4–6)
 
-> **Thống kê:** 6 bộ bài đọc hiểu (18 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 9 bộ bài đọc hiểu (27 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -187,3 +187,96 @@
 - D. Tách rời quyền lập pháp và phủ nhận vai trò lãnh đạo của Đảng
 - **Đáp án đúng:** **B**
 - **Giải thích:** Pháp quyền nhân nghĩa là điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về Nhà nước pháp quyền — thượng tôn pháp luật gắn liền với tính nhân văn, khuyến thiện và quyền con người.
+
+---
+
+## Bài đọc 7 (Chương 6)
+- *Xuất hiện trong mã đề:* TTHCM 311, TTHCM 312
+
+> Hồ Chí Minh đặc biệt coi trọng chuẩn mực “Cần, kiệm, liêm, chính, chí công vô tư” và coi đó là nền tảng của đời sống mới, của thi đua ái quốc. Người giải thích: “Cần” tức là siêng năng, chăm chỉ, cố gắng dẻo dai, làm việc có kế hoạch, sáng tạo, có năng suất cao; “Kiệm” tức là tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân, không xa xỉ, không hoang phí; “Liêm” tức là trong sạch, không tham lam, luôn tôn trọng của công và của dân; “Chính” nghĩa là không tà, nghĩa là thẳng thắn, đứng đắn. Bốn đức tính ấy gắn bó chặt chẽ với nhau như bốn mùa của trời, bốn phương của đất: thiếu một mùa thì không thành trời, thiếu một phương thì không thành đất, thiếu một đức thì không thành người.
+
+### Câu 1 *(Mức: Nhận biết)*: Trong đoạn trích, Hồ Chí Minh ví bốn đức tính “Cần, kiệm, liêm, chính” với hình ảnh nào?
+- **A. Bốn mùa của trời, bốn phương của đất** ✓
+- B. Nguồn của sông, gốc của cây
+- C. Hai cánh của một con chim
+- D. Ngọc càng mài càng sáng
+- **Đáp án đúng:** **A**
+- **Giải thích:** Đoạn trích dẫn nguyên văn so sánh của Hồ Chí Minh: bốn đức tính gắn bó như bốn mùa của trời, bốn phương của đất, thiếu một đức thì không thành người.
+
+### Câu 2 *(Mức: Thông hiểu)*: Theo tư tưởng Hồ Chí Minh, “Kiệm” KHÔNG bao gồm biểu hiện nào sau đây?
+- A. Tiết kiệm thì giờ và sức lao động
+- B. Tiết kiệm tiền của của dân, của nước và bản thân
+- **C. Bủn xỉn, keo kiệt, việc đáng làm cũng không chi tiêu** ✓
+- D. Không xa xỉ, không hoang phí, không bừa bãi
+- **Đáp án đúng:** **C**
+- **Giải thích:** Hồ Chí Minh luôn nhấn mạnh "Kiệm" không phải là bủn xỉn, keo kiệt — khi có việc ích lợi cho đồng bào, Tổ quốc thì dù tốn bao nhiêu cũng vui lòng.
+
+### Câu 3 *(Mức: Vận dụng)*: Cụm từ “Chí công vô tư” trong hệ thống chuẩn mực đạo đức Hồ Chí Minh có ý nghĩa cốt lõi là:
+- A. Phủ nhận mọi lợi ích chính đáng của cá nhân
+- **B. Hoàn toàn vì lợi ích chung, không vì tư lợi, công bằng, công tâm, quét sạch chủ nghĩa cá nhân** ✓
+- C. Chỉ áp dụng đối với cán bộ giữ chức vụ lãnh đạo cấp cao
+- D. Tách rời hoàn toàn khỏi bốn đức tính cần, kiệm, liêm, chính
+- **Đáp án đúng:** **B**
+- **Giải thích:** Chí công vô tư là sự nối tiếp và phát triển của cần, kiệm, liêm, chính — đặt lợi ích chung lên trên hết, công tâm, chống chủ nghĩa cá nhân.
+
+---
+
+## Bài đọc 8 (Chương 5)
+- *Xuất hiện trong mã đề:* TTHCM 311, TTHCM 312
+
+> Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc không phải là khẩu hiệu chung chung mà phải được tổ chức thành một khối vững chắc trong Mặt trận dân tộc thống nhất. Chủ thể của khối đại đoàn kết là toàn thể nhân dân Việt Nam yêu nước, không phân biệt giai cấp, dân tộc, tôn giáo, đảng phái, trong nước hay kiều bào ở nước ngoài; trong đó, liên minh công nhân – nông dân – trí thức giữ vai trò là nền tảng. Mặt trận dân tộc thống nhất phải đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, hoạt động theo nguyên tắc hiệp thương dân chủ, đoàn kết lâu dài, chặt chẽ, chân thành, thân ái giúp đỡ nhau cùng tiến bộ.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích, hình thức tổ chức của khối đại đoàn kết toàn dân tộc là:
+- **A. Mặt trận dân tộc thống nhất** ✓
+- B. Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam
+- C. Hệ thống tòa án nhân dân các cấp
+- D. Các hiệp hội doanh nghiệp tư nhân
+- **Đáp án đúng:** **A**
+- **Giải thích:** Mặt trận dân tộc thống nhất (hiện nay là Mặt trận Tổ quốc Việt Nam) là hình thức tổ chức của khối đại đoàn kết toàn dân tộc.
+
+### Câu 2 *(Mức: Thông hiểu)*: Trong khối đại đoàn kết toàn dân tộc, sự khác nhau giữa “Chủ thể” và “Nền tảng” là:
+- A. Chủ thể là liên minh công–nông–trí thức; Nền tảng là toàn thể nhân dân
+- **B. Chủ thể là toàn thể nhân dân; Nền tảng là liên minh công–nông–trí thức** ✓
+- C. Chủ thể và nền tảng đều chỉ bao gồm giai cấp công nhân
+- D. Chủ thể là các đảng phái chính trị; Nền tảng là kiều bào ở nước ngoài
+- **Đáp án đúng:** **B**
+- **Giải thích:** Chủ thể/lực lượng là toàn thể nhân dân; còn nền tảng của khối đại đoàn kết toàn dân tộc là liên minh công nhân – nông dân – trí thức.
+
+### Câu 3 *(Mức: Vận dụng)*: Nguyên tắc “hiệp thương dân chủ” trong hoạt động của Mặt trận dân tộc thống nhất đòi hỏi:
+- A. Đảng ra mệnh lệnh hành chính áp đặt trực tiếp cho mọi thành viên Mặt trận
+- **B. Mọi vấn đề của Mặt trận phải được đem ra bàn bạc công khai, bình đẳng để đi đến nhất trí chung** ✓
+- C. Chỉ lấy ý kiến của tầng lớp có đa số phiếu tuyệt đối và bỏ qua nhóm thiểu số
+- D. Không cần sự lãnh đạo định hướng của Đảng Cộng sản
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hiệp thương dân chủ bảo đảm mọi thành viên trong Mặt trận được trao đổi công khai, bình đẳng, tôn trọng lợi ích chính đáng khác nhau để đi tới đồng thuận chung.
+
+---
+
+## Bài đọc 9 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 311, TTHCM 312
+
+> Trong tư tưởng Hồ Chí Minh, Nhà nước Việt Nam mới là Nhà nước dân chủ — Nhà nước của nhân dân, do nhân dân và vì nhân dân. Nhà nước của nhân dân là Nhà nước mà tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân; nhân dân là chủ thể tối cao của quyền lực nhà nước. Nhà nước do nhân dân là Nhà nước do nhân dân lập nên sau thắng lợi của sự nghiệp cách mạng, do nhân dân bầu ra đại diện của mình, nhân dân ủng hộ, giúp đỡ, đóng thuế để Nhà nước hoạt động, đồng thời nhân dân có quyền kiểm soát, giám sát và bãi miễn nếu đại biểu không xứng đáng. Nhà nước vì nhân dân là Nhà nước lấy lợi ích chính đáng của nhân dân làm mục tiêu phục vụ duy nhất.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích, nội dung cốt lõi của “Nhà nước của nhân dân” là:
+- **A. Tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân** ✓
+- B. Cán bộ nhà nước được hưởng đặc quyền đặc lợi cao hơn nhân dân
+- C. Nhân dân chỉ có nghĩa vụ đóng thuế mà không có quyền giám sát
+- D. Quyền lực nhà nước thuộc về riêng một nhóm tầng lớp tinh hoa
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nhà nước của nhân dân khẳng định nhân dân là chủ thể tối cao của mọi quyền lực trong Nhà nước và xã hội.
+
+### Câu 2 *(Mức: Thông hiểu)*: Quyền nào của nhân dân thể hiện rõ nhất bản chất “Nhà nước do nhân dân” trong đoạn trích?
+- **A. Quyền bầu cử đại biểu, kiểm soát, giám sát và bãi miễn đại biểu không xứng đáng** ✓
+- B. Quyền tự ý đặt ra luật riêng ở từng địa phương
+- C. Quyền miễn trừ hoàn toàn trách nhiệm trước pháp luật
+- D. Quyền phủ nhận vai trò quản lý xã hội của Nhà nước
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nhà nước do nhân dân lập nên, ủng hộ và kiểm soát; nhân dân có quyền bầu và bãi miễn những đại biểu không còn xứng đáng với sự tín nhiệm.
+
+### Câu 3 *(Mức: Vận dụng)*: Trong Nhà nước vì nhân dân theo Hồ Chí Minh, mối quan hệ giữa cán bộ nhà nước với nhân dân được xác định là:
+- A. Cán bộ là “quan cách mạng” đứng trên nhân dân
+- **B. Cán bộ vừa là người lãnh đạo, hướng dẫn, vừa là “công bộc”, người đầy tớ trung thành của nhân dân** ✓
+- C. Cán bộ làm việc theo cảm tính, không cần tuân theo pháp luật
+- D. Cán bộ chỉ phục vụ lợi ích của cơ quan mình công tác
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh căn dặn các cơ quan của Chính phủ từ toàn quốc đến các làng đều là công bộc của dân — việc gì lợi cho dân phải hết sức làm, việc gì hại cho dân phải hết sức tránh.

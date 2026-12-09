@@ -1,6 +1,6 @@
-# Tổng hợp 5 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — Đầy đủ đáp án)
+# Tổng hợp 7 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — Đầy đủ đáp án)
 
-> **Tổng số:** 5 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU).
+> **Tổng số:** 7 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU).
 
 ---
 
@@ -456,3 +456,185 @@
 **PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
 
 > Suy nghĩ của anh/chị về con đường cách mạng độc lập dân tộc gắn liền với chủ nghĩa xã hội mà Hồ Chí Minh đã lựa chọn cho dân tộc Việt Nam?
+
+---
+
+## 6. TTHCM 06 (GK) — Mã đề GK-06 (Đề Giữa kỳ thật SGU — Bản Studocu)
+- **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ SGU — Bản Studocu & ảnh đề giấy #1
+- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU xuất hiện phổ biến trên Studocu (Trước 1911, Năm 1991, Cương lĩnh đầu tiên, Xuất phát từ một nước lạc hậu) + Bài đọc Khái niệm TTHCM & Cần Vương 1858.
+
+### Bảng đáp án nhanh
+
+| Phần | Câu | Đáp án | Điểm |
+| :--- | :--- | :---: | :---: |
+| Phần 1 (Chương 2) | Câu 1 | **C** | 0,75đ |
+| Phần 1 (Chương 1) | Câu 2 | **C** | 0,75đ |
+| Phần 1 (Chương 2) | Câu 3 | **D** | 0,75đ |
+| Phần 1 (Chương 3) | Câu 4 | **D** | 0,75đ |
+| Phần 2 — Bài đọc 1 | Câu 1 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **A** | 0,75đ |
+| Phần 2 — Bài đọc 1 | Câu 3 | **C** | 1đ |
+| Phần 2 — Bài đọc 2 | Câu 1 | **D** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **A** | 0,75đ |
+| Phần 2 — Bài đọc 2 | Câu 3 | **A** | 1đ |
+| Phần 3 (Chương 6) | Tự luận (~250 từ) | Xem dàn ý bên dưới | 2,5đ |
+
+### Nội dung chi tiết đề thi
+
+**PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
+
+- **Câu 1:** Tư tưởng yêu nước và chí hướng cứu nước của Hồ Chí Minh được hình thành trong thời kì nào?
+  - A. Từ 1920 đến 1930
+  - B. Từ 1930 đến 1941
+  - **C. Trước năm 1911** ✓
+  - D. Từ 1941 đến 1969
+- **Câu 2:** Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức sử dụng từ khi nào?
+  - A. Năm 1945
+  - B. Năm 1986
+  - **C. Năm 1991** ✓
+  - D. Năm 1969
+- **Câu 3:** “Cương lĩnh chính trị đầu tiên của Đảng” ta do ai khởi thảo?
+  - A. Phạm Văn Đồng
+  - B. Trần Phú
+  - C. Võ Nguyên Giáp
+  - **D. Hồ Chí Minh** ✓
+- **Câu 4:** Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
+  - A. Bị chiến tranh tàn phá
+  - B. Không trải qua chế độ tư bản chủ nghĩa
+  - C. Bị các nước tư bản bao vây cô lập
+  - **D. Xuất phát từ một nước lạc hậu** ✓
+
+**PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
+
+**Bài đọc 1:**
+> “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
+
+- **Câu 1 (0,5đ):** Tiền đề lí luận có tính chất nền tảng của Tư tưởng Hồ Chí Minh là:
+  - A. Các giá trị truyền thống của dân tộc
+  - B. Tinh hoa văn hóa của nhân loại
+  - **C. Chủ nghĩa Mác – Lênin** ✓
+  - D. Truyền thống của quê hương và gia đình
+- **Câu 2 (0,75đ):** Tư tưởng Hồ Chí Minh chứa đựng những giá trị tư tưởng của giai cấp nào dưới đây?
+  - **A. Giai cấp công nhân, tư sản, phong kiến** ✓
+  - B. Giai cấp công nhân
+  - C. Giai cấp tư sản
+  - D. Giai cấp phong kiến và giai cấp vô sản
+- **Câu 3 (1đ):** Con đường cách mạng do Hồ Chí Minh sáng tạo ra đó là:
+  - A. Con đường cách mạng vô sản
+  - B. Con đường cách mạng giải phóng dân tộc
+  - **C. Con đường cách mạng vô sản giải phóng dân tộc** ✓
+  - D. Con đường cách mạng vô sản giải phóng giai cấp
+
+**Bài đọc 2:**
+> Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.
+
+- **Câu 1 (0,5đ):** Vị tướng nào ở Nam Kỳ đã chống lại lệnh bãi binh của Triều đình, cùng nhân dân chống quân xâm lược Pháp?
+  - A. Nguyễn Trung Trực
+  - B. Nguyễn Thiện Thuật
+  - C. Hoàng Hoa Thám
+  - **D. Trương Định** ✓
+- **Câu 2 (0,75đ):** Nhà Nguyễn đã có thái độ như thế nào trước cuộc xâm lược của Pháp?
+  - **A. Chia rẽ, không quyết tâm chống giặc đến cùng** ✓
+  - B. Lãnh đạo nhân dân chống Pháp
+  - C. Đầu hàng giặc
+  - D. Bán nước cầu vinh
+- **Câu 3 (1đ):** Phong trào đấu tranh giải phóng dân tộc của nhân dân Việt Nam muốn thắng lợi thì cần phải có điều kiện gì?
+  - **A. Cần một con đường cách mạng mới** ✓
+  - B. Nhân dân phải có lòng yêu nước
+  - C. Phải đi theo con đường cách mạng vô sản
+  - D. Cần một lực lượng lãnh đạo mới
+
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+
+> Anh/Chị hãy trình bày ngắn gọn những hạn chế của nguồn nhân lực của nước ta hiện nay.
+
+---
+
+## 7. TTHCM 07 (GK) — Mã đề GK-07 (Đề Giữa kỳ thật SGU — Ưu điểm nhân lực)
+- **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ SGU — Bản đề giấy thật #2
+- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU #2 (1991, Bạo lực cách mạng, Đảng cầm quyền 1945–1969, Hạnh phúc cho nhân dân) + Bài đọc 1920, Nho giáo và Tự luận Ưu điểm nguồn nhân lực.
+
+### Bảng đáp án nhanh
+
+| Phần | Câu | Đáp án | Điểm |
+| :--- | :--- | :---: | :---: |
+| Phần 1 (Chương 1) | Câu 1 | **A** | 0,75đ |
+| Phần 1 (Chương 3) | Câu 2 | **A** | 0,75đ |
+| Phần 1 (Chương 4) | Câu 3 | **B** | 0,75đ |
+| Phần 1 (Chương 3) | Câu 4 | **C** | 0,75đ |
+| Phần 2 — Bài đọc 1 | Câu 1 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **B** | 0,75đ |
+| Phần 2 — Bài đọc 1 | Câu 3 | **C** | 1đ |
+| Phần 2 — Bài đọc 2 | Câu 1 | **D** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **A** | 0,75đ |
+| Phần 2 — Bài đọc 2 | Câu 3 | **C** | 1đ |
+| Phần 3 (Chương 6) | Tự luận (~250 từ) | Xem dàn ý bên dưới | 2,5đ |
+
+### Nội dung chi tiết đề thi
+
+**PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
+
+- **Câu 1:** Tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức xác định là nền tảng lí luận của Đảng vào năm nào?
+  - **A. Năm 1991** ✓
+  - B. Năm 1986
+  - C. Năm 1945
+  - D. Năm 1969
+- **Câu 2:** Theo Hồ Chí Minh, khi nào thì sẽ dùng bạo lực cách mạng để chống lại bạo lực phản cách mạng của kẻ thù?
+  - **A. Khi kẻ thù buộc chúng ta phải sử dụng bạo lực** ✓
+  - B. Khi kẻ thù tấn công xâm lược
+  - C. Khi kẻ thù sử dụng bạo lực
+  - D. Khi không thể đàm phán được
+- **Câu 3:** Tư tưởng Hồ Chí Minh về đảng cầm quyền phát triển hoàn thiện trong thời gian nào?
+  - A. Trước năm 1911
+  - **B. Từ 1945 đến 1969** ✓
+  - C. Từ 1920 đến 1930
+  - D. Từ 1911 đến 1920
+- **Câu 4:** Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
+  - A. Mang lại tự do cho nhân dân
+  - B. Mang lại quyền dân chủ
+  - **C. Mang lại hạnh phúc cho nhân dân** ✓
+  - D. Mang lại quyền bình đẳng cho dân tộc
+
+**PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
+
+**Bài đọc 1:**
+> Hồ Chí Minh đã tìm thấy và xác định rõ phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản qua nghiên cứu “Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin, và nhiều tài liệu liên quan đến Quốc tế Cộng sản vào tháng 7-1920. Cùng với việc tích cực tham gia các hoạt động thực tế trong Đảng Xã hội Pháp, Người hiểu biết sâu sắc hơn về chủ nghĩa Lênin, Quốc tế Cộng sản, về cách mạng vô sản, về phong trào giải phóng dân tộc trên thế giới. Với những nhận thức cách mạng mới, Hồ Chí Minh cùng những người phái tả trong Đảng Xã hội Pháp tại Đại hội Tua (từ ngày 25 đến ngày 30-12-1920), bỏ phiếu tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên. Đây là bước ngoặt quan trọng trong cuộc đời Hồ Chí Minh, bước ngoặt chủ nghĩa yêu nước kết hợp chặt chẽ với lập trường cách mạng vô sản.
+
+- **Câu 1 (0,5đ):** Hồ Chí Minh đã xác định “phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản” trong thời kỳ nào?
+  - A. Trước năm 1911
+  - B. Từ năm 1930 đến năm 1941
+  - **C. Từ năm 1911 đến năm 1920** ✓
+  - D. Từ năm 1921 đến năm 1930
+- **Câu 2 (0,75đ):** Trước tháng 12/1920, Nguyễn Ái Quốc là thành viên của tổ chức nào?
+  - A. Quốc tế Cộng sản
+  - **B. Đảng Xã hội Pháp** ✓
+  - C. Đảng Cộng sản Pháp
+  - D. Không tham gia tổ chức nào
+- **Câu 3 (1đ):** Với việc biểu quyết tán thành Quốc tế Cộng sản cho thấy:
+  - A. Nguyễn Ái Quốc đã tìm được con đường cứu nước cho dân tộc Việt Nam
+  - B. Nguyễn Ái Quốc quyết tâm lên án tội ác của chủ nghĩa thực dân
+  - **C. Nguyễn Ái Quốc, từ một người yêu nước trở thành một người cộng sản** ✓
+  - D. Tư tưởng Hồ Chí Minh về con đường cách mạng vô sản đã hình thành
+
+**Bài đọc 2:**
+> Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
+
+- **Câu 1 (0,5đ):** Nguồn gốc lí luận nào quyết định những nét đặc sắc và sáng tạo của Tư tưởng Hồ Chí Minh về cách mạng Việt Nam?
+  - A. Chủ nghĩa Mác – Lênin
+  - B. Tinh hoa văn hóa của Ấn Độ
+  - C. Tinh hoa văn hóa của Trung Quốc
+  - **D. Các giá trị truyền thống tốt đẹp của dân tộc** ✓
+- **Câu 2 (0,75đ):** Hồ Chí Minh chịu ảnh hưởng sớm và sâu sắc nhất bởi tư tưởng nào của phương Đông:
+  - **A. Tư tưởng Nho giáo** ✓
+  - B. Tư tưởng Phật giáo
+  - C. Chủ nghĩa Tam dân
+  - D. Chủ nghĩa Găngđi
+- **Câu 3 (1đ):** Nhà tư tưởng nào được Hồ Chí Minh tán đồng và ủng hộ nhất?
+  - A. Khổng Tử
+  - B. Găngđi
+  - **C. Tôn Trung Sơn** ✓
+  - D. Phật Thích Ca
+
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+
+> Anh/Chị hãy trình bày ngắn gọn những ưu điểm của nguồn nhân lực Việt Nam hiện nay. Liên hệ thực tế nguồn nhân lực thuộc ngành học của mình.

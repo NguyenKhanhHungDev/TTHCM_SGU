@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 1: Khái niệm, Phương pháp luận, Cơ sở & Quá trình hình thành (Chương 1–2)
 
-> **Thống kê:** 11 bộ bài đọc hiểu (33 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 13 bộ bài đọc hiểu (39 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -284,7 +284,7 @@
 ---
 
 ## Bài đọc 10 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 307, TTHCM 02 (GK), TTHCM 03 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 307, TTHCM 02 (GK), TTHCM 03 (GK), TTHCM 07 (GK)
 
 > Hồ Chí Minh đã tìm thấy và xác định rõ phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản qua nghiên cứu “Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin, và nhiều tài liệu liên quan đến Quốc tế Cộng sản vào tháng 7-1920. Cùng với việc tích cực tham gia các hoạt động thực tế trong Đảng Xã hội Pháp, Người hiểu biết sâu sắc hơn về chủ nghĩa Lênin, Quốc tế Cộng sản, về cách mạng vô sản, về phong trào giải phóng dân tộc trên thế giới. Với những nhận thức cách mạng mới, Hồ Chí Minh cùng những người phái tả trong Đảng Xã hội Pháp tại Đại hội Tua (từ ngày 25 đến ngày 30-12-1920), bỏ phiếu tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên. Đây là bước ngoặt quan trọng trong cuộc đời Hồ Chí Minh, bước ngoặt chủ nghĩa yêu nước kết hợp chặt chẽ với lập trường cách mạng vô sản.
 
@@ -315,7 +315,7 @@
 ---
 
 ## Bài đọc 11 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 03 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 03 (GK), TTHCM 06 (GK)
 
 > Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.
 
@@ -342,3 +342,65 @@
 - D. Cần một lực lượng lãnh đạo mới
 - **Đáp án đúng:** **A**
 - **Giải thích:** Yêu cầu lịch sử bức thiết sau sự thất bại của khuynh hướng phong kiến là phải tìm ra một con đường cách mạng mới phù hợp với xu thế thời đại.
+
+---
+
+## Bài đọc 12 (Chương 1 & 2)
+- *Xuất hiện trong mã đề:* TTHCM 06 (GK)
+
+> “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
+
+### Câu 1 *(Mức: Nhận biết)*: Tiền đề lí luận có tính chất nền tảng của Tư tưởng Hồ Chí Minh là:
+- A. Các giá trị truyền thống của dân tộc
+- B. Tinh hoa văn hóa của nhân loại
+- **C. Chủ nghĩa Mác – Lênin** ✓
+- D. Truyền thống của quê hương và gia đình
+- **Đáp án đúng:** **C**
+- **Giải thích:** Chủ nghĩa Mác – Lênin là tiền đề lý luận có tính chất nền tảng (cơ sở thế giới quan, phương pháp luận quyết định bản chất cách mạng, khoa học).
+
+### Câu 2 *(Mức: Thông hiểu)*: Tư tưởng Hồ Chí Minh chứa đựng những giá trị tư tưởng của giai cấp nào dưới đây?
+- **A. Giai cấp công nhân, tư sản, phong kiến** ✓
+- B. Giai cấp công nhân
+- C. Giai cấp tư sản
+- D. Giai cấp phong kiến và giai cấp vô sản
+- **Đáp án đúng:** **A**
+- **Giải thích:** Theo đáp án chữa bài trực tiếp của giảng viên SGU: trên lập trường giai cấp công nhân (Mác – Lênin), TTHCM tiếp thu có chọn lọc tinh hoa tư sản (Tôn Trung Sơn, Tuyên ngôn Độc lập) và truyền thống dân tộc thời phong kiến.
+
+### Câu 3 *(Mức: Vận dụng)*: Con đường cách mạng do Hồ Chí Minh sáng tạo ra đó là:
+- A. Con đường cách mạng vô sản
+- B. Con đường cách mạng giải phóng dân tộc
+- **C. Con đường cách mạng vô sản giải phóng dân tộc** ✓
+- D. Con đường cách mạng vô sản giải phóng giai cấp
+- **Đáp án đúng:** **C**
+- **Giải thích:** Khi hỏi "con đường cách mạng do Hồ Chí Minh sáng tạo ra" (đặt giải phóng dân tộc lên hàng đầu theo lập trường vô sản), đáp án là "Con đường cách mạng vô sản giải phóng dân tộc".
+
+---
+
+## Bài đọc 13 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 07 (GK)
+
+> Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
+
+### Câu 1 *(Mức: Nhận biết)*: Nguồn gốc lí luận nào quyết định những nét đặc sắc và sáng tạo của Tư tưởng Hồ Chí Minh về cách mạng Việt Nam?
+- A. Chủ nghĩa Mác – Lênin
+- B. Tinh hoa văn hóa của Ấn Độ
+- C. Tinh hoa văn hóa của Trung Quốc
+- **D. Các giá trị truyền thống tốt đẹp của dân tộc** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Các giá trị truyền thống tốt đẹp của dân tộc tạo nên nét đặc sắc và bản sắc riêng trong tư tưởng Hồ Chí Minh.
+
+### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh chịu ảnh hưởng sớm và sâu sắc nhất bởi tư tưởng nào của phương Đông:
+- **A. Tư tưởng Nho giáo** ✓
+- B. Tư tưởng Phật giáo
+- C. Chủ nghĩa Tam dân
+- D. Chủ nghĩa Găngđi
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh chịu ảnh hưởng sớm và sâu sắc nhất bởi Nho giáo.
+
+### Câu 3 *(Mức: Vận dụng)*: Nhà tư tưởng nào được Hồ Chí Minh tán đồng và ủng hộ nhất?
+- A. Khổng Tử
+- B. Găngđi
+- **C. Tôn Trung Sơn** ✓
+- D. Phật Thích Ca
+- **Đáp án đúng:** **C**
+- **Giải thích:** Hồ Chí Minh tán đồng và đánh giá cao Chủ nghĩa Tam dân của Tôn Trung Sơn.

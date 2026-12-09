@@ -1,6 +1,6 @@
 # Chương 1: Khái niệm, Đối tượng, Phương pháp nghiên cứu và Ý nghĩa học tập môn TTHCM
 
-> **Thống kê:** 13 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 16 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -96,8 +96,26 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** Nguyên tắc thống nhất lý luận và thực tiễn giúp tránh cả "lý luận suông" (xa rời thực tiễn) lẫn "thực tiễn mù quáng" (thiếu lý luận soi đường).
 
-### Câu 11: Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức sử dụng từ khi nào?
-- *Nguồn xuất hiện:* TTHCM 03 (GK)
+### Câu 11: Đại hội đại biểu toàn quốc lần thứ IX (năm 2001) của Đảng có đóng góp quan trọng nào trong nhận thức về tư tưởng Hồ Chí Minh?
+- *Nguồn xuất hiện:* TTHCM 311
+  - A. Lần đầu tiên đưa khái niệm tư tưởng Hồ Chí Minh vào Văn kiện Đại hội
+  - **B. Bổ sung định nghĩa tương đối toàn diện, chỉ rõ bản chất khoa học, cách mạng và 3 nguồn gốc lý luận của tư tưởng Hồ Chí Minh** ✓
+  - C. Đề ra định nghĩa hoàn chỉnh nhất về tư tưởng Hồ Chí Minh
+  - D. Đổi tên môn học thành Lịch sử Đảng Cộng sản Việt Nam
+- **Đáp án đúng:** **B**
+- **Giải thích:** Đại hội VII (1991) lần đầu nêu khái niệm; Đại hội IX (2001) bổ sung định nghĩa chỉ rõ bản chất và 3 cơ sở lý luận; Đại hội XI (2011) đưa ra định nghĩa hoàn chỉnh.
+
+### Câu 12: Nguyên tắc phương pháp luận nào đòi hỏi khi nghiên cứu tư tưởng Hồ Chí Minh phải đặt các quan điểm của Người vào đúng bối cảnh lịch sử, không gian và thời gian cụ thể?
+- *Nguồn xuất hiện:* TTHCM 312
+  - **A. Quan điểm lịch sử – cụ thể** ✓
+  - B. Quan điểm kế thừa và phát triển
+  - C. Thống nhất tính đảng và tính khoa học
+  - D. Quan điểm toàn diện và hệ thống
+- **Đáp án đúng:** **A**
+- **Giải thích:** Quan điểm lịch sử – cụ thể yêu cầu xem xét các luận điểm của Hồ Chí Minh gắn chặt với điều kiện lịch sử, không gian và thời gian cụ thể khi luận điểm đó ra đời.
+
+### Câu 13: Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức sử dụng từ khi nào?
+- *Nguồn xuất hiện:* TTHCM 03 (GK), TTHCM 06 (GK)
   - A. Năm 1945
   - B. Năm 1986
   - **C. Năm 1991** ✓
@@ -105,7 +123,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Đảng ta chính thức sử dụng khái niệm Tư tưởng Hồ Chí Minh tại Đại hội đại biểu toàn quốc lần thứ VII năm 1991.
 
-### Câu 12: Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?
+### Câu 14: Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?
 - *Nguồn xuất hiện:* TTHCM 2024 (GK)
   - A. Độc lập dân tộc
   - B. Dân giàu, nước mạnh
@@ -114,7 +132,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Độc lập dân tộc gắn liền với chủ nghĩa xã hội là hạt nhân cốt lõi xuyên suốt toàn bộ hệ thống tư tưởng Hồ Chí Minh.
 
-### Câu 13: Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
+### Câu 15: Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
 - *Nguồn xuất hiện:* TTHCM 2024 (GK)
   - A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964
   - B. Bác Hồ với miền Nam – miền Nam với Bác Hồ
@@ -122,6 +140,15 @@
   - D. Phòng tưởng niệm Chủ tịch Hồ Chí Minh
 - **Đáp án đúng:** **C**
 - **Giải thích:** Theo cách đánh số tầng chính thức tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), Tầng 1 (tầng trệt) gồm Phòng tưởng niệm Chủ tịch Hồ Chí Minh, trưng bày xe ôtô Peugeot 404 (1964) và chuyên đề "Bác Hồ với miền Nam – miền Nam với Bác Hồ"; còn nội dung "Hồ Chí Minh và học tập suốt đời" KHÔNG nằm ở Tầng 1 (đối chiếu đúng với bài chữa đề thật SGU tháng 11/2024).
+
+### Câu 16: Tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức xác định là nền tảng lí luận của Đảng vào năm nào?
+- *Nguồn xuất hiện:* TTHCM 07 (GK)
+  - **A. Năm 1991** ✓
+  - B. Năm 1986
+  - C. Năm 1945
+  - D. Năm 1969
+- **Đáp án đúng:** **A**
+- **Giải thích:** Tại Đại hội VII năm 1991, Đảng ta chính thức khẳng định lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.
 
 ---
 

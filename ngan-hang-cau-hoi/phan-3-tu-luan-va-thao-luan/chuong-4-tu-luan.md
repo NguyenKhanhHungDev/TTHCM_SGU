@@ -43,15 +43,15 @@ Thực tiễn thế giới chứng minh số lượng đảng phái không quy�
 ---
 
 ## Đề 3
-- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
+- **Nguồn:** TTHCM 311
 
 **Đề bài:**
 > Trình bày thực tế công tác phòng, chống các tiêu cực trong Đảng hiện nay (nêu ví dụ cụ thể từ báo chí chính thống) và rút ra bài học cho bản thân.
 
 **Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
-1. **(0,75đ)** Nêu đúng quan điểm Hồ Chí Minh về phòng, chống tiêu cực (kiên quyết quét sạch “giặc nội xâm” tham ô, lãng phí, quan liêu; không có vùng cấm, xử lý nghiêm minh để giữ Đảng trong sạch).
-2. **(1đ)** Trình bày thực tế công tác phòng, chống tiêu cực hiện nay kèm 2–3 ví dụ cụ thể từ báo chí chính thống (vụ Việt Á, vụ chuyến bay giải cứu, đại án Vạn Thịnh Phát / Tân Hoàng Minh, hay xử lý kỷ luật cả cán bộ cấp cao với phương châm “không có vùng cấm, không có ngoại lệ”).
-3. **(0,75đ)** Nêu đánh giá khách quan (củng cố niềm tin nhân dân) và bài học trung thực, liêm chính cho sinh viên trong ~250 từ.
+1. **(0,75đ)** Nêu đúng quan điểm Hồ Chí Minh về phòng, chống tiêu cực (kiên quyết quét sạch “giặc nội xâm” tham ô, lãng phí, quan liêu; không có vùng cấm).
+2. **(1đ)** Trình bày thực tế phòng, chống tiêu cực kèm 2–3 ví dụ cụ thể từ báo chí chính thống (vụ Việt Á, chuyến bay giải cứu, đại án Vạn Thịnh Phát / Tân Hoàng Minh).
+3. **(0,75đ)** Rút ra bài học trung thực, liêm chính cụ thể cho sinh viên trong ~250 từ.
 
 **Bài viết mẫu tham khảo (~220 từ):**
 
