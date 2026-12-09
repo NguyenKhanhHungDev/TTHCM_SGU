@@ -1,6 +1,6 @@
 # Chương 2: Cơ sở, Quá trình hình thành và Phát triển Tư tưởng Hồ Chí Minh
 
-> **Thống kê:** 19 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 21 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -114,7 +114,25 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** Hồ Chí Minh tiếp thu tinh thần vị tha, từ bi, bác ái, cứu khổ cứu nạn, nếp sống giản dị, thanh bạch và tinh thần bình đẳng, chống phân biệt đẳng cấp của Phật giáo.
 
-### Câu 13: Những nội dung cơ bản tư tưởng về cách mạng Việt Nam của Hồ Chí Minh được hình thành trong thời kỳ nào?
+### Câu 13: Trong quá trình tiếp thu tinh hoa văn hóa phương Tây, Hồ Chí Minh đánh giá cao ưu điểm lớn nhất của tôn giáo Chúa Giêsu (Thiên Chúa giáo) là gì?
+- *Nguồn xuất hiện:* TTHCM 313
+  - A. Phương pháp làm việc biện chứng
+  - **B. Lòng nhân ái cao cả** ✓
+  - C. Sự tu dưỡng đạo đức cá nhân
+  - D. Chính sách thích hợp với điều kiện nước ta
+- **Đáp án đúng:** **B**
+- **Giải thích:** Hồ Chí Minh từng khái quát ưu điểm 4 học thuyết lớn: Khổng Tử (tu dưỡng đạo đức cá nhân), Giêsu (lòng nhân ái cao cả), Mác (phương pháp làm việc biện chứng), Tôn Trung Sơn (chính sách thích hợp với điều kiện nước ta).
+
+### Câu 14: Trong quá trình tiếp thu tinh hoa văn hóa phương Tây, Hồ Chí Minh đã tìm hiểu tư tưởng dân chủ của các nhà khai sáng Pháp tiêu biểu nào?
+- *Nguồn xuất hiện:* TTHCM 314
+  - **A. Voltaire, Rousseau và Montesquieu** ✓
+  - B. Khổng Tử, Mạnh Tử và Lão Tử
+  - C. Găngđi và Tôn Trung Sơn
+  - D. Đức Phật và Mặc Tử
+- **Đáp án đúng:** **A**
+- **Giải thích:** SĐTD CHƯƠNG 2.pptx nêu rõ tinh hoa văn hóa phương Tây gồm tư tưởng dân chủ CM Pháp, Mỹ, lòng nhân ái của Chúa Giêsu và tư tưởng các nhà khai sáng phương Tây (Voltaire, Rousseau, Montesquieu).
+
+### Câu 15: Những nội dung cơ bản tư tưởng về cách mạng Việt Nam của Hồ Chí Minh được hình thành trong thời kỳ nào?
 - *Nguồn xuất hiện:* TTHCM 01 (GK)
   - A. Thời kỳ 1911 – 1920
   - B. Thời kỳ 1930 – 1941
@@ -123,7 +141,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Thời kỳ 1920 – 1930 (kết thúc bằng sự kiện thành lập Đảng và Cương lĩnh chính trị đầu tiên 2/1930) là thời kỳ hình thành những nội dung cơ bản tư tưởng Hồ Chí Minh về cách mạng Việt Nam.
 
-### Câu 14: Tư tưởng Hồ Chí Minh được hình thành từ những cơ sở lý luận:
+### Câu 16: Tư tưởng Hồ Chí Minh được hình thành từ những cơ sở lý luận:
 - *Nguồn xuất hiện:* TTHCM 01 (GK), TTHCM 02 (GK)
   - A. Gia đình, quê hương, bối cảnh đất nước
   - B. Dân tộc, Chủ nghĩa Mác – Lênin, Tuyên ngôn của Pháp và Mỹ
@@ -132,7 +150,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Ba cơ sở lý luận đầy đủ là: Giá trị truyền thống tốt đẹp của dân tộc, Tinh hoa văn hóa nhân loại và Chủ nghĩa Mác – Lênin.
 
-### Câu 15: Khẩu hiệu “Độc lập – Tự do – Hạnh phúc” được Bác Hồ kế thừa từ:
+### Câu 17: Khẩu hiệu “Độc lập – Tự do – Hạnh phúc” được Bác Hồ kế thừa từ:
 - *Nguồn xuất hiện:* TTHCM 02 (GK)
   - A. Khẩu hiệu “Tự do – Bình đẳng – Bác ái”
   - B. Tuyên ngôn độc lập của Mỹ
@@ -141,7 +159,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Hồ Chí Minh phát triển sáng tạo Chủ nghĩa Tam dân (Dân tộc độc lập, Dân quyền tự do, Dân sinh hạnh phúc) của Tôn Trung Sơn thành tiêu ngữ Độc lập – Tự do – Hạnh phúc.
 
-### Câu 16: Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy thời kỳ?
+### Câu 18: Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy thời kỳ?
 - *Nguồn xuất hiện:* TTHCM 03 (GK)
   - A. Hai thời kỳ
   - B. Ba thời kỳ
@@ -150,7 +168,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Tư tưởng Hồ Chí Minh hình thành và phát triển qua 5 thời kỳ (Trước 1911; 1911–1920; 1920–1930; 1930–1941; 1941–1969).
 
-### Câu 17: Phong trào yêu nước dưới ngọn cờ “giúp vua cứu nước” đi theo khuynh hướng tư tưởng nào?
+### Câu 19: Phong trào yêu nước dưới ngọn cờ “giúp vua cứu nước” đi theo khuynh hướng tư tưởng nào?
 - *Nguồn xuất hiện:* TTHCM 04 (GK)
   - A. Dân chủ tư sản
   - B. Quân chủ lập hiến
@@ -159,7 +177,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Phong trào Cần Vương ("giúp vua cứu nước") đi theo khuynh hướng tư tưởng phong kiến.
 
-### Câu 18: Tư tưởng yêu nước và chí hướng cứu nước của Hồ Chí Minh được hình thành trong thời kì nào?
+### Câu 20: Tư tưởng yêu nước và chí hướng cứu nước của Hồ Chí Minh được hình thành trong thời kì nào?
 - *Nguồn xuất hiện:* TTHCM 06 (GK)
   - A. Từ 1920 đến 1930
   - B. Từ 1930 đến 1941
@@ -168,7 +186,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Thời kỳ trước năm 1911 là thời kỳ hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới của Hồ Chí Minh.
 
-### Câu 19: “Cương lĩnh chính trị đầu tiên của Đảng” ta do ai khởi thảo?
+### Câu 21: “Cương lĩnh chính trị đầu tiên của Đảng” ta do ai khởi thảo?
 - *Nguồn xuất hiện:* TTHCM 06 (GK)
   - A. Phạm Văn Đồng
   - B. Trần Phú

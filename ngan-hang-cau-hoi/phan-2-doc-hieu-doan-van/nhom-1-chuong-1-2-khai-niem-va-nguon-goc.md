@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 1: Khái niệm, Phương pháp luận, Cơ sở & Quá trình hình thành (Chương 1–2)
 
-> **Thống kê:** 13 bộ bài đọc hiểu (39 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 15 bộ bài đọc hiểu (45 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -314,7 +314,69 @@
 
 ---
 
-## Bài đọc 11 (Chương 2)
+## Bài đọc 11 (Chương 1 & 2)
+- *Xuất hiện trong mã đề:* TTHCM 313
+
+> Nghiên cứu tư tưởng Hồ Chí Minh phải dựa trên nền tảng phương pháp luận của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, đồng thời vận dụng linh hoạt các phương pháp nghiên cứu cụ thể như kết hợp phương pháp logic với phương pháp lịch sử, phân tích văn bản kết hợp nghiên cứu thực tiễn và phương pháp chuyên ngành, liên ngành. Việc nghiên cứu sâu sắc giúp làm sáng rõ hai giá trị to lớn của tư tưởng Hồ Chí Minh: đối với cách mạng Việt Nam, đó là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác; đối với sự phát triển tiến bộ của nhân loại, tư tưởng của Người đã mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc gắn liền với tiến bộ xã hội, góp phần tích cực vào cuộc đấu tranh vì độc lập dân tộc, dân chủ, hòa bình và hợp tác phát triển trên thế giới.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích, nền tảng phương pháp luận chung của việc nghiên cứu Tư tưởng Hồ Chí Minh là:
+- **A. Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử** ✓
+- B. Chủ nghĩa duy tâm khách quan và phương pháp kinh nghiệm
+- C. Triết học phương Đông cổ đại
+- D. Phương pháp thống kê xã hội học thuần túy
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trên SO DO CHUONG 1.pptx, nền tảng PP luận nghiên cứu TTHCM là Chủ nghĩa duy vật biện chứng (CNDVBC) và Chủ nghĩa duy vật lịch sử (CNDVLS).
+
+### Câu 2 *(Mức: Thông hiểu)*: Giá trị của Tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam được đoạn trích khẳng định là:
+- A. Chỉ có giá trị lịch sử trong giai đoạn kháng chiến chống Pháp
+- **B. Là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam giành thắng lợi** ✓
+- C. Chỉ áp dụng trong lĩnh vực văn học và nghệ thuật
+- D. Là tài liệu tham khảo phụ trợ trong nghiên cứu lịch sử
+- **Đáp án đúng:** **B**
+- **Giải thích:** SĐTD CHƯƠNG 2.pptx mục III.1 khẳng định: Đối với CMVN, TTHCM đưa CMVN giành thắng lợi và là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng và dân tộc.
+
+### Câu 3 *(Mức: Vận dụng)*: Đóng góp mang tầm vóc quốc tế nổi bật nhất của Tư tưởng Hồ Chí Minh đối với sự tiến bộ của nhân loại là:
+- **A. Mở ra con đường giải phóng dân tộc cho các dân tộc thuộc địa gắn liền với độc lập, dân chủ và tiến bộ xã hội** ✓
+- B. Xây dựng hệ thống thuộc địa mới tại châu Á
+- C. Đề xướng học thuyết kinh tế thị trường tự do tuyệt đối
+- D. Khôi phục trật tự phong kiến truyền thống phương Đông
+- **Đáp án đúng:** **A**
+- **Giải thích:** SĐTD CHƯƠNG 2.pptx mục III.2 nhấn mạnh: mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc và đóng góp vào cuộc đấu tranh vì độc lập dân tộc, dân chủ trên thế giới.
+
+---
+
+## Bài đọc 12 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 314
+
+> Bên cạnh truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa phương Đông, Hồ Chí Minh đã chủ động tiếp thu có chọn lọc tinh hoa văn hóa nhân loại phương Tây. Ngay từ khi còn học ở trường Pháp – Việt và trong gần 30 năm hoạt động ở nước ngoài, Người đã tìm hiểu sâu sắc tư tưởng tự do, bình đẳng, bác ái của Cách mạng tư sản Pháp (1789), tư tưởng dân chủ, nhân quyền trong Tuyên ngôn Độc lập Mỹ (1776), tinh thần nhân ái cao cả của Chúa Giêsu cũng như tư tưởng tiến bộ của các nhà khai sáng phương Tây như Voltaire, Rousseau, Montesquieu. Điểm nổi bật ở Hồ Chí Minh là thái độ tiếp thu có phê phán: chắt lọc những giá trị nhân văn, dân chủ đích thực và kiên quyết vạch trần tính chất hạn chế, giả dối của nền dân chủ tư sản gắn với chủ nghĩa thực dân xâm lược.
+
+### Câu 1 *(Mức: Nhận biết)*: Trong đoạn trích, hai văn kiện cách mạng tư sản phương Tây lớn nào được Hồ Chí Minh nghiên cứu và kế thừa các giá trị tiến bộ về quyền con người?
+- **A. Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (Cách mạng Pháp 1789)** ✓
+- B. Hiến chương Liên Hợp Quốc (1945) và Hiệp định Genève (1954)
+- C. Bình Ngô đại cáo và Chiếu dời đô
+- D. Hiệp ước Nhâm Tuất (1862) và Hiệp ước Patenôtre (1884)
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh nghiên cứu và trích dẫn trực tiếp Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791) ngay đầu Tuyên ngôn Độc lập 2/9/1945.
+
+### Câu 2 *(Mức: Thông hiểu)*: Thái độ phương pháp luận của Hồ Chí Minh khi tiếp thu tinh hoa văn hóa phương Tây là:
+- A. Tiếp thu nguyên xi, không chọn lọc mọi giá trị phương Tây
+- B. Phủ nhận sạch trơn toàn bộ thành tựu văn hóa phương Tây
+- **C. Tiếp thu có chọn lọc và phê phán: chắt lọc giá trị nhân văn, dân chủ tiến bộ đồng thời phê phán mặt hạn chế, thực dân** ✓
+- D. Chỉ tiếp thu khoa học kỹ thuật, bác bỏ hoàn toàn tư tưởng nhân quyền
+- **Đáp án đúng:** **C**
+- **Giải thích:** Hồ Chí Minh tiếp thu văn hóa nhân loại trên lập trường độc lập, tự chủ và có phê phán — gạn đục khơi trong, biến tinh hoa thế giới thành sức mạnh dân tộc.
+
+### Câu 3 *(Mức: Vận dụng)*: Trong các nguồn gốc hình thành Tư tưởng Hồ Chí Minh, tinh hoa văn hóa nhân loại (phương Đông và phương Tây) giữ vai trò:
+- **A. Là tiền đề lý luận quan trọng làm phong phú, mở rộng tầm nhìn nhân văn và trí tuệ của Tư tưởng Hồ Chí Minh** ✓
+- B. Thay thế hoàn toàn vai trò thế giới quan của chủ nghĩa Mác – Lênin
+- C. Là yếu tố duy nhất quyết định sự hình thành Tư tưởng Hồ Chí Minh
+- D. Không có ảnh hưởng gì tới quá trình tìm đường cứu nước của Người
+- **Đáp án đúng:** **A**
+- **Giải thích:** Tinh hoa văn hóa nhân loại là một trong 3 cơ sở lý luận quan trọng, góp phần làm giàu tính nhân văn, trí tuệ và tầm vóc thời đại của Tư tưởng Hồ Chí Minh.
+
+---
+
+## Bài đọc 13 (Chương 2)
 - *Xuất hiện trong mã đề:* TTHCM 03 (GK), TTHCM 06 (GK)
 
 > Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.
@@ -345,7 +407,7 @@
 
 ---
 
-## Bài đọc 12 (Chương 1 & 2)
+## Bài đọc 14 (Chương 1 & 2)
 - *Xuất hiện trong mã đề:* TTHCM 06 (GK)
 
 > “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
@@ -376,7 +438,7 @@
 
 ---
 
-## Bài đọc 13 (Chương 2)
+## Bài đọc 15 (Chương 2)
 - *Xuất hiện trong mã đề:* TTHCM 07 (GK)
 
 > Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.

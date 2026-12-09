@@ -1,6 +1,6 @@
 # Chương 5: Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc và Đoàn kết quốc tế
 
-> **Thống kê:** 13 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 4 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 15 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 4 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -122,6 +122,24 @@
   - D. Hội Phản đế đồng minh
 - **Đáp án đúng:** **B**
 - **Giải thích:** Tháng 3/1951, Việt Minh và Liên Việt hợp nhất thành Mặt trận Liên Việt nhằm tăng cường khối đại đoàn kết toàn dân trong kháng chiến chống thực dân Pháp.
+
+### Câu 14: Theo Sơ đồ tư duy Chương 5, ba phương thức xây dựng khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh là:
+- *Nguồn xuất hiện:* TTHCM 313
+  - **A. Làm tốt công tác dân vận; thành lập đoàn thể, tổ chức của quần chúng; đoàn kết trong Mặt trận dân tộc thống nhất** ✓
+  - B. Ban hành mệnh lệnh hành chính; tăng thuế đồng loạt; kiểm soát thông tin
+  - C. Chỉ dựa vào cơ quan công quyền; hạn chế tổ chức quần chúng; tách rời Mặt trận
+  - D. Tổ chức bầu cử hằng năm; hợp tác thương mại; phát triển du lịch
+- **Đáp án đúng:** **A**
+- **Giải thích:** Mục 5 trên SĐTD CHƯƠNG 5.pptx nêu đúng 3 phương thức: (1) Làm tốt công tác dân vận; (2) Thành lập đoàn thể, tổ chức của quần chúng; (3) Đoàn kết trong Mặt trận dân tộc thống nhất.
+
+### Câu 15: Câu nói “Dân vận kém thì việc gì cũng kém, dân vận khéo thì việc gì cũng thành công” của Hồ Chí Minh nhấn mạnh phương thức nào trong xây dựng khối đại đoàn kết toàn dân tộc?
+- *Nguồn xuất hiện:* TTHCM 314
+  - **A. Làm tốt công tác vận động quần chúng (công tác dân vận)** ✓
+  - B. Ban hành chế tài xử phạt hành chính nghiêm khắc
+  - C. Đẩy mạnh hoạt động ngoại giao song phương
+  - D. Tập trung xây dựng hệ thống cơ sở hạ tầng giao thông
+- **Đáp án đúng:** **A**
+- **Giải thích:** Làm tốt công tác dân vận là phương thức đầu tiên trong 3 phương thức xây dựng khối đại đoàn kết toàn dân tộc trên SĐTD CHƯƠNG 5.pptx.
 
 ---
 

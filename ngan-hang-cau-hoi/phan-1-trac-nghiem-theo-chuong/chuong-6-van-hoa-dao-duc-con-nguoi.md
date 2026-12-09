@@ -1,6 +1,6 @@
 # Chương 6: Tư tưởng Hồ Chí Minh về Văn hóa, Đạo đức, Con người
 
-> **Thống kê:** 12 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 14 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -113,6 +113,24 @@
   - D. Hạn chế giao lưu khoa học – kỹ thuật với thế giới
 - **Đáp án đúng:** **A**
 - **Giải thích:** Trong Di chúc, Bác căn dặn: "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết".
+
+### Câu 13: Theo tư tưởng Hồ Chí Minh, quan điểm “Văn hóa phục vụ quần chúng nhân dân” yêu cầu mọi hoạt động văn hóa phải:
+- *Nguồn xuất hiện:* TTHCM 313
+  - A. Chỉ phục vụ một nhóm nhỏ nghệ sĩ và tầng lớp thượng lưu
+  - **B. Trở về với cuộc sống thực tại của nhân dân, phản ánh tư tưởng và khát vọng của quần chúng, vì hạnh phúc của nhân dân** ✓
+  - C. Tách rời đời sống lao động sản xuất và đấu tranh của nhân dân
+  - D. Chỉ sao chép nguyên bản các trào lưu văn hóa bên ngoài
+- **Đáp án đúng:** **B**
+- **Giải thích:** Văn hóa phục vụ quần chúng nhân dân đòi hỏi sáng tạo văn hóa phải xuất phát từ đời sống nhân dân, dễ hiểu, thiết thực, nâng cao đời sống tinh thần và phục vụ lợi ích của đại đa số nhân dân.
+
+### Câu 14: Theo Hồ Chí Minh, trong mối quan hệ giữa văn hóa với chính trị và xã hội, điều kiện tiên quyết để giải phóng văn hóa là:
+- *Nguồn xuất hiện:* TTHCM 314
+  - **A. Phải giải phóng chính trị, giải phóng xã hội (cách mạng giải phóng dân tộc thắng lợi) thì văn hóa mới có điều kiện phát triển** ✓
+  - B. Phải phát triển hoàn chỉnh văn hóa trước rồi mới tiến hành cách mạng giải phóng dân tộc
+  - C. Văn hóa hoàn toàn tách biệt với chế độ chính trị và xã hội
+  - D. Chỉ cần mở rộng giao lưu văn hóa với phương Tây là đủ
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh chỉ rõ: xã hội thế nào văn nghệ thế ấy; phải giải phóng chính trị, giải phóng xã hội thì mới mở đường cho văn hóa phát triển, đồng thời văn hóa tác động trở lại phục vụ nhiệm vụ chính trị và xây dựng xã hội mới.
 
 ---
 

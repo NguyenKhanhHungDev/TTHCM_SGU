@@ -3613,6 +3613,612 @@ window.TTHCM_EXAM_BANK = {
     },
 
     // =========================================================================
+    // 7G. CUỐI KỲ — MÃ ĐỀ 313 (Đề luyện mô phỏng · theo SĐTD Chương 1–6 #1)
+    // =========================================================================
+    {
+      id: "ck-313",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng · theo SĐTD Chương 1–6",
+      originNote:
+        "Đề luyện mô phỏng theo SĐTD Chương 1–6 (không phải tờ đề in sẵn của trường) — biên soạn bám sát 6 nhánh còn thiếu trong 6 file Sơ đồ tư duy giảng viên SGU + tự luận slide Chương 3.",
+      code: "TTHCM 313",
+      shortTitle: "Mã đề 313 (Mô phỏng · theo SĐTD Chương 1–6 #1)",
+      examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
+      semester: "Đề luyện mô phỏng · theo SĐTD Chương 1–6 (Số 13)",
+      type: "final",
+      durationMinutes: 60,
+      part1PointsEach: 0.5,
+      part2PointPattern: [0.5, 0.5, 0.5],
+      part3Points: 2.5,
+      essayWordLimit: 250,
+      description:
+        "Phủ kín 6 nhánh còn thiếu trong Sơ đồ tư duy Chương 1–6: PP nghiên cứu cụ thể, Chúa Giêsu/VH phương Tây, 4 đặc trưng XHCN, Tập thể lãnh đạo cá nhân phụ trách, 3 phương thức đại đoàn kết, Văn hóa phục vụ quần chúng.",
+      part1: [
+        {
+          id: "ck313-p1-1",
+          chapter: "Chương 1",
+          question:
+            "Theo Sơ đồ tư duy Chương 1 và giáo trình, ba nhóm phương pháp nghiên cứu cụ thể trong nghiên cứu Tư tưởng Hồ Chí Minh là:",
+          options: [
+            "Phương pháp logic – lịch sử; phân tích văn bản kết hợp nghiên cứu thực tiễn; phương pháp chuyên ngành, liên ngành",
+            "Phương pháp phỏng vấn sâu; thống kê định lượng; thực nghiệm phòng thí nghiệm",
+            "Phương pháp diễn dịch thuần túy; đọc thuộc lòng văn kiện; tách rời thực tiễn",
+            "Chỉ sử dụng phương pháp lịch sử mà không cần phương pháp logic",
+          ],
+          correct: 0,
+          explanation:
+            "Trên SO DO CHUONG 1.pptx, mục \"Một số PPNC cụ thể\" gồm đúng 3 nhóm: (1) PP logic, PP lịch sử và kết hợp 2 PP; (2) Phân tích văn bản kết hợp nghiên cứu thực tiễn; (3) PP chuyên ngành, liên ngành.",
+        },
+        {
+          id: "ck313-p1-2",
+          chapter: "Chương 2",
+          question:
+            "Trong quá trình tiếp thu tinh hoa văn hóa phương Tây, Hồ Chí Minh đánh giá cao ưu điểm lớn nhất của tôn giáo Chúa Giêsu (Thiên Chúa giáo) là gì?",
+          options: [
+            "Phương pháp làm việc biện chứng",
+            "Lòng nhân ái cao cả",
+            "Sự tu dưỡng đạo đức cá nhân",
+            "Chính sách thích hợp với điều kiện nước ta",
+          ],
+          correct: 1,
+          explanation:
+            "Hồ Chí Minh từng khái quát ưu điểm 4 học thuyết lớn: Khổng Tử (tu dưỡng đạo đức cá nhân), Giêsu (lòng nhân ái cao cả), Mác (phương pháp làm việc biện chứng), Tôn Trung Sơn (chính sách thích hợp với điều kiện nước ta).",
+        },
+        {
+          id: "ck313-p1-3",
+          chapter: "Chương 3",
+          question:
+            "Theo Sơ đồ tư duy Chương 3 và giáo trình Tư tưởng Hồ Chí Minh, xã hội xã hội chủ nghĩa được khái quát qua bao nhiêu đặc trưng cơ bản?",
+          options: [
+            "2 đặc trưng cơ bản",
+            "3 đặc trưng cơ bản",
+            "4 đặc trưng cơ bản",
+            "6 đặc trưng cơ bản",
+          ],
+          correct: 2,
+          explanation:
+            "Theo SĐTD CHƯƠNG 3.pptx và giáo trình (2021), XH XHCN có 4 đặc trưng cơ bản: (1) Về chính trị (chế độ dân chủ); (2) Về kinh tế (phát triển cao, LLSX hiện đại, công hữu TLSX chủ yếu); (3) Về văn hóa–đạo đức–XH (trình độ phát triển cao, công bằng, hợp lý); (4) Về chủ thể xây dựng (sự nghiệp của chính nhân dân dưới sự lãnh đạo của Đảng).",
+        },
+        {
+          id: "ck313-p1-4",
+          chapter: "Chương 4",
+          question:
+            "Trong các nguyên tắc tổ chức, sinh hoạt Đảng theo tư tưởng Hồ Chí Minh, nguyên tắc nào gắn với luận điểm “Tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung”?",
+          options: [
+            "Tập thể lãnh đạo, cá nhân phụ trách",
+            "Tự phê bình và phê bình",
+            "Đoàn kết thống nhất trong Đảng",
+            "Kỷ luật nghiêm minh, tự giác",
+          ],
+          correct: 0,
+          explanation:
+            "Nguyên tắc \"Tập thể lãnh đạo, cá nhân phụ trách\" kết hợp trí tuệ tập thể (dân chủ) với trách nhiệm rạch ròi của từng cá nhân (tập trung), chống độc đoán chuyên quyền lẫn dựa dẫm ỷ lại.",
+        },
+        {
+          id: "ck313-p1-5",
+          chapter: "Chương 5",
+          question:
+            "Theo Sơ đồ tư duy Chương 5, ba phương thức xây dựng khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh là:",
+          options: [
+            "Làm tốt công tác dân vận; thành lập đoàn thể, tổ chức của quần chúng; đoàn kết trong Mặt trận dân tộc thống nhất",
+            "Ban hành mệnh lệnh hành chính; tăng thuế đồng loạt; kiểm soát thông tin",
+            "Chỉ dựa vào cơ quan công quyền; hạn chế tổ chức quần chúng; tách rời Mặt trận",
+            "Tổ chức bầu cử hằng năm; hợp tác thương mại; phát triển du lịch",
+          ],
+          correct: 0,
+          explanation:
+            "Mục 5 trên SĐTD CHƯƠNG 5.pptx nêu đúng 3 phương thức: (1) Làm tốt công tác dân vận; (2) Thành lập đoàn thể, tổ chức của quần chúng; (3) Đoàn kết trong Mặt trận dân tộc thống nhất.",
+        },
+        {
+          id: "ck313-p1-6",
+          chapter: "Chương 6",
+          question:
+            "Theo tư tưởng Hồ Chí Minh, quan điểm “Văn hóa phục vụ quần chúng nhân dân” yêu cầu mọi hoạt động văn hóa phải:",
+          options: [
+            "Chỉ phục vụ một nhóm nhỏ nghệ sĩ và tầng lớp thượng lưu",
+            "Trở về với cuộc sống thực tại của nhân dân, phản ánh tư tưởng và khát vọng của quần chúng, vì hạnh phúc của nhân dân",
+            "Tách rời đời sống lao động sản xuất và đấu tranh của nhân dân",
+            "Chỉ sao chép nguyên bản các trào lưu văn hóa bên ngoài",
+          ],
+          correct: 1,
+          explanation:
+            "Văn hóa phục vụ quần chúng nhân dân đòi hỏi sáng tạo văn hóa phải xuất phát từ đời sống nhân dân, dễ hiểu, thiết thực, nâng cao đời sống tinh thần và phục vụ lợi ích của đại đa số nhân dân.",
+        },
+      ],
+      part2: [
+        {
+          id: "ck313-r1",
+          chapter: "Chương 1 & 2",
+          passage:
+            "Nghiên cứu tư tưởng Hồ Chí Minh phải dựa trên nền tảng phương pháp luận của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, đồng thời vận dụng linh hoạt các phương pháp nghiên cứu cụ thể như kết hợp phương pháp logic với phương pháp lịch sử, phân tích văn bản kết hợp nghiên cứu thực tiễn và phương pháp chuyên ngành, liên ngành. Việc nghiên cứu sâu sắc giúp làm sáng rõ hai giá trị to lớn của tư tưởng Hồ Chí Minh: đối với cách mạng Việt Nam, đó là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác; đối với sự phát triển tiến bộ của nhân loại, tư tưởng của Người đã mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc gắn liền với tiến bộ xã hội, góp phần tích cực vào cuộc đấu tranh vì độc lập dân tộc, dân chủ, hòa bình và hợp tác phát triển trên thế giới.",
+          questions: [
+            {
+              id: "ck313-r1-q1",
+              level: "Nhận biết",
+              question:
+                "Theo đoạn trích, nền tảng phương pháp luận chung của việc nghiên cứu Tư tưởng Hồ Chí Minh là:",
+              options: [
+                "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+                "Chủ nghĩa duy tâm khách quan và phương pháp kinh nghiệm",
+                "Triết học phương Đông cổ đại",
+                "Phương pháp thống kê xã hội học thuần túy",
+              ],
+              correct: 0,
+              explanation:
+                "Trên SO DO CHUONG 1.pptx, nền tảng PP luận nghiên cứu TTHCM là Chủ nghĩa duy vật biện chứng (CNDVBC) và Chủ nghĩa duy vật lịch sử (CNDVLS).",
+            },
+            {
+              id: "ck313-r1-q2",
+              level: "Thông hiểu",
+              question:
+                "Giá trị của Tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam được đoạn trích khẳng định là:",
+              options: [
+                "Chỉ có giá trị lịch sử trong giai đoạn kháng chiến chống Pháp",
+                "Là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam giành thắng lợi",
+                "Chỉ áp dụng trong lĩnh vực văn học và nghệ thuật",
+                "Là tài liệu tham khảo phụ trợ trong nghiên cứu lịch sử",
+              ],
+              correct: 1,
+              explanation:
+                "SĐTD CHƯƠNG 2.pptx mục III.1 khẳng định: Đối với CMVN, TTHCM đưa CMVN giành thắng lợi và là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng và dân tộc.",
+            },
+            {
+              id: "ck313-r1-q3",
+              level: "Vận dụng",
+              question:
+                "Đóng góp mang tầm vóc quốc tế nổi bật nhất của Tư tưởng Hồ Chí Minh đối với sự tiến bộ của nhân loại là:",
+              options: [
+                "Mở ra con đường giải phóng dân tộc cho các dân tộc thuộc địa gắn liền với độc lập, dân chủ và tiến bộ xã hội",
+                "Xây dựng hệ thống thuộc địa mới tại châu Á",
+                "Đề xướng học thuyết kinh tế thị trường tự do tuyệt đối",
+                "Khôi phục trật tự phong kiến truyền thống phương Đông",
+              ],
+              correct: 0,
+              explanation:
+                "SĐTD CHƯƠNG 2.pptx mục III.2 nhấn mạnh: mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc và đóng góp vào cuộc đấu tranh vì độc lập dân tộc, dân chủ trên thế giới.",
+            },
+          ],
+        },
+        {
+          id: "ck313-r2",
+          chapter: "Chương 3",
+          passage:
+            "Mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội là trục xuyên suốt trong tư tưởng Hồ Chí Minh. Thứ nhất, độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội: chỉ khi giành được độc lập, giải phóng dân tộc thì nhân dân mới có quyền tự quyết để xây dựng chế độ mới. Thứ hai, chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc: xây dựng thành công CNXH tạo ra tiềm lực kinh tế, chính trị, quốc phòng và hạnh phúc của nhân dân, giữ vững độc lập lâu dài. Để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội, Hồ Chí Minh chỉ rõ ba điều kiện then chốt: phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản; phải củng cố và tăng cường khối đại đoàn kết toàn dân tộc mà nền tảng là liên minh công – nông; và phải đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.",
+          questions: [
+            {
+              id: "ck313-r2-q1",
+              level: "Nhận biết",
+              question:
+                "Trong mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội, vai trò của “độc lập dân tộc” là:",
+              options: [
+                "Cơ sở, tiền đề để tiến lên chủ nghĩa xã hội",
+                "Kết quả phụ chỉ xuất hiện sau khi đã hoàn thành CNXH",
+                "Yếu tố tách rời, không liên quan tới CNXH",
+                "Mục tiêu tạm thời chỉ áp dụng trước năm 1945",
+              ],
+              correct: 0,
+              explanation:
+                "SĐTD CHƯƠNG 3.pptx mục III ghi rõ: ĐLDT là cơ sở, tiền đề để tiến lên CNXH.",
+            },
+            {
+              id: "ck313-r2-q2",
+              level: "Thông hiểu",
+              question:
+                "Vì sao Hồ Chí Minh khẳng định “chủ nghĩa xã hội là điều kiện để bảo đảm độc lập dân tộc vững chắc”?",
+              options: [
+                "Vì CNXH tạo tiềm lực kinh tế, chính trị, quốc phòng và đời sống ấm no, hạnh phúc cho nhân dân để bảo vệ độc lập lâu dài",
+                "Vì tiến lên CNXH thì không cần lực lượng bảo vệ Tổ quốc",
+                "Vì CNXH xóa bỏ hoàn toàn khái niệm chủ quyền quốc gia",
+                "Vì các nước khác sẽ tự động bảo vệ độc lập thay cho nước ta",
+              ],
+              correct: 0,
+              explanation:
+                "Nếu độc lập mà dân vẫn đói nghèo, đất nước lạc hậu thì nền độc lập sẽ mong manh; chỉ có CNXH mới củng cố vững chắc tiềm lực mọi mặt của quốc gia.",
+            },
+            {
+              id: "ck313-r2-q3",
+              level: "Vận dụng",
+              question:
+                "Ba điều kiện cơ bản để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội theo Hồ Chí Minh là:",
+              options: [
+                "Vai trò lãnh đạo của Đảng Cộng sản; khối đại đoàn kết toàn dân tộc (nền tảng công–nông); đoàn kết gắn bó với cách mạng thế giới",
+                "Đa đảng đối lập; tư nhân hóa toàn bộ đất đai; cô lập đối ngoại",
+                "Chỉ tập trung phát triển thương mại; dựa vào viện trợ quân sự nước ngoài; bỏ qua công tác tư tưởng",
+                "Quân sự hóa toàn xã hội; xóa bỏ mọi di sản văn hóa dân tộc; đóng cửa biên giới",
+              ],
+              correct: 0,
+              explanation:
+                "Giáo trình Chương 3 mục III.3 và SĐTD CHƯƠNG 3.pptx xác định chính xác 3 điều kiện bảo đảm: vai trò lãnh đạo của Đảng, khối đại đoàn kết toàn dân và gắn bó với cách mạng thế giới.",
+            },
+          ],
+        },
+        {
+          id: "ck313-r3",
+          chapter: "Chương 4",
+          passage:
+            "Ngay sau khi Cách mạng Tháng Tám năm 1945 thành công, Hồ Chí Minh đã đặc biệt chăm lo xây dựng Nhà nước pháp quyền hợp hiến, hợp pháp. Trong phiên họp đầu tiên của Chính phủ lâm thời (ngày 3/9/1945), Người đề nghị tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu để lập nên Quốc hội và xây dựng Hiến pháp dân chủ. Ngày 6/1/1946, cuộc Tổng tuyển cử đầu tiên diễn ra thắng lợi trong cả nước; tiếp đó Quốc hội khóa I đã thông qua bản Hiến pháp đầu tiên năm 1946, đặt nền móng vững chắc cho Nhà nước hợp hiến, hợp pháp, thượng tôn pháp luật và pháp quyền nhân nghĩa của nước Việt Nam mới.",
+          questions: [
+            {
+              id: "ck313-r3-q1",
+              level: "Nhận biết",
+              question:
+                "Cuộc Tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hòa theo chế độ phổ thông đầu phiếu diễn ra vào ngày nào?",
+              options: [
+                "Ngày 2/9/1945",
+                "Ngày 3/9/1945",
+                "Ngày 6/1/1946",
+                "Ngày 19/12/1946",
+              ],
+              correct: 2,
+              explanation:
+                "Ngày 6/1/1946 là ngày Tổng tuyển cử đầu tiên trong lịch sử dân tộc Việt Nam, khẳng định tính hợp hiến, hợp pháp của Nhà nước mới.",
+            },
+            {
+              id: "ck313-r3-q2",
+              level: "Thông hiểu",
+              question:
+                "Việc Hồ Chí Minh nhanh chóng tổ chức Tổng tuyển cử (1/1946) và ban hành Hiến pháp đầu tiên (11/1946) nhằm thực hiện yêu cầu nào trong xây dựng Nhà nước pháp quyền?",
+              options: [
+                "Xây dựng Nhà nước hợp hiến, hợp pháp, có cơ sở pháp lý vững chắc đại diện cho ý chí toàn dân",
+                "Tạm thời hoãn việc xây dựng hệ thống pháp luật trong thời chiến",
+                "Sao chép nguyên mẫu Hiến pháp phong kiến triều Nguyễn",
+                "Chỉ nhằm phục vụ thủ tục ngoại giao hình thức",
+              ],
+              correct: 0,
+              explanation:
+                "Xây dựng Nhà nước hợp hiến, hợp pháp (mục II.2.a trên SĐTD CHƯƠNG 4.pptx) tạo tính chính danh vững chắc trong nước và trên trường quốc tế.",
+            },
+            {
+              id: "ck313-r3-q3",
+              level: "Vận dụng",
+              question:
+                "Ba nội dung cấu thành tư tưởng Hồ Chí Minh về Nhà nước pháp quyền (theo SĐTD Chương 4) gồm:",
+              options: [
+                "Nhà nước hợp hiến, hợp pháp; Nhà nước thượng tôn pháp luật; Nhà nước pháp quyền nhân nghĩa",
+                "Nhà nước quân chủ lập hiến; Nhà nước tam quyền phân lập tuyệt đối; Nhà nước phi giai cấp",
+                "Nhà nước chỉ quản lý bằng đức trị; không cần Hiến pháp; tập trung quyền lực tuyệt đối",
+                "Nhà nước của giai cấp tư sản; Nhà nước đa đảng; Nhà nước hành chính mệnh lệnh",
+              ],
+              correct: 0,
+              explanation:
+                "SĐTD CHƯƠNG 4.pptx mục II.2 hệ thống rõ 3 nội dung: (a) Nhà nước hợp pháp, hợp hiến; (b) Nhà nước thượng tôn pháp luật; (c) Nhà nước pháp quyền nhân nghĩa.",
+            },
+          ],
+        },
+      ],
+      part3: {
+        chapter: "Chương 3",
+        prompt:
+          "So sánh điểm giống và khác nhau về điều kiện, đặc điểm xây dựng chủ nghĩa xã hội và con đường quá độ đi lên CNXH lúc sinh thời của Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam?",
+        rubric: [
+          {
+            id: "r1",
+            label:
+              "Chỉ ra điểm giống nhau cốt lõi (kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, do Đảng lãnh đạo, nhân dân làm chủ, hướng tới dân giàu nước mạnh).",
+            points: 0.75,
+          },
+          {
+            id: "r2",
+            label:
+              "Phân tích rõ điểm khác nhau về bối cảnh lịch sử (thời HCM: chiến tranh, đất nước chia cắt, kinh tế bao cấp, có hệ thống XHCN; hiện nay: hòa bình thống nhất, kinh tế thị trường định hướng XHCN, hội nhập quốc tế và Cách mạng 4.0).",
+            points: 1.0,
+          },
+          {
+            id: "r3",
+            label:
+              "Rút ra ý nghĩa vận dụng sáng tạo và liên hệ trách nhiệm sinh viên trong ~250 từ.",
+            points: 0.75,
+          },
+        ],
+        sampleAnswer:
+          "So sánh công cuộc xây dựng chủ nghĩa xã hội và thời kỳ quá độ lúc sinh thời Chủ tịch Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam, có thể thấy rõ cả sự kế thừa nhất quán lẫn những biến đổi sâu sắc về bối cảnh.\n\nVề điểm giống nhau, cả hai giai đoạn đều kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, lấy nhân dân làm trung tâm và hướng tới dân giàu, nước mạnh, công bằng, hạnh phúc. Tuy nhiên, điểm khác biệt về điều kiện lịch sử rất rõ rệt: lúc sinh thời Hồ Chí Minh, đất nước còn bị chia cắt, miền Bắc vừa xây dựng CNXH vừa chi viện tiền tuyến miền Nam trong chiến tranh ác liệt, cơ chế kinh tế kế hoạch hóa tập trung và có sự viện trợ từ hệ thống XHCN thế giới. Ngược lại, Việt Nam hiện nay xây dựng CNXH trong điều kiện hòa bình, thống nhất, phát triển kinh tế thị trường định hướng XHCN, hội nhập kinh tế quốc tế sâu rộng và đối mặt trực tiếp với chuyển đổi số, trí tuệ nhân tạo cũng như cạnh tranh toàn cầu gay gắt. Sự so sánh ấy giúp tôi hiểu rõ cần vận dụng sáng tạo tư tưởng Hồ Chí Minh phù hợp thực tiễn mới, chủ động học tập công nghệ và đổi mới tư duy để đóng góp vào sự phát triển đất nước.",
+      },
+    },
+
+    // =========================================================================
+    // 7H. CUỐI KỲ — MÃ ĐỀ 314 (Đề luyện mô phỏng · theo SĐTD Chương 1–6 #2)
+    // =========================================================================
+    {
+      id: "ck-314",
+      origin: "simulated",
+      originBadge: "Đề luyện mô phỏng · theo SĐTD Chương 1–6",
+      originNote:
+        "Đề luyện mô phỏng theo SĐTD Chương 1–6 (không phải tờ đề in sẵn của trường) — phủ nốt các chi tiết chốt trên 6 file Sơ đồ tư duy giảng viên SGU (Đảng là đạo đức 3 ND / văn minh 6 ND, Dân vận, VH–XH, tinh hoa VH phương Tây).",
+      code: "TTHCM 314",
+      shortTitle: "Mã đề 314 (Mô phỏng · theo SĐTD Chương 1–6 #2)",
+      examHeader: "ĐỀ THI KẾT THÚC HỌC PHẦN",
+      semester: "Đề luyện mô phỏng · theo SĐTD Chương 1–6 (Số 14)",
+      type: "final",
+      durationMinutes: 60,
+      part1PointsEach: 0.5,
+      part2PointPattern: [0.5, 0.5, 0.5],
+      part3Points: 2.5,
+      essayWordLimit: 250,
+      description:
+        "Bám sát trọn vẹn các nhánh còn lại trong Sơ đồ tư duy Chương 1–6: CNDVBC/CNDVLS, Giá trị TTHCM, Điều kiện ĐLDT–CNXH, Đảng là đạo đức (3) & văn minh (6), Dân vận và Văn hóa với Xã hội.",
+      part1: [
+        {
+          id: "ck314-p1-1",
+          chapter: "Chương 1",
+          question:
+            "Theo Sơ đồ tư duy Chương 1, cơ sở phương pháp luận chung của việc nghiên cứu Tư tưởng Hồ Chí Minh là:",
+          options: [
+            "Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử",
+            "Phương pháp phân tích văn bản đơn thuần",
+            "Phương pháp phỏng vấn xã hội học",
+            "Triết học cổ điển Đức",
+          ],
+          correct: 0,
+          explanation:
+            "SO DO CHUONG 1.pptx xác định rõ cơ sở PP luận nghiên cứu là Chủ nghĩa duy vật biện chứng (CNDVBC) và Chủ nghĩa duy vật lịch sử (CNDVLS).",
+        },
+        {
+          id: "ck314-p1-2",
+          chapter: "Chương 2",
+          question:
+            "Trong quá trình tiếp thu tinh hoa văn hóa phương Tây, Hồ Chí Minh đã tìm hiểu tư tưởng dân chủ của các nhà khai sáng Pháp tiêu biểu nào?",
+          options: [
+            "Voltaire, Rousseau và Montesquieu",
+            "Khổng Tử, Mạnh Tử và Lão Tử",
+            "Găngđi và Tôn Trung Sơn",
+            "Đức Phật và Mặc Tử",
+          ],
+          correct: 0,
+          explanation:
+            "SĐTD CHƯƠNG 2.pptx nêu rõ tinh hoa văn hóa phương Tây gồm tư tưởng dân chủ CM Pháp, Mỹ, lòng nhân ái của Chúa Giêsu và tư tưởng các nhà khai sáng phương Tây (Voltaire, Rousseau, Montesquieu).",
+        },
+        {
+          id: "ck314-p1-3",
+          chapter: "Chương 3",
+          question:
+            "Trong ba điều kiện bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội theo Hồ Chí Minh, điều kiện tiên quyết hàng đầu là:",
+          options: [
+            "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng",
+            "Phụ thuộc hoàn toàn vào vốn đầu tư trực tiếp nước ngoài",
+            "Chờ đợi thắng lợi đồng loạt của tất cả các nước trên thế giới",
+            "Tách rời nhiệm vụ phát triển kinh tế khỏi ổn định chính trị",
+          ],
+          correct: 0,
+          explanation:
+            "Vai trò lãnh đạo của Đảng Cộng sản Việt Nam là điều kiện tiên quyết hàng đầu bảo đảm cách mạng giữ vững định hướng độc lập dân tộc gắn liền với CNXH.",
+        },
+        {
+          id: "ck314-p1-4",
+          chapter: "Chương 4",
+          question:
+            "Theo Sơ đồ tư duy Chương 4 và giáo trình TTHCM (2021), luận điểm “Đảng là đạo đức” và “Đảng là văn minh” lần lượt được thể hiện qua bao nhiêu nội dung?",
+          options: [
+            "Đảng là đạo đức gồm 2 nội dung; Đảng là văn minh gồm 4 nội dung",
+            "Đảng là đạo đức gồm 3 nội dung; Đảng là văn minh gồm 6 nội dung",
+            "Đảng là đạo đức gồm 4 nội dung; Đảng là văn minh gồm 5 nội dung",
+            "Đảng là đạo đức gồm 5 nội dung; Đảng là văn minh gồm 3 nội dung",
+          ],
+          correct: 1,
+          explanation:
+            "SĐTD CHƯƠNG 4.pptx mục I.2.a ghi rõ: Đảng là đạo đức (3 nội dung) và Đảng là văn minh (6 nội dung).",
+        },
+        {
+          id: "ck314-p1-5",
+          chapter: "Chương 5",
+          question:
+            "Câu nói “Dân vận kém thì việc gì cũng kém, dân vận khéo thì việc gì cũng thành công” của Hồ Chí Minh nhấn mạnh phương thức nào trong xây dựng khối đại đoàn kết toàn dân tộc?",
+          options: [
+            "Làm tốt công tác vận động quần chúng (công tác dân vận)",
+            "Ban hành chế tài xử phạt hành chính nghiêm khắc",
+            "Đẩy mạnh hoạt động ngoại giao song phương",
+            "Tập trung xây dựng hệ thống cơ sở hạ tầng giao thông",
+          ],
+          correct: 0,
+          explanation:
+            "Làm tốt công tác dân vận là phương thức đầu tiên trong 3 phương thức xây dựng khối đại đoàn kết toàn dân tộc trên SĐTD CHƯƠNG 5.pptx.",
+        },
+        {
+          id: "ck314-p1-6",
+          chapter: "Chương 6",
+          question:
+            "Theo Hồ Chí Minh, trong mối quan hệ giữa văn hóa với chính trị và xã hội, điều kiện tiên quyết để giải phóng văn hóa là:",
+          options: [
+            "Phải giải phóng chính trị, giải phóng xã hội (cách mạng giải phóng dân tộc thắng lợi) thì văn hóa mới có điều kiện phát triển",
+            "Phải phát triển hoàn chỉnh văn hóa trước rồi mới tiến hành cách mạng giải phóng dân tộc",
+            "Văn hóa hoàn toàn tách biệt với chế độ chính trị và xã hội",
+            "Chỉ cần mở rộng giao lưu văn hóa với phương Tây là đủ",
+          ],
+          correct: 0,
+          explanation:
+            "Hồ Chí Minh chỉ rõ: xã hội thế nào văn nghệ thế ấy; phải giải phóng chính trị, giải phóng xã hội thì mới mở đường cho văn hóa phát triển, đồng thời văn hóa tác động trở lại phục vụ nhiệm vụ chính trị và xây dựng xã hội mới.",
+        },
+      ],
+      part2: [
+        {
+          id: "ck314-r1",
+          chapter: "Chương 2",
+          passage:
+            "Bên cạnh truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa phương Đông, Hồ Chí Minh đã chủ động tiếp thu có chọn lọc tinh hoa văn hóa nhân loại phương Tây. Ngay từ khi còn học ở trường Pháp – Việt và trong gần 30 năm hoạt động ở nước ngoài, Người đã tìm hiểu sâu sắc tư tưởng tự do, bình đẳng, bác ái của Cách mạng tư sản Pháp (1789), tư tưởng dân chủ, nhân quyền trong Tuyên ngôn Độc lập Mỹ (1776), tinh thần nhân ái cao cả của Chúa Giêsu cũng như tư tưởng tiến bộ của các nhà khai sáng phương Tây như Voltaire, Rousseau, Montesquieu. Điểm nổi bật ở Hồ Chí Minh là thái độ tiếp thu có phê phán: chắt lọc những giá trị nhân văn, dân chủ đích thực và kiên quyết vạch trần tính chất hạn chế, giả dối của nền dân chủ tư sản gắn với chủ nghĩa thực dân xâm lược.",
+          questions: [
+            {
+              id: "ck314-r1-q1",
+              level: "Nhận biết",
+              question:
+                "Trong đoạn trích, hai văn kiện cách mạng tư sản phương Tây lớn nào được Hồ Chí Minh nghiên cứu và kế thừa các giá trị tiến bộ về quyền con người?",
+              options: [
+                "Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (Cách mạng Pháp 1789)",
+                "Hiến chương Liên Hợp Quốc (1945) và Hiệp định Genève (1954)",
+                "Bình Ngô đại cáo và Chiếu dời đô",
+                "Hiệp ước Nhâm Tuất (1862) và Hiệp ước Patenôtre (1884)",
+              ],
+              correct: 0,
+              explanation:
+                "Hồ Chí Minh nghiên cứu và trích dẫn trực tiếp Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791) ngay đầu Tuyên ngôn Độc lập 2/9/1945.",
+            },
+            {
+              id: "ck314-r1-q2",
+              level: "Thông hiểu",
+              question:
+                "Thái độ phương pháp luận của Hồ Chí Minh khi tiếp thu tinh hoa văn hóa phương Tây là:",
+              options: [
+                "Tiếp thu nguyên xi, không chọn lọc mọi giá trị phương Tây",
+                "Phủ nhận sạch trơn toàn bộ thành tựu văn hóa phương Tây",
+                "Tiếp thu có chọn lọc và phê phán: chắt lọc giá trị nhân văn, dân chủ tiến bộ đồng thời phê phán mặt hạn chế, thực dân",
+                "Chỉ tiếp thu khoa học kỹ thuật, bác bỏ hoàn toàn tư tưởng nhân quyền",
+              ],
+              correct: 2,
+              explanation:
+                "Hồ Chí Minh tiếp thu văn hóa nhân loại trên lập trường độc lập, tự chủ và có phê phán — gạn đục khơi trong, biến tinh hoa thế giới thành sức mạnh dân tộc.",
+            },
+            {
+              id: "ck314-r1-q3",
+              level: "Vận dụng",
+              question:
+                "Trong các nguồn gốc hình thành Tư tưởng Hồ Chí Minh, tinh hoa văn hóa nhân loại (phương Đông và phương Tây) giữ vai trò:",
+              options: [
+                "Là tiền đề lý luận quan trọng làm phong phú, mở rộng tầm nhìn nhân văn và trí tuệ của Tư tưởng Hồ Chí Minh",
+                "Thay thế hoàn toàn vai trò thế giới quan của chủ nghĩa Mác – Lênin",
+                "Là yếu tố duy nhất quyết định sự hình thành Tư tưởng Hồ Chí Minh",
+                "Không có ảnh hưởng gì tới quá trình tìm đường cứu nước của Người",
+              ],
+              correct: 0,
+              explanation:
+                "Tinh hoa văn hóa nhân loại là một trong 3 cơ sở lý luận quan trọng, góp phần làm giàu tính nhân văn, trí tuệ và tầm vóc thời đại của Tư tưởng Hồ Chí Minh.",
+            },
+          ],
+        },
+        {
+          id: "ck314-r2",
+          chapter: "Chương 4",
+          passage:
+            "Tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (năm 1960), Chủ tịch Hồ Chí Minh khẳng định: “Đảng ta là đạo đức, là văn minh”. Theo giáo trình, “Đảng là đạo đức” thể hiện trên 3 nội dung: mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người; cương lĩnh, đường lối, chủ trương và mọi hoạt động thực tiễn của Đảng đều nhằm thực hiện mục đích đó; và đội ngũ đảng viên phải luôn thấm nhuần đạo đức cách mạng, suốt đời phấn đấu cho lợi ích của dân, của nước. Đồng thời, “Đảng là văn minh” thể hiện trên 6 nội dung tiêu biểu: Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc; ra đời là tất yếu phù hợp quy luật; luôn trong sạch, vững mạnh; hoạt động trong khuôn khổ Hiến pháp và pháp luật; đội ngũ đảng viên gương mẫu; và Đảng có quan hệ quốc tế trong sáng.",
+          questions: [
+            {
+              id: "ck314-r2-q1",
+              level: "Nhận biết",
+              question:
+                "Theo đoạn trích, nội dung thứ nhất thể hiện “Đảng là đạo đức” là gì?",
+              options: [
+                "Mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người",
+                "Đảng có quan hệ quốc tế trong sáng với các nước bạn",
+                "Đảng tổ chức bộ máy hành chính quy mô lớn",
+                "Đảng chú trọng xây dựng trụ sở cơ quan hiện đại",
+              ],
+              correct: 0,
+              explanation:
+                "Nội dung thứ nhất của \"Đảng là đạo đức\" là mục đích tối cao vì giải phóng dân tộc, xã hội, giai cấp và con người, không có lợi ích nào khác ngoài lợi ích của nhân dân.",
+            },
+            {
+              id: "ck314-r2-q2",
+              level: "Thông hiểu",
+              question:
+                "Nội dung nào sau đây thuộc 6 biểu hiện của một “Đảng văn minh” theo tư tưởng Hồ Chí Minh?",
+              options: [
+                "Đảng đứng trên Hiến pháp và pháp luật Nhà nước",
+                "Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, không phải là tổ chức đứng trên dân tộc",
+                "Đảng chỉ kết nạp những người thuộc tầng lớp trí thức giàu có",
+                "Đảng khép kín, không giao lưu với các phong trào tiến bộ thế giới",
+              ],
+              correct: 1,
+              explanation:
+                "Một Đảng văn minh phải tiêu biểu cho lương tâm, trí tuệ dân tộc, hoạt động trong khuôn khổ Hiến pháp và pháp luật và có quan hệ quốc tế trong sáng.",
+            },
+            {
+              id: "ck314-r2-q3",
+              level: "Vận dụng",
+              question:
+                "Hồ Chí Minh cảnh báo: “Một dân tộc, một đảng và mỗi con người, ngày hôm qua là vĩ đại... không nhất định hôm nay và ngày mai vẫn được mọi người yêu mến và ca ngợi, nếu lòng dạ không trong sáng nữa, nếu sa vào chủ nghĩa cá nhân”. Lời cảnh báo này gắn trực tiếp với yêu cầu nào trong xây dựng Đảng?",
+              options: [
+                "Đảng phải thường xuyên tự đổi mới, tự chỉnh đốn và đội ngũ đảng viên phải tu dưỡng đạo đức suốt đời",
+                "Đảng chỉ cần dựa vào truyền thống quá khứ là đủ giữ vững uy tín",
+                "Không cần tiến hành tự phê bình và phê bình khi đất nước hòa bình",
+                "Chỉ cần thay đổi tên gọi của Đảng qua từng giai đoạn",
+              ],
+              correct: 0,
+              explanation:
+                "Đây là cơ sở lý luận trực tiếp cho yêu cầu \"Đảng phải thường xuyên tự chỉnh đốn\" (mục I.2.b trên SĐTD CHƯƠNG 4.pptx).",
+            },
+          ],
+        },
+        {
+          id: "ck314-r3",
+          chapter: "Chương 6",
+          passage:
+            "Trong hệ thống quan điểm về văn hóa, Hồ Chí Minh phân tích sâu sắc mối quan hệ biện chứng giữa văn hóa với chính trị, kinh tế và xã hội, đồng thời khẳng định ba vai trò lớn của văn hóa: văn hóa là mục tiêu và động lực của sự nghiệp cách mạng; văn hóa là một mặt trận; và văn hóa phục vụ quần chúng nhân dân. Người nhấn mạnh văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị; phải giải phóng chính trị, giải phóng xã hội thì văn hóa mới được giải phóng, và ngược lại văn hóa phải phục vụ nhiệm vụ chính trị, thúc đẩy phát triển kinh tế và giữ gìn bản sắc văn hóa dân tộc gắn liền với tiếp thu có chọn lọc tinh hoa văn hóa nhân loại.",
+          questions: [
+            {
+              id: "ck314-r3-q1",
+              level: "Nhận biết",
+              question:
+                "Theo đoạn trích và Sơ đồ tư duy Chương 6, ba vai trò lớn của văn hóa theo tư tưởng Hồ Chí Minh là:",
+              options: [
+                "Mục tiêu – động lực của cách mạng; là một mặt trận; và phục vụ quần chúng nhân dân",
+                "Giải trí đơn thuần; thương mại hóa; và tách biệt khỏi chính trị",
+                "Bảo tồn nguyên trạng mọi hủ tục cũ; hạn chế giao lưu; và chỉ dành cho giới hàn lâm",
+                "Thay thế kinh tế; thay thế pháp luật; và thay thế quốc phòng",
+              ],
+              correct: 0,
+              explanation:
+                "SĐTD CHƯƠNG 6.pptx mục I.2 hệ thống đúng 3 vai trò: (a) Văn hóa là mục tiêu, động lực; (b) Văn hóa là một mặt trận; (c) Văn hóa phục vụ quần chúng nhân dân.",
+            },
+            {
+              id: "ck314-r3-q2",
+              level: "Thông hiểu",
+              question:
+                "Trong mối quan hệ giữa giữ gìn bản sắc văn hóa dân tộc và tiếp thu văn hóa nhân loại, Hồ Chí Minh chủ trương:",
+              options: [
+                "Lấy bản sắc văn hóa dân tộc làm gốc, đồng thời tiếp thu có chọn lọc tinh hoa văn hóa nhân loại (“hòa nhập chứ không hòa tan”)",
+                "Từ bỏ bản sắc truyền thống để Âu hóa toàn diện",
+                "Đóng cửa văn hóa, từ chối mọi giao lưu quốc tế",
+                "Chỉ tiếp thu văn hóa phương Đông, bác bỏ văn hóa phương Tây",
+              ],
+              correct: 0,
+              explanation:
+                "Hồ Chí Minh yêu cầu giữ vững cốt cách văn hóa dân tộc làm nền tảng, đồng thời rộng mở tiếp thu cái hay, cái đẹp của văn hóa nhân loại để làm giàu cho văn hóa Việt Nam.",
+            },
+            {
+              id: "ck314-r3-q3",
+              level: "Vận dụng",
+              question:
+                "Trong mối quan hệ giữa văn hóa với kinh tế theo tư tưởng Hồ Chí Minh, nhận định nào sau đây là ĐÚNG?",
+              options: [
+                "Kinh tế phát triển tạo cơ sở vật chất cho văn hóa phát triển, ngược lại văn hóa tác động tích cực thúc đẩy kinh tế phát triển bền vững",
+                "Kinh tế và văn hóa hoàn toàn không tác động qua lại lẫn nhau",
+                "Chỉ khi nào trở thành nước giàu mới cần quan tâm xây dựng văn hóa",
+                "Văn hóa kìm hãm tốc độ phát triển của kinh tế hiện đại",
+              ],
+              correct: 0,
+              explanation:
+                "Kinh tế thuộc cơ sở hạ tầng tạo tiền đề vật chất cho xây dựng văn hóa; còn văn hóa (kiến trúc thượng tầng) tác động mạnh mẽ trở lại, định hướng và tạo động lực cho kinh tế phát triển bền vững.",
+            },
+          ],
+        },
+      ],
+      part3: {
+        chapter: "Chương 6",
+        prompt:
+          "Anh/Chị hiểu như thế nào về quan điểm “văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực của sự phát triển”? Liên hệ thực tiễn đời sống văn hóa hiện nay.",
+        rubric: [
+          {
+            id: "r1",
+            label:
+              "Giải thích ngắn gọn 3 vế theo tư tưởng Hồ Chí Minh: nền tảng tinh thần (giá trị đạo đức, bản sắc định hình nhân cách), mục tiêu (nâng cao đời sống tinh thần hướng tới chân – thiện – mỹ) và động lực (khơi dậy lòng yêu nước, sáng tạo thúc đẩy kinh tế – xã hội).",
+            points: 1.0,
+          },
+          {
+            id: "r2",
+            label:
+              "Liên hệ thực tiễn văn hóa hiện nay (mặt tích cực: công nghiệp văn hóa, du lịch di sản, nghệ thuật lan tỏa bản sắc; mặt hạn chế: lệch chuẩn trên mạng xã hội, thương mại hóa thô tục).",
+            points: 0.75,
+          },
+          {
+            id: "r3",
+            label:
+              "Nêu trách nhiệm cụ thể của bản thân sinh viên trong xây dựng môi trường văn hóa lành mạnh, gọn ~250 từ.",
+            points: 0.75,
+          },
+        ],
+        sampleAnswer:
+          "Kế thừa tư tưởng Hồ Chí Minh “Văn hóa soi đường cho quốc dân đi”, quan điểm khẳng định văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực phát triển mang ý nghĩa chiến lược sâu sắc. Văn hóa là nền tảng tinh thần bởi nó kết tinh hệ giá trị đạo đức, truyền thống yêu nước, nhân nghĩa nuôi dưỡng nhân cách con người Việt Nam. Văn hóa là mục tiêu vì mọi tăng trưởng kinh tế suy cho cùng đều hướng đến nâng cao đời sống tinh thần, đưa con người vươn tới chân – thiện – mỹ. Đồng thời, văn hóa là động lực trực tiếp khi khơi dậy khát vọng cống hiến, sáng tạo và tạo ra sức mạnh mềm thúc đẩy phát triển kinh tế – xã hội bền vững.\n\nNhìn vào thực tiễn hiện nay, nhiều sản phẩm âm nhạc, điện ảnh và du lịch di sản Việt Nam đang khai thác sáng tạo chất liệu truyền thống, tạo giá trị kinh tế lớn và quảng bá mạnh mẽ hình ảnh đất nước. Tuy nhiên, trên không gian mạng vẫn tồn tại tình trạng phát ngôn lệch chuẩn, nội dung phản cảm câu view làm xói mòn thuần phong mỹ tục. Là sinh viên, tôi ý thức giữ gìn văn hóa ứng xử văn minh cả ngoài đời lẫn trên mạng xã hội, ủng hộ các giá trị nghệ thuật chân chính và tích cực lan tỏa nét đẹp văn hóa dân tộc.",
+      },
+    },
+
+    // =========================================================================
     // 8. GIỮA KỲ THẬT — MÃ ĐỀ GK-01 (Nguyên bản TTHCM 01 — 30 phút)
     // =========================================================================
     {

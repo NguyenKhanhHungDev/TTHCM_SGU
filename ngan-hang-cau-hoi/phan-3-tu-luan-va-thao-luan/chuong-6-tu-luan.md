@@ -62,6 +62,25 @@ Người là “Anh hùng giải phóng dân tộc” vì đã cống hiến tr�
 ---
 
 ## Đề 4
+- **Nguồn:** TTHCM 314
+
+**Đề bài:**
+> Anh/Chị hiểu như thế nào về quan điểm “văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực của sự phát triển”? Liên hệ thực tiễn đời sống văn hóa hiện nay.
+
+**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
+1. **(1đ)** Giải thích ngắn gọn 3 vế theo tư tưởng Hồ Chí Minh: nền tảng tinh thần (giá trị đạo đức, bản sắc định hình nhân cách), mục tiêu (nâng cao đời sống tinh thần hướng tới chân – thiện – mỹ) và động lực (khơi dậy lòng yêu nước, sáng tạo thúc đẩy kinh tế – xã hội).
+2. **(0,75đ)** Liên hệ thực tiễn văn hóa hiện nay (mặt tích cực: công nghiệp văn hóa, du lịch di sản, nghệ thuật lan tỏa bản sắc; mặt hạn chế: lệch chuẩn trên mạng xã hội, thương mại hóa thô tục).
+3. **(0,75đ)** Nêu trách nhiệm cụ thể của bản thân sinh viên trong xây dựng môi trường văn hóa lành mạnh, gọn ~250 từ.
+
+**Bài viết mẫu tham khảo (~220 từ):**
+
+Kế thừa tư tưởng Hồ Chí Minh “Văn hóa soi đường cho quốc dân đi”, quan điểm khẳng định văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực phát triển mang ý nghĩa chiến lược sâu sắc. Văn hóa là nền tảng tinh thần bởi nó kết tinh hệ giá trị đạo đức, truyền thống yêu nước, nhân nghĩa nuôi dưỡng nhân cách con người Việt Nam. Văn hóa là mục tiêu vì mọi tăng trưởng kinh tế suy cho cùng đều hướng đến nâng cao đời sống tinh thần, đưa con người vươn tới chân – thiện – mỹ. Đồng thời, văn hóa là động lực trực tiếp khi khơi dậy khát vọng cống hiến, sáng tạo và tạo ra sức mạnh mềm thúc đẩy phát triển kinh tế – xã hội bền vững.
+
+Nhìn vào thực tiễn hiện nay, nhiều sản phẩm âm nhạc, điện ảnh và du lịch di sản Việt Nam đang khai thác sáng tạo chất liệu truyền thống, tạo giá trị kinh tế lớn và quảng bá mạnh mẽ hình ảnh đất nước. Tuy nhiên, trên không gian mạng vẫn tồn tại tình trạng phát ngôn lệch chuẩn, nội dung phản cảm câu view làm xói mòn thuần phong mỹ tục. Là sinh viên, tôi ý thức giữ gìn văn hóa ứng xử văn minh cả ngoài đời lẫn trên mạng xã hội, ủng hộ các giá trị nghệ thuật chân chính và tích cực lan tỏa nét đẹp văn hóa dân tộc.
+
+---
+
+## Đề 5
 - **Nguồn:** TTHCM 01 (GK)
 
 **Đề bài:**
@@ -80,7 +99,7 @@ Liên hệ thực tiễn ngành học của tôi hiện nay, thị trường lao
 
 ---
 
-## Đề 5
+## Đề 6
 - **Nguồn:** TTHCM 06 (GK)
 
 **Đề bài:**
@@ -99,7 +118,7 @@ Vận dụng tư tưởng Hồ Chí Minh “Vì lợi ích trăm năm thì phả
 
 ---
 
-## Đề 6
+## Đề 7
 - **Nguồn:** TTHCM 07 (GK)
 
 **Đề bài:**
@@ -115,22 +134,3 @@ Vận dụng tư tưởng Hồ Chí Minh “Vì lợi ích trăm năm thì phả
 Trong bối cảnh đẩy mạnh công nghiệp hóa, hiện đại hóa và hội nhập quốc tế, nguồn nhân lực Việt Nam đang sở hữu nhiều ưu điểm quan trọng. Thứ nhất, nước ta có lực lượng lao động dồi dào, trẻ trung thuộc giai đoạn cơ cấu “dân số vàng”, tạo động lực mạnh mẽ cho tăng trưởng kinh tế. Thứ hai, người lao động Việt Nam vốn có truyền thống cần cù, thông minh, linh hoạt, ham học hỏi và khả năng tiếp thu công nghệ mới rất nhanh. Thứ ba, trình độ học vấn và chuyên môn nghiệp vụ ngày càng được nâng cao nhờ sự quan tâm đầu tư giáo dục, chuyển đổi số của Đảng, Nhà nước và các trường đại học.
 
 Liên hệ thực tế với ngành học của tôi hiện nay, đội ngũ sinh viên và nhân lực trẻ Việt Nam rất năng động, chịu khó cập nhật công cụ số mới, có nền tảng tư duy logic tốt và nhiều bạn đã tự tin tham gia các dự án quốc tế ngay từ khi còn ngồi trên ghế nhà trường. Thấm nhuần tư tưởng Hồ Chí Minh về chiến lược “trồng người”, bản thân tôi sẽ tiếp tục phát huy thế mạnh sức trẻ và tinh thần cầu tiến bằng cách chủ động tự học chuyên sâu, trau dồi ngoại ngữ và rèn luyện đạo đức nghề nghiệp để đóng góp tích cực vào sự phát triển của ngành và đất nước.
-
----
-
-## Đề 7
-- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
-
-**Đề bài:**
-> Anh/Chị hiểu như thế nào về quan điểm “văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực của sự phát triển”? Liên hệ thực tiễn đời sống văn hóa hiện nay.
-
-**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
-1. **(1đ)** Giải thích ngắn gọn 3 vế theo tư tưởng Hồ Chí Minh: nền tảng tinh thần (giá trị đạo đức, bản sắc định hình nhân cách), mục tiêu (hướng tới chân – thiện – mỹ, nâng cao đời sống tinh thần) và động lực (khơi dậy lòng yêu nước, sáng tạo thúc đẩy phát triển kinh tế – xã hội).
-2. **(0,75đ)** Liên hệ thực tiễn hiện nay có mặt tích cực (công nghiệp văn hóa, du lịch di sản, âm nhạc/điện ảnh Việt lan tỏa bản sắc) và mặt cần chấn chỉnh (lệch chuẩn trên mạng xã hội, thương mại hóa thô tục).
-3. **(0,75đ)** Nêu trách nhiệm cụ thể của bản thân sinh viên trong xây dựng môi trường văn hóa lành mạnh, gọn gàng ~250 từ.
-
-**Bài viết mẫu tham khảo (~220 từ):**
-
-Kế thừa tư tưởng Hồ Chí Minh “Văn hóa soi đường cho quốc dân đi”, quan điểm khẳng định văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực phát triển mang ý nghĩa chiến lược sâu sắc. Văn hóa là nền tảng tinh thần bởi nó kết tinh hệ giá trị đạo đức, truyền thống yêu nước, nhân nghĩa nuôi dưỡng nhân cách con người Việt Nam. Văn hóa là mục tiêu vì mọi tăng trưởng kinh tế suy cho cùng đều hướng đến nâng cao đời sống tinh thần, đưa con người vươn tới chân – thiện – mỹ. Đồng thời, văn hóa là động lực trực tiếp khi khơi dậy khát vọng cống hiến, sáng tạo và tạo ra sức mạnh mềm thúc đẩy phát triển kinh tế – xã hội bền vững.
-
-Nhìn vào thực tiễn hiện nay, nhiều sản phẩm âm nhạc, điện ảnh và du lịch di sản Việt Nam đang khai thác sáng tạo chất liệu truyền thống, tạo giá trị kinh tế lớn và quảng bá mạnh mẽ hình ảnh đất nước. Tuy nhiên, trên không gian mạng vẫn tồn tại tình trạng phát ngôn lệch chuẩn, nội dung phản cảm câu view làm xói mòn thuần phong mỹ tục. Là sinh viên, tôi ý thức giữ gìn văn hóa ứng xử văn minh cả ngoài đời lẫn trên mạng xã hội, ủng hộ các giá trị nghệ thuật chân chính và tích cực lan tỏa nét đẹp văn hóa dân tộc.

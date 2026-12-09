@@ -1063,13 +1063,15 @@
         const active = currentExam && currentExam.id === ex.id;
         const dotClass =
           ex.origin === "real" ? "origin-dot--real" : "origin-dot--simulated";
-        const tagText = ex.origin === "real" ? "Đề thật SGU" : "Mô phỏng";
+        const tagText =
+          ex.originBadge ||
+          (ex.origin === "real" ? "Đề thật SGU" : "Đề luyện mô phỏng");
         return `
           <button
             type="button"
             class="exam-chip ${active ? "exam-chip--active" : ""}"
             data-strip-exam-id="${ex.id}"
-            title="[${tagText}] ${escapeHtml(ex.shortTitle)}"
+            title="[${escapeHtml(tagText)}] ${escapeHtml(ex.shortTitle)}"
           >
             <span class="origin-dot ${dotClass}" aria-hidden="true"></span>
             <span>${escapeHtml(ex.code)}</span>
@@ -1302,10 +1304,13 @@
   // =========================================================================
   function renderExamCardHtml(ex) {
     const active = currentExam && currentExam.id === ex.id;
+    const badgeLabel =
+      ex.originBadge ||
+      (ex.origin === "real" ? "Đề thật SGU" : "Đề luyện mô phỏng");
     const originBadge =
       ex.origin === "real"
-        ? `<span class="meta-pill meta-pill--real">Đề thật SGU</span>`
-        : `<span class="meta-pill meta-pill--simulated">Đề luyện mô phỏng</span>`;
+        ? `<span class="meta-pill meta-pill--real">${escapeHtml(badgeLabel)}</span>`
+        : `<span class="meta-pill meta-pill--simulated">${escapeHtml(badgeLabel)}</span>`;
     const typeBadge =
       ex.type === "midterm"
         ? `<span class="meta-pill meta-pill--midterm">Giữa kỳ · ${ex.durationMinutes} phút</span>`

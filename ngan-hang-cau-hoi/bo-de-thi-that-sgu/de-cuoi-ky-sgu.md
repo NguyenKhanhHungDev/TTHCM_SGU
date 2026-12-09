@@ -1,12 +1,13 @@
-# Tổng hợp 12 Đề thi Cuối kỳ chuẩn SGU (60 phút — Đầy đủ đáp án)
+# Tổng hợp 14 Đề thi Cuối kỳ chuẩn SGU (3 đề thật SGU + 11 đề luyện mô phỏng — 60 phút)
 
-> **Tổng số:** 12 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU).
+> **Tổng số:** 14 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU) — gồm **3 đề thật SGU** và **11 đề luyện mô phỏng** (đều gắn nhãn nguồn gốc rõ ràng ở từng đề).
 
 ---
 
 ## 1. TTHCM 102 — Mã đề 102 (Đề thật HK1 2022–2023)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Học kỳ I — Năm học 2022–2023 (Đề số 01)
-- **Mô tả:** Nguyên bản đề thi cuối kỳ SGU HK1 2022–2023: 6 câu TNKQ (6 chương), 3 bài đọc (Công tác cán bộ, 4 tầng mặt trận, GCCN) và tự luận suy thoái đạo đức.
+- **Ghi chú nguồn gốc:** Nguyên bản đề thi Cuối kỳ thật SGU — HK1 năm học 2022–2023 (Đề số 01, Mã đề 102).
 
 ### Bảng đáp án nhanh
 
@@ -130,8 +131,9 @@
 ---
 
 ## 2. TTHCM 101 — Mã đề 101 (Đề thật SGU — Khôi phục đủ 3 bài đọc)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề thi Cuối kỳ SGU — Mã đề 101 (6 chương)
-- **Mô tả:** Khôi phục nguyên bản 6 câu Phần 1 + 3 Bài đọc gốc Mã đề 101 (Khái niệm CNXH, Khái niệm TTHCM ĐH XI, Chánh cương vắn tắt 1930) + Tự luận gốc Mã đề 101.
+- **Ghi chú nguồn gốc:** Khôi phục nguyên bản đề thi Cuối kỳ thật SGU — Mã đề 101 (từ ảnh chép tay đợt 2022–2023, đủ 6 câu P1 + 3 bài đọc + tự luận).
 
 ### Bảng đáp án nhanh
 
@@ -255,8 +257,9 @@
 ---
 
 ## 3. TTHCM 202 — Mã đề 202 (Đề 2 cuối kỳ SGU — 3 bài đọc)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề thi Cuối kỳ SGU — Đề số 02 (Mã đề 202)
-- **Mô tả:** Nguyên bản 6 câu Phần 1 & Bài đọc 1–2 của Mã đề 202 SGU, bổ sung Bài đọc 3 về Đạo đức cách mạng để đủ cấu trúc chuẩn 15 câu TN + 1 tự luận.
+- **Ghi chú nguồn gốc:** Đề thi Cuối kỳ thật SGU năm 2022 (Mã đề 202 — giữ nguyên 6 câu P1 & Bài đọc 1–2 gốc, bổ sung Bài đọc 3 chuẩn giáo trình cho đủ cấu trúc 3 bài đọc).
 
 ### Bảng đáp án nhanh
 
@@ -380,8 +383,9 @@
 ---
 
 ## 4. TTHCM 304 — Mã đề 304 (Chuyên sâu — Bẫy khái niệm)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện chuyên sâu — Bao phủ 6 chương
-- **Mô tả:** Tập trung các cặp khái niệm hay nhầm trong đề cuối kỳ SGU: nền tảng vs chủ thể, bao trùm vs cốt lõi, phê bình việc làm vs con người, giáo dục con người.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU (không phải tờ đề in sẵn của trường) — tập trung các cặp khái niệm hay nhầm & bài đọc thật/giáo trình.
 
 ### Bảng đáp án nhanh
 
@@ -505,8 +509,9 @@
 ---
 
 ## 5. TTHCM 305 — Mã đề 305 (Thực chiến SGU — Biển đảo & Quá độ)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề tổng hợp từ ngân hàng đề thật SGU — Số 05
-- **Mô tả:** Trích lọc từ bộ đề thật SGU & ÔN TRẮC NGHIỆM (2): câu “Thầy bói xem voi”, bài đọc Thời kỳ quá độ (chống giáo điều/máy móc), Trường Dục Thanh và tự luận Biển đảo.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — ghép từ câu hỏi thật SGU 2020–2024 (Thầy bói xem voi, Thời kỳ quá độ, Trường Dục Thanh, Biển đảo).
 
 ### Bảng đáp án nhanh
 
@@ -630,8 +635,9 @@
 ---
 
 ## 6. TTHCM 306 — Mã đề 306 (Thực chiến SGU — CNH–HĐH & Văn hóa)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề tổng hợp từ ngân hàng đề thật SGU — Số 06
-- **Mô tả:** Tích hợp các câu hỏi thật xuất hiện nhiều trong đề giấy SGU: tránh “lý luận suông”, ưu điểm lớn nhất CN Mác, tập trung dân chủ, Cần Vương 1858 và tự luận CNH–HĐH.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — ghép từ câu hỏi thật SGU (lý luận gắn thực tiễn, Ưu điểm CN Mác, Cần Vương 1858, CNH–HĐH) & bài đọc giáo trình.
 
 ### Bảng đáp án nhanh
 
@@ -755,8 +761,9 @@
 ---
 
 ## 7. TTHCM 307 — Mã đề 307 (Thực chiến SGU — Đảng, Nho giáo & Nhân tố chủ quan)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề tổng hợp từ ngân hàng đề thật SGU — Số 07
-- **Mô tả:** Phủ 6 chương với các câu thật hay ra: Đối tượng nghiên cứu, Đảng cầm quyền 1945–1969, Nội lực đoàn kết quốc tế, Ưu điểm Nho giáo và Tự luận Phẩm chất cá nhân HCM.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — ghép từ câu hỏi thật SGU (Đảng cầm quyền 1945–1969, Ưu điểm Nho giáo, Tuyên ngôn Độc lập) & dàn ý ôn tập.
 
 ### Bảng đáp án nhanh
 
@@ -880,8 +887,9 @@
 ---
 
 ## 8. TTHCM 308 — Mã đề 308 (Thực chiến SGU — Đảng, Nhà nước & Đa đảng)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề tổng hợp từ ngân hàng đề thật & slide SGU — Số 08
-- **Mô tả:** Phủ 6 chương từ kho ôn trắc nghiệm SGU kết hợp câu Tự luận trọng tâm Chương 4 trên slide giảng viên: Quan điểm về vai trò lãnh đạo duy nhất của ĐCSVN.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — kết hợp câu hỏi ôn trắc nghiệm SGU, bài đọc thật & câu tự luận slide giảng viên SGU Chương 4.
 
 ### Bảng đáp án nhanh
 
@@ -1005,8 +1013,9 @@
 ---
 
 ## 9. TTHCM 309 — Mã đề 309 (Thực chiến SGU — Đại đoàn kết & Quốc tế)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề tổng hợp từ ngân hàng đề thật & slide SGU — Số 09
-- **Mô tả:** Phủ 6 chương kết hợp câu Tự luận trọng tâm Chương 5 trên slide giảng viên: Kết hợp sức mạnh dân tộc với sức mạnh thời đại và trách nhiệm của sinh viên.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — kết hợp câu hỏi ôn tập SGU, bài đọc thật & câu tự luận slide giảng viên SGU Chương 5.
 
 ### Bảng đáp án nhanh
 
@@ -1130,8 +1139,9 @@
 ---
 
 ## 10. TTHCM 310 — Mã đề 310 (Thực chiến SGU — Thế hệ trẻ & Công dân toàn cầu)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề tổng hợp từ ngân hàng đề thật & slide SGU — Số 10
-- **Mô tả:** Phủ 6 chương kết hợp câu Tự luận trọng tâm Chương 6 trên slide giảng viên: Bồi dưỡng thế hệ trẻ và sinh viên cần làm gì để trở thành công dân toàn cầu.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng cấu trúc Cuối kỳ SGU — kết hợp câu hỏi ôn tập SGU, bài đọc thật & câu tự luận slide giảng viên SGU Chương 6.
 
 ### Bảng đáp án nhanh
 
@@ -1255,8 +1265,9 @@
 ---
 
 ## 11. TTHCM 311 — Mã đề 311 (Luyện SGU 2324 — Đạo đức Cần Kiệm & Mặt trận)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện chuẩn đề cương SGU 2023–2024 — Số 11
-- **Mô tả:** Bám sát đề cương SGU 2023–2024 với 2 bài đọc mới chuẩn giáo trình: Cần–kiệm–liêm–chính (tr.226) và Đại đoàn kết toàn dân tộc (tr.170–177), kèm tự luận Phòng chống tiêu cực.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng biên soạn bám sát Giáo trình TTHCM (2021) & đề cương SGU 2023–2024 (bài đọc Cần–kiệm–liêm–chính, Đại đoàn kết, Nhà nước của dân–do dân–vì dân).
 
 ### Bảng đáp án nhanh
 
@@ -1380,8 +1391,9 @@
 ---
 
 ## 12. TTHCM 312 — Mã đề 312 (Luyện SGU 2324 — UNESCO, Di chúc & NNPQ)
+- **Phân loại nguồn:** **Đề luyện mô phỏng**
 - **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện chuẩn đề cương SGU 2023–2024 — Số 12
-- **Mô tả:** Đề luyện phủ đủ 6 chương tổng hợp theo đề cương SGU 2023–2024 (Di chúc 1969, tinh hoa Phật giáo/Lão giáo, Mặt trận Liên Việt, Đảng là đạo đức văn minh) và tự luận UNESCO 1987.
+- **Ghi chú nguồn gốc:** Đề luyện tập mô phỏng biên soạn bám sát Giáo trình TTHCM (2021) & đề cương SGU 2023–2024 (Di chúc 1969, Phật giáo, Đảng là đạo đức văn minh & slide tự luận UNESCO 1987).
 
 ### Bảng đáp án nhanh
 
@@ -1501,3 +1513,255 @@
 **PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
 
 > Năm 1987, tại sao UNESCO vinh danh Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”? Liên hệ ý nghĩa đối với thế hệ trẻ hiện nay.
+
+---
+
+## 13. TTHCM 313 — Mã đề 313 (Mô phỏng · theo SĐTD Chương 1–6 #1)
+- **Phân loại nguồn:** **Đề luyện mô phỏng · theo SĐTD Chương 1–6**
+- **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện mô phỏng · theo SĐTD Chương 1–6 (Số 13)
+- **Ghi chú nguồn gốc:** Đề luyện mô phỏng theo SĐTD Chương 1–6 (không phải tờ đề in sẵn của trường) — biên soạn bám sát 6 nhánh còn thiếu trong 6 file Sơ đồ tư duy giảng viên SGU + tự luận slide Chương 3.
+
+### Bảng đáp án nhanh
+
+| Phần | Câu | Đáp án | Điểm |
+| :--- | :--- | :---: | :---: |
+| Phần 1 (Chương 1) | Câu 1 | **A** | 0,5đ |
+| Phần 1 (Chương 2) | Câu 2 | **B** | 0,5đ |
+| Phần 1 (Chương 3) | Câu 3 | **C** | 0,5đ |
+| Phần 1 (Chương 4) | Câu 4 | **A** | 0,5đ |
+| Phần 1 (Chương 5) | Câu 5 | **A** | 0,5đ |
+| Phần 1 (Chương 6) | Câu 6 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 3 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 3 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 1 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 2 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 3 | **A** | 0,5đ |
+| Phần 3 (Chương 3) | Tự luận (~250 từ) | Xem dàn ý bên dưới | 2,5đ |
+
+### Nội dung chi tiết đề thi
+
+**PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
+
+- **Câu 1:** Theo Sơ đồ tư duy Chương 1 và giáo trình, ba nhóm phương pháp nghiên cứu cụ thể trong nghiên cứu Tư tưởng Hồ Chí Minh là:
+  - **A. Phương pháp logic – lịch sử; phân tích văn bản kết hợp nghiên cứu thực tiễn; phương pháp chuyên ngành, liên ngành** ✓
+  - B. Phương pháp phỏng vấn sâu; thống kê định lượng; thực nghiệm phòng thí nghiệm
+  - C. Phương pháp diễn dịch thuần túy; đọc thuộc lòng văn kiện; tách rời thực tiễn
+  - D. Chỉ sử dụng phương pháp lịch sử mà không cần phương pháp logic
+- **Câu 2:** Trong quá trình tiếp thu tinh hoa văn hóa phương Tây, Hồ Chí Minh đánh giá cao ưu điểm lớn nhất của tôn giáo Chúa Giêsu (Thiên Chúa giáo) là gì?
+  - A. Phương pháp làm việc biện chứng
+  - **B. Lòng nhân ái cao cả** ✓
+  - C. Sự tu dưỡng đạo đức cá nhân
+  - D. Chính sách thích hợp với điều kiện nước ta
+- **Câu 3:** Theo Sơ đồ tư duy Chương 3 và giáo trình Tư tưởng Hồ Chí Minh, xã hội xã hội chủ nghĩa được khái quát qua bao nhiêu đặc trưng cơ bản?
+  - A. 2 đặc trưng cơ bản
+  - B. 3 đặc trưng cơ bản
+  - **C. 4 đặc trưng cơ bản** ✓
+  - D. 6 đặc trưng cơ bản
+- **Câu 4:** Trong các nguyên tắc tổ chức, sinh hoạt Đảng theo tư tưởng Hồ Chí Minh, nguyên tắc nào gắn với luận điểm “Tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung”?
+  - **A. Tập thể lãnh đạo, cá nhân phụ trách** ✓
+  - B. Tự phê bình và phê bình
+  - C. Đoàn kết thống nhất trong Đảng
+  - D. Kỷ luật nghiêm minh, tự giác
+- **Câu 5:** Theo Sơ đồ tư duy Chương 5, ba phương thức xây dựng khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh là:
+  - **A. Làm tốt công tác dân vận; thành lập đoàn thể, tổ chức của quần chúng; đoàn kết trong Mặt trận dân tộc thống nhất** ✓
+  - B. Ban hành mệnh lệnh hành chính; tăng thuế đồng loạt; kiểm soát thông tin
+  - C. Chỉ dựa vào cơ quan công quyền; hạn chế tổ chức quần chúng; tách rời Mặt trận
+  - D. Tổ chức bầu cử hằng năm; hợp tác thương mại; phát triển du lịch
+- **Câu 6:** Theo tư tưởng Hồ Chí Minh, quan điểm “Văn hóa phục vụ quần chúng nhân dân” yêu cầu mọi hoạt động văn hóa phải:
+  - A. Chỉ phục vụ một nhóm nhỏ nghệ sĩ và tầng lớp thượng lưu
+  - **B. Trở về với cuộc sống thực tại của nhân dân, phản ánh tư tưởng và khát vọng của quần chúng, vì hạnh phúc của nhân dân** ✓
+  - C. Tách rời đời sống lao động sản xuất và đấu tranh của nhân dân
+  - D. Chỉ sao chép nguyên bản các trào lưu văn hóa bên ngoài
+
+**PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
+
+**Bài đọc 1:**
+> Nghiên cứu tư tưởng Hồ Chí Minh phải dựa trên nền tảng phương pháp luận của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, đồng thời vận dụng linh hoạt các phương pháp nghiên cứu cụ thể như kết hợp phương pháp logic với phương pháp lịch sử, phân tích văn bản kết hợp nghiên cứu thực tiễn và phương pháp chuyên ngành, liên ngành. Việc nghiên cứu sâu sắc giúp làm sáng rõ hai giá trị to lớn của tư tưởng Hồ Chí Minh: đối với cách mạng Việt Nam, đó là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác; đối với sự phát triển tiến bộ của nhân loại, tư tưởng của Người đã mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc gắn liền với tiến bộ xã hội, góp phần tích cực vào cuộc đấu tranh vì độc lập dân tộc, dân chủ, hòa bình và hợp tác phát triển trên thế giới.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích, nền tảng phương pháp luận chung của việc nghiên cứu Tư tưởng Hồ Chí Minh là:
+  - **A. Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử** ✓
+  - B. Chủ nghĩa duy tâm khách quan và phương pháp kinh nghiệm
+  - C. Triết học phương Đông cổ đại
+  - D. Phương pháp thống kê xã hội học thuần túy
+- **Câu 2 (0,5đ):** Giá trị của Tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam được đoạn trích khẳng định là:
+  - A. Chỉ có giá trị lịch sử trong giai đoạn kháng chiến chống Pháp
+  - **B. Là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam giành thắng lợi** ✓
+  - C. Chỉ áp dụng trong lĩnh vực văn học và nghệ thuật
+  - D. Là tài liệu tham khảo phụ trợ trong nghiên cứu lịch sử
+- **Câu 3 (0,5đ):** Đóng góp mang tầm vóc quốc tế nổi bật nhất của Tư tưởng Hồ Chí Minh đối với sự tiến bộ của nhân loại là:
+  - **A. Mở ra con đường giải phóng dân tộc cho các dân tộc thuộc địa gắn liền với độc lập, dân chủ và tiến bộ xã hội** ✓
+  - B. Xây dựng hệ thống thuộc địa mới tại châu Á
+  - C. Đề xướng học thuyết kinh tế thị trường tự do tuyệt đối
+  - D. Khôi phục trật tự phong kiến truyền thống phương Đông
+
+**Bài đọc 2:**
+> Mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội là trục xuyên suốt trong tư tưởng Hồ Chí Minh. Thứ nhất, độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội: chỉ khi giành được độc lập, giải phóng dân tộc thì nhân dân mới có quyền tự quyết để xây dựng chế độ mới. Thứ hai, chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc: xây dựng thành công CNXH tạo ra tiềm lực kinh tế, chính trị, quốc phòng và hạnh phúc của nhân dân, giữ vững độc lập lâu dài. Để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội, Hồ Chí Minh chỉ rõ ba điều kiện then chốt: phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản; phải củng cố và tăng cường khối đại đoàn kết toàn dân tộc mà nền tảng là liên minh công – nông; và phải đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.
+
+- **Câu 1 (0,5đ):** Trong mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội, vai trò của “độc lập dân tộc” là:
+  - **A. Cơ sở, tiền đề để tiến lên chủ nghĩa xã hội** ✓
+  - B. Kết quả phụ chỉ xuất hiện sau khi đã hoàn thành CNXH
+  - C. Yếu tố tách rời, không liên quan tới CNXH
+  - D. Mục tiêu tạm thời chỉ áp dụng trước năm 1945
+- **Câu 2 (0,5đ):** Vì sao Hồ Chí Minh khẳng định “chủ nghĩa xã hội là điều kiện để bảo đảm độc lập dân tộc vững chắc”?
+  - **A. Vì CNXH tạo tiềm lực kinh tế, chính trị, quốc phòng và đời sống ấm no, hạnh phúc cho nhân dân để bảo vệ độc lập lâu dài** ✓
+  - B. Vì tiến lên CNXH thì không cần lực lượng bảo vệ Tổ quốc
+  - C. Vì CNXH xóa bỏ hoàn toàn khái niệm chủ quyền quốc gia
+  - D. Vì các nước khác sẽ tự động bảo vệ độc lập thay cho nước ta
+- **Câu 3 (0,5đ):** Ba điều kiện cơ bản để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội theo Hồ Chí Minh là:
+  - **A. Vai trò lãnh đạo của Đảng Cộng sản; khối đại đoàn kết toàn dân tộc (nền tảng công–nông); đoàn kết gắn bó với cách mạng thế giới** ✓
+  - B. Đa đảng đối lập; tư nhân hóa toàn bộ đất đai; cô lập đối ngoại
+  - C. Chỉ tập trung phát triển thương mại; dựa vào viện trợ quân sự nước ngoài; bỏ qua công tác tư tưởng
+  - D. Quân sự hóa toàn xã hội; xóa bỏ mọi di sản văn hóa dân tộc; đóng cửa biên giới
+
+**Bài đọc 3:**
+> Ngay sau khi Cách mạng Tháng Tám năm 1945 thành công, Hồ Chí Minh đã đặc biệt chăm lo xây dựng Nhà nước pháp quyền hợp hiến, hợp pháp. Trong phiên họp đầu tiên của Chính phủ lâm thời (ngày 3/9/1945), Người đề nghị tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu để lập nên Quốc hội và xây dựng Hiến pháp dân chủ. Ngày 6/1/1946, cuộc Tổng tuyển cử đầu tiên diễn ra thắng lợi trong cả nước; tiếp đó Quốc hội khóa I đã thông qua bản Hiến pháp đầu tiên năm 1946, đặt nền móng vững chắc cho Nhà nước hợp hiến, hợp pháp, thượng tôn pháp luật và pháp quyền nhân nghĩa của nước Việt Nam mới.
+
+- **Câu 1 (0,5đ):** Cuộc Tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hòa theo chế độ phổ thông đầu phiếu diễn ra vào ngày nào?
+  - A. Ngày 2/9/1945
+  - B. Ngày 3/9/1945
+  - **C. Ngày 6/1/1946** ✓
+  - D. Ngày 19/12/1946
+- **Câu 2 (0,5đ):** Việc Hồ Chí Minh nhanh chóng tổ chức Tổng tuyển cử (1/1946) và ban hành Hiến pháp đầu tiên (11/1946) nhằm thực hiện yêu cầu nào trong xây dựng Nhà nước pháp quyền?
+  - **A. Xây dựng Nhà nước hợp hiến, hợp pháp, có cơ sở pháp lý vững chắc đại diện cho ý chí toàn dân** ✓
+  - B. Tạm thời hoãn việc xây dựng hệ thống pháp luật trong thời chiến
+  - C. Sao chép nguyên mẫu Hiến pháp phong kiến triều Nguyễn
+  - D. Chỉ nhằm phục vụ thủ tục ngoại giao hình thức
+- **Câu 3 (0,5đ):** Ba nội dung cấu thành tư tưởng Hồ Chí Minh về Nhà nước pháp quyền (theo SĐTD Chương 4) gồm:
+  - **A. Nhà nước hợp hiến, hợp pháp; Nhà nước thượng tôn pháp luật; Nhà nước pháp quyền nhân nghĩa** ✓
+  - B. Nhà nước quân chủ lập hiến; Nhà nước tam quyền phân lập tuyệt đối; Nhà nước phi giai cấp
+  - C. Nhà nước chỉ quản lý bằng đức trị; không cần Hiến pháp; tập trung quyền lực tuyệt đối
+  - D. Nhà nước của giai cấp tư sản; Nhà nước đa đảng; Nhà nước hành chính mệnh lệnh
+
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+
+> So sánh điểm giống và khác nhau về điều kiện, đặc điểm xây dựng chủ nghĩa xã hội và con đường quá độ đi lên CNXH lúc sinh thời của Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam?
+
+---
+
+## 14. TTHCM 314 — Mã đề 314 (Mô phỏng · theo SĐTD Chương 1–6 #2)
+- **Phân loại nguồn:** **Đề luyện mô phỏng · theo SĐTD Chương 1–6**
+- **Hình thức:** ĐỀ THI KẾT THÚC HỌC PHẦN · Thời gian: **60 phút** · Đề luyện mô phỏng · theo SĐTD Chương 1–6 (Số 14)
+- **Ghi chú nguồn gốc:** Đề luyện mô phỏng theo SĐTD Chương 1–6 (không phải tờ đề in sẵn của trường) — phủ nốt các chi tiết chốt trên 6 file Sơ đồ tư duy giảng viên SGU (Đảng là đạo đức 3 ND / văn minh 6 ND, Dân vận, VH–XH, tinh hoa VH phương Tây).
+
+### Bảng đáp án nhanh
+
+| Phần | Câu | Đáp án | Điểm |
+| :--- | :--- | :---: | :---: |
+| Phần 1 (Chương 1) | Câu 1 | **A** | 0,5đ |
+| Phần 1 (Chương 2) | Câu 2 | **A** | 0,5đ |
+| Phần 1 (Chương 3) | Câu 3 | **A** | 0,5đ |
+| Phần 1 (Chương 4) | Câu 4 | **B** | 0,5đ |
+| Phần 1 (Chương 5) | Câu 5 | **A** | 0,5đ |
+| Phần 1 (Chương 6) | Câu 6 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **C** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 3 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 3 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 1 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 2 | **A** | 0,5đ |
+| Phần 2 — Bài đọc 3 | Câu 3 | **A** | 0,5đ |
+| Phần 3 (Chương 6) | Tự luận (~250 từ) | Xem dàn ý bên dưới | 2,5đ |
+
+### Nội dung chi tiết đề thi
+
+**PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
+
+- **Câu 1:** Theo Sơ đồ tư duy Chương 1, cơ sở phương pháp luận chung của việc nghiên cứu Tư tưởng Hồ Chí Minh là:
+  - **A. Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử** ✓
+  - B. Phương pháp phân tích văn bản đơn thuần
+  - C. Phương pháp phỏng vấn xã hội học
+  - D. Triết học cổ điển Đức
+- **Câu 2:** Trong quá trình tiếp thu tinh hoa văn hóa phương Tây, Hồ Chí Minh đã tìm hiểu tư tưởng dân chủ của các nhà khai sáng Pháp tiêu biểu nào?
+  - **A. Voltaire, Rousseau và Montesquieu** ✓
+  - B. Khổng Tử, Mạnh Tử và Lão Tử
+  - C. Găngđi và Tôn Trung Sơn
+  - D. Đức Phật và Mặc Tử
+- **Câu 3:** Trong ba điều kiện bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội theo Hồ Chí Minh, điều kiện tiên quyết hàng đầu là:
+  - **A. Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng** ✓
+  - B. Phụ thuộc hoàn toàn vào vốn đầu tư trực tiếp nước ngoài
+  - C. Chờ đợi thắng lợi đồng loạt của tất cả các nước trên thế giới
+  - D. Tách rời nhiệm vụ phát triển kinh tế khỏi ổn định chính trị
+- **Câu 4:** Theo Sơ đồ tư duy Chương 4 và giáo trình TTHCM (2021), luận điểm “Đảng là đạo đức” và “Đảng là văn minh” lần lượt được thể hiện qua bao nhiêu nội dung?
+  - A. Đảng là đạo đức gồm 2 nội dung; Đảng là văn minh gồm 4 nội dung
+  - **B. Đảng là đạo đức gồm 3 nội dung; Đảng là văn minh gồm 6 nội dung** ✓
+  - C. Đảng là đạo đức gồm 4 nội dung; Đảng là văn minh gồm 5 nội dung
+  - D. Đảng là đạo đức gồm 5 nội dung; Đảng là văn minh gồm 3 nội dung
+- **Câu 5:** Câu nói “Dân vận kém thì việc gì cũng kém, dân vận khéo thì việc gì cũng thành công” của Hồ Chí Minh nhấn mạnh phương thức nào trong xây dựng khối đại đoàn kết toàn dân tộc?
+  - **A. Làm tốt công tác vận động quần chúng (công tác dân vận)** ✓
+  - B. Ban hành chế tài xử phạt hành chính nghiêm khắc
+  - C. Đẩy mạnh hoạt động ngoại giao song phương
+  - D. Tập trung xây dựng hệ thống cơ sở hạ tầng giao thông
+- **Câu 6:** Theo Hồ Chí Minh, trong mối quan hệ giữa văn hóa với chính trị và xã hội, điều kiện tiên quyết để giải phóng văn hóa là:
+  - **A. Phải giải phóng chính trị, giải phóng xã hội (cách mạng giải phóng dân tộc thắng lợi) thì văn hóa mới có điều kiện phát triển** ✓
+  - B. Phải phát triển hoàn chỉnh văn hóa trước rồi mới tiến hành cách mạng giải phóng dân tộc
+  - C. Văn hóa hoàn toàn tách biệt với chế độ chính trị và xã hội
+  - D. Chỉ cần mở rộng giao lưu văn hóa với phương Tây là đủ
+
+**PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
+
+**Bài đọc 1:**
+> Bên cạnh truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa phương Đông, Hồ Chí Minh đã chủ động tiếp thu có chọn lọc tinh hoa văn hóa nhân loại phương Tây. Ngay từ khi còn học ở trường Pháp – Việt và trong gần 30 năm hoạt động ở nước ngoài, Người đã tìm hiểu sâu sắc tư tưởng tự do, bình đẳng, bác ái của Cách mạng tư sản Pháp (1789), tư tưởng dân chủ, nhân quyền trong Tuyên ngôn Độc lập Mỹ (1776), tinh thần nhân ái cao cả của Chúa Giêsu cũng như tư tưởng tiến bộ của các nhà khai sáng phương Tây như Voltaire, Rousseau, Montesquieu. Điểm nổi bật ở Hồ Chí Minh là thái độ tiếp thu có phê phán: chắt lọc những giá trị nhân văn, dân chủ đích thực và kiên quyết vạch trần tính chất hạn chế, giả dối của nền dân chủ tư sản gắn với chủ nghĩa thực dân xâm lược.
+
+- **Câu 1 (0,5đ):** Trong đoạn trích, hai văn kiện cách mạng tư sản phương Tây lớn nào được Hồ Chí Minh nghiên cứu và kế thừa các giá trị tiến bộ về quyền con người?
+  - **A. Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (Cách mạng Pháp 1789)** ✓
+  - B. Hiến chương Liên Hợp Quốc (1945) và Hiệp định Genève (1954)
+  - C. Bình Ngô đại cáo và Chiếu dời đô
+  - D. Hiệp ước Nhâm Tuất (1862) và Hiệp ước Patenôtre (1884)
+- **Câu 2 (0,5đ):** Thái độ phương pháp luận của Hồ Chí Minh khi tiếp thu tinh hoa văn hóa phương Tây là:
+  - A. Tiếp thu nguyên xi, không chọn lọc mọi giá trị phương Tây
+  - B. Phủ nhận sạch trơn toàn bộ thành tựu văn hóa phương Tây
+  - **C. Tiếp thu có chọn lọc và phê phán: chắt lọc giá trị nhân văn, dân chủ tiến bộ đồng thời phê phán mặt hạn chế, thực dân** ✓
+  - D. Chỉ tiếp thu khoa học kỹ thuật, bác bỏ hoàn toàn tư tưởng nhân quyền
+- **Câu 3 (0,5đ):** Trong các nguồn gốc hình thành Tư tưởng Hồ Chí Minh, tinh hoa văn hóa nhân loại (phương Đông và phương Tây) giữ vai trò:
+  - **A. Là tiền đề lý luận quan trọng làm phong phú, mở rộng tầm nhìn nhân văn và trí tuệ của Tư tưởng Hồ Chí Minh** ✓
+  - B. Thay thế hoàn toàn vai trò thế giới quan của chủ nghĩa Mác – Lênin
+  - C. Là yếu tố duy nhất quyết định sự hình thành Tư tưởng Hồ Chí Minh
+  - D. Không có ảnh hưởng gì tới quá trình tìm đường cứu nước của Người
+
+**Bài đọc 2:**
+> Tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (năm 1960), Chủ tịch Hồ Chí Minh khẳng định: “Đảng ta là đạo đức, là văn minh”. Theo giáo trình, “Đảng là đạo đức” thể hiện trên 3 nội dung: mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người; cương lĩnh, đường lối, chủ trương và mọi hoạt động thực tiễn của Đảng đều nhằm thực hiện mục đích đó; và đội ngũ đảng viên phải luôn thấm nhuần đạo đức cách mạng, suốt đời phấn đấu cho lợi ích của dân, của nước. Đồng thời, “Đảng là văn minh” thể hiện trên 6 nội dung tiêu biểu: Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc; ra đời là tất yếu phù hợp quy luật; luôn trong sạch, vững mạnh; hoạt động trong khuôn khổ Hiến pháp và pháp luật; đội ngũ đảng viên gương mẫu; và Đảng có quan hệ quốc tế trong sáng.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích, nội dung thứ nhất thể hiện “Đảng là đạo đức” là gì?
+  - **A. Mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người** ✓
+  - B. Đảng có quan hệ quốc tế trong sáng với các nước bạn
+  - C. Đảng tổ chức bộ máy hành chính quy mô lớn
+  - D. Đảng chú trọng xây dựng trụ sở cơ quan hiện đại
+- **Câu 2 (0,5đ):** Nội dung nào sau đây thuộc 6 biểu hiện của một “Đảng văn minh” theo tư tưởng Hồ Chí Minh?
+  - A. Đảng đứng trên Hiến pháp và pháp luật Nhà nước
+  - **B. Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, không phải là tổ chức đứng trên dân tộc** ✓
+  - C. Đảng chỉ kết nạp những người thuộc tầng lớp trí thức giàu có
+  - D. Đảng khép kín, không giao lưu với các phong trào tiến bộ thế giới
+- **Câu 3 (0,5đ):** Hồ Chí Minh cảnh báo: “Một dân tộc, một đảng và mỗi con người, ngày hôm qua là vĩ đại... không nhất định hôm nay và ngày mai vẫn được mọi người yêu mến và ca ngợi, nếu lòng dạ không trong sáng nữa, nếu sa vào chủ nghĩa cá nhân”. Lời cảnh báo này gắn trực tiếp với yêu cầu nào trong xây dựng Đảng?
+  - **A. Đảng phải thường xuyên tự đổi mới, tự chỉnh đốn và đội ngũ đảng viên phải tu dưỡng đạo đức suốt đời** ✓
+  - B. Đảng chỉ cần dựa vào truyền thống quá khứ là đủ giữ vững uy tín
+  - C. Không cần tiến hành tự phê bình và phê bình khi đất nước hòa bình
+  - D. Chỉ cần thay đổi tên gọi của Đảng qua từng giai đoạn
+
+**Bài đọc 3:**
+> Trong hệ thống quan điểm về văn hóa, Hồ Chí Minh phân tích sâu sắc mối quan hệ biện chứng giữa văn hóa với chính trị, kinh tế và xã hội, đồng thời khẳng định ba vai trò lớn của văn hóa: văn hóa là mục tiêu và động lực của sự nghiệp cách mạng; văn hóa là một mặt trận; và văn hóa phục vụ quần chúng nhân dân. Người nhấn mạnh văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị; phải giải phóng chính trị, giải phóng xã hội thì văn hóa mới được giải phóng, và ngược lại văn hóa phải phục vụ nhiệm vụ chính trị, thúc đẩy phát triển kinh tế và giữ gìn bản sắc văn hóa dân tộc gắn liền với tiếp thu có chọn lọc tinh hoa văn hóa nhân loại.
+
+- **Câu 1 (0,5đ):** Theo đoạn trích và Sơ đồ tư duy Chương 6, ba vai trò lớn của văn hóa theo tư tưởng Hồ Chí Minh là:
+  - **A. Mục tiêu – động lực của cách mạng; là một mặt trận; và phục vụ quần chúng nhân dân** ✓
+  - B. Giải trí đơn thuần; thương mại hóa; và tách biệt khỏi chính trị
+  - C. Bảo tồn nguyên trạng mọi hủ tục cũ; hạn chế giao lưu; và chỉ dành cho giới hàn lâm
+  - D. Thay thế kinh tế; thay thế pháp luật; và thay thế quốc phòng
+- **Câu 2 (0,5đ):** Trong mối quan hệ giữa giữ gìn bản sắc văn hóa dân tộc và tiếp thu văn hóa nhân loại, Hồ Chí Minh chủ trương:
+  - **A. Lấy bản sắc văn hóa dân tộc làm gốc, đồng thời tiếp thu có chọn lọc tinh hoa văn hóa nhân loại (“hòa nhập chứ không hòa tan”)** ✓
+  - B. Từ bỏ bản sắc truyền thống để Âu hóa toàn diện
+  - C. Đóng cửa văn hóa, từ chối mọi giao lưu quốc tế
+  - D. Chỉ tiếp thu văn hóa phương Đông, bác bỏ văn hóa phương Tây
+- **Câu 3 (0,5đ):** Trong mối quan hệ giữa văn hóa với kinh tế theo tư tưởng Hồ Chí Minh, nhận định nào sau đây là ĐÚNG?
+  - **A. Kinh tế phát triển tạo cơ sở vật chất cho văn hóa phát triển, ngược lại văn hóa tác động tích cực thúc đẩy kinh tế phát triển bền vững** ✓
+  - B. Kinh tế và văn hóa hoàn toàn không tác động qua lại lẫn nhau
+  - C. Chỉ khi nào trở thành nước giàu mới cần quan tâm xây dựng văn hóa
+  - D. Văn hóa kìm hãm tốc độ phát triển của kinh tế hiện đại
+
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+
+> Anh/Chị hiểu như thế nào về quan điểm “văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực của sự phát triển”? Liên hệ thực tiễn đời sống văn hóa hiện nay.

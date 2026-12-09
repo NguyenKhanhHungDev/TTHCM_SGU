@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 2: Độc lập dân tộc, Chủ nghĩa xã hội & Thời kỳ quá độ (Chương 3)
 
-> **Thống kê:** 5 bộ bài đọc hiểu (15 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 6 bộ bài đọc hiểu (18 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -156,3 +156,34 @@
 - D. Khẳng định Việt Nam đi theo con đường dân chủ tư sản
 - **Đáp án đúng:** **B**
 - **Giải thích:** Từ quyền tự do, bình đẳng của cá nhân trong tuyên ngôn phương Tây, Hồ Chí Minh đã suy rộng thành quyền thiêng liêng của tất cả các dân tộc bị áp bức.
+
+---
+
+## Bài đọc 6 (Chương 3)
+- *Xuất hiện trong mã đề:* TTHCM 313
+
+> Mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội là trục xuyên suốt trong tư tưởng Hồ Chí Minh. Thứ nhất, độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội: chỉ khi giành được độc lập, giải phóng dân tộc thì nhân dân mới có quyền tự quyết để xây dựng chế độ mới. Thứ hai, chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc: xây dựng thành công CNXH tạo ra tiềm lực kinh tế, chính trị, quốc phòng và hạnh phúc của nhân dân, giữ vững độc lập lâu dài. Để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội, Hồ Chí Minh chỉ rõ ba điều kiện then chốt: phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản; phải củng cố và tăng cường khối đại đoàn kết toàn dân tộc mà nền tảng là liên minh công – nông; và phải đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.
+
+### Câu 1 *(Mức: Nhận biết)*: Trong mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội, vai trò của “độc lập dân tộc” là:
+- **A. Cơ sở, tiền đề để tiến lên chủ nghĩa xã hội** ✓
+- B. Kết quả phụ chỉ xuất hiện sau khi đã hoàn thành CNXH
+- C. Yếu tố tách rời, không liên quan tới CNXH
+- D. Mục tiêu tạm thời chỉ áp dụng trước năm 1945
+- **Đáp án đúng:** **A**
+- **Giải thích:** SĐTD CHƯƠNG 3.pptx mục III ghi rõ: ĐLDT là cơ sở, tiền đề để tiến lên CNXH.
+
+### Câu 2 *(Mức: Thông hiểu)*: Vì sao Hồ Chí Minh khẳng định “chủ nghĩa xã hội là điều kiện để bảo đảm độc lập dân tộc vững chắc”?
+- **A. Vì CNXH tạo tiềm lực kinh tế, chính trị, quốc phòng và đời sống ấm no, hạnh phúc cho nhân dân để bảo vệ độc lập lâu dài** ✓
+- B. Vì tiến lên CNXH thì không cần lực lượng bảo vệ Tổ quốc
+- C. Vì CNXH xóa bỏ hoàn toàn khái niệm chủ quyền quốc gia
+- D. Vì các nước khác sẽ tự động bảo vệ độc lập thay cho nước ta
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nếu độc lập mà dân vẫn đói nghèo, đất nước lạc hậu thì nền độc lập sẽ mong manh; chỉ có CNXH mới củng cố vững chắc tiềm lực mọi mặt của quốc gia.
+
+### Câu 3 *(Mức: Vận dụng)*: Ba điều kiện cơ bản để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội theo Hồ Chí Minh là:
+- **A. Vai trò lãnh đạo của Đảng Cộng sản; khối đại đoàn kết toàn dân tộc (nền tảng công–nông); đoàn kết gắn bó với cách mạng thế giới** ✓
+- B. Đa đảng đối lập; tư nhân hóa toàn bộ đất đai; cô lập đối ngoại
+- C. Chỉ tập trung phát triển thương mại; dựa vào viện trợ quân sự nước ngoài; bỏ qua công tác tư tưởng
+- D. Quân sự hóa toàn xã hội; xóa bỏ mọi di sản văn hóa dân tộc; đóng cửa biên giới
+- **Đáp án đúng:** **A**
+- **Giải thích:** Giáo trình Chương 3 mục III.3 và SĐTD CHƯƠNG 3.pptx xác định chính xác 3 điều kiện bảo đảm: vai trò lãnh đạo của Đảng, khối đại đoàn kết toàn dân và gắn bó với cách mạng thế giới.

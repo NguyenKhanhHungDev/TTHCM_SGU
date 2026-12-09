@@ -21,20 +21,25 @@
   - Đổi đáp án: ô cũ tự động **khoanh tròn (`⊗`)** để hủy chọn.
   - Chọn lại ô đã hủy: **tô đen cả ô (`■`)**.
   - Đồng bộ hai chiều giữa bảng tô phiếu ở đầu trang và từng câu hỏi bên dưới.
-- **Bộ 19 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm & Trộn đề ngẫu nhiên:**
-  - **12 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
-    - `TTHCM 102` — Đề thi thật HK1 2022–2023 SGU.
-    - `TTHCM 101` — Khôi phục nguyên bản Mã đề 101 SGU (6 câu P1 gốc + 3 bài đọc gốc gồm CNXH, Khái niệm TTHCM, Chánh cương vắn tắt 1930 + tự luận gốc).
-    - `TTHCM 202` — Tổng hợp Đề 2 cuối kỳ SGU đủ 3 bài đọc.
-    - `TTHCM 304` — Đề chuyên sâu các cặp khái niệm dễ nhầm 6 chương.
-    - `TTHCM 305` — Thực chiến SGU #1 (Thầy bói xem voi, Thời kỳ quá độ, Trường Dục Thanh, Biển đảo).
-    - `TTHCM 306` — Thực chiến SGU #2 (Tránh lý luận suông, Ưu điểm CN Mác, Cần Vương 1858, CNH–HĐH).
-    - `TTHCM 307` — Thực chiến SGU #3 (Đảng cầm quyền 1945–1969, Ưu điểm Nho giáo, Phẩm chất cá nhân HCM).
-    - `TTHCM 308` — Thực chiến SGU #4 (Slide Tự luận Ch.4: Vai trò lãnh đạo duy nhất của ĐCSVN vs luận điệu đa đảng).
-    - `TTHCM 309` — Thực chiến SGU #5 (Slide Tự luận Ch.5: Kết hợp sức mạnh dân tộc & sức mạnh thời đại).
-    - `TTHCM 310` — Thực chiến SGU #6 (Slide Tự luận Ch.6: Bồi dưỡng thế hệ trẻ & công dân toàn cầu).
-    - `TTHCM 311` — Luyện đề cương SGU 2023–2024 #1 (Bài đọc Cần–kiệm–liêm–chính, Đại đoàn kết, Nhà nước của dân/do dân/vì dân & tự luận Phòng chống tiêu cực).
-    - `TTHCM 312` — Luyện đề cương SGU 2023–2024 #2 (Di chúc 1969, Phật giáo, Đảng là đạo đức văn minh & tự luận UNESCO 1987).
+- **Bộ 21 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm (ưu tiên Cuối kỳ) & Trộn đề ngẫu nhiên:**
+  - **14 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
+    - *3 Đề thật SGU (ảnh chụp & PDF gốc):*
+      - `TTHCM 102` — Đề thi thật HK1 2022–2023 SGU.
+      - `TTHCM 101` — Khôi phục nguyên bản Mã đề 101 SGU (6 câu P1 gốc + 3 bài đọc gốc gồm CNXH, Khái niệm TTHCM, Chánh cương vắn tắt 1930 + tự luận gốc).
+      - `TTHCM 202` — Tổng hợp Đề 2 cuối kỳ SGU đủ 3 bài đọc.
+    - *9 Đề luyện mô phỏng tổng hợp từ đề/tài liệu ôn tập & slide thảo luận SGU:*
+      - `TTHCM 304` — Đề chuyên sâu các cặp khái niệm dễ nhầm 6 chương.
+      - `TTHCM 305` — Thực chiến SGU #1 (Thầy bói xem voi, Thời kỳ quá độ, Trường Dục Thanh, Biển đảo).
+      - `TTHCM 306` — Thực chiến SGU #2 (Tránh lý luận suông, Ưu điểm CN Mác, Cần Vương 1858, CNH–HĐH).
+      - `TTHCM 307` — Thực chiến SGU #3 (Đảng cầm quyền 1945–1969, Ưu điểm Nho giáo, Phẩm chất cá nhân HCM).
+      - `TTHCM 308` — Thực chiến SGU #4 (Slide Tự luận Ch.4: Vai trò lãnh đạo duy nhất của ĐCSVN vs luận điệu đa đảng).
+      - `TTHCM 309` — Thực chiến SGU #5 (Slide Tự luận Ch.5: Kết hợp sức mạnh dân tộc & sức mạnh thời đại).
+      - `TTHCM 310` — Thực chiến SGU #6 (Slide Tự luận Ch.6: Bồi dưỡng thế hệ trẻ & công dân toàn cầu).
+      - `TTHCM 311` — Luyện đề cương SGU 2023–2024 #1 (Bài đọc Cần–kiệm–liêm–chính, Đại đoàn kết, Nhà nước của dân/do dân/vì dân & tự luận Phòng chống tiêu cực).
+      - `TTHCM 312` — Luyện đề cương SGU 2023–2024 #2 (Di chúc 1969, Phật giáo, Đảng là đạo đức văn minh & tự luận UNESCO 1987).
+    - *2 Đề luyện mô phỏng · theo SĐTD Chương 1–6 (phủ kín 6 nhánh kiến thức trọng tâm trên Sơ đồ tư duy):*
+      - `TTHCM 313` — Đề luyện mô phỏng theo SĐTD #1 (3 nhóm phương pháp nghiên cứu Ch.1, tinh hoa văn hóa phương Tây, 4 đặc trưng XH XHCN, nguyên tắc tập thể lãnh đạo–cá nhân phụ trách, 3 phương thức xây dựng đại đoàn kết, văn hóa phục vụ quần chúng nhân dân).
+      - `TTHCM 314` — Đề luyện mô phỏng theo SĐTD #2 (Cơ sở PPL CNDVBC/CNDVLS, Giá trị TTHCM đối với CMVN & nhân loại, 3 điều kiện bảo đảm mối quan hệ ĐLDT & CNXH, Nhà nước hợp hiến hợp pháp & Đảng là đạo đức/văn minh, 3 phương thức xây dựng đại đoàn kết, mối quan hệ văn hóa–chính trị–kinh tế–xã hội).
   - **7 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — 4 câu P1 + 2 bài đọc P2 + 1 tự luận P3):**
     - `TTHCM 01 (GK)` → `TTHCM 04 (GK)`, `TTHCM 2024 (GK)` (11/2024), `TTHCM 06 (GK)` (bản Studocu phổ biến nhất), và `TTHCM 07 (GK)` (tự luận Ưu điểm nguồn nhân lực).
   - **Trọn bộ tủ Tự luận từ 3 slide thảo luận Chương 1–6 (có nút đổi câu Tự luận trực tiếp ngay trên Phần 3):** Đủ toàn bộ các câu hỏi thảo luận giảng viên SGU kèm Rubric 2,5đ và bài viết mẫu ~220 từ (Tâm đắc nhất, Khách quan vs Chủ quan, Phẩm chất cá nhân, So sánh xây dựng CNXH, Đa đảng đối lập, Suy thoái đạo đức, Phòng chống tiêu cực, Nhà nước pháp quyền, Biển đảo, Sức mạnh dân tộc & quốc tế, UNESCO 1987, Thế hệ trẻ & Công dân toàn cầu, Văn hóa nền tảng/động lực, Nguồn nhân lực).
@@ -66,7 +71,7 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 .
 ├── index.html                         # Bố cục tờ đề thi A4 SGU và thanh điều khiển phòng thi
 ├── styles.css                         # Thiết kế giao diện giấy thi, mực bút xanh/đỏ, responsive & bản in A4
-├── exam-data.js                       # Ngân hàng 15 mã đề chuẩn SGU + 21 tủ tự luận Chương 1–6
+├── exam-data.js                       # Ngân hàng 21 mã đề chuẩn SGU (14 CK + 7 GK) + kho tự luận Chương 1–6
 ├── app.js                             # Logic tô phiếu ×/⊗/■, đồng hồ, dạ quang, đếm từ, chấm điểm & lưu trữ
 ├── Cau_truc_de_thi_cuoi_ky_TTHCM.md   # Tài liệu tổng hợp cấu trúc đề thi cuối kỳ TTHCM SGU
 ├── ngan-hang-cau-hoi/                 # Kho câu hỏi trích xuất & phân loại đầy đủ theo từng mục/chương
@@ -74,6 +79,6 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 │   ├── phan-1-trac-nghiem-theo-chuong/# 6 file trắc nghiệm + hỏi-đáp ôn nhanh (Chương 1 → Chương 6)
 │   ├── phan-2-doc-hieu-doan-van/      # 3 file bài đọc hiểu phân nhóm theo chương
 │   ├── phan-3-tu-luan-va-thao-luan/   # 6 file tự luận & slide thảo luận kèm Rubric + bài mẫu
-│   └── bo-de-thi-that-sgu/            # 2 file tổng hợp trọn bộ 10 đề Cuối kỳ & 5 đề Giữa kỳ SGU
+│   └── bo-de-thi-that-sgu/            # 2 file tổng hợp trọn bộ 14 đề Cuối kỳ & 7 đề Giữa kỳ chuẩn SGU
 └── README.md
 ```

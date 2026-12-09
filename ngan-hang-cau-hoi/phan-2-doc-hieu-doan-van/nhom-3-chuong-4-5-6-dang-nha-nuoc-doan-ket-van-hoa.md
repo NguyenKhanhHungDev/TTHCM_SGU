@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 3: Đảng, Nhà nước, Đại đoàn kết, Văn hóa & Đạo đức (Chương 4–6)
 
-> **Thống kê:** 9 bộ bài đọc hiểu (27 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 12 bộ bài đọc hiểu (36 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -280,3 +280,96 @@
 - D. Cán bộ chỉ phục vụ lợi ích của cơ quan mình công tác
 - **Đáp án đúng:** **B**
 - **Giải thích:** Hồ Chí Minh căn dặn các cơ quan của Chính phủ từ toàn quốc đến các làng đều là công bộc của dân — việc gì lợi cho dân phải hết sức làm, việc gì hại cho dân phải hết sức tránh.
+
+---
+
+## Bài đọc 10 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 313
+
+> Ngay sau khi Cách mạng Tháng Tám năm 1945 thành công, Hồ Chí Minh đã đặc biệt chăm lo xây dựng Nhà nước pháp quyền hợp hiến, hợp pháp. Trong phiên họp đầu tiên của Chính phủ lâm thời (ngày 3/9/1945), Người đề nghị tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu để lập nên Quốc hội và xây dựng Hiến pháp dân chủ. Ngày 6/1/1946, cuộc Tổng tuyển cử đầu tiên diễn ra thắng lợi trong cả nước; tiếp đó Quốc hội khóa I đã thông qua bản Hiến pháp đầu tiên năm 1946, đặt nền móng vững chắc cho Nhà nước hợp hiến, hợp pháp, thượng tôn pháp luật và pháp quyền nhân nghĩa của nước Việt Nam mới.
+
+### Câu 1 *(Mức: Nhận biết)*: Cuộc Tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hòa theo chế độ phổ thông đầu phiếu diễn ra vào ngày nào?
+- A. Ngày 2/9/1945
+- B. Ngày 3/9/1945
+- **C. Ngày 6/1/1946** ✓
+- D. Ngày 19/12/1946
+- **Đáp án đúng:** **C**
+- **Giải thích:** Ngày 6/1/1946 là ngày Tổng tuyển cử đầu tiên trong lịch sử dân tộc Việt Nam, khẳng định tính hợp hiến, hợp pháp của Nhà nước mới.
+
+### Câu 2 *(Mức: Thông hiểu)*: Việc Hồ Chí Minh nhanh chóng tổ chức Tổng tuyển cử (1/1946) và ban hành Hiến pháp đầu tiên (11/1946) nhằm thực hiện yêu cầu nào trong xây dựng Nhà nước pháp quyền?
+- **A. Xây dựng Nhà nước hợp hiến, hợp pháp, có cơ sở pháp lý vững chắc đại diện cho ý chí toàn dân** ✓
+- B. Tạm thời hoãn việc xây dựng hệ thống pháp luật trong thời chiến
+- C. Sao chép nguyên mẫu Hiến pháp phong kiến triều Nguyễn
+- D. Chỉ nhằm phục vụ thủ tục ngoại giao hình thức
+- **Đáp án đúng:** **A**
+- **Giải thích:** Xây dựng Nhà nước hợp hiến, hợp pháp (mục II.2.a trên SĐTD CHƯƠNG 4.pptx) tạo tính chính danh vững chắc trong nước và trên trường quốc tế.
+
+### Câu 3 *(Mức: Vận dụng)*: Ba nội dung cấu thành tư tưởng Hồ Chí Minh về Nhà nước pháp quyền (theo SĐTD Chương 4) gồm:
+- **A. Nhà nước hợp hiến, hợp pháp; Nhà nước thượng tôn pháp luật; Nhà nước pháp quyền nhân nghĩa** ✓
+- B. Nhà nước quân chủ lập hiến; Nhà nước tam quyền phân lập tuyệt đối; Nhà nước phi giai cấp
+- C. Nhà nước chỉ quản lý bằng đức trị; không cần Hiến pháp; tập trung quyền lực tuyệt đối
+- D. Nhà nước của giai cấp tư sản; Nhà nước đa đảng; Nhà nước hành chính mệnh lệnh
+- **Đáp án đúng:** **A**
+- **Giải thích:** SĐTD CHƯƠNG 4.pptx mục II.2 hệ thống rõ 3 nội dung: (a) Nhà nước hợp pháp, hợp hiến; (b) Nhà nước thượng tôn pháp luật; (c) Nhà nước pháp quyền nhân nghĩa.
+
+---
+
+## Bài đọc 11 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 314
+
+> Tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (năm 1960), Chủ tịch Hồ Chí Minh khẳng định: “Đảng ta là đạo đức, là văn minh”. Theo giáo trình, “Đảng là đạo đức” thể hiện trên 3 nội dung: mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người; cương lĩnh, đường lối, chủ trương và mọi hoạt động thực tiễn của Đảng đều nhằm thực hiện mục đích đó; và đội ngũ đảng viên phải luôn thấm nhuần đạo đức cách mạng, suốt đời phấn đấu cho lợi ích của dân, của nước. Đồng thời, “Đảng là văn minh” thể hiện trên 6 nội dung tiêu biểu: Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc; ra đời là tất yếu phù hợp quy luật; luôn trong sạch, vững mạnh; hoạt động trong khuôn khổ Hiến pháp và pháp luật; đội ngũ đảng viên gương mẫu; và Đảng có quan hệ quốc tế trong sáng.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích, nội dung thứ nhất thể hiện “Đảng là đạo đức” là gì?
+- **A. Mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người** ✓
+- B. Đảng có quan hệ quốc tế trong sáng với các nước bạn
+- C. Đảng tổ chức bộ máy hành chính quy mô lớn
+- D. Đảng chú trọng xây dựng trụ sở cơ quan hiện đại
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nội dung thứ nhất của "Đảng là đạo đức" là mục đích tối cao vì giải phóng dân tộc, xã hội, giai cấp và con người, không có lợi ích nào khác ngoài lợi ích của nhân dân.
+
+### Câu 2 *(Mức: Thông hiểu)*: Nội dung nào sau đây thuộc 6 biểu hiện của một “Đảng văn minh” theo tư tưởng Hồ Chí Minh?
+- A. Đảng đứng trên Hiến pháp và pháp luật Nhà nước
+- **B. Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, không phải là tổ chức đứng trên dân tộc** ✓
+- C. Đảng chỉ kết nạp những người thuộc tầng lớp trí thức giàu có
+- D. Đảng khép kín, không giao lưu với các phong trào tiến bộ thế giới
+- **Đáp án đúng:** **B**
+- **Giải thích:** Một Đảng văn minh phải tiêu biểu cho lương tâm, trí tuệ dân tộc, hoạt động trong khuôn khổ Hiến pháp và pháp luật và có quan hệ quốc tế trong sáng.
+
+### Câu 3 *(Mức: Vận dụng)*: Hồ Chí Minh cảnh báo: “Một dân tộc, một đảng và mỗi con người, ngày hôm qua là vĩ đại... không nhất định hôm nay và ngày mai vẫn được mọi người yêu mến và ca ngợi, nếu lòng dạ không trong sáng nữa, nếu sa vào chủ nghĩa cá nhân”. Lời cảnh báo này gắn trực tiếp với yêu cầu nào trong xây dựng Đảng?
+- **A. Đảng phải thường xuyên tự đổi mới, tự chỉnh đốn và đội ngũ đảng viên phải tu dưỡng đạo đức suốt đời** ✓
+- B. Đảng chỉ cần dựa vào truyền thống quá khứ là đủ giữ vững uy tín
+- C. Không cần tiến hành tự phê bình và phê bình khi đất nước hòa bình
+- D. Chỉ cần thay đổi tên gọi của Đảng qua từng giai đoạn
+- **Đáp án đúng:** **A**
+- **Giải thích:** Đây là cơ sở lý luận trực tiếp cho yêu cầu "Đảng phải thường xuyên tự chỉnh đốn" (mục I.2.b trên SĐTD CHƯƠNG 4.pptx).
+
+---
+
+## Bài đọc 12 (Chương 6)
+- *Xuất hiện trong mã đề:* TTHCM 314
+
+> Trong hệ thống quan điểm về văn hóa, Hồ Chí Minh phân tích sâu sắc mối quan hệ biện chứng giữa văn hóa với chính trị, kinh tế và xã hội, đồng thời khẳng định ba vai trò lớn của văn hóa: văn hóa là mục tiêu và động lực của sự nghiệp cách mạng; văn hóa là một mặt trận; và văn hóa phục vụ quần chúng nhân dân. Người nhấn mạnh văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị; phải giải phóng chính trị, giải phóng xã hội thì văn hóa mới được giải phóng, và ngược lại văn hóa phải phục vụ nhiệm vụ chính trị, thúc đẩy phát triển kinh tế và giữ gìn bản sắc văn hóa dân tộc gắn liền với tiếp thu có chọn lọc tinh hoa văn hóa nhân loại.
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích và Sơ đồ tư duy Chương 6, ba vai trò lớn của văn hóa theo tư tưởng Hồ Chí Minh là:
+- **A. Mục tiêu – động lực của cách mạng; là một mặt trận; và phục vụ quần chúng nhân dân** ✓
+- B. Giải trí đơn thuần; thương mại hóa; và tách biệt khỏi chính trị
+- C. Bảo tồn nguyên trạng mọi hủ tục cũ; hạn chế giao lưu; và chỉ dành cho giới hàn lâm
+- D. Thay thế kinh tế; thay thế pháp luật; và thay thế quốc phòng
+- **Đáp án đúng:** **A**
+- **Giải thích:** SĐTD CHƯƠNG 6.pptx mục I.2 hệ thống đúng 3 vai trò: (a) Văn hóa là mục tiêu, động lực; (b) Văn hóa là một mặt trận; (c) Văn hóa phục vụ quần chúng nhân dân.
+
+### Câu 2 *(Mức: Thông hiểu)*: Trong mối quan hệ giữa giữ gìn bản sắc văn hóa dân tộc và tiếp thu văn hóa nhân loại, Hồ Chí Minh chủ trương:
+- **A. Lấy bản sắc văn hóa dân tộc làm gốc, đồng thời tiếp thu có chọn lọc tinh hoa văn hóa nhân loại (“hòa nhập chứ không hòa tan”)** ✓
+- B. Từ bỏ bản sắc truyền thống để Âu hóa toàn diện
+- C. Đóng cửa văn hóa, từ chối mọi giao lưu quốc tế
+- D. Chỉ tiếp thu văn hóa phương Đông, bác bỏ văn hóa phương Tây
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh yêu cầu giữ vững cốt cách văn hóa dân tộc làm nền tảng, đồng thời rộng mở tiếp thu cái hay, cái đẹp của văn hóa nhân loại để làm giàu cho văn hóa Việt Nam.
+
+### Câu 3 *(Mức: Vận dụng)*: Trong mối quan hệ giữa văn hóa với kinh tế theo tư tưởng Hồ Chí Minh, nhận định nào sau đây là ĐÚNG?
+- **A. Kinh tế phát triển tạo cơ sở vật chất cho văn hóa phát triển, ngược lại văn hóa tác động tích cực thúc đẩy kinh tế phát triển bền vững** ✓
+- B. Kinh tế và văn hóa hoàn toàn không tác động qua lại lẫn nhau
+- C. Chỉ khi nào trở thành nước giàu mới cần quan tâm xây dựng văn hóa
+- D. Văn hóa kìm hãm tốc độ phát triển của kinh tế hiện đại
+- **Đáp án đúng:** **A**
+- **Giải thích:** Kinh tế thuộc cơ sở hạ tầng tạo tiền đề vật chất cho xây dựng văn hóa; còn văn hóa (kiến trúc thượng tầng) tác động mạnh mẽ trở lại, định hướng và tạo động lực cho kinh tế phát triển bền vững.

@@ -62,6 +62,25 @@ Tuy nhiên, nước ta cũng đối mặt với không ít khó khăn, thách th
 ---
 
 ## Đề 4
+- **Nguồn:** TTHCM 313
+
+**Đề bài:**
+> So sánh điểm giống và khác nhau về điều kiện, đặc điểm xây dựng chủ nghĩa xã hội và con đường quá độ đi lên CNXH lúc sinh thời của Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam?
+
+**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
+1. **(0,75đ)** Chỉ ra điểm giống nhau cốt lõi (kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, do Đảng lãnh đạo, nhân dân làm chủ, hướng tới dân giàu nước mạnh).
+2. **(1đ)** Phân tích rõ điểm khác nhau về bối cảnh lịch sử (thời HCM: chiến tranh, đất nước chia cắt, kinh tế bao cấp, có hệ thống XHCN; hiện nay: hòa bình thống nhất, kinh tế thị trường định hướng XHCN, hội nhập quốc tế và Cách mạng 4.0).
+3. **(0,75đ)** Rút ra ý nghĩa vận dụng sáng tạo và liên hệ trách nhiệm sinh viên trong ~250 từ.
+
+**Bài viết mẫu tham khảo (~220 từ):**
+
+So sánh công cuộc xây dựng chủ nghĩa xã hội và thời kỳ quá độ lúc sinh thời Chủ tịch Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam, có thể thấy rõ cả sự kế thừa nhất quán lẫn những biến đổi sâu sắc về bối cảnh.
+
+Về điểm giống nhau, cả hai giai đoạn đều kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, lấy nhân dân làm trung tâm và hướng tới dân giàu, nước mạnh, công bằng, hạnh phúc. Tuy nhiên, điểm khác biệt về điều kiện lịch sử rất rõ rệt: lúc sinh thời Hồ Chí Minh, đất nước còn bị chia cắt, miền Bắc vừa xây dựng CNXH vừa chi viện tiền tuyến miền Nam trong chiến tranh ác liệt, cơ chế kinh tế kế hoạch hóa tập trung và có sự viện trợ từ hệ thống XHCN thế giới. Ngược lại, Việt Nam hiện nay xây dựng CNXH trong điều kiện hòa bình, thống nhất, phát triển kinh tế thị trường định hướng XHCN, hội nhập kinh tế quốc tế sâu rộng và đối mặt trực tiếp với chuyển đổi số, trí tuệ nhân tạo cũng như cạnh tranh toàn cầu gay gắt. Sự so sánh ấy giúp tôi hiểu rõ cần vận dụng sáng tạo tư tưởng Hồ Chí Minh phù hợp thực tiễn mới, chủ động học tập công nghệ và đổi mới tư duy để đóng góp vào sự phát triển đất nước.
+
+---
+
+## Đề 5
 - **Nguồn:** TTHCM 02 (GK)
 
 **Đề bài:**
@@ -80,7 +99,7 @@ Song song đó, Việt Nam cũng phải đối mặt với nhiều khó khăn, t
 
 ---
 
-## Đề 5
+## Đề 6
 - **Nguồn:** TTHCM 03 (GK)
 
 **Đề bài:**
@@ -99,7 +118,7 @@ Với trách nhiệm của bản thân, tôi chủ động tìm hiểu kiến th
 
 ---
 
-## Đề 6
+## Đề 7
 - **Nguồn:** TTHCM 04 (GK)
 
 **Đề bài:**
@@ -118,7 +137,7 @@ Trước hết là thách thức về chất lượng nguồn nhân lực: tỷ 
 
 ---
 
-## Đề 7
+## Đề 8
 - **Nguồn:** TTHCM 2024 (GK)
 
 **Đề bài:**
@@ -134,22 +153,3 @@ Trước hết là thách thức về chất lượng nguồn nhân lực: tỷ 
 Con đường cách mạng “độc lập dân tộc gắn liền với chủ nghĩa xã hội” do Chủ tịch Hồ Chí Minh lựa chọn là một quyết định mang tầm vóc lịch sử, giải quyết triệt để cuộc khủng hoảng về đường lối cứu nước đầu thế kỷ XX. Dưới ánh sáng tư tưởng của Người, độc lập dân tộc là điều kiện tiên quyết để tiến lên chủ nghĩa xã hội; ngược lại, chỉ có chủ nghĩa xã hội mới bảo đảm giữ vững nền độc lập thật sự và mang lại cơm no, áo ấm, hạnh phúc bền vững cho mọi tầng lớp nhân dân.
 
 Thực tiễn lịch sử Việt Nam từ Cách mạng Tháng Tám 1945, đại thắng mùa Xuân 1975 đến gần 40 năm Đổi mới đã khẳng định sức sống mãnh liệt của con đường ấy: đất nước giữ vững ổn định chính trị, bảo vệ vững chắc chủ quyền, kinh tế phát triển năng động, đời sống nhân dân cải thiện rõ rệt và vị thế quốc tế ngày càng nâng cao. Với tư cách sinh viên hôm nay, tôi càng trân trọng giá trị của hòa bình và độc lập, quyết tâm học tập làm chủ khoa học – công nghệ, sống có lý tưởng và trách nhiệm để góp phần xây dựng nước Việt Nam ngày càng giàu mạnh, văn minh.
-
----
-
-## Đề 8
-- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
-
-**Đề bài:**
-> So sánh điểm giống và khác nhau về điều kiện, đặc điểm xây dựng chủ nghĩa xã hội và con đường quá độ đi lên CNXH lúc sinh thời của Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam?
-
-**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
-1. **(0,75đ)** Chỉ ra điểm giống nhau cốt lõi (kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, lấy chủ nghĩa Mác – Lênin và TTHCM làm nền tảng, xây dựng xã hội dân giàu nước mạnh, do Đảng lãnh đạo, nhân dân làm chủ).
-2. **(1đ)** Phân tích rõ điểm khác nhau về bối cảnh và điều kiện (thời HCM: đất nước chia cắt, chiến tranh ác liệt, kinh tế bao cấp, hệ thống XHCN thế giới còn tồn tại; hiện nay: hòa bình thống nhất, kinh tế thị trường định hướng XHCN, hội nhập quốc tế sâu rộng, Cách mạng công nghiệp 4.0).
-3. **(0,75đ)** Rút ra ý nghĩa kế thừa – vận dụng sáng tạo và liên hệ trách nhiệm sinh viên hiện nay, trình bày gọn ~250 từ.
-
-**Bài viết mẫu tham khảo (~220 từ):**
-
-So sánh công cuộc xây dựng chủ nghĩa xã hội và thời kỳ quá độ lúc sinh thời Chủ tịch Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam, có thể thấy rõ cả sự kế thừa nhất quán lẫn những biến đổi sâu sắc về bối cảnh.
-
-Về điểm giống nhau, cả hai giai đoạn đều kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, lấy nhân dân làm trung tâm và hướng tới dân giàu, nước mạnh, công bằng, hạnh phúc. Tuy nhiên, điểm khác biệt về điều kiện lịch sử rất rõ rệt: lúc sinh thời Hồ Chí Minh, đất nước còn bị chia cắt, miền Bắc vừa xây dựng CNXH vừa chi viện tiền tuyến miền Nam trong chiến tranh ác liệt, cơ chế kinh tế kế hoạch hóa tập trung và có sự viện trợ từ hệ thống XHCN thế giới. Ngược lại, Việt Nam hiện nay xây dựng CNXH trong điều kiện hòa bình, thống nhất, phát triển kinh tế thị trường định hướng XHCN, hội nhập kinh tế quốc tế sâu rộng và đối mặt trực tiếp với chuyển đổi số, trí tuệ nhân tạo cũng như cạnh tranh toàn cầu gay gắt. Sự so sánh ấy giúp tôi hiểu rõ cần vận dụng sáng tạo tư tưởng Hồ Chí Minh phù hợp thực tiễn mới, chủ động học tập công nghệ và đổi mới tư duy để đóng góp vào sự phát triển đất nước.

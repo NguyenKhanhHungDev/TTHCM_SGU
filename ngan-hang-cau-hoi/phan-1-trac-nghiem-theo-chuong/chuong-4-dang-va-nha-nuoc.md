@@ -1,6 +1,6 @@
 # Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân
 
-> **Thống kê:** 11 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 13 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -104,6 +104,24 @@
   - D. Đại hội đại biểu toàn quốc lần thứ II năm 1951
 - **Đáp án đúng:** **B**
 - **Giải thích:** Tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (1960), Hồ Chí Minh khẳng định: "Đảng ta là đạo đức, là văn minh, là thống nhất, độc lập, là hòa bình ấm no".
+
+### Câu 12: Trong các nguyên tắc tổ chức, sinh hoạt Đảng theo tư tưởng Hồ Chí Minh, nguyên tắc nào gắn với luận điểm “Tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung”?
+- *Nguồn xuất hiện:* TTHCM 313
+  - **A. Tập thể lãnh đạo, cá nhân phụ trách** ✓
+  - B. Tự phê bình và phê bình
+  - C. Đoàn kết thống nhất trong Đảng
+  - D. Kỷ luật nghiêm minh, tự giác
+- **Đáp án đúng:** **A**
+- **Giải thích:** Nguyên tắc "Tập thể lãnh đạo, cá nhân phụ trách" kết hợp trí tuệ tập thể (dân chủ) với trách nhiệm rạch ròi của từng cá nhân (tập trung), chống độc đoán chuyên quyền lẫn dựa dẫm ỷ lại.
+
+### Câu 13: Theo Sơ đồ tư duy Chương 4 và giáo trình TTHCM (2021), luận điểm “Đảng là đạo đức” và “Đảng là văn minh” lần lượt được thể hiện qua bao nhiêu nội dung?
+- *Nguồn xuất hiện:* TTHCM 314
+  - A. Đảng là đạo đức gồm 2 nội dung; Đảng là văn minh gồm 4 nội dung
+  - **B. Đảng là đạo đức gồm 3 nội dung; Đảng là văn minh gồm 6 nội dung** ✓
+  - C. Đảng là đạo đức gồm 4 nội dung; Đảng là văn minh gồm 5 nội dung
+  - D. Đảng là đạo đức gồm 5 nội dung; Đảng là văn minh gồm 3 nội dung
+- **Đáp án đúng:** **B**
+- **Giải thích:** SĐTD CHƯƠNG 4.pptx mục I.2.a ghi rõ: Đảng là đạo đức (3 nội dung) và Đảng là văn minh (6 nội dung).
 
 ---
 

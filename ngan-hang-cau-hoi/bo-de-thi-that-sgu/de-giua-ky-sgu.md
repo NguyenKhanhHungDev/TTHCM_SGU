@@ -1,12 +1,13 @@
 # Tổng hợp 7 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — Đầy đủ đáp án)
 
-> **Tổng số:** 7 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU).
+> **Tổng số:** 7 đề hoàn chỉnh chuẩn thang điểm 10,0 của Trường Đại học Sài Gòn (SGU) (100% đề thật SGU).
 
 ---
 
 ## 1. TTHCM 01 (GK) — Mã đề GK-01 (Đề Giữa kỳ thật SGU — 30 phút)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ — Mã đề TTHCM 01 (Chương 1–3)
-- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU Mã đề TTHCM 01 (30 phút): 4 câu Phần 1, Bài đọc 1858 (Nguyễn Trung Trực), Bài đọc Trường Dục Thanh và Tự luận Nguồn nhân lực.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 01 (khoảng 2021–2023).
 
 ### Bảng đáp án nhanh
 
@@ -96,8 +97,9 @@
 ---
 
 ## 2. TTHCM 02 (GK) — Mã đề GK-02 (Đề Giữa kỳ thật SGU — 30 phút)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ — Mã đề TTHCM 02 (Chương 1–3)
-- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU Mã đề TTHCM 02 (30 phút): 4 câu Phần 1, Bài đọc Bước ngoặt 1920, Bài đọc Nho giáo – Tôn Trung Sơn và Tự luận Thời kỳ quá độ.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 02 (khoảng 2021–2023).
 
 ### Bảng đáp án nhanh
 
@@ -187,8 +189,9 @@
 ---
 
 ## 3. TTHCM 03 (GK) — Mã đề GK-03 (Đề Giữa kỳ thật SGU — 30 phút)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ — Mã đề TTHCM 03 (Chương 1–3)
-- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU Mã đề TTHCM 03 (30 phút): 4 câu Phần 1, Bài đọc Bước ngoặt 1920, Bài đọc 1858 (Trương Định & Nhà Nguyễn) và Tự luận Biển đảo.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 03 (khoảng 2021–2023).
 
 ### Bảng đáp án nhanh
 
@@ -278,8 +281,9 @@
 ---
 
 ## 4. TTHCM 04 (GK) — Mã đề GK-04 (Đề Giữa kỳ thật SGU — 30 phút)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ — Mã đề TTHCM 04 (Chương 1–3)
-- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU Mã đề TTHCM 04 (30 phút): 4 câu Phần 1 (có câu tránh “lý luận suông”), Bài đọc Cần Vương 1858, Bài đọc Nho giáo và Tự luận Khó khăn CNH–HĐH.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — Mã đề TTHCM 04 (khoảng 2021–2023).
 
 ### Bảng đáp án nhanh
 
@@ -369,8 +373,9 @@
 ---
 
 ## 5. TTHCM 2024 (GK) — Mã đề GK-05 (Đề Giữa kỳ thật SGU 11/2024 — 30 phút)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ — Học kỳ I năm học 2024–2025
-- **Mô tả:** Nguyên bản đề Giữa kỳ SGU tháng 11/2024 (30 phút): Hạt nhân cốt lõi, Ưu điểm CN Mác, Đối tượng nghiên cứu, Tầng 1 Bảo tàng HCM (Bến Nhà Rồng), Bài đọc Khái niệm TTHCM & Thời kỳ quá độ.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — HK1 năm học 2024–2025 (ảnh chụp ngày 12/11/2024).
 
 ### Bảng đáp án nhanh
 
@@ -460,8 +465,9 @@
 ---
 
 ## 6. TTHCM 06 (GK) — Mã đề GK-06 (Đề Giữa kỳ thật SGU — Bản Studocu)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ SGU — Bản Studocu & ảnh đề giấy #1
-- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU xuất hiện phổ biến trên Studocu (Trước 1911, Năm 1991, Cương lĩnh đầu tiên, Xuất phát từ một nước lạc hậu) + Bài đọc Khái niệm TTHCM & Cần Vương 1858.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — bản phổ biến trên Studocu & ảnh đề giấy (khoảng 2021–2023).
 
 ### Bảng đáp án nhanh
 
@@ -551,8 +557,9 @@
 ---
 
 ## 7. TTHCM 07 (GK) — Mã đề GK-07 (Đề Giữa kỳ thật SGU — Ưu điểm nhân lực)
+- **Phân loại nguồn:** **Đề thật SGU**
 - **Hình thức:** ĐỀ KIỂM TRA GIỮA KÌ · Thời gian: **30 phút** · Kiểm tra Giữa kỳ SGU — Bản đề giấy thật #2
-- **Mô tả:** Nguyên bản tờ đề Giữa kỳ SGU #2 (1991, Bạo lực cách mạng, Đảng cầm quyền 1945–1969, Hạnh phúc cho nhân dân) + Bài đọc 1920, Nho giáo và Tự luận Ưu điểm nguồn nhân lực.
+- **Ghi chú nguồn gốc:** Nguyên bản tờ đề Kiểm tra Giữa kỳ thật SGU — bản đề giấy #2 (khoảng 2021–2023, tự luận Ưu điểm nguồn nhân lực).
 
 ### Bảng đáp án nhanh
 
