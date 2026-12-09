@@ -31,7 +31,7 @@
 - C. Trình độ phát triển của nền kinh tế
 - D. Xóa bỏ hoàn toàn mọi thành phần kinh tế tư nhân
 - **Đáp án đúng:** **A**
-- **Giải thích:** Theo tư tưởng Hồ Chí Minh, chế độ chính trị dân chủ — bảo đảm nhân dân là chủ và làm chủ dưới sự lãnh đạo của Đảng — là nhân tố quyết định định hướng và động lực xây dựng CNXH.
+- **Giải thích:** Theo tư tưởng Hồ Chí Minh, chế độ chính trị dân chủ — bảo đảm nhân dân là chủ và làm chủ dưới sự lãnh đạo của Đảng — là nhân tố quyết định định hướng và huy động động lực xây dựng CNXH. (Lưu ý: trong bản PDF ôn tập sinh viên có nguồn khoanh C theo góc độ cơ sở vật chất kinh tế, nên cần đọc kỹ mạch ngữ liệu đi kèm trong đề).
 
 ---
 
@@ -93,7 +93,7 @@
 - C. Trình độ phát triển của nền kinh tế
 - D. Xóa bỏ chế độ tư hữu về tư liệu sản xuất
 - **Đáp án đúng:** **A**
-- **Giải thích:** Chế độ chính trị dân chủ (nhân dân làm chủ dưới sự lãnh đạo của Đảng) là nhân tố quyết định định hướng và động lực xây dựng CNXH.
+- **Giải thích:** Chế độ chính trị dân chủ (nhân dân làm chủ dưới sự lãnh đạo của Đảng) là nhân tố quyết định định hướng và động lực xây dựng CNXH theo tư tưởng Hồ Chí Minh. (Lưu ý: trong bản PDF ôn tập sinh viên có nơi khoanh C theo góc nhìn cơ sở vật chất kinh tế, nên cần đối chiếu kỹ ngữ liệu bài đọc).
 
 ---
 

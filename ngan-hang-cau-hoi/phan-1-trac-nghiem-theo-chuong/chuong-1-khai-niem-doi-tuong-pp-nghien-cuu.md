@@ -116,12 +116,12 @@
 
 ### Câu 13: Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
 - *Nguồn xuất hiện:* TTHCM 2024 (GK)
-  - **A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964** ✓
+  - A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964
   - B. Bác Hồ với miền Nam – miền Nam với Bác Hồ
-  - C. Hồ Chí Minh và học tập suốt đời
+  - **C. Hồ Chí Minh và học tập suốt đời** ✓
   - D. Phòng tưởng niệm Chủ tịch Hồ Chí Minh
-- **Đáp án đúng:** **A**
-- **Giải thích:** Tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), chiếc xe ôtô Peugeot 404 do kiều bào gửi tặng năm 1964 được trưng bày ở tầng trệt, không phải tầng 1 (lầu 1 — nơi đặt Phòng tưởng niệm và các chuyên đề).
+- **Đáp án đúng:** **C**
+- **Giải thích:** Theo cách đánh số tầng chính thức tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), Tầng 1 (tầng trệt) gồm Phòng tưởng niệm Chủ tịch Hồ Chí Minh, trưng bày xe ôtô Peugeot 404 (1964) và chuyên đề "Bác Hồ với miền Nam – miền Nam với Bác Hồ"; còn nội dung "Hồ Chí Minh và học tập suốt đời" KHÔNG nằm ở Tầng 1 (đối chiếu đúng với bài chữa đề thật SGU tháng 11/2024).
 
 ---
 

@@ -465,7 +465,7 @@ window.TTHCM_EXAM_BANK = {
               ],
               correct: 0,
               explanation:
-                "Theo tư tưởng Hồ Chí Minh, chế độ chính trị dân chủ — bảo đảm nhân dân là chủ và làm chủ dưới sự lãnh đạo của Đảng — là nhân tố quyết định định hướng và động lực xây dựng CNXH.",
+                "Theo tư tưởng Hồ Chí Minh, chế độ chính trị dân chủ — bảo đảm nhân dân là chủ và làm chủ dưới sự lãnh đạo của Đảng — là nhân tố quyết định định hướng và huy động động lực xây dựng CNXH. (Lưu ý: trong bản PDF ôn tập sinh viên có nguồn khoanh C theo góc độ cơ sở vật chất kinh tế, nên cần đọc kỹ mạch ngữ liệu đi kèm trong đề).",
             },
           ],
         },
@@ -501,9 +501,9 @@ window.TTHCM_EXAM_BANK = {
                 "Con đường cách mạng giải phóng dân tộc",
                 "Con đường cách mạng vô sản giải phóng giai cấp",
               ],
-              correct: 1,
+              correct: 0,
               explanation:
-                "Hồ Chí Minh vận dụng sáng tạo học thuyết cách mạng vô sản vào điều kiện nước thuộc địa thành con đường cách mạng vô sản giải phóng dân tộc.",
+                "Cần phân biệt kỹ câu chữ: NỀN TẢNG lý luận từ chủ nghĩa Mác – Lênin mà Hồ Chí Minh dựa vào là \"Con đường cách mạng vô sản\"; còn con đường cách mạng do Hồ Chí Minh SÁNG TẠO RA cho Việt Nam là \"Con đường cách mạng vô sản giải phóng dân tộc\".",
             },
             {
               id: "ck101-r2-q3",
@@ -737,9 +737,9 @@ window.TTHCM_EXAM_BANK = {
                 "Con đường giải phóng dân tộc",
                 "Con đường Cách mạng vô sản giải phóng giai cấp",
               ],
-              correct: 1,
+              correct: 0,
               explanation:
-                "Hồ Chí Minh xây dựng con đường Cách mạng vô sản giải phóng dân tộc phù hợp với điều kiện nước thuộc địa nửa phong kiến.",
+                "Phân biệt câu bẫy hay gặp ở SGU: hỏi \"trên nền tảng\" (xuất phát từ lý luận Mác – Lênin) chọn \"Con đường Cách mạng vô sản\"; còn hỏi \"con đường cách mạng do HCM sáng tạo ra là\" chọn \"Con đường cách mạng vô sản giải phóng dân tộc\".",
             },
             {
               id: "ck202-r1-q3",
@@ -807,7 +807,7 @@ window.TTHCM_EXAM_BANK = {
               ],
               correct: 0,
               explanation:
-                "Chế độ chính trị dân chủ (nhân dân làm chủ dưới sự lãnh đạo của Đảng) là nhân tố quyết định định hướng và động lực xây dựng CNXH.",
+                "Chế độ chính trị dân chủ (nhân dân làm chủ dưới sự lãnh đạo của Đảng) là nhân tố quyết định định hướng và động lực xây dựng CNXH theo tư tưởng Hồ Chí Minh. (Lưu ý: trong bản PDF ôn tập sinh viên có nơi khoanh C theo góc nhìn cơ sở vật chất kinh tế, nên cần đối chiếu kỹ ngữ liệu bài đọc).",
             },
           ],
         },
@@ -3425,16 +3425,16 @@ window.TTHCM_EXAM_BANK = {
           id: "gk03-p1-2",
           chapter: "Chương 3",
           question:
-            "Đặc điểm (khó khăn lớn nhất) của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:",
+            "Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:",
           options: [
             "Bị chiến tranh tàn phá",
             "Không trải qua chế độ tư bản chủ nghĩa",
             "Bị các nước tư bản bao vây cô lập",
-            "Xuất phát từ một nước nông nghiệp lạc hậu",
+            "Xuất phát từ một nước lạc hậu",
           ],
           correct: 3,
           explanation:
-            "Trong đề thi SGU, phương án nhấn mạnh xuất phát điểm từ một nước nông nghiệp lạc hậu (không qua TBCN) là khó khăn/đặc điểm lớn nhất của nước ta khi bước vào thời kỳ quá độ.",
+            "Lưu ý 2 biến thể câu hỏi SGU: khi hỏi \"Khó khăn lớn nhất\" chọn \"Xuất phát từ một nước lạc hậu\"; còn khi đề hỏi ngắn \"Đặc điểm của Việt Nam trong thời kì quá độ lên CNXH là\" (như bản Giải Đề E) thì nhiều lớp khoanh \"Không trải qua chế độ tư bản chủ nghĩa\" — cả hai đều là hai vế của câu kinh điển trong giáo trình.",
         },
         {
           id: "gk03-p1-3",
@@ -3883,9 +3883,9 @@ window.TTHCM_EXAM_BANK = {
             "Hồ Chí Minh và học tập suốt đời",
             "Phòng tưởng niệm Chủ tịch Hồ Chí Minh",
           ],
-          correct: 0,
+          correct: 2,
           explanation:
-            "Tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), chiếc xe ôtô Peugeot 404 do kiều bào gửi tặng năm 1964 được trưng bày ở tầng trệt, không phải tầng 1 (lầu 1 — nơi đặt Phòng tưởng niệm và các chuyên đề).",
+            "Theo cách đánh số tầng chính thức tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), Tầng 1 (tầng trệt) gồm Phòng tưởng niệm Chủ tịch Hồ Chí Minh, trưng bày xe ôtô Peugeot 404 (1964) và chuyên đề \"Bác Hồ với miền Nam – miền Nam với Bác Hồ\"; còn nội dung \"Hồ Chí Minh và học tập suốt đời\" KHÔNG nằm ở Tầng 1 (đối chiếu đúng với bài chữa đề thật SGU tháng 11/2024).",
         },
       ],
       part2: [

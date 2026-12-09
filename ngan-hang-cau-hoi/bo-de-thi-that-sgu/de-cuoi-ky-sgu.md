@@ -147,7 +147,7 @@
 | Phần 2 — Bài đọc 1 | Câu 2 | **B** | 0,5đ |
 | Phần 2 — Bài đọc 1 | Câu 3 | **A** | 0,5đ |
 | Phần 2 — Bài đọc 2 | Câu 1 | **B** | 0,5đ |
-| Phần 2 — Bài đọc 2 | Câu 2 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 2 | Câu 2 | **A** | 0,5đ |
 | Phần 2 — Bài đọc 2 | Câu 3 | **B** | 0,5đ |
 | Phần 2 — Bài đọc 3 | Câu 1 | **A** | 0,5đ |
 | Phần 2 — Bài đọc 3 | Câu 2 | **B** | 0,5đ |
@@ -219,8 +219,8 @@
   - C. Tinh hoa văn hóa nhân loại
   - D. Truyền thống của quê hương và gia đình
 - **Câu 2 (0,5đ):** Hồ Chí Minh sáng tạo ra con đường cách mạng Việt Nam trên nền tảng lý luận của chủ nghĩa Mác – Lênin về:
-  - A. Con đường cách mạng vô sản
-  - **B. Con đường cách mạng vô sản giải phóng dân tộc** ✓
+  - **A. Con đường cách mạng vô sản** ✓
+  - B. Con đường cách mạng vô sản giải phóng dân tộc
   - C. Con đường cách mạng giải phóng dân tộc
   - D. Con đường cách mạng vô sản giải phóng giai cấp
 - **Câu 3 (0,5đ):** Tư tưởng Hồ Chí Minh chứa đựng giá trị tư tưởng của những giai cấp nào dưới đây?
@@ -269,7 +269,7 @@
 | Phần 1 (Chương 5) | Câu 5 | **B** | 0,5đ |
 | Phần 1 (Chương 6) | Câu 6 | **C** | 0,5đ |
 | Phần 2 — Bài đọc 1 | Câu 1 | **D** | 0,5đ |
-| Phần 2 — Bài đọc 1 | Câu 2 | **B** | 0,5đ |
+| Phần 2 — Bài đọc 1 | Câu 2 | **A** | 0,5đ |
 | Phần 2 — Bài đọc 1 | Câu 3 | **B** | 0,5đ |
 | Phần 2 — Bài đọc 2 | Câu 1 | **C** | 0,5đ |
 | Phần 2 — Bài đọc 2 | Câu 2 | **B** | 0,5đ |
@@ -325,8 +325,8 @@
   - C. Tinh hoa văn hóa nhân loại
   - **D. Các giá trị truyền thống dân tộc** ✓
 - **Câu 2 (0,5đ):** Hồ Chí Minh sáng tạo ra con đường Cách mạng Việt Nam trên nền tảng:
-  - A. Con đường Cách mạng vô sản
-  - **B. Con đường Cách mạng vô sản giải phóng dân tộc** ✓
+  - **A. Con đường Cách mạng vô sản** ✓
+  - B. Con đường Cách mạng vô sản giải phóng dân tộc
   - C. Con đường giải phóng dân tộc
   - D. Con đường Cách mạng vô sản giải phóng giai cấp
 - **Câu 3 (0,5đ):** Tư tưởng Hồ Chí Minh chứa đựng giá trị tư tưởng của giai cấp nào dưới đây?

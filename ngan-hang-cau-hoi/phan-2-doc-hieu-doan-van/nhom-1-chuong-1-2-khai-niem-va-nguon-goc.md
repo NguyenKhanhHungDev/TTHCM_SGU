@@ -49,12 +49,12 @@
 - **Giải thích:** Trong khi chủ nghĩa Mác – Lênin quyết định bản chất cách mạng và khoa học, các giá trị truyền thống tốt đẹp của dân tộc tạo nên nét đặc sắc và sáng tạo mang bản sắc Việt Nam.
 
 ### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh sáng tạo ra con đường cách mạng Việt Nam trên nền tảng lý luận của chủ nghĩa Mác – Lênin về:
-- A. Con đường cách mạng vô sản
-- **B. Con đường cách mạng vô sản giải phóng dân tộc** ✓
+- **A. Con đường cách mạng vô sản** ✓
+- B. Con đường cách mạng vô sản giải phóng dân tộc
 - C. Con đường cách mạng giải phóng dân tộc
 - D. Con đường cách mạng vô sản giải phóng giai cấp
-- **Đáp án đúng:** **B**
-- **Giải thích:** Hồ Chí Minh vận dụng sáng tạo học thuyết cách mạng vô sản vào điều kiện nước thuộc địa thành con đường cách mạng vô sản giải phóng dân tộc.
+- **Đáp án đúng:** **A**
+- **Giải thích:** Cần phân biệt kỹ câu chữ: NỀN TẢNG lý luận từ chủ nghĩa Mác – Lênin mà Hồ Chí Minh dựa vào là "Con đường cách mạng vô sản"; còn con đường cách mạng do Hồ Chí Minh SÁNG TẠO RA cho Việt Nam là "Con đường cách mạng vô sản giải phóng dân tộc".
 
 ### Câu 3 *(Mức: Vận dụng)*: Tư tưởng Hồ Chí Minh chứa đựng giá trị tư tưởng của những giai cấp nào dưới đây?
 - A. Giai cấp công nhân
@@ -80,12 +80,12 @@
 - **Giải thích:** Các giá trị truyền thống tốt đẹp của dân tộc Việt Nam là tiền đề lý luận trực tiếp tạo nên nét đặc sắc, bản sắc riêng của tư tưởng Hồ Chí Minh.
 
 ### Câu 2 *(Mức: Thông hiểu)*: Hồ Chí Minh sáng tạo ra con đường Cách mạng Việt Nam trên nền tảng:
-- A. Con đường Cách mạng vô sản
-- **B. Con đường Cách mạng vô sản giải phóng dân tộc** ✓
+- **A. Con đường Cách mạng vô sản** ✓
+- B. Con đường Cách mạng vô sản giải phóng dân tộc
 - C. Con đường giải phóng dân tộc
 - D. Con đường Cách mạng vô sản giải phóng giai cấp
-- **Đáp án đúng:** **B**
-- **Giải thích:** Hồ Chí Minh xây dựng con đường Cách mạng vô sản giải phóng dân tộc phù hợp với điều kiện nước thuộc địa nửa phong kiến.
+- **Đáp án đúng:** **A**
+- **Giải thích:** Phân biệt câu bẫy hay gặp ở SGU: hỏi "trên nền tảng" (xuất phát từ lý luận Mác – Lênin) chọn "Con đường Cách mạng vô sản"; còn hỏi "con đường cách mạng do HCM sáng tạo ra là" chọn "Con đường cách mạng vô sản giải phóng dân tộc".
 
 ### Câu 3 *(Mức: Vận dụng)*: Tư tưởng Hồ Chí Minh chứa đựng giá trị tư tưởng của giai cấp nào dưới đây?
 - A. Công nhân

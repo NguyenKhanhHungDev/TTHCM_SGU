@@ -215,11 +215,11 @@
   - B. Năm 1986
   - **C. Năm 1991** ✓
   - D. Năm 1969
-- **Câu 2:** Đặc điểm (khó khăn lớn nhất) của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
+- **Câu 2:** Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
   - A. Bị chiến tranh tàn phá
   - B. Không trải qua chế độ tư bản chủ nghĩa
   - C. Bị các nước tư bản bao vây cô lập
-  - **D. Xuất phát từ một nước nông nghiệp lạc hậu** ✓
+  - **D. Xuất phát từ một nước lạc hậu** ✓
 - **Câu 3:** Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy thời kỳ?
   - A. Hai thời kỳ
   - B. Ba thời kỳ
@@ -379,7 +379,7 @@
 | Phần 1 (Chương 1) | Câu 1 | **C** | 0,75đ |
 | Phần 1 (Chương 2) | Câu 2 | **A** | 0,75đ |
 | Phần 1 (Chương 1) | Câu 3 | **C** | 0,75đ |
-| Phần 1 (Chương 1) | Câu 4 | **A** | 0,75đ |
+| Phần 1 (Chương 1) | Câu 4 | **C** | 0,75đ |
 | Phần 2 — Bài đọc 1 | Câu 1 | **B** | 0,5đ |
 | Phần 2 — Bài đọc 1 | Câu 2 | **D** | 0,75đ |
 | Phần 2 — Bài đọc 1 | Câu 3 | **D** | 1đ |
@@ -408,9 +408,9 @@
   - **C. Hệ thống các quan điểm lý luận của Hồ Chí Minh** ✓
   - D. Cuộc đời, sự nghiệp Hồ Chí Minh
 - **Câu 4:** Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
-  - **A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964** ✓
+  - A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964
   - B. Bác Hồ với miền Nam – miền Nam với Bác Hồ
-  - C. Hồ Chí Minh và học tập suốt đời
+  - **C. Hồ Chí Minh và học tập suốt đời** ✓
   - D. Phòng tưởng niệm Chủ tịch Hồ Chí Minh
 
 **PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**

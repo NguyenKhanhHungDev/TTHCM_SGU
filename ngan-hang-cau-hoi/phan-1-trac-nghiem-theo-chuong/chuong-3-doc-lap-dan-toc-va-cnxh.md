@@ -114,14 +114,14 @@
 - **Đáp án đúng:** **B**
 - **Giải thích:** Hồ Chí Minh vốn yêu chuộng hòa bình, chỉ sử dụng bạo lực cách mạng "khi kẻ thù buộc chúng ta phải sử dụng bạo lực".
 
-### Câu 13: Đặc điểm (khó khăn lớn nhất) của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
+### Câu 13: Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
 - *Nguồn xuất hiện:* TTHCM 03 (GK)
   - A. Bị chiến tranh tàn phá
   - B. Không trải qua chế độ tư bản chủ nghĩa
   - C. Bị các nước tư bản bao vây cô lập
-  - **D. Xuất phát từ một nước nông nghiệp lạc hậu** ✓
+  - **D. Xuất phát từ một nước lạc hậu** ✓
 - **Đáp án đúng:** **D**
-- **Giải thích:** Trong đề thi SGU, phương án nhấn mạnh xuất phát điểm từ một nước nông nghiệp lạc hậu (không qua TBCN) là khó khăn/đặc điểm lớn nhất của nước ta khi bước vào thời kỳ quá độ.
+- **Giải thích:** Lưu ý 2 biến thể câu hỏi SGU: khi hỏi "Khó khăn lớn nhất" chọn "Xuất phát từ một nước lạc hậu"; còn khi đề hỏi ngắn "Đặc điểm của Việt Nam trong thời kì quá độ lên CNXH là" (như bản Giải Đề E) thì nhiều lớp khoanh "Không trải qua chế độ tư bản chủ nghĩa" — cả hai đều là hai vế của câu kinh điển trong giáo trình.
 
 ### Câu 14: Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
 - *Nguồn xuất hiện:* TTHCM 03 (GK)
