@@ -7,6 +7,7 @@
 
   const LETTERS_LOWER = ["a", "b", "c", "d"];
   const BANK = window.TTHCM_EXAM_BANK;
+  const STUDY_GUIDE = window.TTHCM_STUDY_GUIDE;
 
   // =========================================================================
   // APPLICATION STATE
@@ -24,6 +25,9 @@
   let timerInterval = null;
   let elapsedOnSubmit = 0;
   let stripFilter = "final"; // "final" | "final-real" | "final-sim" | "midterm"
+  let guideActiveTab = "chapters"; // "chapters" | "traps" | "tips" | "essay"
+  let guideChapterFilter = "all"; // "all" | "ch1".."ch6"
+  let guideSearchQuery = "";
 
   // =========================================================================
   // DOM REFERENCES
@@ -32,6 +36,7 @@
     topbarCode: document.getElementById("topbar-exam-code"),
     topbarTitle: document.getElementById("topbar-exam-title"),
     openExamModalBtn: document.getElementById("open-exam-modal-btn"),
+    openStudyGuideBtn: document.getElementById("open-study-guide-btn"),
     timerPill: document.getElementById("timer-pill"),
     timerDisplay: document.getElementById("timer-display"),
     timerToggleBtn: document.getElementById("timer-toggle-btn"),
@@ -104,6 +109,10 @@
     submitConfirmSummary: document.getElementById("submit-confirm-summary"),
     submitConfirmWarning: document.getElementById("submit-confirm-warning"),
     confirmSubmitBtn: document.getElementById("confirm-submit-btn"),
+
+    studyGuideModal: document.getElementById("study-guide-modal"),
+    studyGuideSearch: document.getElementById("study-guide-search"),
+    studyGuideContent: document.getElementById("study-guide-content"),
   };
 
   // =========================================================================
@@ -1372,6 +1381,257 @@
   }
 
   // =========================================================================
+  // STUDY GUIDE & TEST-TAKING TIPS MODAL RENDERING
+  // =========================================================================
+  function normalizeVi(str) {
+    return String(str || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/đ/g, "d");
+  }
+
+  function openStudyGuide(tabName) {
+    if (!STUDY_GUIDE) return;
+    if (tabName) {
+      guideActiveTab = tabName;
+    }
+    renderStudyGuide();
+    el.studyGuideModal.hidden = false;
+  }
+
+  function renderStudyGuide() {
+    if (!STUDY_GUIDE) return;
+
+    document.querySelectorAll("[data-guide-tab]").forEach((btn) => {
+      const active = btn.getAttribute("data-guide-tab") === guideActiveTab;
+      btn.classList.toggle("guide-tab--active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+
+    const q = normalizeVi(guideSearchQuery.trim());
+
+    if (guideActiveTab === "chapters") {
+      const pillsHtml = `
+        <div class="guide-chapter-pills" role="group" aria-label="Lọc theo chương">
+          <button type="button" class="guide-pill ${guideChapterFilter === "all" ? "guide-pill--active" : ""}" data-guide-ch="all">
+            Tất cả 6 chương
+          </button>
+          ${STUDY_GUIDE.chapters
+            .map(
+              (ch) => `
+              <button type="button" class="guide-pill ${guideChapterFilter === ch.id ? "guide-pill--active" : ""}" data-guide-ch="${ch.id}">
+                ${escapeHtml(ch.tag)}
+              </button>
+            `
+            )
+            .join("")}
+        </div>
+      `;
+
+      const filtered = STUDY_GUIDE.chapters.filter((ch) => {
+        if (guideChapterFilter !== "all" && ch.id !== guideChapterFilter) return false;
+        if (!q) return true;
+        const blob = normalizeVi(
+          [
+            ch.tag,
+            ch.title,
+            ch.weightNote,
+            ch.watchOut,
+            ...ch.milestones,
+            ...ch.mustMemorize.map((m) => `${m.label} ${m.detail}`),
+          ].join(" ")
+        );
+        return blob.includes(q);
+      });
+
+      if (filtered.length === 0) {
+        el.studyGuideContent.innerHTML =
+          pillsHtml +
+          `<div class="guide-empty">Không tìm thấy mục kiến thức nào khớp với "${escapeHtml(guideSearchQuery)}". Thử chuyển sang tab "16 cặp hay bẫy" hoặc "Mẹo khi chưa chắc".</div>`;
+        return;
+      }
+
+      const cardsHtml = filtered
+        .map(
+          (ch) => `
+          <article class="guide-chapter-card">
+            <header class="guide-chapter-card__head">
+              <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
+              <h3 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h3>
+            </header>
+            <p class="guide-chapter-card__weight">${escapeHtml(ch.weightNote)}</p>
+            <ul class="guide-anchor-list">
+              ${ch.mustMemorize
+                .map(
+                  (item) => `
+                  <li>
+                    <strong>${escapeHtml(item.label)}:</strong>
+                    <span>${escapeHtml(item.detail)}</span>
+                  </li>
+                `
+                )
+                .join("")}
+            </ul>
+            <div class="guide-milestones">
+              <span class="guide-milestones__label">Mốc năm &amp; tác phẩm:</span>
+              <div class="guide-milestones__chips">
+                ${ch.milestones
+                  .map((m) => `<span class="guide-milestone-chip">${escapeHtml(m)}</span>`)
+                  .join("")}
+              </div>
+            </div>
+            <div class="guide-watchout">
+              <strong>Lưu ý tránh mất điểm:</strong> ${escapeHtml(ch.watchOut)}
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      el.studyGuideContent.innerHTML = pillsHtml + `<div class="guide-chapter-grid">${cardsHtml}</div>`;
+      return;
+    }
+
+    if (guideActiveTab === "traps") {
+      const filtered = STUDY_GUIDE.traps.filter((t) => {
+        if (!q) return true;
+        return normalizeVi(`${t.chapter} ${t.pairA} ${t.pairB} ${t.rule}`).includes(q);
+      });
+
+      if (filtered.length === 0) {
+        el.studyGuideContent.innerHTML = `<div class="guide-empty">Không tìm thấy cặp khái niệm nào khớp với "${escapeHtml(guideSearchQuery)}".</div>`;
+        return;
+      }
+
+      el.studyGuideContent.innerHTML = `
+        <div class="guide-callout">
+          <strong>Vì sao cần học thuộc 16 cặp này?</strong> Phần lớn câu khó ở đề thật SGU không hỏi kiến thức ngoài giáo trình, mà <em>tráo đổi chính xác 1–2 thuật ngữ</em> giữa các cặp khái niệm dưới đây (đã đối chiếu trực tiếp từ ảnh đề chấm mực đỏ SGU).
+        </div>
+        <div class="trap-table-wrap">
+          <table class="trap-table">
+            <thead>
+              <tr>
+                <th>Chương</th>
+                <th>Cặp khái niệm rất dễ nhầm</th>
+                <th>Chốt phân biệt nhanh để khoanh đúng</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${filtered
+                .map(
+                  (t) => `
+                  <tr>
+                    <td class="trap-table__ch">${escapeHtml(t.chapter)}</td>
+                    <td class="trap-table__pair">
+                      <span class="trap-chip trap-chip--a">${escapeHtml(t.pairA)}</span>
+                      <span class="trap-vs">vs</span>
+                      <span class="trap-chip trap-chip--b">${escapeHtml(t.pairB)}</span>
+                    </td>
+                    <td class="trap-table__rule">${escapeHtml(t.rule)}</td>
+                  </tr>
+                `
+                )
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+      return;
+    }
+
+    if (guideActiveTab === "tips") {
+      const filtered = STUDY_GUIDE.tips.filter((tip) => {
+        if (!q) return true;
+        return normalizeVi(`${tip.category} ${tip.badge} ${tip.title} ${tip.rule} ${tip.example}`).includes(q);
+      });
+
+      if (filtered.length === 0) {
+        el.studyGuideContent.innerHTML = `<div class="guide-empty">Không tìm thấy mẹo nào khớp với "${escapeHtml(guideSearchQuery)}".</div>`;
+        return;
+      }
+
+      el.studyGuideContent.innerHTML = `
+        <div class="guide-callout guide-callout--accent">
+          <strong>Nguyên tắc sử dụng:</strong> Mẹo chỉ dùng làm <em>bộ lọc loại trừ &amp; gỡ bí 50/50</em> khi bạn không nhớ chắc 100% đáp án — luôn kết hợp với kiến thức nền Chương 1–6 để đạt 8,5–9,5 điểm ổn định.
+        </div>
+        <div class="tips-grid">
+          ${filtered
+            .map(
+              (tip, idx) => `
+              <article class="tip-card">
+                <div class="tip-card__top">
+                  <span class="tip-card__num">Mẹo ${idx + 1}</span>
+                  <span class="tip-card__cat">${escapeHtml(tip.category)}</span>
+                  <span class="tip-card__badge">${escapeHtml(tip.badge)}</span>
+                </div>
+                <h3 class="tip-card__title">${escapeHtml(tip.title)}</h3>
+                <p class="tip-card__rule">${escapeHtml(tip.rule).replace(/\n/g, "<br />")}</p>
+                <div class="tip-card__example">${escapeHtml(tip.example)}</div>
+              </article>
+            `
+            )
+            .join("")}
+        </div>
+      `;
+      return;
+    }
+
+    // Tab 4: Essay Blueprint
+    const bp = STUDY_GUIDE.essayBlueprint;
+    const quotesFiltered = bp.goldenQuotes.filter((item) => {
+      if (!q) return true;
+      return normalizeVi(`${item.chapter} ${item.quote} ${item.useFor}`).includes(q);
+    });
+
+    el.studyGuideContent.innerHTML = `
+      <div class="guide-callout">
+        <strong>Mục tiêu Phần 3 Tự luận (${escapeHtml(bp.maxPoints)}):</strong>
+        Viết thành <strong>1 đoạn văn mạch lạc</strong> dài <strong>${escapeHtml(bp.targetWords)}</strong>, bám đủ 4 mắt xích bên dưới để ăn trọn 3 tiêu chí chấm điểm của giảng viên SGU.
+      </div>
+
+      <div class="essay-steps-grid">
+        ${bp.steps
+          .map(
+            (s) => `
+            <div class="essay-step-card">
+              <div class="essay-step-card__head">
+                <strong>${escapeHtml(s.step)}</strong>
+                <span class="essay-step-card__pts">${escapeHtml(s.points)}</span>
+              </div>
+              <div class="essay-step-card__words">Độ dài gợi ý: ${escapeHtml(s.words)}</div>
+              <p class="essay-step-card__guide">${escapeHtml(s.guide)}</p>
+            </div>
+          `
+          )
+          .join("")}
+      </div>
+
+      <h3 class="guide-subhead">6 Câu trích dẫn “vạn năng” của Hồ Chí Minh (mỗi chương 1 câu dễ thuộc)</h3>
+      <div class="quotes-grid">
+        ${quotesFiltered
+          .map(
+            (item) => `
+            <div class="quote-card">
+              <span class="guide-chapter-badge">${escapeHtml(item.chapter)}</span>
+              <blockquote class="quote-card__text">${escapeHtml(item.quote)}</blockquote>
+              <div class="quote-card__use"><strong>Dùng cho đề:</strong> ${escapeHtml(item.useFor)}</div>
+            </div>
+          `
+          )
+          .join("")}
+      </div>
+
+      <div class="guide-watchout guide-watchout--spaced">
+        <strong>3 lỗi khiến bài Tự luận bị trừ điểm oan:</strong>
+        <ul class="guide-avoid-list">
+          ${bp.avoidMistakes.map((m) => `<li>${escapeHtml(m)}</li>`).join("")}
+        </ul>
+      </div>
+    `;
+  }
+
+  // =========================================================================
   // EVENT LISTENERS
   // =========================================================================
   function bindEvents() {
@@ -1505,6 +1765,38 @@
       el.examModal.hidden = false;
     });
 
+    // Study Guide & Test-Taking Tips Modal
+    el.openStudyGuideBtn.addEventListener("click", () => {
+      openStudyGuide("chapters");
+    });
+
+    document.querySelectorAll("[data-open-guide-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tab = btn.getAttribute("data-open-guide-tab") || "chapters";
+        openStudyGuide(tab);
+      });
+    });
+
+    document.querySelectorAll("[data-guide-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        guideActiveTab = btn.getAttribute("data-guide-tab") || "chapters";
+        renderStudyGuide();
+      });
+    });
+
+    el.studyGuideSearch.addEventListener("input", () => {
+      guideSearchQuery = el.studyGuideSearch.value;
+      renderStudyGuide();
+    });
+
+    el.studyGuideContent.addEventListener("click", (event) => {
+      const chBtn = event.target.closest("[data-guide-ch]");
+      if (chBtn) {
+        guideChapterFilter = chBtn.getAttribute("data-guide-ch") || "all";
+        renderStudyGuide();
+      }
+    });
+
     el.examListContainer.addEventListener("click", (event) => {
       const card = event.target.closest("[data-pick-exam-id]");
       if (!card) return;
@@ -1558,7 +1850,7 @@
       });
     });
 
-    [el.examModal, el.submitModal].forEach((modal) => {
+    [el.examModal, el.submitModal, el.studyGuideModal].forEach((modal) => {
       modal.addEventListener("click", (event) => {
         if (event.target === modal) {
           modal.hidden = true;
@@ -1570,6 +1862,7 @@
       if (event.key === "Escape") {
         el.examModal.hidden = true;
         el.submitModal.hidden = true;
+        el.studyGuideModal.hidden = true;
       }
     });
   }

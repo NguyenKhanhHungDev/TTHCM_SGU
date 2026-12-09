@@ -42,3 +42,7 @@
 
 - [Tổng hợp 14 Đề thi Cuối kỳ chuẩn SGU (60 phút)](./bo-de-thi-that-sgu/de-cuoi-ky-sgu.md)
 - [Tổng hợp 7 Đề Kiểm tra Giữa kỳ thật SGU (30 phút)](./bo-de-thi-that-sgu/de-giua-ky-sgu.md)
+
+## 5. Cẩm nang Kiến thức Cần Nhớ & Mẹo Làm Bài
+
+- [Cẩm nang Kiến thức cốt lõi Chương 1–6, 16 cặp bẫy & Mẹo khoanh khi chưa chắc đáp án](./cam-nang-on-thi-va-meo-lam-bai.md)

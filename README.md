@@ -44,6 +44,11 @@
     - `TTHCM 01 (GK)` → `TTHCM 04 (GK)`, `TTHCM 2024 (GK)` (11/2024), `TTHCM 06 (GK)` (bản Studocu phổ biến nhất), và `TTHCM 07 (GK)` (tự luận Ưu điểm nguồn nhân lực).
   - **Trọn bộ tủ Tự luận từ 3 slide thảo luận Chương 1–6 (có nút đổi câu Tự luận trực tiếp ngay trên Phần 3):** Đủ toàn bộ các câu hỏi thảo luận giảng viên SGU kèm Rubric 2,5đ và bài viết mẫu ~220 từ (Tâm đắc nhất, Khách quan vs Chủ quan, Phẩm chất cá nhân, So sánh xây dựng CNXH, Đa đảng đối lập, Suy thoái đạo đức, Phòng chống tiêu cực, Nhà nước pháp quyền, Biển đảo, Sức mạnh dân tộc & quốc tế, UNESCO 1987, Thế hệ trẻ & Công dân toàn cầu, Văn hóa nền tảng/động lực, Nguồn nhân lực).
   - **Tạo đề ngẫu nhiên (Chuẩn Cuối kỳ SGU):** Rút ngẫu nhiên từ toàn bộ kho câu hỏi Phần 1 đủ 6 chương, các bài đọc hiểu độc lập và toàn bộ kho đề tự luận, tự đảo thứ tự đáp án A/B/C/D (chọn 45 hoặc 60 phút).
+- **Cẩm nang Ôn thi & Mẹo làm bài tích hợp ngay trên web (1 chạm ở thanh trên cùng hoặc cột bên phải):**
+  - **Kiến thức cốt lõi bắt buộc thuộc Chương 1–6:** Lọc nhanh theo chương, mốc thời gian–tác phẩm và lưu ý tránh mất điểm.
+  - **Bảng 16 cặp khái niệm hay bẫy & dễ nhầm** (đối chiếu trực tiếp từ ảnh đề chấm tay mực đỏ SGU).
+  - **8 Mẹo xử lý khi chưa chắc đáp án:** Quy tắc loại trừ cực đoan, quy tắc 2 vế biện chứng (đúng 54,3% trên 280 câu kho SGU), bẫy "Tất cả đều đúng", kỹ thuật cặp sinh đôi 50/50, chiến thuật bậc thang 3 câu Bài đọc hiểu và mẹo đọc ngược tờ đề.
+  - **Công thức ăn trọn 2,5đ Tự luận ~250 từ** + 6 câu trích dẫn vạn năng (mỗi chương 1 câu) + ô tìm kiếm từ khóa tiếng Việt tức thì.
 - **Hỗ trợ làm bài & tự chấm:**
   - Đồng hồ đếm ngược có cảnh báo 5 phút cuối và tạm dừng.
   - **Bút dạ quang** nhấp tô sáng từ khóa trực tiếp trên các đoạn trích Phần 2.
@@ -72,10 +77,12 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 ├── index.html                         # Bố cục tờ đề thi A4 SGU và thanh điều khiển phòng thi
 ├── styles.css                         # Thiết kế giao diện giấy thi, mực bút xanh/đỏ, responsive & bản in A4
 ├── exam-data.js                       # Ngân hàng 21 mã đề chuẩn SGU (14 CK + 7 GK) + kho tự luận Chương 1–6
-├── app.js                             # Logic tô phiếu ×/⊗/■, đồng hồ, dạ quang, đếm từ, chấm điểm & lưu trữ
+├── study-guide-data.js                # Dữ liệu Cẩm nang kiến thức cần nhớ 6 chương, 16 cặp bẫy & mẹo làm bài
+├── app.js                             # Logic tô phiếu ×/⊗/■, đồng hồ, dạ quang, đếm từ, chấm điểm & cẩm nang ôn
 ├── Cau_truc_de_thi_cuoi_ky_TTHCM.md   # Tài liệu tổng hợp cấu trúc đề thi cuối kỳ TTHCM SGU
 ├── ngan-hang-cau-hoi/                 # Kho câu hỏi trích xuất & phân loại đầy đủ theo từng mục/chương
 │   ├── README.md                      # Mục lục tổng hợp toàn bộ kho câu hỏi
+│   ├── cam-nang-on-thi-va-meo-lam-bai.md # Cẩm nang kiến thức cần nhớ 6 chương, 16 cặp bẫy & mẹo khoanh khi bí
 │   ├── phan-1-trac-nghiem-theo-chuong/# 6 file trắc nghiệm + hỏi-đáp ôn nhanh (Chương 1 → Chương 6)
 │   ├── phan-2-doc-hieu-doan-van/      # 3 file bài đọc hiểu phân nhóm theo chương
 │   ├── phan-3-tu-luan-va-thao-luan/   # 6 file tự luận & slide thảo luận kèm Rubric + bài mẫu

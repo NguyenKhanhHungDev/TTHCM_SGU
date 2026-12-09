@@ -58,6 +58,20 @@
       <div class="proctor-bar__right">
         <button
           type="button"
+          id="open-study-guide-btn"
+          class="tool-btn tool-btn--guide"
+          aria-haspopup="dialog"
+          title="Mở Cẩm nang kiến thức cần nhớ & Mẹo làm bài khi chưa chắc đáp án"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20V19H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+          <span class="tool-btn__text">Cẩm nang ôn</span>
+        </button>
+
+        <button
+          type="button"
           id="highlighter-btn"
           class="tool-btn"
           aria-pressed="false"
@@ -378,6 +392,29 @@
 
         <div class="rail-card rail-card--guide">
           <div class="rail-card__head">
+            <h2 class="rail-card__title">Cẩm nang &amp; Mẹo thi SGU</h2>
+          </div>
+          <p class="rail-guide-desc">
+            Tóm tắt kiến thức bắt buộc thuộc 6 chương, 16 cặp dễ nhầm &amp; mẹo loại trừ khi chưa chắc đáp án.
+          </p>
+          <div class="rail-guide-actions">
+            <button type="button" class="rail-guide-btn" data-open-guide-tab="chapters">
+              Kiến thức cần nhớ (Ch.1–6)
+            </button>
+            <button type="button" class="rail-guide-btn rail-guide-btn--accent" data-open-guide-tab="tips">
+              Mẹo khoanh khi chưa chắc
+            </button>
+            <button type="button" class="rail-guide-btn" data-open-guide-tab="traps">
+              16 cặp khái niệm hay bẫy
+            </button>
+            <button type="button" class="rail-guide-btn" data-open-guide-tab="essay">
+              Công thức Tự luận 250 từ
+            </button>
+          </div>
+        </div>
+
+        <div class="rail-card rail-card--guide">
+          <div class="rail-card__head">
             <h2 class="rail-card__title">Phân bổ thời gian gợi ý</h2>
           </div>
           <ol class="pacing-list" id="rail-pacing-list">
@@ -443,6 +480,55 @@
   </div>
 
   <!-- =====================================================================
+       STUDY GUIDE & TEST-TAKING TIPS MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="study-guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="study-guide-title">
+    <div class="modal-dialog modal-dialog--guide">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="study-guide-title">Cẩm nang Kiến thức Cần Nhớ &amp; Mẹo Làm Bài SGU</h2>
+          <p class="modal-subtitle">
+            Hệ thống kiến thức cốt lõi Chương 1–6 (theo Giáo trình 2021 &amp; SĐTD SGU), 16 cặp bẫy hay sai và chiến thuật xử lý khi phân vân đáp án.
+          </p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal="study-guide-modal" aria-label="Đóng cẩm nang">
+          ×
+        </button>
+      </div>
+
+      <div class="guide-toolbar">
+        <div class="guide-tabs" role="tablist" aria-label="Mục cẩm nang ôn thi">
+          <button type="button" class="guide-tab guide-tab--active" data-guide-tab="chapters" role="tab" aria-selected="true">
+            Kiến thức cần nhớ (6 chương)
+          </button>
+          <button type="button" class="guide-tab" data-guide-tab="traps" role="tab" aria-selected="false">
+            16 cặp hay bẫy
+          </button>
+          <button type="button" class="guide-tab" data-guide-tab="tips" role="tab" aria-selected="false">
+            Mẹo khi chưa chắc đáp án
+          </button>
+          <button type="button" class="guide-tab" data-guide-tab="essay" role="tab" aria-selected="false">
+            Công thức Tự luận 250 từ
+          </button>
+        </div>
+
+        <label class="guide-search-wrap" for="study-guide-search">
+          <span class="sr-only">Tìm nhanh trong cẩm nang</span>
+          <input
+            type="search"
+            id="study-guide-search"
+            class="guide-search-input"
+            placeholder="Tìm nhanh từ khóa (VD: lực lượng, 1946, UNESCO, bẫy, 250 từ)..."
+            autocomplete="off"
+          />
+        </label>
+      </div>
+
+      <div class="modal-body guide-body" id="study-guide-content"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
        SUBMIT CONFIRMATION MODAL
        ===================================================================== -->
   <div class="modal-backdrop" id="submit-modal" hidden role="dialog" aria-modal="true" aria-labelledby="submit-modal-title">
@@ -469,6 +555,7 @@
   </div>
 
   <script src="./exam-data.js"></script>
+  <script src="./study-guide-data.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
