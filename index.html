@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phòng Thi Thử — Tư Tưởng Hồ Chí Minh (Chuẩn Cấu Trúc SGU)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       PROCTOR BAR — Sticky Exam Control Header (hidden on print)
+       ===================================================================== -->
+  <header class="proctor-bar" role="banner">
+    <div class="proctor-bar__inner">
+      <div class="proctor-bar__left">
+        <button
+          type="button"
+          id="open-exam-modal-btn"
+          class="exam-picker-trigger"
+          aria-haspopup="dialog"
+        >
+          <span class="exam-picker-trigger__badge" id="topbar-exam-code">TTHCM 102</span>
+          <span class="exam-picker-trigger__title" id="topbar-exam-title">
+            Mã đề 102 (Đề thật HK1 2022–2023)
+          </span>
+          <svg class="icon-chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="proctor-bar__center">
+        <div class="timer-pill" id="timer-pill" title="Thời gian làm bài còn lại">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 9V13L14.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M9.5 3H14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="timer-pill__time" id="timer-display">60:00</span>
+          <button
+            type="button"
+            id="timer-toggle-btn"
+            class="timer-pill__btn"
+            title="Tạm dừng / Tiếp tục đồng hồ"
+            aria-label="Tạm dừng hoặc tiếp tục đồng hồ"
+          >
+            <span id="timer-toggle-label">Tạm dừng</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="proctor-bar__right">
+        <button
+          type="button"
+          id="highlighter-btn"
+          class="tool-btn"
+          aria-pressed="false"
+          title="Bật bút dạ quang để gạch chân từ khóa trong Bài đọc"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M15.5 4.5L19.5 8.5L9 19H5V15L15.5 4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M4 21H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="tool-btn__text">Dạ quang</span>
+        </button>
+
+        <button
+          type="button"
+          id="print-btn"
+          class="tool-btn"
+          title="In tờ đề thi chuẩn khổ giấy A4"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 9V4H18V9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <rect x="4" y="9" width="16" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <path d="M7 14H17V20H7V14Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+          <span class="tool-btn__text">In A4</span>
+        </button>
+
+        <button type="button" id="submit-btn" class="primary-btn">
+          Nộp bài
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       RESULT SUMMARY BANNER (shown only after grading)
+       ===================================================================== -->
+  <section id="result-banner" class="result-banner" hidden aria-live="polite">
+    <div class="result-banner__inner">
+      <div class="result-banner__scores">
+        <div class="score-chip score-chip--total">
+          <span class="score-chip__label">Tổng điểm</span>
+          <strong class="score-chip__value" id="banner-total-score">0,00 / 10</strong>
+        </div>
+        <div class="score-chip">
+          <span class="score-chip__label">Trắc nghiệm (P1 + P2)</span>
+          <strong class="score-chip__value" id="banner-mcq-score">0,00 / 7,5</strong>
+        </div>
+        <div class="score-chip">
+          <span class="score-chip__label">Tự luận (tự chấm)</span>
+          <strong class="score-chip__value" id="banner-essay-score">0,00 / 2,5</strong>
+        </div>
+        <div class="score-chip">
+          <span class="score-chip__label">Thời gian làm</span>
+          <strong class="score-chip__value" id="banner-time-used">00:00</strong>
+        </div>
+      </div>
+      <div class="result-banner__actions">
+        <button type="button" id="jump-rubric-btn" class="tool-btn">
+          Chấm Phần 3
+        </button>
+        <button type="button" id="retake-btn" class="primary-btn">
+          Làm lại đề này
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       EXAM DESK WORKSPACE — Authentic A4 Paper Sheet + Quiet Navigator Rail
+       ===================================================================== -->
+  <main class="exam-workspace">
+    <div class="exam-workspace__grid">
+      <!-- THE OFFICIAL SGU PRINTED EXAM PAPER (A4 PROPORTION) -->
+      <article class="exam-sheet" id="exam-sheet" aria-label="Tờ đề thi Tư tưởng Hồ Chí Minh">
+        <!-- 1. Official Exam Header -->
+        <div class="paper-header">
+          <h1 class="paper-header__title" id="paper-exam-header">ĐỀ THI KẾT THÚC HỌC PHẦN</h1>
+          <p class="paper-header__meta">
+            <strong>Học phần:</strong> Tư tưởng Hồ Chí Minh;
+            <strong>Thời gian:</strong> <span id="paper-duration">60</span> phút;
+          </p>
+          <p class="paper-header__note">
+            <strong>Ghi chú:</strong> Sinh viên <strong>KHÔNG</strong> được sử dụng tài liệu.
+          </p>
+        </div>
+
+        <!-- 2. Official SGU Top Boxed Table (Student Info + Answer Grid + Examiner Scoring) -->
+        <div class="official-table-wrap">
+          <table class="official-grid" id="official-top-table">
+            <colgroup>
+              <col class="col-school" />
+              <col class="col-student" />
+            </colgroup>
+            <tbody>
+              <tr>
+                <td class="cell-school">
+                  <div class="school-name">TRƯỜNG ĐẠI HỌC SÀI GÒN</div>
+                  <div class="faculty-name">KHOA GIÁO DỤC CHÍNH TRỊ</div>
+                  <div class="school-rule"></div>
+                  <div class="semester-caption" id="paper-semester">
+                    Học kỳ I — Năm học 2022–2023 (Đề số 01)
+                  </div>
+                </td>
+                <td class="cell-student">
+                  <div class="cell-student__heading">THÔNG TIN CỦA SINH VIÊN</div>
+                  <div class="student-field">
+                    <label for="student-name">Họ và tên:</label>
+                    <input
+                      id="student-name"
+                      type="text"
+                      class="ink-input"
+                      placeholder="Nhập họ và tên thí sinh..."
+                      autocomplete="name"
+                    />
+                  </div>
+                  <div class="student-field">
+                    <label for="student-id">Mã số sinh viên:</label>
+                    <input
+                      id="student-id"
+                      type="text"
+                      class="ink-input"
+                      placeholder="VD: 3122410..."
+                    />
+                  </div>
+                  <div class="student-field student-field--readonly">
+                    <span>Mã đề:</span>
+                    <strong class="ink-code" id="paper-exam-code">TTHCM 102</strong>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Answer Sheet Grid + Examiner Box (Exact SGU Structure) -->
+          <div class="answer-matrix-scroll">
+            <table class="answer-matrix" id="answer-matrix-table" aria-label="Phần trả lời của thí sinh">
+              <!-- Dynamically built by app.js to match exact 6+3 (Final) or 4+2 (Midterm) structure -->
+            </table>
+          </div>
+        </div>
+
+        <!-- Highlighter Active Hint -->
+        <div class="highlighter-notice" id="highlighter-notice" hidden>
+          <span>Chế độ <strong>Bút dạ quang</strong> đang bật — Nhấp vào từng câu trong các Bài đọc để tô sáng từ khóa.</span>
+          <button type="button" id="clear-highlights-btn" class="text-link-btn">Xóa hết nét tô</button>
+        </div>
+
+        <!-- 3. PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN -->
+        <section class="exam-section" id="section-part-1" aria-labelledby="heading-part-1">
+          <h2 class="section-title" id="heading-part-1">
+            PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (<span id="part1-points-label">3,0 ĐIỂM</span>)
+          </h2>
+          <div class="questions-list" id="part1-questions"></div>
+        </section>
+
+        <!-- 4. PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN -->
+        <section class="exam-section" id="section-part-2" aria-labelledby="heading-part-2">
+          <h2 class="section-title" id="heading-part-2">
+            PHẦN 2: (<span id="part2-points-label">4,5 ĐIỂM</span>) Dựa vào các Bài đọc sau đây để trả lời các câu hỏi:
+          </h2>
+          <div class="passages-list" id="part2-passages"></div>
+        </section>
+
+        <!-- 5. PHẦN 3: TỰ LUẬN NGẮN / VIẾT ĐOẠN VĂN -->
+        <section class="exam-section exam-section--essay" id="section-part-3" aria-labelledby="heading-part-3">
+          <h2 class="section-title" id="heading-part-3">
+            PHẦN 3: TỰ LUẬN (<span id="part3-points-label">2,5 ĐIỂM</span>)
+            <span class="section-title__limit" id="part3-limit-label">(Viết đoạn văn — giới hạn trong 250 từ)</span>
+          </h2>
+
+          <p class="essay-prompt" id="part3-prompt"></p>
+
+          <div class="lined-paper">
+            <label for="essay-input" class="sr-only">Bài làm tự luận Phần 3</label>
+            <textarea
+              id="essay-input"
+              class="lined-paper__textarea"
+              rows="12"
+              placeholder="Trình bày trực tiếp bài viết của anh/chị tại đây (nên có 3 phần: cơ sở lý luận ngắn gọn → dẫn chứng thực tế từ báo chí chính thống → chính kiến cá nhân & liên hệ bản thân)..."
+            ></textarea>
+          </div>
+
+          <div class="essay-meter">
+            <div class="essay-meter__left">
+              <span class="word-count-badge" id="essay-word-count">0 / 250 từ</span>
+              <span class="word-count-status" id="essay-word-status">Chưa viết bài</span>
+            </div>
+            <div class="essay-meter__right">
+              <span class="autosave-hint" id="autosave-hint">Tự động lưu</span>
+            </div>
+          </div>
+
+          <!-- Post-submission Self-Grading Rubric & Sample Answer -->
+          <div class="rubric-panel" id="essay-rubric-panel" hidden>
+            <div class="rubric-panel__header">
+              <div>
+                <h3 class="rubric-panel__title">Biểu điểm tự chấm Phần 3 (Tối đa 2,5 điểm)</h3>
+                <p class="rubric-panel__sub">
+                  Đối chiếu bài viết của bạn với 3 tiêu chí chấm thi chuẩn giảng viên SGU để cập nhật Tổng điểm chính xác trên tờ đề.
+                </p>
+              </div>
+              <div class="rubric-panel__score">
+                Điểm Phần 3: <strong id="rubric-score-display">0,00 / 2,5</strong>
+              </div>
+            </div>
+
+            <div class="rubric-criteria" id="rubric-criteria-list"></div>
+
+            <details class="sample-essay-box">
+              <summary class="sample-essay-box__summary">
+                Xem bài viết mẫu tham khảo (~220 từ, chuẩn cấu trúc 3 ý)
+              </summary>
+              <div class="sample-essay-box__content" id="sample-essay-content"></div>
+            </details>
+          </div>
+        </section>
+
+        <!-- Authentic Paper Footer -->
+        <footer class="paper-footer">
+          <div class="paper-footer__line">--- HẾT ---</div>
+          <div class="paper-footer__note">Cán bộ coi thi không giải thích gì thêm.</div>
+        </footer>
+      </article>
+
+      <!-- QUIET NAVIGATOR RAIL (Desktop sidebar / Mobile compact drawer below) -->
+      <aside class="exam-rail" aria-label="Phiếu theo dõi tiến độ làm bài">
+        <div class="rail-card">
+          <div class="rail-card__head">
+            <h2 class="rail-card__title">Tiến độ làm bài</h2>
+            <span class="rail-progress-pill" id="rail-progress-text">0/15 TN</span>
+          </div>
+
+          <div class="rail-section">
+            <div class="rail-section__label">Phần 1 — Trắc nghiệm (3,0đ)</div>
+            <div class="nav-pill-grid" id="rail-p1-pills"></div>
+          </div>
+
+          <div class="rail-section">
+            <div class="rail-section__label">Phần 2 — Đọc hiểu (4,5đ)</div>
+            <div class="rail-reading-groups" id="rail-p2-pills"></div>
+          </div>
+
+          <div class="rail-section">
+            <div class="rail-section__label">Phần 3 — Tự luận (2,5đ)</div>
+            <button type="button" class="essay-jump-btn" id="rail-p3-btn">
+              <span>Viết đoạn văn (~250 từ)</span>
+              <span class="essay-jump-btn__words" id="rail-essay-words">0 từ</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="rail-card">
+          <div class="rail-card__head">
+            <h2 class="rail-card__title">Quy ước tô phiếu SGU</h2>
+          </div>
+          <ul class="rule-legend">
+            <li>
+              <span class="rule-box rule-box--mark" aria-hidden="true">×</span>
+              <span>Nhấp lần 1: Đánh dấu <strong>×</strong> chọn đáp án</span>
+            </li>
+            <li>
+              <span class="rule-box rule-box--cancel" aria-hidden="true">⊗</span>
+              <span>Đổi ý: Ô cũ tự <strong>khoanh tròn</strong> bỏ chọn</span>
+            </li>
+            <li>
+              <span class="rule-box rule-box--reselect" aria-hidden="true">■</span>
+              <span>Chọn lại ô đã bỏ: <strong>Tô đen</strong> cả ô</span>
+            </li>
+          </ul>
+          <div class="rail-card__footer">
+            <button type="button" id="clean-sheet-marks-btn" class="text-link-btn">
+              Xóa vết khoanh bỏ (giữ đáp án hiện tại)
+            </button>
+          </div>
+        </div>
+
+        <div class="rail-card rail-card--guide">
+          <div class="rail-card__head">
+            <h2 class="rail-card__title">Phân bổ thời gian gợi ý</h2>
+          </div>
+          <ol class="pacing-list" id="rail-pacing-list">
+            <li><span>Phần 1 (6 câu TNKQ)</span><strong>5–8 phút</strong></li>
+            <li><span>Phần 2 (3 bài đọc)</span><strong>15–20 phút</strong></li>
+            <li><span>Phần 3 (Đoạn ~250 từ)</span><strong>20–25 phút</strong></li>
+            <li><span>Soát phiếu trả lời</span><strong>5 phút</strong></li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- =====================================================================
+       EXAM SELECTOR & HISTORY MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="exam-modal" hidden role="dialog" aria-modal="true" aria-labelledby="exam-modal-title">
+    <div class="modal-dialog modal-dialog--wide">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="exam-modal-title">Chọn bộ đề thi Tư tưởng Hồ Chí Minh</h2>
+          <p class="modal-subtitle">
+            Cấu trúc chuẩn Đại học Sài Gòn (SGU) — bao phủ 6 chương theo giáo trình Bộ GD&ĐT.
+          </p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal="exam-modal" aria-label="Đóng cửa sổ">
+          ×
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Custom Random Exam Generator -->
+        <div class="generator-strip">
+          <div class="generator-strip__info">
+            <div class="generator-strip__title">Tạo đề thi thử ngẫu nhiên (Chuẩn Cuối kỳ SGU)</div>
+            <p class="generator-strip__desc">
+              Rút ngẫu nhiên 6 câu Phần 1 (mỗi chương 1 câu), 3 bài đọc hiểu khác nhau, 1 đề tự luận và đảo thứ tự đáp án A/B/C/D.
+            </p>
+          </div>
+          <div class="generator-strip__controls">
+            <label class="duration-select-wrap">
+              <span>Thời gian:</span>
+              <select id="random-duration-select" class="compact-select">
+                <option value="60" selected>60 phút</option>
+                <option value="45">45 phút</option>
+              </select>
+            </label>
+            <button type="button" id="generate-random-btn" class="primary-btn">
+              Tạo đề mới
+            </button>
+          </div>
+        </div>
+
+        <!-- Curated SGU Exam List -->
+        <div class="modal-section-label">Các mã đề chuẩn &amp; đề thi thực tế SGU</div>
+        <div class="exam-list" id="exam-list-container"></div>
+
+        <!-- Attempt History -->
+        <div class="modal-section-label">Lịch sử làm bài gần đây</div>
+        <div class="history-list" id="exam-history-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SUBMIT CONFIRMATION MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="submit-modal" hidden role="dialog" aria-modal="true" aria-labelledby="submit-modal-title">
+    <div class="modal-dialog modal-dialog--narrow">
+      <div class="modal-header">
+        <h2 class="modal-title" id="submit-modal-title">Xác nhận nộp bài thi</h2>
+        <button type="button" class="icon-close-btn" data-close-modal="submit-modal" aria-label="Đóng cửa sổ">
+          ×
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="confirm-summary" id="submit-confirm-summary"></p>
+        <div class="confirm-warning" id="submit-confirm-warning" hidden></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="tool-btn" data-close-modal="submit-modal">
+          Quay lại kiểm tra
+        </button>
+        <button type="button" id="confirm-submit-btn" class="primary-btn">
+          Chấm bài ngay
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./exam-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
