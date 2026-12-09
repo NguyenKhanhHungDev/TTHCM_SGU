@@ -16,6 +16,7 @@
   let highlights = {}; // `${passageId}-${sentenceIdx}` -> true
   let essayText = "";
   let rubricScores = {}; // rubricId -> number
+  let customPart3 = null; // optional user-selected Part 3 essay topic from full 15-topic slide/exam bank
   let isSubmitted = false;
   let isHighlighting = false;
   let remainingSeconds = 3600;
@@ -68,6 +69,7 @@
     part2PointsLabel: document.getElementById("part2-points-label"),
     part3PointsLabel: document.getElementById("part3-points-label"),
     part3LimitLabel: document.getElementById("part3-limit-label"),
+    essayTopicSelect: document.getElementById("essay-topic-select"),
     part1Questions: document.getElementById("part1-questions"),
     part2Passages: document.getElementById("part2-passages"),
     part3Prompt: document.getElementById("part3-prompt"),
@@ -249,12 +251,46 @@
     }
   }
 
+  function getAllUniqueEssayTopics() {
+    const map = new Map();
+    BANK.exams.forEach((ex) => {
+      const key = ex.part3.prompt.slice(0, 55);
+      if (!map.has(key)) {
+        map.set(key, {
+          key,
+          chapter: ex.part3.chapter,
+          title: `${ex.part3.chapter} · ${ex.part3.prompt.slice(0, 54)}...`,
+          part3: ex.part3,
+        });
+      }
+    });
+    (BANK.extraEssayPrompts || []).forEach((item) => {
+      const key = item.prompt.slice(0, 55);
+      if (!map.has(key)) {
+        map.set(key, {
+          key,
+          chapter: item.chapter,
+          title: item.title,
+          part3: item,
+        });
+      }
+    });
+    return Array.from(map.values()).sort((a, b) =>
+      a.chapter.localeCompare(b.chapter, "vi")
+    );
+  }
+
+  function getActivePart3() {
+    return customPart3 || currentExam.part3;
+  }
+
   function saveCurrentState() {
     if (!currentExam) return;
     try {
       const payload = {
         examId: currentExam.id,
         customExam: currentExam.isGenerated ? currentExam : null,
+        customPart3,
         answers,
         highlights,
         essayText,
@@ -365,7 +401,7 @@
         ),
       }));
 
-    const allEssays = BANK.exams.map((ex) => ex.part3);
+    const allEssays = getAllUniqueEssayTopics().map((t) => t.part3);
     const chosenEssay = shuffleArray(allEssays)[0];
     const randomCodeNum = Math.floor(400 + Math.random() * 500);
 
@@ -419,7 +455,7 @@
     });
 
     let p3Score = 0;
-    currentExam.part3.rubric.forEach((item) => {
+    getActivePart3().rubric.forEach((item) => {
       p3Score += Number(rubricScores[item.id] || 0);
     });
 
@@ -785,10 +821,22 @@
   }
 
   function renderPart3() {
-    el.part3Prompt.textContent = currentExam.part3.prompt;
+    const activePart3 = getActivePart3();
+    const topics = getAllUniqueEssayTopics();
+    const activeKey = activePart3.prompt.slice(0, 55);
+
+    el.essayTopicSelect.innerHTML = topics
+      .map((t) => {
+        const selected = t.key === activeKey ? "selected" : "";
+        return `<option value="${escapeHtml(t.key)}" ${selected}>${escapeHtml(t.title)}</option>`;
+      })
+      .join("");
+    el.essayTopicSelect.disabled = isSubmitted;
+
+    el.part3Prompt.textContent = activePart3.prompt;
     el.essayInput.value = essayText;
     el.essayInput.readOnly = isSubmitted;
-    el.sampleEssayContent.textContent = currentExam.part3.sampleAnswer;
+    el.sampleEssayContent.textContent = activePart3.sampleAnswer;
     updateEssayWordMeter();
 
     if (isSubmitted) {
@@ -805,7 +853,7 @@
       currentExam.part3Points
     )}`;
 
-    el.rubricCriteriaList.innerHTML = currentExam.part3.rubric
+    el.rubricCriteriaList.innerHTML = getActivePart3().rubric
       .map((item) => {
         const currentVal = Number(rubricScores[item.id] || 0);
         const half = Number((item.points / 2).toFixed(2));
@@ -1085,6 +1133,7 @@
   // =========================================================================
   function loadExam(exam, restoredState) {
     currentExam = exam;
+    customPart3 = null;
     answers = {};
     highlights = {};
     essayText = "";
@@ -1100,6 +1149,7 @@
     });
 
     if (restoredState) {
+      customPart3 = restoredState.customPart3 || null;
       answers = restoredState.answers || answers;
       highlights = restoredState.highlights || {};
       essayText = restoredState.essayText || "";
@@ -1284,6 +1334,22 @@
     // Student profile inputs
     el.studentName.addEventListener("input", saveStudentProfile);
     el.studentId.addEventListener("input", saveStudentProfile);
+
+    // Part 3 Essay topic switcher (15+ official SGU slide & past-exam topics)
+    el.essayTopicSelect.addEventListener("change", () => {
+      if (isSubmitted) return;
+      const pickedKey = el.essayTopicSelect.value;
+      const found = getAllUniqueEssayTopics().find((t) => t.key === pickedKey);
+      if (found) {
+        customPart3 =
+          found.key === currentExam.part3.prompt.slice(0, 55)
+            ? null
+            : found.part3;
+        rubricScores = {};
+        renderPart3();
+        saveCurrentState();
+      }
+    });
 
     // Part 3 Essay typing
     el.essayInput.addEventListener("input", () => {

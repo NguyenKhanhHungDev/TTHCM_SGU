@@ -1113,6 +1113,36 @@ textarea {
 /* =====================================================================
    PART 3: DOTTED-LINE WRITING PAPER & RUBRIC
    ===================================================================== */
+.essay-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.essay-section-head .section-title {
+  margin-bottom: 0;
+}
+
+.essay-topic-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  max-width: 100%;
+}
+
+.essay-topic-select {
+  height: 30px;
+  max-width: 280px;
+  font-size: 0.76rem;
+}
+
 .essay-prompt {
   margin: 0 0 var(--space-3);
   text-indent: 1.5em;
@@ -1998,6 +2028,7 @@ textarea {
   .result-banner,
   .exam-rail,
   .highlighter-notice,
+  .essay-topic-picker,
   .essay-meter,
   .rubric-panel,
   .modal-backdrop {
