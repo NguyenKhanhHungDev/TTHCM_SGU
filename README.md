@@ -21,13 +21,18 @@
   - Đổi đáp án: ô cũ tự động **khoanh tròn (`⊗`)** để hủy chọn.
   - Chọn lại ô đã hủy: **tô đen cả ô (`■`)**.
   - Đồng bộ hai chiều giữa bảng tô phiếu ở đầu trang và từng câu hỏi bên dưới.
-- **Bộ đề tích hợp sẵn & Trộn đề ngẫu nhiên:**
-  - `TTHCM 102` — Đề thi thật HK1 2022–2023 SGU (Cuối kỳ, 60 phút).
-  - `TTHCM 202` — Tổng hợp Đề 2 cuối kỳ SGU (đủ 3 bài đọc, 60 phút).
-  - `TTHCM 101` — Đề chuẩn cuối kỳ 6 chương + đề tự luận gốc Mã đề 101 (60 phút).
-  - `TTHCM 304` — Đề luyện chuyên sâu các cặp khái niệm dễ nhầm (60 phút).
-  - `TTHCM 02 (GK)` — Nguyên bản Đề Kiểm tra Giữa kỳ SGU (30 phút).
-  - **Tạo đề ngẫu nhiên (Chuẩn Cuối kỳ SGU):** Rút 1 câu/chương cho Phần 1, 3 bài đọc khác nhau, 1 đề tự luận và đảo thứ tự đáp án A/B/C/D (chọn 45 hoặc 60 phút).
+- **Bộ 12 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm & Trộn đề ngẫu nhiên:**
+  - **7 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
+    - `TTHCM 102` — Đề thi thật HK1 2022–2023 SGU.
+    - `TTHCM 101` — Khôi phục nguyên bản Mã đề 101 SGU (6 câu P1 gốc + 3 bài đọc gốc gồm CNXH, Khái niệm TTHCM, Chánh cương vắn tắt 1930 + tự luận gốc).
+    - `TTHCM 202` — Tổng hợp Đề 2 cuối kỳ SGU đủ 3 bài đọc.
+    - `TTHCM 304` — Đề chuyên sâu các cặp khái niệm dễ nhầm 6 chương.
+    - `TTHCM 305` — Thực chiến SGU #1 (Thầy bói xem voi, Thời kỳ quá độ, Trường Dục Thanh, Biển đảo).
+    - `TTHCM 306` — Thực chiến SGU #2 (Tránh lý luận suông, Ưu điểm CN Mác, Cần Vương 1858, CNH–HĐH).
+    - `TTHCM 307` — Thực chiến SGU #3 (Đảng cầm quyền 1945–1969, Ưu điểm Nho giáo, Phẩm chất cá nhân HCM).
+  - **5 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — 4 câu P1 + 2 bài đọc P2 + 1 tự luận P3):**
+    - `TTHCM 01 (GK)`, `TTHCM 02 (GK)`, `TTHCM 03 (GK)`, `TTHCM 04 (GK)` và `TTHCM 2024 (GK)` (Đề thật tháng 11/2024).
+  - **Tạo đề ngẫu nhiên (Chuẩn Cuối kỳ SGU):** Rút ngẫu nhiên từ kho 70+ câu hỏi Phần 1 (đủ 6 chương), 12 bài đọc hiểu khác nhau và 9 đề tự luận, tự đảo thứ tự đáp án A/B/C/D (chọn 45 hoặc 60 phút).
 - **Hỗ trợ làm bài & tự chấm:**
   - Đồng hồ đếm ngược có cảnh báo 5 phút cuối và tạm dừng.
   - **Bút dạ quang** nhấp tô sáng từ khóa trực tiếp trên các đoạn trích Phần 2.

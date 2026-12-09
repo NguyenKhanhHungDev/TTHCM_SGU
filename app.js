@@ -22,6 +22,7 @@
   let timerPaused = false;
   let timerInterval = null;
   let elapsedOnSubmit = 0;
+  let stripFilter = "final"; // "final" | "midterm" | "all"
 
   // =========================================================================
   // DOM REFERENCES
@@ -39,6 +40,12 @@
     clearHighlightsBtn: document.getElementById("clear-highlights-btn"),
     printBtn: document.getElementById("print-btn"),
     submitBtn: document.getElementById("submit-btn"),
+
+    examStripChips: document.getElementById("exam-strip-chips"),
+    quickRandomBtn: document.getElementById("quick-random-btn"),
+    countFinal: document.getElementById("count-final"),
+    countMidterm: document.getElementById("count-midterm"),
+    countAll: document.getElementById("count-all"),
 
     resultBanner: document.getElementById("result-banner"),
     bannerTotalScore: document.getElementById("banner-total-score"),
@@ -298,7 +305,10 @@
   // RANDOM SGU FINAL EXAM GENERATOR
   // =========================================================================
   function generateRandomFinalExam(durationMinutes) {
-    const allPart1 = BANK.exams.flatMap((ex) => ex.part1);
+    const allPart1 = [
+      ...BANK.exams.flatMap((ex) => ex.part1),
+      ...(BANK.extraPart1Pool || []),
+    ];
     const chapters = [
       "Chương 1",
       "Chương 2",
@@ -937,8 +947,42 @@
     el.part3LimitLabel.textContent = `(Viết đoạn văn — giới hạn trong ${currentExam.essayWordLimit} từ)`;
   }
 
+  function renderExamStrip() {
+    const finals = BANK.exams.filter((e) => e.type === "final");
+    const midterms = BANK.exams.filter((e) => e.type === "midterm");
+    el.countFinal.textContent = String(finals.length);
+    el.countMidterm.textContent = String(midterms.length);
+    el.countAll.textContent = String(BANK.exams.length);
+
+    document.querySelectorAll("[data-strip-filter]").forEach((tab) => {
+      const active = tab.getAttribute("data-strip-filter") === stripFilter;
+      tab.classList.toggle("strip-tab--active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+
+    const visible =
+      stripFilter === "all"
+        ? BANK.exams
+        : BANK.exams.filter((e) => e.type === stripFilter);
+
+    el.examStripChips.innerHTML = visible
+      .map((ex) => {
+        const active = currentExam && currentExam.id === ex.id;
+        return `
+          <button
+            type="button"
+            class="exam-chip ${active ? "exam-chip--active" : ""}"
+            data-strip-exam-id="${ex.id}"
+            title="${escapeHtml(ex.shortTitle)}"
+          >${escapeHtml(ex.code)}</button>
+        `;
+      })
+      .join("");
+  }
+
   function renderAll() {
     renderPaperMeta();
+    renderExamStrip();
     renderAnswerMatrix();
     renderPart1();
     renderPart2();
@@ -1065,6 +1109,10 @@
         remainingSeconds = restoredState.remainingSeconds;
       }
       elapsedOnSubmit = restoredState.elapsedOnSubmit || 0;
+    }
+
+    if (!exam.isGenerated && stripFilter !== "all" && exam.type !== stripFilter) {
+      stripFilter = exam.type;
     }
 
     renderAll();
@@ -1325,6 +1373,31 @@
       const dur = Number(el.randomDurationSelect.value) || 60;
       const generated = generateRandomFinalExam(dur);
       el.examModal.hidden = true;
+      loadExam(generated, null);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Quick Exam Switcher Strip
+    document.querySelectorAll("[data-strip-filter]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        stripFilter = tab.getAttribute("data-strip-filter");
+        renderExamStrip();
+      });
+    });
+
+    el.examStripChips.addEventListener("click", (event) => {
+      const chip = event.target.closest("[data-strip-exam-id]");
+      if (!chip) return;
+      const examId = chip.getAttribute("data-strip-exam-id");
+      const found = BANK.exams.find((e) => e.id === examId);
+      if (found) {
+        loadExam(found, null);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+
+    el.quickRandomBtn.addEventListener("click", () => {
+      const generated = generateRandomFinalExam(60);
       loadExam(generated, null);
       window.scrollTo({ top: 0, behavior: "smooth" });
     });

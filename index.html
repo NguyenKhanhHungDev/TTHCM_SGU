@@ -92,6 +92,31 @@
   </header>
 
   <!-- =====================================================================
+       QUICK EXAM SWITCHER STRIP — Visible 1-click access to all 12 SGU exams
+       ===================================================================== -->
+  <nav class="exam-strip" aria-label="Chuyển nhanh bộ đề thi">
+    <div class="exam-strip__inner">
+      <div class="exam-strip__tabs" role="tablist" aria-label="Phân loại đề thi">
+        <button type="button" class="strip-tab strip-tab--active" data-strip-filter="final" role="tab" aria-selected="true">
+          Cuối kỳ (<span id="count-final">7</span>)
+        </button>
+        <button type="button" class="strip-tab" data-strip-filter="midterm" role="tab" aria-selected="false">
+          Giữa kỳ (<span id="count-midterm">5</span>)
+        </button>
+        <button type="button" class="strip-tab" data-strip-filter="all" role="tab" aria-selected="false">
+          Tất cả (<span id="count-all">12</span>)
+        </button>
+      </div>
+
+      <div class="exam-strip__chips" id="exam-strip-chips"></div>
+
+      <button type="button" id="quick-random-btn" class="strip-random-btn" title="Tạo đề cuối kỳ ngẫu nhiên đủ 6 chương">
+        Trộn đề mới
+      </button>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
        RESULT SUMMARY BANNER (shown only after grading)
        ===================================================================== -->
   <section id="result-banner" class="result-banner" hidden aria-live="polite">
