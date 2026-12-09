@@ -23,7 +23,7 @@
   let timerPaused = false;
   let timerInterval = null;
   let elapsedOnSubmit = 0;
-  let stripFilter = "real"; // "real" | "simulated" | "final" | "midterm" | "all"
+  let stripFilter = "final"; // "final" | "final-real" | "final-sim" | "midterm"
 
   // =========================================================================
   // DOM REFERENCES
@@ -44,11 +44,10 @@
 
     examStripChips: document.getElementById("exam-strip-chips"),
     quickRandomBtn: document.getElementById("quick-random-btn"),
-    countReal: document.getElementById("count-real"),
-    countSim: document.getElementById("count-sim"),
     countFinal: document.getElementById("count-final"),
+    countFinalReal: document.getElementById("count-final-real"),
+    countFinalSim: document.getElementById("count-final-sim"),
     countMidterm: document.getElementById("count-midterm"),
-    countAll: document.getElementById("count-all"),
     originBanner: document.getElementById("exam-origin-banner"),
     originBannerBadge: document.getElementById("origin-banner-badge"),
     originBannerNote: document.getElementById("origin-banner-note"),
@@ -1034,16 +1033,15 @@
   }
 
   function renderExamStrip() {
-    const reals = BANK.exams.filter((e) => e.origin === "real");
-    const sims = BANK.exams.filter((e) => e.origin === "simulated");
     const finals = BANK.exams.filter((e) => e.type === "final");
+    const finalReals = finals.filter((e) => e.origin === "real");
+    const finalSims = finals.filter((e) => e.origin === "simulated");
     const midterms = BANK.exams.filter((e) => e.type === "midterm");
 
-    el.countReal.textContent = String(reals.length);
-    el.countSim.textContent = String(sims.length);
     el.countFinal.textContent = String(finals.length);
+    el.countFinalReal.textContent = String(finalReals.length);
+    el.countFinalSim.textContent = String(finalSims.length);
     el.countMidterm.textContent = String(midterms.length);
-    el.countAll.textContent = String(BANK.exams.length);
 
     document.querySelectorAll("[data-strip-filter]").forEach((tab) => {
       const active = tab.getAttribute("data-strip-filter") === stripFilter;
@@ -1052,11 +1050,13 @@
     });
 
     const visible =
-      stripFilter === "all"
-        ? BANK.exams
-        : stripFilter === "real" || stripFilter === "simulated"
-          ? BANK.exams.filter((e) => e.origin === stripFilter)
-          : BANK.exams.filter((e) => e.type === stripFilter);
+      stripFilter === "final"
+        ? finals
+        : stripFilter === "final-real"
+          ? finalReals
+          : stripFilter === "final-sim"
+            ? finalSims
+            : midterms;
 
     el.examStripChips.innerHTML = visible
       .map((ex) => {
@@ -1213,15 +1213,14 @@
       elapsedOnSubmit = restoredState.elapsedOnSubmit || 0;
     }
 
-    if (!exam.isGenerated && stripFilter !== "all") {
-      const matchesOrigin =
-        (stripFilter === "real" || stripFilter === "simulated") &&
-        exam.origin === stripFilter;
-      const matchesType =
-        (stripFilter === "final" || stripFilter === "midterm") &&
-        exam.type === stripFilter;
-      if (!matchesOrigin && !matchesType) {
-        stripFilter = exam.origin || "all";
+    if (!exam.isGenerated) {
+      const matches =
+        (stripFilter === "final" && exam.type === "final") ||
+        (stripFilter === "final-real" && exam.type === "final" && exam.origin === "real") ||
+        (stripFilter === "final-sim" && exam.type === "final" && exam.origin === "simulated") ||
+        (stripFilter === "midterm" && exam.type === "midterm");
+      if (!matches) {
+        stripFilter = exam.type === "midterm" ? "midterm" : "final";
       }
     }
 
@@ -1301,38 +1300,51 @@
   // =========================================================================
   // EXAM PICKER MODAL RENDERING
   // =========================================================================
-  function renderExamModal() {
-    el.examListContainer.innerHTML = BANK.exams
-      .map((ex) => {
-        const active = currentExam && currentExam.id === ex.id;
-        const originBadge =
-          ex.origin === "real"
-            ? `<span class="meta-pill meta-pill--real">Đề thật SGU</span>`
-            : `<span class="meta-pill meta-pill--simulated">Đề luyện mô phỏng</span>`;
-        const typeBadge =
-          ex.type === "midterm"
-            ? `<span class="meta-pill meta-pill--midterm">Giữa kỳ · ${ex.durationMinutes} phút</span>`
-            : `<span class="meta-pill">Cuối kỳ · ${ex.durationMinutes} phút</span>`;
+  function renderExamCardHtml(ex) {
+    const active = currentExam && currentExam.id === ex.id;
+    const originBadge =
+      ex.origin === "real"
+        ? `<span class="meta-pill meta-pill--real">Đề thật SGU</span>`
+        : `<span class="meta-pill meta-pill--simulated">Đề luyện mô phỏng</span>`;
+    const typeBadge =
+      ex.type === "midterm"
+        ? `<span class="meta-pill meta-pill--midterm">Giữa kỳ · ${ex.durationMinutes} phút</span>`
+        : `<span class="meta-pill">Cuối kỳ · ${ex.durationMinutes} phút</span>`;
 
-        return `
-          <button
-            type="button"
-            class="exam-card-option ${active ? "exam-card-option--active" : ""}"
-            data-pick-exam-id="${ex.id}"
-          >
-            <div class="exam-card-option__top">
-              <span class="exam-card-option__title">${escapeHtml(ex.shortTitle)}</span>
-              <div class="exam-card-option__badges">
-                ${originBadge}
-                <span class="meta-pill">${escapeHtml(ex.code)}</span>
-                ${typeBadge}
-              </div>
-            </div>
-            <p class="exam-card-option__desc">${escapeHtml(ex.originNote || ex.description)}</p>
-          </button>
-        `;
-      })
-      .join("");
+    return `
+      <button
+        type="button"
+        class="exam-card-option ${active ? "exam-card-option--active" : ""}"
+        data-pick-exam-id="${ex.id}"
+      >
+        <div class="exam-card-option__top">
+          <span class="exam-card-option__title">${escapeHtml(ex.shortTitle)}</span>
+          <div class="exam-card-option__badges">
+            ${originBadge}
+            <span class="meta-pill">${escapeHtml(ex.code)}</span>
+            ${typeBadge}
+          </div>
+        </div>
+        <p class="exam-card-option__desc">${escapeHtml(ex.originNote || ex.description)}</p>
+      </button>
+    `;
+  }
+
+  function renderExamModal() {
+    const finals = BANK.exams.filter((e) => e.type === "final");
+    const midterms = BANK.exams.filter((e) => e.type === "midterm");
+
+    el.examListContainer.innerHTML = `
+      ${finals.map(renderExamCardHtml).join("")}
+      <details class="midterm-collapse">
+        <summary class="midterm-collapse__summary">
+          Kho Đề Kiểm tra Giữa kỳ thật SGU (${midterms.length} đề · 30 phút — bấm để mở khi cần)
+        </summary>
+        <div class="midterm-collapse__body">
+          ${midterms.map(renderExamCardHtml).join("")}
+        </div>
+      </details>
+    `;
 
     const history = getHistory();
     if (history.length === 0) {
