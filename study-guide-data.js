@@ -6,7 +6,9 @@
 
 window.TTHCM_STUDY_GUIDE = {
   // ==========================================================================
-  // TAB 1: KIẾN THỨC CỐT LÕI CHƯƠNG 1 – CHƯƠNG 6 (CHUẨN MỤC I / II / III SĐTD)
+  // TAB 1: KIẾN THỨC CỐT LÕI CHƯƠNG 1 – CHƯƠNG 6 (PHỦ KÍN 100% KHO ĐỀ SGU)
+  // Chỉ cần học trọn Tab này là nắm đủ 100% kiến thức giải quyết toàn bộ
+  // Phần 1 (100 câu), Phần 2 (33 bài đọc / 99 câu) và Phần 3 (23 đề tự luận).
   // ==========================================================================
   chapters: [
     {
@@ -14,80 +16,90 @@ window.TTHCM_STUDY_GUIDE = {
       tag: "Chương 1",
       title: "Khái niệm, Đối tượng, Phương pháp nghiên cứu & Ý nghĩa học tập môn TTHCM",
       weightNote:
-        "Tỷ trọng thi Cuối kỳ SGU: 1 câu Phần 1 (0,5đ) + hay xuất hiện ở Bài đọc Phần 2 (Khái niệm TTHCM theo ĐH XI, UNESCO 1987, Thầy bói xem voi, Tránh lý luận suông).",
+        "Phủ 100% câu hỏi Chương 1 (18 câu P1 + 2 bài đọc P2 + Tự luận ý nghĩa học tập): Khái niệm ĐH VII/IX/XI, hạt nhân cốt lõi, đối tượng, cơ sở PPL, 5 nguyên tắc, 3 nhóm PP cụ thể, UNESCO 1987 & Bảo tàng HCM.",
       sections: [
         {
-          heading: "I. Khái niệm Tư tưởng Hồ Chí Minh & Quá trình nhận thức",
+          heading: "I. Khái niệm Tư tưởng Hồ Chí Minh & Quá trình nhận thức của Đảng",
           points: [
             {
-              term: "Khái niệm chuẩn (Đại hội XI — năm 2011)",
+              term: "Khái niệm chuẩn (Đại hội XI — năm 2011, nhớ nguyên cụm 'vận dụng và phát triển sáng tạo')",
               detail:
-                "Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi.",
+                "“Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự VẬN DỤNG VÀ PHÁT TRIỂN SÁNG TẠO chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi.”",
             },
             {
-              term: "3 cấu phần cốt lõi trong định nghĩa (rất hay tách ra hỏi trắc nghiệm)",
+              term: "Hạt nhân cốt lõi xuyên suốt toàn bộ hệ thống TTHCM",
               detail:
-                "(1) Bản chất khoa học và cách mạng: hệ thống quan điểm toàn diện, sâu sắc về các vấn đề cơ bản của CMVN; (2) Nguồn gốc tư tưởng lý luận: CN Mác – Lênin (trực tiếp, quyết định) + Giá trị truyền thống dân tộc + Tinh hoa văn hóa nhân loại; (3) Giá trị và ý nghĩa: tài sản tinh thần vô cùng to lớn, mãi mãi soi đường cho CMVN.",
+                "ĐỘC LẬP DÂN TỘC GẮN LIỀN VỚI CHỦ NGHĨA XÃ HỘI — là sợi chỉ đỏ, trục xuyên suốt toàn bộ hệ thống Tư tưởng Hồ Chí Minh.",
+            },
+            {
+              term: "3 cấu phần trong định nghĩa ĐH XI (rất hay hỏi ở Bài đọc Phần 2)",
+              detail:
+                "(1) Bản chất khoa học và cách mạng: hệ thống quan điểm toàn diện, sâu sắc về những vấn đề cơ bản của CMVN (mục tiêu, con đường, lực lượng, Đảng lãnh đạo, Nhà nước, đại đoàn kết, văn hóa–đạo đức–con người); (2) 3 tiền đề lý luận: CN Mác – Lênin + Giá trị truyền thống tốt đẹp của dân tộc + Tinh hoa văn hóa nhân loại; (3) Giá trị: tài sản tinh thần vô cùng to lớn, mãi mãi soi đường cho CMVN.",
             },
             {
               term: "Tiến trình nhận thức của Đảng (ĐH II → IV → V → VI → VII → IX → X → XI → XII)",
               detail:
-                "• Đại hội VII (1991) là CỘT MỐC BƯỚC NGOẶT: lần đầu tiên khẳng định Đảng lấy Chủ nghĩa Mác – Lênin và Tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động.\n• Đại hội IX (2001) nêu khái niệm tương đối đầy đủ đầu tiên.\n• Đại hội XI (2011) HOÀN CHỈNH khái niệm chuẩn đang học trong giáo trình.",
+                "• Đại hội VII (tháng 6/1991) — CỘT MỐC CHÍNH THỨC: Đảng lần đầu tiên chính thức sử dụng khái niệm TTHCM và khẳng định lấy Chủ nghĩa Mác – Lênin và Tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.\n• Đại hội IX (2001): Bổ sung định nghĩa tương đối toàn diện đầu tiên, chỉ rõ bản chất khoa học, cách mạng và 3 nguồn gốc lý luận của TTHCM.\n• Đại hội XI (2011): Hoàn chỉnh khái niệm chuẩn đang học trong Giáo trình 2021.",
             },
             {
-              term: "Trên bình diện quốc tế (Nghị quyết UNESCO 1987)",
+              term: "Trên bình diện quốc tế — Nghị quyết UNESCO năm 1987",
               detail:
-                "Khóa họp 24 Đại hội đồng UNESCO năm 1987 thông qua Nghị quyết 24C/18.6.5 ghi nhận Chủ tịch Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam” (nhân kỷ niệm 100 năm ngày sinh 1890–1990).",
+                "Khóa họp 24 Đại hội đồng UNESCO (1987) thông qua Nghị quyết 24C/18.6.5 ghi nhận Chủ tịch Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam” (nhân kỷ niệm 100 năm ngày sinh 1890–1990).",
             },
           ],
         },
         {
-          heading: "II. Đối tượng & Phương pháp nghiên cứu Tư tưởng Hồ Chí Minh",
+          heading: "II. Đối tượng nghiên cứu & Hệ thống Phương pháp nghiên cứu TTHCM",
           points: [
             {
-              term: "Đối tượng nghiên cứu (2 mặt gắn bó chặt chẽ)",
+              term: "Đối tượng nghiên cứu của môn học (2 nội dung gắn bó mật thiết)",
               detail:
-                "(1) Toàn bộ hệ thống quan điểm toàn diện, sâu sắc của HCM về những vấn đề cơ bản của CMVN (thể hiện qua di sản nói, viết, hoạt động thực tiễn); (2) Quá trình hệ thống quan điểm đó vận động, được hiện thực hóa trong thực tiễn CMVN qua các thời kỳ.",
+                "(1) Toàn bộ hệ thống các quan điểm lý luận toàn diện, sâu sắc của Hồ Chí Minh về những vấn đề cơ bản của cách mạng Việt Nam (thể hiện qua di sản nói, viết, hoạt động thực tiễn); (2) Quá trình hệ thống quan điểm đó vận động, được hiện thực hóa trong thực tiễn CMVN qua các thời kỳ.",
             },
             {
-              term: "Cơ sở phương pháp luận (SĐTD Ch.1)",
+              term: "Cơ sở phương pháp luận chung (SĐTD Ch.1)",
               detail:
-                "Dựa trên nền tảng thế giới quan, phương pháp luận của Chủ nghĩa duy vật biện chứng (CNDVBC) và Chủ nghĩa duy vật lịch sử (CNDVLS) thuộc CN Mác – Lênin, kết hợp phương pháp luận của chính Hồ Chí Minh.",
+                "Nền tảng thế giới quan, phương pháp luận của Chủ nghĩa duy vật biện chứng (CNDVBC) và Chủ nghĩa duy vật lịch sử (CNDVLS) thuộc CN Mác – Lênin, kết hợp phương pháp luận của chính Hồ Chí Minh.",
             },
             {
-              term: "3 nhóm phương pháp nghiên cứu cụ thể (SĐTD Ch.1 — nhánh hay sót khi ôn)",
+              term: "“Tính bao quát” trong quan điểm toàn diện và hệ thống (hay ra ở Bài đọc P2!)",
               detail:
-                "(1) Phương pháp lôgíc, phương pháp lịch sử và sự kết hợp giữa lôgíc với lịch sử; (2) Phương pháp phân tích văn bản kết hợp với nghiên cứu hoạt động thực tiễn của Hồ Chí Minh; (3) Phương pháp chuyên ngành và liên ngành (sử học, chính trị học, kinh tế học, văn hóa học, xã hội học...).",
+                "Hồ Chí Minh nhìn sự vật trong một tổng thể vận động gồm cái chung và cái riêng; Người xác định TÍNH BAO QUÁT là nguyên tắc tư duy và hành động để xem xét cách mạng Việt Nam trong quan hệ tổng thể với cách mạng thế giới, giải quyết biện chứng mọi mối quan hệ trên trục hạt nhân cốt lõi ĐLDT gắn liền CNXH.",
+            },
+            {
+              term: "3 nhóm phương pháp nghiên cứu cụ thể (SĐTD Ch.1)",
+              detail:
+                "(1) Phương pháp lôgíc, phương pháp lịch sử và sự kết hợp lôgíc – lịch sử; (2) Phương pháp phân tích văn bản kết hợp với nghiên cứu hoạt động thực tiễn của Hồ Chí Minh; (3) Phương pháp chuyên ngành và liên ngành (sử học, chính trị học, kinh tế học, văn hóa học, xã hội học...).",
             },
           ],
           table: {
-            caption: "5 Nguyên tắc phương pháp luận & Dấu hiệu nhận diện trong đề SGU",
-            headers: ["Nguyên tắc", "Bản chất cốt lõi", "Dấu hiệu / Ví dụ đề thi thật SGU"],
+            caption: "5 Nguyên tắc phương pháp luận & Dấu hiệu nhận diện chính xác trong đề SGU",
+            headers: ["Nguyên tắc phương pháp luận", "Bản chất cốt lõi cần nhớ", "Ví dụ / Câu hỏi thật SGU"],
             rows: [
               [
                 "1. Thống nhất tính đảng và tính khoa học",
-                "Đứng trên lập trường giai cấp công nhân, Cương lĩnh Đảng đồng thời bảo đảm tính khách quan, chân thực, không xuyên tạc hay thần thánh hóa.",
-                "Đề nhắc: khách quan, lập trường GCCN, chống xuyên tạc.",
+                "Đứng trên lập trường giai cấp công nhân, đường lối Đảng đồng thời bảo đảm khách quan, chân thực, khoa học; không xuyên tạc hay thần thánh hóa.",
+                "Đề nhắc: lập trường GCCN, tính khách quan, chống xuyên tạc.",
               ],
               [
                 "2. Thống nhất lý luận và thực tiễn",
-                "Học đi đôi với hành, nghiên cứu gắn với giải quyết vấn đề thực tiễn; không tách rời câu chữ khỏi đời sống.",
-                "Câu nói HCM: “Lý luận mà không liên hệ với thực tiễn là lý luận suông” (TTHCM 306).",
+                "Gắn chặt lý luận với đời sống thực tiễn. HCM nói: “Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng; lý luận mà không liên hệ với thực tiễn là lý luận suông.”",
+                "Giúp tránh 3 căn bệnh: “chủ quan”, “thực tiễn mù quáng” và “lý luận suông” (TTHCM 306).",
               ],
               [
                 "3. Quan điểm lịch sử – cụ thể",
-                "Đặt mỗi câu nói, văn kiện của HCM vào đúng hoàn cảnh lịch sử, thời điểm, đối tượng cụ thể để hiểu đúng nghĩa.",
-                "Đề nhắc: bối cảnh lịch sử, thời điểm 1930/1945/1969, không cắt xén khỏi hoàn cảnh.",
+                "Đặt từng luận điểm, văn kiện của HCM vào đúng bối cảnh lịch sử, không gian và thời gian cụ thể khi ra đời để hiểu chuẩn xác.",
+                "Đề hỏi nguyên tắc đặt quan điểm vào bối cảnh không gian, thời gian cụ thể.",
               ],
               [
                 "4. Quan điểm toàn diện và hệ thống",
-                "Xem xét TTHCM như một chỉnh thể thống nhất, thấy mối liên hệ giữa các bộ phận, tránh nhìn phiến diện cục bộ.",
-                "Truyện ngụ ngôn “Thầy bói xem voi” trong bài đọc thật SGU (TTHCM 305).",
+                "Xem xét TTHCM như một chỉnh thể thống nhất, thấy mối liên hệ hữu cơ giữa các bộ phận, nắm vững hạt nhân cốt lõi và “tính bao quát”, chống nhìn phiến diện.",
+                "Truyện ngụ ngôn “Thầy bói xem voi” vi phạm trực tiếp nguyên tắc này (TTHCM 305).",
               ],
               [
                 "5. Quan điểm kế thừa và phát triển",
-                "Kế thừa trung thành các giá trị bền vững đồng thời vận dụng sáng tạo, bổ sung phù hợp bối cảnh thời đại mới.",
-                "Đề nhắc: vận dụng sáng tạo trong thời kỳ Đổi mới, hội nhập, chuyển đổi số.",
+                "Dựa trên cơ sở những thành tựu đã có để sáng tạo ra thành tựu mới; vận dụng trung thành đi đôi với sáng tạo trong điều kiện mới.",
+                "Đề hỏi nguyên tắc “dựa trên thành tựu đã có để sáng tạo thành tựu mới” (TTHCM 102).",
               ],
             ],
           },
@@ -98,7 +110,7 @@ window.TTHCM_STUDY_GUIDE = {
             {
               term: "1. Góp phần nâng cao năng lực tư duy lý luận",
               detail:
-                "Trang bị thế giới quan, phương pháp luận khoa học, biết phân tích đúng sai và đấu tranh phản bác các quan điểm sai trái, thù địch.",
+                "Trang bị thế giới quan, phương pháp luận khoa học; củng cố năng lực phân tích đúng–sai và đấu tranh phản bác các quan điểm sai trái, thù địch.",
             },
             {
               term: "2. Giáo dục và định hướng thực hành đạo đức cách mạng",
@@ -108,19 +120,24 @@ window.TTHCM_STUDY_GUIDE = {
             {
               term: "3. Xây dựng, rèn luyện phương pháp và phong cách công tác",
               detail:
-                "Rèn phong cách tư duy độc lập, tự chủ, sáng tạo; phong cách làm việc dân chủ, khoa học, nói đi đôi với làm, gần dân.",
+                "Rèn phong cách tư duy độc lập, tự chủ, sáng tạo; phong cách làm việc dân chủ, khoa học, nói đi đôi với làm, gần gũi nhân dân.",
             },
           ],
         },
       ],
+      examAnchors: [
+        "Hạt nhân cốt lõi xuyên suốt toàn bộ TTHCM = Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+        "Năm Đảng chính thức sử dụng khái niệm TTHCM & xác định là nền tảng tư tưởng = 1991 (Đại hội VII); bổ sung định nghĩa 3 nguồn gốc = 2001 (ĐH IX); hoàn chỉnh khái niệm với cụm 'vận dụng và phát triển sáng tạo' = 2011 (ĐH XI).",
+        "Bảo tàng HCM – Chi nhánh TP.HCM (Bến Nhà Rồng), Tầng 1 (trệt) gồm: Phòng tưởng niệm, xe ôtô Peugeot 404 (1964), Bác Hồ với miền Nam — KHÔNG có chuyên đề 'Hồ Chí Minh và học tập suốt đời' (đã đối chiếu ảnh chấm tay SGU 11/2024).",
+      ],
       milestones: [
         "1987 — Nghị quyết 24C/18.6.5 UNESCO",
-        "1991 — Đại hội VII (Nền tảng tư tưởng)",
-        "2001 — Đại hội IX (Khái niệm đầu tiên)",
+        "6/1991 — Đại hội VII (Nền tảng tư tưởng)",
+        "2001 — Đại hội IX (Định nghĩa 3 nguồn)",
         "2011 — Đại hội XI (Khái niệm hoàn chỉnh)",
       ],
       watchOut:
-        "Đừng nhầm câu chuyện “Thầy bói xem voi” (chỉ Quan điểm toàn diện và hệ thống) với “Tránh lý luận suông” (chỉ Thống nhất lý luận và thực tiễn). Nhớ đúng nguyên văn 2 danh hiệu UNESCO 1987: “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”.",
+        "Phân biệt 2 câu ngụ ngôn/trích dẫn kinh điển Ch.1: “Thầy bói xem voi” → Quan điểm toàn diện và hệ thống; “Lý luận suông / thực tiễn mù quáng / chủ quan” → Thống nhất lý luận và thực tiễn.",
     },
 
     {
@@ -128,129 +145,138 @@ window.TTHCM_STUDY_GUIDE = {
       tag: "Chương 2",
       title: "Cơ sở, Quá trình hình thành và Phát triển Tư tưởng Hồ Chí Minh",
       weightNote:
-        "Chương có mật độ câu hỏi cao nhất (nhiều câu trắc nghiệm cơ sở lý luận, tinh hoa Đông–Tây, 5 thời kỳ, nhân tố chủ quan và Bảo tàng HCM).",
+        "Phủ 100% câu hỏi Chương 2 (21 câu P1 + 13 bài đọc P2 + Tự luận khách quan–chủ quan): Thực tiễn VN–TG, 3 cơ sở lý luận Đông–Tây, ưu điểm 4 học thuyết, nhân tố chủ quan, 5 thời kỳ & Giá trị TTHCM.",
       sections: [
         {
           heading: "I. Cơ sở hình thành Tư tưởng Hồ Chí Minh (Thực tiễn – Lý luận – Chủ quan)",
           points: [
             {
-              term: "1. Cơ sở thực tiễn (Việt Nam & Thế giới cuối thế kỷ XIX – đầu thế kỷ XX)",
+              term: "1A. Cơ sở thực tiễn Việt Nam (1858 – đầu thế kỷ XX)",
               detail:
-                "• Thực tiễn VN: 1858 Pháp xâm lược → xã hội thuộc địa nửa phong kiến; 2 mâu thuẫn cơ bản (cơ bản và gay gắt nhất là toàn thể dân tộc VN >< thực dân Pháp xâm lược & tay sai); các phong trào Cần Vương (phong kiến), Đông Du – Phan Bội Châu, Duy Tân – Phan Châu Trinh (dân chủ tư sản) đều thất bại → khủng hoảng sâu sắc về đường lối và giai cấp lãnh đạo.\n• Thực tiễn thế giới: CNTB chuyển sang CNĐQ gây chiến tranh xâm lược; Cách mạng Tháng Mười Nga (1917) thắng lợi mở ra thời đại mới; Quốc tế Cộng sản (3/1919) ra đời.",
+                "• Năm 1858 Pháp xâm lược → VN thành xã hội thuộc địa nửa phong kiến. Thái độ nhà Nguyễn: CHIA RẼ, KHÔNG QUYẾT TÂM CHỐNG GIẶC ĐẾN CÙNG.\n• Mâu thuẫn chủ yếu, gay gắt nhất thời Pháp thuộc: TOÀN THỂ NHÂN DÂN VIỆT NAM với THỰC DÂN PHÁP XÂM LƯỢC VÀ TAY SAI.\n• Các phong trào yêu nước tiêu biểu cuối XIX – đầu XX:\n  – Khuynh hướng PHONG KIẾN: Phong trào Cần Vương (“giúp vua cứu nước”); ở Nam Kỳ có vị tướng TRƯƠNG ĐỊNH chống lệnh bãi binh của Triều đình cùng dân đánh Pháp, và anh hùng NGUYỄN TRUNG TRỰC với câu nói bất hủ “Bao giờ Tây nhổ hết cỏ nước Nam mới hết người Nam đánh Tây”.\n  – Khuynh hướng DÂN CHỦ TƯ SẢN: Phong trào Đông Du (Phan Bội Châu), Duy Tân (Phan Châu Trinh) — thất bại do giai cấp tư sản VN non yếu, thiếu đường lối và phương pháp CM đúng đắn.\n• Vấn đề cốt lõi đặt ra cho CMVN đầu thế kỷ XX: khủng hoảng đường lối & giai cấp lãnh đạo → PHẢI ĐI THEO MỘT CON ĐƯỜNG CÁCH MẠNG MỚI.\n• Giai cấp công nhân VN dũng cảm, cách mạng nhất vì chịu 3 TẦNG ÁP BỨC, BÓC LỘT (đế quốc, phong kiến, tư sản). CN Mác – Lênin truyền bá vào VN thuận lợi nhờ phong trào đấu tranh của GCCN và HỒ CHÍ MINH ĐÃ DÀY CÔNG TRUYỀN BÁ.",
             },
             {
-              term: "2. Cơ sở lý luận (3 nguồn — phải phân biệt rạch ròi từng nguồn!)",
+              term: "1B. Cơ sở thực tiễn thế giới",
               detail:
-                "Gồm: (a) Giá trị truyền thống tốt đẹp của dân tộc VN (tiền đề tư tưởng lý luận đầu tiên, xuyên suốt là Chủ nghĩa yêu nước); (b) Tinh hoa văn hóa nhân loại (Phương Đông + Phương Tây); (c) Chủ nghĩa Mác – Lênin (cơ sở thế giới quan, phương pháp luận, nguồn gốc trực tiếp QUYẾT ĐỊNH bản chất cách mạng và khoa học của TTHCM).",
+                "CNTB chuyển sang giai đoạn CNĐQ đẩy mạnh chiến tranh xâm lược thuộc địa; mâu thuẫn thời đại gay gắt; Cách mạng Tháng Mười Nga (1917) thắng lợi mở ra thời đại quá độ lên CNXH; Quốc tế Cộng sản (Quốc tế III — 3/1919) ra đời cổ vũ phong trào giải phóng dân tộc.",
+            },
+            {
+              term: "2. Cơ sở lý luận — PHÂN RÕ VAI TRÒ 3 NGUỒN (cực hay bẫy trắc nghiệm!)",
+              detail:
+                "• Giá trị truyền thống tốt đẹp của dân tộc VN (truyền thống quý báu nhất: CHỦ NGHĨA YÊU NƯỚC): là tiền đề tư tưởng lý luận đầu tiên và là NGUỒN GỐC QUYẾT ĐỊNH NHỮNG NÉT ĐẶC SẮC, SÁNG TẠO của TTHCM về CMVN.\n• Tinh hoa văn hóa nhân loại (Phương Đông + Phương Tây): là tiền đề lý luận quan trọng làm phong phú, mở rộng tầm nhìn nhân văn và trí tuệ của TTHCM.\n• Chủ nghĩa Mác – Lênin: là TIỀN ĐỀ LÝ LUẬN CÓ TÍNH CHẤT NỀN TẢNG, cơ sở thế giới quan, phương pháp luận, QUYẾT ĐỊNH TRỰC TIẾP BẢN CHẤT CÁCH MẠNG VÀ KHOA HỌC của TTHCM.\n• Lưu ý câu chấm tay SGU: Vì kế thừa có chọn lọc Nho giáo (phong kiến), CM Pháp–Mỹ (tư sản) và đứng trên lập trường GCCN nên TTHCM chứa đựng giá trị tư tưởng của 3 giai cấp: GIAI CẤP CÔNG NHÂN, TƯ SẢN, PHONG KIẾN.",
             },
             {
               term: "3. Nhân tố chủ quan (Phẩm chất & Tài năng cá nhân Hồ Chí Minh)",
               detail:
-                "• Phẩm chất: Lý tưởng cao cả, hoài bão cứu dân cứu nước; tư duy độc lập, tự chủ, sáng tạo, giàu tính phê phán; tầm nhìn chiến lược bao quát thời đại; bản lĩnh kiên định, suốt đời tận trung với nước, tận hiếu với dân.\n• Tài năng: Vốn sống và kinh nghiệm thực tiễn phong phú qua 30 năm bôn ba gần 30 quốc gia; khả năng tổng kết thực tiễn thành lý luận sắc bén.",
+                "• Phẩm chất: Lý tưởng cao cả, hoài bão cứu nước thương dân; tư duy độc lập, tự chủ, sáng tạo, óc phê phán tinh tường (thái độ tiếp thu có chọn lọc & phê phán); tầm nhìn chiến lược; bản lĩnh kiên định suốt đời tận trung với nước, tận hiếu với dân.\n• Tài năng: Vốn sống thực tiễn phong phú qua 30 năm bôn ba gần 30 nước; khả năng tổng kết thực tiễn sâu sắc để phát triển lý luận.",
             },
           ],
           table: {
-            caption: "Bảng đối chiếu 3 nguồn Cơ sở lý luận (Tiếp thu gì? Lọc bỏ gì?)",
-            headers: ["Nguồn lý luận", "HCM kế thừa / tiếp thu", "HCM phê phán / lọc bỏ"],
+            caption: "Bảng đối chiếu 3 nguồn Cơ sở lý luận & Ưu điểm 4 học thuyết lớn theo HCM",
+            headers: ["Nguồn lý luận", "Hồ Chí Minh tiếp thu / ưu điểm nổi bật", "Phê phán / lọc bỏ & Ghi chú đề SGU"],
             rows: [
               [
                 "Giá trị truyền thống dân tộc VN",
-                "Chủ nghĩa yêu nước (cốt lõi, đứng đầu), tinh thần đoàn kết, nhân nghĩa, thủy chung, lạc quan, cần cù, hiếu học.",
-                "Tư tưởng bảo thủ, cục bộ địa phương, lệ làng lạc hậu.",
+                "Chủ nghĩa yêu nước (quý báu nhất, đứng đầu), đoàn kết, nhân nghĩa, thủy chung, cần cù, lạc quan, hiếu học.",
+                "Quyết định nét ĐẶC SẮC, SÁNG TẠO của TTHCM. (Tuyệt đối KHÔNG xếp vào nhóm Tinh hoa VH nhân loại!).",
               ],
               [
-                "Phương Đông: Nho giáo",
-                "Triết lý hành động, nhập thế; tu dưỡng đạo đức cá nhân; đề cao văn hóa, lễ giáo, hiếu học; ước vọng xã hội bình trị, hòa mục.",
-                "Tư tưởng phân chia đẳng cấp, trọng nam khinh nữ, khinh lao động chân tay, trung quân mù quáng.",
+                "Phương Đông: Nho giáo (Khổng Tử)",
+                "Ưu điểm lớn nhất: SỰ TU DƯỠNG, RÈN LUYỆN ĐẠO ĐỨC CÁ NHÂN; triết lý hành động, nhập thế, hiếu học, ước vọng xã hội bình trị, hòa mục.",
+                "Là tư tưởng phương Đông HCM CHỊU ẢNH HƯỞNG SỚM VÀ SÂU SẮC NHẤT. Lọc bỏ phân chia đẳng cấp, trọng nam khinh nữ, trung quân mù quáng.",
               ],
               [
                 "Phương Đông: Phật giáo & Lão giáo",
-                "Phật giáo: từ bi, bác ái, cứu khổ cứu nạn, bình đẳng, nếp sống giản dị, chăm lo việc thiện. Lão giáo: sống hòa hợp với thiên nhiên, ít lòng tham vật chất.",
-                "Tư tưởng bi quan, yếm thế, thoát ly cuộc sống thực tại.",
+                "Phật giáo: vị tha, từ bi, bác ái, cứu khổ cứu nạn, thương người như thể thương thân, nếp sống giản dị, bình đẳng. Lão giáo: sống hòa hợp thiên nhiên, ít tham vọng vật chất.",
+                "Lọc bỏ tư tưởng bi quan, yếm thế, thoát ly cuộc sống thực tại.",
               ],
               [
                 "Phương Đông: Chủ nghĩa Tam dân (Tôn Trung Sơn)",
-                "Dân tộc độc lập – Dân quyền tự do – Dân sinh hạnh phúc. Ưu điểm lớn nhất theo HCM: “Chính sách của nó phù hợp với điều kiện thực tế nước ta”.",
-                "Hạn chế của lập trường tư sản, chưa triệt để về giải phóng giai cấp.",
+                "Ưu điểm lớn nhất: CHÍNH SÁCH CỦA NÓ PHÙ HỢP VỚI ĐIỀU KIỆN THỰC TẾ NƯỚC TA. HCM kế thừa phát triển thành tiêu ngữ “Độc lập – Tự do – Hạnh phúc”.",
+                "Tôn Trung Sơn là nhà tư tưởng phương Đông ĐƯỢC HCM TÁN ĐỒNG VÀ ỦNG HỘ NHẤT.",
               ],
               [
                 "Phương Tây (SĐTD Ch.2)",
-                "Tư tưởng tự do – bình đẳng – bác ái của CM Pháp (1789), quyền sống/tự do/hạnh phúc của CM Mỹ (1776); tư tưởng pháp quyền/dân chủ của Voltaire, Rousseau, Montesquieu; lòng nhân ái cao cả của Chúa Giêsu.",
-                "Tính chất cách mạng “chưa đến nơi” của cách mạng tư sản (vẫn còn áp bức công nhân và bóc lột thuộc địa).",
+                "• CM Mỹ (Tuyên ngôn Độc lập 1776) & CM Pháp (Tuyên ngôn Nhân quyền và Dân quyền 1789/1791).\n• Các nhà khai sáng Pháp: VOLTAIRE, ROUSSEAU, MONTESQUIEU.\n• Tôn giáo Chúa Giêsu: LÒNG NHÂN ÁI CAO CẢ.",
+                "Tiếp thu có chọn lọc & phê phán: chắt lọc giá trị dân chủ, nhân văn, quyền con người đồng thời phê phán mặt hạn chế thực dân, cách mạng “chưa đến nơi”.",
               ],
               [
                 "Chủ nghĩa Mác – Lênin",
-                "Thế giới quan, phương pháp luận khoa học; ưu điểm lớn nhất theo HCM: “Phương pháp làm việc biện chứng”. Quy định bản chất CM & khoa học của TTHCM.",
-                "Chống thái độ học thuộc lòng, giáo điều, máy móc; phải nắm lấy “cái tinh thần, cái phương pháp”.",
+                "Ưu điểm lớn nhất theo HCM: PHƯƠNG PHÁP LÀM VIỆC BIỆN CHỨNG. Nền tảng thế giới quan, PPL quyết định bản chất CM & khoa học.",
+                "Chống giáo điều, học thuộc lòng máy móc; nắm lấy tinh thần, lập trường và phương pháp biện chứng.",
               ],
             ],
           },
         },
         {
-          heading: "II. Quá trình hình thành và phát triển TTHCM (Bảng 5 Thời kỳ bắt buộc thuộc)",
+          heading: "II. Quá trình hình thành và phát triển TTHCM (Bảng 5 Thời kỳ chi tiết)",
           points: [],
           table: {
-            caption: "5 Thời kỳ hình thành và phát triển (1890 – 1969)",
-            headers: ["Thời kỳ", "Tên gọi chuẩn giáo trình", "Sự kiện mốc & Tác phẩm tiêu biểu"],
+            caption: "5 Thời kỳ hình thành và phát triển (1890 – 1969) — Mốc năm, địa điểm, tác phẩm",
+            headers: ["Thời kỳ", "Tên gọi chuẩn giáo trình", "Chi tiết sự kiện, tổ chức & tác phẩm hay hỏi"],
             rows: [
               [
                 "1. Trước 1911",
                 "Hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới",
-                "Sinh ra ở Nghệ An giàu truyền thống; học Quốc học Huế; dạy học tại Trường Dục Thanh (Phan Thiết); nhận ra hạn chế của các bậc tiền bối.",
+                "Hình thành từ GIA ĐÌNH, QUÊ HƯƠNG, ĐẤT NƯỚC; đặc điểm nổi bật tuổi trẻ là SUY NGẪM SÂU SẮC VỀ TỔ QUỐC VÀ THỜI CUỘC. Học Quốc học Huế; dạy học tại Trường Dục Thanh (Phan Thiết).",
               ],
               [
                 "2. 1911 – 1920",
                 "Hình thành tư tưởng cứu nước, giải phóng dân tộc theo con đường cách mạng vô sản",
-                "5/6/1911 rời Bến Nhà Rồng; 1919 gửi Yêu sách 8 điểm; 7/1920 đọc Sơ thảo Luận cương Lênin (bước ngoặt quyết định!); 12/1920 dự Đại hội Tua sáng lập ĐCS Pháp.",
+                "5/6/1911 rời Bến Nhà Rồng; 6/1919 gửi Yêu sách 8 điểm; là thành viên ĐẢNG XÃ HỘI PHÁP trước 12/1920; THÁNG 7/1920 TẠI PHÁP đọc Sơ thảo Luận cương Lênin trên báo Nhân Đạo; 12/1920 dự Đại hội Tua tán thành Quốc tế III → TỪ NGƯỜI YÊU NƯỚC TRỞ THÀNH NGƯỜI CỘNG SẢN.",
               ],
               [
                 "3. 1920 – 1930",
                 "Hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam",
-                "Báo Người cùng khổ (1922); Bản án chế độ thực dân Pháp (1925); Hội VNCMTN & Báo Thanh niên (1925); Đường Kách mệnh (1927); 2/1930 lập ĐCSVN & Cương lĩnh chính trị đầu tiên.",
+                "Báo Người cùng khổ (1922); Bản án chế độ thực dân Pháp (1925, tại Pháp); Hội VNCMTN & Báo Thanh niên (1925); ĐƯỜNG CÁCH MỆNH (1927 — tập bài giảng huấn luyện cán bộ tại Quảng Châu, Trung Quốc); 6/1–7/2/1930 Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất tại Cửu Long (Hương Cảng) lập ĐCSVN & soạn Cương lĩnh chính trị đầu tiên (2/1930).",
               ],
               [
                 "4. 1930 – 1941",
-                "Vượt qua thử thách, giữ vững đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo",
-                "Bảo vệ quan điểm đặt giải phóng dân tộc lên hàng đầu trước khuynh hướng tả khuynh (khác Luận cương 10/1930); 28/1/1941 về nước; 5/1941 Hội nghị TW8 thành lập Mặt trận Việt Minh.",
+                "Vượt qua thử thách, giữ vững đường lối, phương pháp CMVN đúng đắn, sáng tạo",
+                "Gặp khó khăn, thử thách từ khuynh hướng giáo điều “tả” khuynh của Quốc tế Cộng sản (khác biệt với Luận cương 10/1930 của Trần Phú); vẫn kiên định đặt giải phóng dân tộc lên hàng đầu; 28/1/1941 về nước; 5/1941 Hội nghị TW8 thành lập Mặt trận Việt Minh.",
               ],
               [
                 "5. 1941 – 1969",
                 "Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta",
-                "CM Tháng Tám & Tuyên ngôn Độc lập (2/9/1945); Lời kêu gọi toàn quốc kháng chiến (19/12/1946); kháng chiến chống Pháp–Mỹ; “Không có gì quý hơn độc lập, tự do” (1966); Di chúc (1969).",
+                "CM Tháng Tám & Tuyên ngôn Độc lập (2/9/1945); xây dựng Nhà nước mới (1946); Sửa đổi lối làm việc (1947); kháng chiến chống Pháp–Mỹ; “Không có gì quý hơn độc lập, tự do” (1966); Di chúc (1969).",
               ],
             ],
           },
         },
         {
-          heading: "III. Giá trị Tư tưởng Hồ Chí Minh (SĐTD Ch.2 — nhánh hay ra ở đề 313–314)",
+          heading: "III. Giá trị Tư tưởng Hồ Chí Minh (SĐTD Ch.2)",
           points: [
             {
               term: "1. Đối với cách mạng Việt Nam",
               detail:
-                "(a) Đưa cách mạng giải phóng dân tộc Việt Nam đến thắng lợi và bắt đầu xây dựng một xã hội mới trên đất nước ta; (b) Là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam trong thời đại mới.",
+                "(a) Đưa cách mạng giải phóng dân tộc Việt Nam đến thắng lợi và bắt đầu xây dựng xã hội mới; (b) Là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam.",
             },
             {
               term: "2. Đối với sự phát triển tiến bộ của nhân loại",
               detail:
-                "(a) Góp phần mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc gắn với sự tiến bộ xã hội; (b) Góp phần tích cực vào cuộc đấu tranh vì độc lập dân tộc, dân chủ, hòa bình, hợp tác và phát triển trên thế giới.",
+                "(a) Góp phần mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc gắn liền với độc lập, dân chủ và tiến bộ xã hội; (b) Góp phần tích cực vào cuộc đấu tranh vì hòa bình, độc lập dân tộc, dân chủ, hợp tác và phát triển trên thế giới.",
             },
           ],
         },
       ],
+      examAnchors: [
+        "Soi rõ 2 nhân vật lịch sử Ch.2: Nguyễn Trung Trực (“Bao giờ Tây nhổ hết cỏ nước Nam...”) và Trương Định (vị tướng Nam Kỳ chống lệnh bãi binh của Triều đình).",
+        "Soi rõ 4 ưu điểm học thuyết: Khổng Tử (tu dưỡng đạo đức cá nhân) · Giêsu (lòng nhân ái cao cả) · Tôn Trung Sơn (chính sách phù hợp nước ta) · Mác (phương pháp làm việc biện chứng).",
+        "Soi rõ 2 mốc 1920: 7/1920 tại Pháp đọc Luận cương Lênin; trước 12/1920 là đảng viên Đảng Xã hội Pháp → 12/1920 (Đại hội Tua) từ người yêu nước trở thành người cộng sản.",
+        "TTHCM chứa đựng giá trị tư tưởng của: Giai cấp công nhân, tư sản, phong kiến (bản chấm tay SGU).",
+      ],
       milestones: [
         "1858 — Pháp xâm lược",
         "5/6/1911 — Bến Nhà Rồng",
-        "1919 — Yêu sách 8 điểm",
-        "7/1920 — Luận cương Lênin",
-        "12/1920 — Đại hội Tua",
+        "7/1920 — Luận cương Lênin (Pháp)",
+        "12/1920 — Đại hội Tua (Đảng XH Pháp → ĐCS Pháp)",
         "1925 — Bản án CĐTD Pháp",
-        "1927 — Đường Kách mệnh",
-        "2/1930 — Cương lĩnh đầu tiên",
+        "1927 — Đường cách mệnh (Quảng Châu)",
+        "2/1930 — Hợp nhất ĐCSVN & Cương lĩnh (NAQ)",
         "5/1941 — Việt Minh",
-        "2/9/1945 — Tuyên ngôn Độc lập",
       ],
       watchOut:
-        "2 câu chấm tay SGU hay mất điểm nhất Ch.2: (1) TTHCM chứa giá trị tư tưởng của 'Giai cấp công nhân, tư sản, phong kiến' (không chọn riêng công nhân); (2) Tầng 1 Bảo tàng HCM TP.HCM KHÔNG có chuyên đề 'Hồ Chí Minh và học tập suốt đời'.",
+        "Phân biệt 2 vai trò lý luận rất hay ra ở Bài đọc Mã 101/202: Nguồn quyết định NÉT ĐẶC SẮC, SÁNG TẠO = Giá trị truyền thống tốt đẹp của dân tộc; còn tiền đề NỀN TẢNG / QUYẾT ĐỊNH BẢN CHẤT CM & KHOA HỌC = Chủ nghĩa Mác – Lênin.",
     },
 
     {
@@ -258,81 +284,82 @@ window.TTHCM_STUDY_GUIDE = {
       tag: "Chương 3",
       title: "Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội",
       weightNote:
-        "Trọng tâm cực lớn cho Phần 2 Bài đọc (Chánh cương 1930, Đặc trưng CNXH, Thời kỳ quá độ) và Phần 3 Tự luận (CNH–HĐH, Biển đảo, Quan hệ ĐLDT & CNXH).",
+        "Phủ 100% câu hỏi Chương 3 (19 câu P1 + 6 bài đọc P2 + Tự luận ĐLDT–CNXH, CNH–HĐH, Biển đảo): ĐLDT, 5 luận điểm CMGPDT, 4 đặc trưng CNXH, mục tiêu–động lực–biện pháp, TKQĐ & Quan hệ ĐLDT–CNXH.",
       sections: [
         {
           heading: "I. Tư tưởng Hồ Chí Minh về Độc lập dân tộc & Cách mạng giải phóng dân tộc",
           points: [
             {
-              term: "4 nội dung cốt lõi về Độc lập dân tộc",
+              term: "1. Bốn nội dung cốt lõi về Độc lập dân tộc",
               detail:
-                "(1) Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc; (2) Độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm và hạnh phúc của nhân dân; (3) Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để (tự quyết chính trị, kinh tế, quân sự, ngoại giao); (4) Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ (“Nước Việt Nam là một, dân tộc Việt Nam là một”).",
+                "(a) Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc: Trong Tuyên ngôn Độc lập (2/9/1945), HCM trích Tuyên ngôn Mỹ (1776) & Pháp (1791) để NÂNG QUYỀN CON NGƯỜI THÀNH QUYỀN BÌNH ĐẲNG, TỰ DO CỦA TẤT CẢ CÁC DÂN TỘC (“Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng...”). Năm 1966 Người khẳng định “Không có gì quý hơn độc lập, tự do”.\n(b) Độc lập dân tộc gắn liền với tự do, cơm no, áo ấm và hạnh phúc của nhân dân (“Nếu nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì” — mục tiêu cuối cùng là MANG LẠI HẠNH PHÚC CHO NHÂN DÂN).\n(c) Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để (tự quyết chính trị, kinh tế, quân sự, ngoại giao).\n(d) Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ (“Nước Việt Nam là một, dân tộc Việt Nam là một”).",
             },
             {
-              term: "5 luận điểm về Cách mạng giải phóng dân tộc (CMGPDT)",
+              term: "2. Năm luận điểm về Cách mạng giải phóng dân tộc (CMGPDT)",
               detail:
-                "1) Muốn thắng lợi phải đi theo con đường cách mạng vô sản (bài học rút ra từ sự thất bại của phong trào yêu nước trước đó và tính chưa triệt để của CM Pháp–Mỹ).\n2) Trong điều kiện Việt Nam, muốn thắng lợi phải do Đảng Cộng sản lãnh đạo (“Cách mệnh trước hết phải có đảng cách mệnh”).\n3) Phải dựa trên lực lượng đại đoàn kết toàn dân tộc, lấy liên minh công – nông làm nền tảng (“Công nông là gốc cách mệnh”).\n4) Cần CHỦ ĐỘNG, SÁNG TẠO, có khả năng giành thắng lợi TRƯỚC cách mạng vô sản ở chính quốc [ĐÂY LÀ LUẬN ĐIỂM SÁNG TẠO ĐỘC ĐÁO NHẤT CỦA HCM — ví dụ “con đỉa hai vòi” & “hai cánh của một con chim”].\n5) Phải được tiến hành bằng phương pháp bạo lực cách mạng: dùng bạo lực cách mạng của quần chúng (kết hợp đấu tranh chính trị + đấu tranh vũ trang) chống bạo lực phản cách mạng.",
+                "(a) Đi theo con đường cách mạng vô sản: Trên nền tảng CN Mác – Lênin, HCM chọn CON ĐƯỜNG CÁCH MẠNG VÔ SẢN; và con đường CM do HCM sáng tạo ra cho VN là CON ĐƯỜNG CÁCH MẠNG VÔ SẢN GIẢI PHÓNG DÂN TỘC. Trong Chánh cương vắn tắt (2/1930), mục tiêu hàng đầu là giải phóng dân tộc, làm cho nước Nam hoàn toàn độc lập; tính chất Cách mạng Tháng Tám 1945 là CUỘC CÁCH MẠNG GIẢI PHÓNG DÂN TỘC MANG TÍNH CHẤT DÂN CHỦ MỚI.\n(b) Trong điều kiện Việt Nam, muốn thắng lợi phải do ĐẢNG CỘNG SẢN LÃNH ĐẠO.\n(c) Dựa trên lực lượng đại đoàn kết TOÀN THỂ DÂN TỘC VIỆT NAM, nòng cốt/nền tảng là liên minh công – nông (và trí thức).\n(d) Cần CHỦ ĐỘNG, SÁNG TẠO, có khả năng giành thắng lợi TRƯỚC cách mạng vô sản ở chính quốc [LUẬN ĐIỂM SÁNG TẠO ĐỘC ĐÁO NHẤT!]: Quan hệ giữa CM thuộc địa và CMVS chính quốc là QUAN HỆ BÌNH ĐẲNG, KHĂNG KHÍT, KHÔNG LỆ THUỘC (như “hai cánh của một con chim”, “con đỉa hai vòi”).\n(đ) Thực hiện bằng phương pháp BẠO LỰC CÁCH MẠNG của quần chúng — kết hợp 2 hình thức: ĐẤU TRANH CHÍNH TRỊ VÀ ĐẤU TRANH VŨ TRANG. HCM vốn yêu chuộng hòa bình, chỉ dùng bạo lực cách mạng KHI KẺ THÙ BUỘC CHÚNG TA PHẢI SỬ DỤNG BẠO LỰC.",
             },
           ],
         },
         {
-          heading: "II. Tư tưởng Hồ Chí Minh về Chủ nghĩa xã hội & Thời kỳ quá độ lên CNXH ở VN",
+          heading: "II. Tư tưởng Hồ Chí Minh về CNXH, Xây dựng CNXH & Thời kỳ quá độ ở Việt Nam",
           points: [
             {
-              term: "Quan niệm mộc mạc, nhân văn của HCM về CNXH",
+              term: "1. Quan niệm mộc mạc về CNXH & Tính tất yếu khách quan",
               detail:
-                "“Chủ nghĩa xã hội là làm sao cho nhân dân đủ ăn, đủ mặc, ngày càng sung sướng, ai nấy được đi học, ốm đau có thuốc, già không lao động được thì nghỉ... Nói một cách tóm tắt, mộc mạc, CNXH trước hết nhằm làm cho nhân dân lao động thoát nạn bần cùng, làm cho mọi người có công ăn việc làm, được ấm no và sống một đời hạnh phúc.”",
+                "HCM không đóng khung một định nghĩa cứng nhắc mà tiếp cận mộc mạc, gần gũi: CNXH là làm sao cho nhân dân đủ ăn, đủ mặc, ngày càng sung sướng, thoát nạn bần cùng, có công ăn việc làm, ai cũng được học hành, ốm đau có thuốc. Tiến lên CNXH là tất yếu khách quan theo quy luật phát triển lịch sử loài người và quy luật CMVN.",
             },
             {
-              term: "Tiến lên CNXH là tất yếu khách quan",
+              term: "2. Mục tiêu, Động lực & Biện pháp xây dựng CNXH ở Việt Nam (rất hay hỏi ở P1 & P2!)",
               detail:
-                "Phù hợp quy luật tiến hóa của lịch sử loài người (từ cộng sản nguyên thủy → chiếm hữu nô lệ → phong kiến → TBCN → XHCN) và phù hợp quy luật cách mạng Việt Nam (độc lập dân tộc gắn liền CNXH).",
+                "• Mục tiêu khái quát: LÀM DÂN GIÀU, NƯỚC MẠNH. Mục tiêu tổng quát, cuối cùng: MANG LẠI CUỘC SỐNG HẠNH PHÚC CHO NHÂN DÂN.\n• Mục tiêu cụ thể 4 mặt: (1) Chính trị: xây dựng CHẾ ĐỘ DÂN CHỦ, quyền là chủ & làm chủ của nhân dân [CHẾ ĐỘ CHÍNH TRỊ, DÂN CHỦ là nhân tố giữ vai trò quyết định quá trình xây dựng CNXH!]; (2) Kinh tế: nền kinh tế phát triển cao, công–nông nghiệp hiện đại, khoa học kỹ thuật tiên tiến; (3) Văn hóa: dân tộc, khoa học, đại chúng; (4) Quan hệ xã hội: DÂN CHỦ, CÔNG BẰNG, VĂN MINH.\n• Động lực: Động lực quan trọng và quyết định nhất là NỘI LỰC DÂN TỘC, mà cốt lõi là SỨC MẠNH CỦA CON NGƯỜI, CỦA NHÂN DÂN LAO ĐỘNG (kết hợp nội lực với ngoại lực). Trở lực lớn nhất: CHỦ NGHĨA CÁ NHÂN.\n• Biện pháp cơ bản, quyết định và lâu dài: “ĐEM CỦA DÂN, TÀI DÂN, SỨC DÂN LÀM LỢI CHO DÂN” dưới sự lãnh đạo của Đảng.",
             },
             {
-              term: "Mục tiêu & Động lực xây dựng CNXH ở VN",
+              term: "3. Thời kỳ quá độ (TKQĐ) lên CNXH ở Việt Nam",
               detail:
-                "• Mục tiêu: Chính trị (chế độ dân chủ); Kinh tế (nền kinh tế phát triển cao, công–nông nghiệp hiện đại, khoa học kỹ thuật tiên tiến); Văn hóa (dân tộc, khoa học, đại chúng); Quan hệ XH (dân chủ, công bằng, văn minh).\n• Động lực: Động lực bên trong (nội lực) là QUYẾT ĐỊNH — trong đó CON NGƯỜI (nhân dân lao động với lợi ích vật chất + tinh thần) là động lực quan trọng nhất; kết hợp nội lực với ngoại lực. Trở lực lớn nhất cần khắc phục: CHỦ NGHĨA CÁ NHÂN (“giặc nội xâm”).",
-            },
-            {
-              term: "Thời kỳ quá độ lên CNXH ở Việt Nam",
-              detail:
-                "• Tính chất: Thời kỳ cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ.\n• Đặc điểm LỚN NHẤT: Từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH, KHÔNG trải qua giai đoạn phát triển tư bản chủ nghĩa.\n• Nhiệm vụ kinh tế hàng đầu: Cải tạo nền kinh tế cũ, xây dựng nền kinh tế mới có công nghiệp và nông nghiệp hiện đại.\n• 4 nguyên tắc xây dựng trong TKQĐ: (1) Mọi tư tưởng, hành động thực hiện trên nền tảng CN Mác – Lênin; (2) Giữ vững độc lập dân tộc; (3) Đoàn kết, học tập kinh nghiệm các nước anh em nhưng sáng tạo, chống giáo điều rập khuôn; (4) Xây phải đi đôi với chống.",
+                "• TÍNH CHẤT của TKQĐ: Thời kỳ cải biến sâu sắc nhất nhưng PHỨC TẠP, LÂU DÀI, KHÓ KHĂN, GIAN KHỔ.\n• ĐẶC ĐIỂM LỚN NHẤT (to nhất): Từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH, KHÔNG KINH QUA GIAI ĐOẠN PHÁT TRIỂN TƯ BẢN CHỦ NGHĨA. (Lưu ý: nếu đề hỏi “Khó khăn lớn nhất” → chọn “Xuất phát từ một nước lạc hậu”).\n• NHIỆM VỤ: Tổng quát là CẢI TẠO XÃ HỘI CŨ THÀNH XÃ HỘI MỚI; về kinh tế nhiệm vụ quan trọng nhất là cải tạo nền kinh tế cũ, xây dựng nền kinh tế mới có công nghiệp và nông nghiệp hiện đại.\n• 4 NGUYÊN TẮC xây dựng CNXH trong TKQĐ: (1) Mọi tư tưởng, hành động thực hiện trên nền tảng CN Mác – Lênin; (2) Giữ vững độc lập dân tộc; (3) Đoàn kết, học tập kinh nghiệm các nước anh em nhưng sáng tạo, CHỐNG KHUYNH HƯỚNG “GIÁO ĐIỀU” VÀ “MÁY MÓC”; (4) Xây phải đi đôi với chống.",
             },
           ],
           table: {
             caption: "4 Đặc trưng cơ bản của Xã hội XHCN theo Hồ Chí Minh (SĐTD Ch.3)",
-            headers: ["Lĩnh vực", "Nội dung đặc trưng chuẩn giáo trình"],
+            headers: ["Lĩnh vực", "Nội dung đặc trưng chuẩn giáo trình (2021)"],
             rows: [
-              ["1. Về chính trị", "Là xã hội có chế độ dân chủ — nhân dân là chủ, nhân dân làm chủ; mọi quyền lợi, quyền lực đều thuộc về nhân dân."],
+              ["1. Về chính trị", "Là xã hội có chế độ dân chủ — thực hiện một nền DÂN CHỦ TRIỆT ĐỂ, nhân dân là chủ và nhân dân làm chủ."],
               ["2. Về kinh tế", "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu."],
               ["3. Về văn hóa, đạo đức, quan hệ XH", "Có trình độ phát triển cao về văn hóa và đạo đức, bảo đảm sự công bằng, hợp lý trong các quan hệ xã hội, không còn áp bức bóc lột."],
-              ["4. Về chủ thể xây dựng", "Chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản."],
+              ["4. Về chủ thể xây dựng", "CNXH là công trình tập thể của nhân dân, do nhân dân tự xây dựng lấy dưới sự lãnh đạo của Đảng Cộng sản."],
             ],
           },
         },
         {
-          heading: "III. Mối quan hệ giữa Độc lập dân tộc và CNXH & 3 Điều kiện bảo đảm (SĐTD Ch.3)",
+          heading: "III. Mối quan hệ giữa Độc lập dân tộc & CNXH và 3 Điều kiện bảo đảm (SĐTD Ch.3)",
           points: [
             {
               term: "Quan hệ biện chứng 2 chiều",
               detail:
-                "• Chiều 1: Độc lập dân tộc là CƠ SỞ, TIỀN ĐỀ để tiến lên chủ nghĩa xã hội.\n• Chiều 2: Chủ nghĩa xã hội là ĐIỀU KIỆN để bảo đảm nền độc lập dân tộc vững chắc, bền lâu (dân giàu nước mạnh mới giữ vững được độc lập).",
+                "(1) Độc lập dân tộc là CƠ SỞ, TIỀN ĐỀ để tiến lên chủ nghĩa xã hội;\n(2) Chủ nghĩa xã hội là ĐIỀU KIỆN BẢO ĐẢM VỮNG CHẮC NHẤT cho nền độc lập dân tộc (tạo tiềm lực kinh tế, chính trị, quốc phòng và đời sống ấm no để giữ vững độc lập lâu dài).",
             },
             {
-              term: "3 điều kiện bảo đảm ĐLDT gắn liền với CNXH",
+              term: "3 Điều kiện bảo đảm ĐLDT gắn liền với CNXH",
               detail:
-                "(1) Phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng; (2) Phải củng cố và tăng cường khối đại đoàn kết dân tộc mà nền tảng là khối liên minh công – nông; (3) Phải đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.",
+                "(1) Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng [ĐIỀU KIỆN TIÊN QUYẾT HÀNG ĐẦU]; (2) Củng cố và tăng cường khối đại đoàn kết toàn dân tộc mà nền tảng là liên minh công – nông; (3) Đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.",
             },
           ],
         },
       ],
+      examAnchors: [
+        "Bài đọc CNXH (Mã 101 & 202 — 3 câu tủ): Mục tiêu khái quát = Làm dân giàu, nước mạnh | Mục tiêu cuối cùng = Mang lại cuộc sống hạnh phúc cho nhân dân | Nhân tố quyết định quá trình xây dựng CNXH = Chế độ chính trị, dân chủ.",
+        "Tuyên ngôn Độc lập (2/9/1945) nâng quyền con người (Mỹ 1776, Pháp 1791) thành quyền bình đẳng, tự do của tất cả các dân tộc; câu 'Không có gì quý hơn độc lập, tự do' nêu năm 1966.",
+        "Biện pháp cơ bản, quyết định, lâu dài xây dựng CNXH = Đem của dân, tài dân, sức dân làm lợi cho dân. Tính chất CM Tháng Tám 1945 = CMGPDT mang tính chất dân chủ mới.",
+      ],
       milestones: [
         "2/1930 — Chánh cương vắn tắt (NAQ)",
         "10/1930 — Luận cương chính trị (Trần Phú)",
+        "2/9/1945 — Tuyên ngôn Độc lập",
         "1966 — Không có gì quý hơn ĐL, TD",
       ],
       watchOut:
-        "Phân biệt cực kỹ câu hỏi chữ nghĩa SGU: 'trên nền tảng CN Mác – Lênin, HCM chọn con đường...' → Cách mạng vô sản; còn 'con đường CM do HCM sáng tạo ra' → Cách mạng vô sản giải phóng dân tộc.",
+        "Phân biệt sát chữ 2 câu hay bẫy: 'trên nền tảng CN Mác – Lênin, HCM chọn...' → Con đường CM vô sản; còn 'con đường CM do HCM sáng tạo ra' → Con đường CM vô sản giải phóng dân tộc.",
     },
 
     {
@@ -340,51 +367,51 @@ window.TTHCM_STUDY_GUIDE = {
       tag: "Chương 4",
       title: "Đảng Cộng sản Việt Nam & Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân",
       weightNote:
-        "Chương trọng tâm bậc nhất của đề Cuối kỳ SGU: hay ra đồng thời cả Phần 1, Phần 2 (Đảng là đạo đức–văn minh, Nhà nước của–do–vì dân) và Phần 3 Tự luận (Đa đảng đối lập, Phòng chống tiêu cực, Nhà nước pháp quyền).",
+        "Phủ 100% câu hỏi Chương 4 (13 câu P1 + 6 bài đọc P2 + Tự luận Đa đảng, Phòng chống tiêu cực, Nhà nước pháp quyền): Quy luật ra đời, Đảng cầm quyền 1945–1969, Đảng đạo đức/văn minh, 8 nguyên tắc, công tác cán bộ, Nhà nước của–do–vì dân & Pháp quyền.",
       sections: [
         {
           heading: "I. Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
           points: [
             {
-              term: "Tính tất yếu & Quy luật ra đời ĐCSVN (nét sáng tạo của HCM)",
+              term: "1. Tính tất yếu, vai trò lãnh đạo & Quy luật ra đời ĐCSVN",
               detail:
-                "Lênin nêu 2 yếu tố (CN Mác + Phong trào công nhân). Hồ Chí Minh bổ sung yếu tố thứ 3 cho Việt Nam: ĐCSVN = Chủ nghĩa Mác – Lênin + Phong trào công nhân + PHONG TRÀO YÊU NƯỚC. Đây là bước phát triển sáng tạo vì ở nước thuộc địa, phong trào yêu nước có trước, rộng lớn và là dòng chủ lưu.",
+                "• Vai trò lãnh đạo: Trong Đường cách mệnh (1927), HCM ví Đảng “như NGƯỜI CẦM LÁI” cho con thuyền cách mạng nhằm khẳng định TÍNH TẤT YẾU VÀ VAI TRÒ LÃNH ĐẠO của ĐCSVN.\n• Quy luật ra đời (điểm sáng tạo của HCM so với phương Tây): ĐCSVN = CN Mác – Lênin + Phong trào công nhân + PHONG TRÀO YÊU NƯỚC.\n• Đảng cầm quyền: ĐCSVN trở thành Đảng cầm quyền từ năm 1945 (sau CM Tháng Tám); TTHCM về Đảng cầm quyền phát triển hoàn thiện trong giai đoạn 1945 – 1969.\n• Bản chất Đảng: Mang bản chất GCCN, đồng thời của nhân dân lao động và toàn dân tộc. Luận điểm “Đảng là người đầy tớ thật trung thành của nhân dân” có nghĩa cán bộ, đảng viên phải tận tâm, tận lực phụng sự nhân dân, đặt lợi ích nhân dân lên trên hết.",
             },
             {
-              term: "Bản chất của ĐCSVN",
+              term: "2. Đảng là đạo đức (3 nội dung) & Đảng là văn minh (6 nội dung)",
               detail:
-                "Đảng mang bản chất giai cấp công nhân, đồng thời là Đảng của nhân dân lao động và của cả dân tộc Việt Nam (lợi ích của GCCN thống nhất với lợi ích của toàn dân tộc).",
+                "Câu nói “Đảng ta là đạo đức, là văn minh” được Hồ Chí Minh khẳng định tại LỄ KỶ NIỆM 30 NĂM NGÀY THÀNH LẬP ĐẢNG (NĂM 1960). Xem chi tiết bảng đối chiếu 3 ý Đạo đức vs 6 ý Văn minh bên dưới.",
             },
             {
-              term: "Các nguyên tắc trong hoạt động của Đảng (rất hay hỏi phân biệt từng nguyên tắc!)",
+              term: "3. Các nguyên tắc trong hoạt động của Đảng (thuộc đúng tên & câu trích của từng nguyên tắc!)",
               detail:
-                "• Lấy CN Mác – Lênin làm nền tảng tư tưởng và kim chỉ nam (“làm cốt”).\n• Tập trung dân chủ: Nguyên tắc tổ chức CƠ BẢN, QUAN TRỌNG NHẤT (dân chủ để mở rộng trí tuệ, tập trung để thống nhất hành động).\n• Tập thể lãnh đạo, cá nhân phụ trách: Nguyên tắc lãnh đạo của Đảng (tránh độc đoán, chuyên quyền nếu thiếu tập thể; tránh ỷ lại, vô trách nhiệm nếu thiếu cá nhân phụ trách).\n• Tự phê bình và phê bình: QUY LUẬT PHÁT TRIỂN của Đảng, phải làm thường xuyên như “rửa mặt hằng ngày”, trên tinh thần đồng chí thương yêu lẫn nhau.\n• Kỷ luật nghiêm minh, tự giác; Đảng phải thường xuyên tự chỉnh đốn; Đoàn kết, thống nhất trong Đảng; Liên hệ mật thiết với nhân dân; Đoàn kết quốc tế.",
+                "• Lấy CN Mác – Lênin làm nền tảng tư tưởng (“làm cốt”).\n• Tập trung dân chủ (nguyên tắc tổ chức cơ bản, quan trọng nhất): quan hệ 2 chiều là TẬP TRUNG TRÊN NỀN TẢNG DÂN CHỦ, DÂN CHỦ PHẢI ĐI TỚI TẬP TRUNG.\n• Tập thể lãnh đạo, cá nhân phụ trách (nguyên tắc lãnh đạo): gắn với luận điểm “Tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung” — chống độc đoán chuyên quyền lẫn dựa dẫm, ỷ lại.\n• Tự phê bình và phê bình (QUY LUẬT PHÁT TRIỂN của Đảng): HCM coi là “THANG THUỐC TỐT NHẤT” để phần tốt nảy nở như hoa mùa xuân, làm thường xuyên như “rửa mặt hằng ngày”; phương châm: PHÊ BÌNH VIỆC LÀM CHỨ KHÔNG PHÊ BÌNH NGƯỜI, PHẢI CÓ TÌNH ĐỒNG CHÍ THƯƠNG YÊU LẪN NHAU.\n• Kỷ luật nghiêm minh, tự giác.\n• Đảng phải thường xuyên tự đổi mới, tự chỉnh đốn: gắn với lời cảnh báo kinh điển “Một dân tộc, một đảng và mỗi con người, ngày hôm qua là vĩ đại... không nhất định hôm nay và ngày mai vẫn được yêu mến nếu lòng dạ không trong sáng nữa, nếu sa vào chủ nghĩa cá nhân”.\n• Đoàn kết, thống nhất trong Đảng: giữ gìn “như giữ gìn con ngươi của mắt mình” vì đoàn kết trong Đảng là cơ sở, hạt nhân của khối đại đoàn kết toàn dân tộc.\n• Liên hệ mật thiết với nhân dân & Đoàn kết quốc tế.",
             },
             {
-              term: "Xây dựng đội ngũ cán bộ, đảng viên",
+              term: "4. Xây dựng đội ngũ cán bộ, đảng viên (hay ra ở Bài đọc P2!)",
               detail:
-                "Cán bộ là “cái gốc của mọi công việc”; phải có đủ cả Đức (gốc) và Tài (quan trọng); tuyệt đối trung thành với Đảng, liên hệ mật thiết với dân, dám chịu trách nhiệm, phòng chống suy thoái.",
+                "• Tác phẩm SỬA ĐỔI LỐI LÀM VIỆC (tháng 10/1947, bút danh X.Y.Z) là cẩm nang về xây dựng Đảng, đạo đức CM, công tác cán bộ và sửa chữa tiêu cực.\n• Nhân tố quyết định sự trong sạch, vững mạnh của Đảng: NĂNG LỰC VÀ PHẨM CHẤT CỦA ĐẢNG VIÊN.\n• Biện pháp giúp phát hiện tiêu cực của cán bộ: THƯỜNG XUYÊN KIỂM TRA CÁN BỘ.\n• Để sử dụng và phát huy tối đa năng lực cán bộ: HIỂU, ĐÁNH GIÁ VÀ SỬ DỤNG ĐÚNG CÁN BỘ.",
             },
           ],
           table: {
-            caption: "Phân biệt chuẩn SĐTD Ch.4: Đảng là Đạo đức (3 ý) vs Đảng là Văn minh (6 ý)",
+            caption: "Phân biệt chuẩn SĐTD Ch.4: Đảng là Đạo đức (3 nội dung) vs Đảng là Văn minh (6 nội dung)",
             headers: ["Đảng là Đạo đức (3 nội dung)", "Đảng là Văn minh (6 nội dung)"],
             rows: [
               [
-                "1. Mục đích hoạt động duy nhất là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp và giải phóng con người.",
+                "1. Mục đích hoạt động duy nhất là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người.",
                 "1. Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc.",
               ],
               [
-                "2. Cương lĩnh, đường lối, chủ trương và mọi hoạt động đều nhằm mục tiêu phụng sự Tổ quốc, phục vụ nhân dân, không có lợi ích nào khác.",
-                "2. Đảng ra đời là một tất yếu, phù hợp với quy luật phát triển văn minh tiến bộ của dân tộc và nhân loại.",
+                "2. Cương lĩnh, đường lối, chủ trương và mọi hoạt động đều vì mục tiêu phụng sự Tổ quốc, phục vụ nhân dân.",
+                "2. Đảng ra đời là tất yếu, phù hợp quy luật phát triển văn minh tiến bộ của dân tộc và nhân loại.",
               ],
               [
-                "3. Đội ngũ đảng viên luôn thấm nhuần đạo đức cách mạng, ra sức tu dưỡng rèn luyện suốt đời (cần, kiệm, liêm, chính, chí công vô tư).",
+                "3. Đội ngũ đảng viên thấm nhuần đạo đức cách mạng, suốt đời tu dưỡng rèn luyện (cần, kiệm, liêm, chính, chí công vô tư).",
                 "3. Đảng luôn trong sạch, vững mạnh, làm tròn sứ mệnh lịch sử do nhân dân và dân tộc giao phó.",
               ],
               [
-                "— (Chỉ có 3 ý chính, trọng tâm vào mục đích và phẩm chất đạo đức)",
-                "4. Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật (không đứng trên pháp luật).",
+                "—",
+                "4. Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật (không phải tổ chức đứng trên dân tộc).",
               ],
               [
                 "—",
@@ -398,55 +425,62 @@ window.TTHCM_STUDY_GUIDE = {
           },
         },
         {
-          heading: "II. Tư tưởng Hồ Chí Minh về Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân",
+          heading: "II. Tư tưởng Hồ Chí Minh về Nhà nước & Xây dựng Nhà nước trong sạch, vững mạnh",
           points: [
             {
-              term: "Bản chất giai cấp của Nhà nước",
+              term: "1. Bản chất giai cấp & Đối tượng phục vụ của Nhà nước",
               detail:
-                "Nhà nước Việt Nam mang bản chất giai cấp công nhân (do ĐCSVN lãnh đạo, định hướng XHCN, tổ chức theo nguyên tắc tập trung dân chủ), thống nhất biện chứng với tính nhân dân và tính dân tộc sâu sắc.",
+                "Nhà nước CHXHCN Việt Nam mang bản chất giai cấp công nhân (thống nhất với tính nhân dân và tính dân tộc), phục vụ và bảo vệ lợi ích của NHÂN DÂN LAO ĐỘNG VÀ TOÀN DÂN TỘC VIỆT NAM. Cán bộ nhà nước vừa là người lãnh đạo, hướng dẫn, vừa là “công bộc”, người đầy tớ thật trung thành của nhân dân.",
             },
             {
-              term: "Nhà nước pháp quyền (3 trụ cột theo SĐTD Ch.4)",
+              term: "2. Nhà nước pháp quyền (3 trụ cột theo SĐTD Ch.4)",
               detail:
-                "• Nhà nước hợp hiến, hợp pháp: Sau 2/9/1945, HCM chủ trương tổ chức ngay Tổng tuyển cử tự do đầu tiên (6/1/1946) bầu Quốc hội khóa I và ban hành Hiến pháp đầu tiên (9/11/1946) để Nhà nước có cơ sở pháp lý vững chắc trong nước và quốc tế.\n• Nhà nước thượng tôn pháp luật: Quản lý xã hội bằng Hiến pháp và pháp luật; mọi công dân và cán bộ đều bình đẳng trước pháp luật (“trăm điều phải có thần linh pháp quyền”).\n• Nhà nước pháp quyền nhân nghĩa: Pháp luật nghiêm minh nhưng nhân văn, khuyến thiện, vì con người, tôn trọng quyền con người (“đức trị” kết hợp “pháp trị”).",
+                "• Nhà nước hợp hiến, hợp pháp: Sau 2/9/1945, HCM tổ chức Tổng tuyển cử phổ thông đầu phiếu ngày 6/1/1946 bầu Quốc hội khóa I và ban hành Hiến pháp đầu tiên (9/11/1946) để tạo cơ sở pháp lý vững chắc đại diện ý chí toàn dân.\n• Nhà nước thượng tôn pháp luật: Quản lý xã hội bằng Hiến pháp và pháp luật; mọi công dân và cán bộ đều bình đẳng trước pháp luật.\n• Nhà nước pháp quyền nhân nghĩa [ĐẶC ĐIỂM ĐẶC SẮC NHẤT]: Pháp luật nghiêm minh nhưng mang tính nhân văn, khuyến thiện, vì con người, tôn trọng quyền con người (“đức trị” kết hợp “pháp trị”).",
             },
             {
-              term: "Nhà nước trong sạch, vững mạnh (Kiểm soát quyền lực & Phòng chống 3 nhóm tiêu cực)",
+              term: "3. Kiểm soát quyền lực & Phòng, chống 3 nhóm tiêu cực trong Nhà nước",
               detail:
-                "• Kiểm soát quyền lực: Bằng vai trò kiểm tra của Đảng, cơ chế phân công–phối hợp–kiểm soát giữa các cơ quan nhà nước và đặc biệt là quyền giám sát, bãi miễn của nhân dân.\n• 3 nhóm tiêu cực phải kiên quyết chống: (1) Đặc quyền, đặc lợi; (2) Tham ô, lãng phí, quan liêu — HCM gọi là “GIẶC NỘI XÂM” (giặc ở trong lòng, nguy hiểm hơn giặc ngoại xâm); (3) Tư túng, chia rẽ, kiêu ngạo.",
+                "• Kiểm soát quyền lực bằng kiểm tra của Đảng, phân công–phối hợp–kiểm soát giữa các cơ quan nhà nước và giám sát, bãi miễn của nhân dân.\n• 3 nhóm tiêu cực cần phòng chống: (1) Đặc quyền, đặc lợi; (2) THAM Ô, LÃNG PHÍ, QUAN LIÊU — HCM gọi là “GIẶC NỘI XÂM”, “giặc ở trong lòng”, trong đó QUAN LIÊU LÀ MẢNH ĐẤT DUNG DƯỠNG CHO THAM Ô VÀ LÃNG PHÍ PHÁT SINH; (3) Tư túng, chia rẽ, kiêu ngạo.",
             },
           ],
           table: {
-            caption: "Bảng phân biệt nhanh Nhà nước CỦA dân – DO dân – VÌ dân (rất hay bẫy tráo chữ!)",
-            headers: ["Nội dung", "Từ khóa nhận diện cốt lõi", "Biểu hiện thực tế"],
+            caption: "Bảng phân biệt Nhà nước CỦA nhân dân – DO nhân dân – VÌ nhân dân",
+            headers: ["Nội dung", "Từ khóa cốt lõi", "Biểu hiện & Quyền của nhân dân"],
             rows: [
               [
                 "Nhà nước CỦA nhân dân",
-                "QUYỀN LỰC thuộc về nhân dân (“Dân là chủ”)",
-                "Mọi quyền lực trong Nhà nước và xã hội đều thuộc về dân; dân thực thi quyền lực bằng dân chủ trực tiếp và dân chủ đại diện; cán bộ là “công bộc” (đầy tớ) của dân.",
+                "Tất cả mọi QUYỀN LỰC trong Nhà nước và xã hội đều thuộc về nhân dân (“Dân là chủ”)",
+                "Nhân dân thực thi quyền lực qua dân chủ trực tiếp và dân chủ đại diện; cán bộ là “công bộc” của dân.",
               ],
               [
                 "Nhà nước DO nhân dân",
-                "Dân LẬP NÊN, BẦU RA, NUÔI DƯỠNG, GIÁM SÁT",
-                "Nhân dân lập nên Nhà nước qua Tổng tuyển cử, đóng thuế nuôi bộ máy, có quyền kiểm soát, phê bình và bãi miễn đại biểu nếu không xứng đáng.",
+                "Dân LẬP NÊN, BẦU CỬ, NUÔI DƯỠNG, KIỂM SOÁT & BÃI MIỄN",
+                "Nhân dân lập nên Nhà nước qua bầu cử, đóng thuế nuôi bộ máy; có quyền kiểm soát, giám sát và bãi miễn đại biểu không xứng đáng.",
               ],
               [
                 "Nhà nước VÌ nhân dân",
-                "MỤC TIÊU PHỤC VỤ lợi ích chính đáng của dân",
-                "Mọi chính sách đều hướng tới làm lợi cho dân, không có đặc quyền đặc lợi; “Việc gì lợi cho dân ta phải hết sức làm, việc gì hại đến dân ta phải hết sức tránh”.",
+                "Lấy LỢI ÍCH CHÍNH ĐÁNG CỦA NHÂN DÂN làm mục tiêu phục vụ, không đặc quyền đặc lợi",
+                "“Việc gì lợi cho dân ta phải hết sức làm, việc gì hại đến dân ta phải hết sức tránh”.",
               ],
             ],
           },
         },
       ],
+      examAnchors: [
+        "Mốc Ch.4 hay hỏi: 1945 (Đảng cầm quyền) · 1945–1969 (hoàn thiện tư tưởng Đảng cầm quyền) · 6/1/1946 (Tổng tuyển cử) · 11/1946 (Hiến pháp 1946) · 10/1947 (Sửa đổi lối làm việc, bút danh X.Y.Z) · 1960 (Lễ kỷ niệm 30 năm lập Đảng: “Đảng ta là đạo đức, là văn minh”).",
+        "Bài đọc Công tác cán bộ: Quyết định trong sạch vững mạnh = Năng lực & phẩm chất đảng viên | Phát hiện tiêu cực = Thường xuyên kiểm tra cán bộ | Phát huy năng lực = Hiểu, đánh giá và sử dụng đúng cán bộ.",
+        "Quan hệ 3 giặc nội xâm: Quan liêu là mảnh đất dung dưỡng cho tham ô và lãng phí phát sinh.",
+      ],
       milestones: [
         "3/2/1930 — Thành lập ĐCSVN",
-        "1945–1969 — Thời kỳ Đảng cầm quyền",
+        "1945–1969 — Đảng cầm quyền",
         "6/1/1946 — Tổng tuyển cử đầu tiên",
-        "9/11/1946 — Hiến pháp đầu tiên 1946",
+        "9/11/1946 — Hiến pháp 1946",
+        "10/1947 — Sửa đổi lối làm việc (X.Y.Z)",
+        "1960 — 30 năm lập Đảng ('Đạo đức, văn minh')",
       ],
       watchOut:
-        "Phân biệt tuyệt đối 3 cặp ở Ch.4: (1) Tập trung dân chủ [nguyên tắc tổ chức cơ bản nhất] vs Tự phê bình & phê bình [quy luật phát triển] vs Tập thể lãnh đạo, cá nhân phụ trách [nguyên tắc lãnh đạo]; (2) Của dân [quyền lực] vs Do dân [dân lập/bầu/giám sát] vs Vì dân [mục tiêu phục vụ]; (3) Đảng là đạo đức [3 ý] vs Đảng là văn minh [6 ý].",
+        "Đừng nhầm: Tập trung dân chủ = nguyên tắc tổ chức cơ bản nhất; Tự phê bình và phê bình = quy luật phát triển / “thang thuốc tốt nhất”; Tập thể lãnh đạo, cá nhân phụ trách = nguyên tắc lãnh đạo.",
     },
 
     {
@@ -454,35 +488,35 @@ window.TTHCM_STUDY_GUIDE = {
       tag: "Chương 5",
       title: "Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc và Đoàn kết quốc tế",
       weightNote:
-        "Rất hay ra bẫy phân biệt Lực lượng vs Nền tảng, 4 Điều kiện, 3 Phương thức xây dựng khối đại đoàn kết và Tự luận Kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+        "Phủ 100% câu hỏi Chương 5 (15 câu P1 + 2 bài đọc P2 + Tự luận sức mạnh dân tộc & thời đại): Vai trò, Lực lượng vs Nền tảng, 4 Điều kiện, lịch sử Mặt trận DTTN, 3 Phương thức & Đoàn kết quốc tế.",
       sections: [
         {
-          heading: "I. Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc (5 mục lớn theo SĐTD Ch.5)",
+          heading: "I. Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc (5 mục theo SĐTD Ch.5)",
           points: [
             {
               term: "1. Vai trò của đại đoàn kết toàn dân tộc (2 luận điểm)",
               detail:
-                "(a) Là vấn đề có ý nghĩa CHIẾN LƯỢC, quyết định thành công của cách mạng (không phải thủ đoạn chính trị nhất thời — “Đoàn kết, đoàn kết, đại đoàn kết / Thành công, thành công, đại thành công”); (b) Là một MỤC TIÊU, NHIỆM VỤ HÀNG ĐẦU của cách mạng Việt Nam.",
+                "(a) Là vấn đề có ý nghĩa CHIẾN LƯỢC, QUYẾT ĐỊNH THÀNH CÔNG CỦA CÁCH MẠNG (không phải sách lược nhất thời — gắn với câu nói “Đoàn kết, đoàn kết, đại đoàn kết / Thành công, thành công, đại thành công”); (b) Là một MỤC TIÊU, NHIỆM VỤ HÀNG ĐẦU của cách mạng Việt Nam.",
             },
             {
-              term: "2. Lực lượng (Chủ thể) vs Nền tảng của khối đại đoàn kết [CỰC HAY BẪY!]",
+              term: "2. Lực lượng (Chủ thể) vs Nền tảng của khối đại đoàn kết [CÂU BẪY SỐ 1 CH.5]",
               detail:
-                "• Chủ thể / LỰC LƯỢNG của khối đại đoàn kết: TOÀN DÂN TỘC — bao gồm mọi người Việt Nam yêu nước, không phân biệt giai cấp, tầng lớp, dân tộc, tôn giáo, đảng phái, kiều bào ở nước ngoài (“Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ”).\n• NỀN TẢNG của khối đại đoàn kết: Liên minh Công nhân – Nông dân – Trí thức (trong đó hạt nhân là sự đoàn kết thống nhất trong Đảng).",
+                "• Chủ thể / LỰC LƯỢNG của khối đại đoàn kết: TOÀN DÂN TỘC (toàn thể nhân dân VN yêu nước, không phân biệt giai cấp, dân tộc, tôn giáo, đảng phái, kiều bào).\n• NỀN TẢNG của khối đại đoàn kết: LIÊN MINH CÔNG NHÂN – NÔNG DÂN – TRÍ THỨC (hạt nhân là sự đoàn kết thống nhất trong Đảng).",
             },
             {
-              term: "3. 4 Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
+              term: "3. Bốn điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
               detail:
-                "(1) Lấy LỢI ÍCH CHUNG làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng [ĐIỀU KIỆN QUAN TRỌNG NHẤT]; (2) Kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc; (3) Phải có lòng khoan dung, độ lượng với con người (“Năm ngón tay cũng có ngón vắn ngón dài...”); (4) Phải có niềm tin vào nhân dân (dân là chỗ dựa, là gốc).",
+                "(1) LẤY LỢI ÍCH CHUNG LÀM ĐIỂM QUY TỤ, ĐỒNG THỜI TÔN TRỌNG CÁC LỢI ÍCH KHÁC BIỆT CHÍNH ĐÁNG [ĐIỀU KIỆN QUAN TRỌNG HÀNG ĐẦU]; (2) Kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc; (3) Phải có lòng khoan dung, độ lượng với con người; (4) Phải có niềm tin vào nhân dân.",
             },
             {
               term: "4. Hình thức tổ chức & Nguyên tắc hoạt động — Mặt trận Dân tộc Thống nhất",
               detail:
-                "• Hình thức tổ chức: Mặt trận Dân tộc Thống nhất (qua các thời kỳ: Hội Phản đế đồng minh 1930 → Việt Minh 1941 → Liên Việt 1951 → Mặt trận Tổ quốc VN 1955–nay).\n• 4 nguyên tắc xây dựng & hoạt động của Mặt trận: (a) Xây dựng trên nền tảng liên minh công–nông–trí thức dưới sự lãnh đạo của Đảng; (b) Xuất phát từ mục tiêu vì nước, vì dân; (c) Hoạt động theo nguyên tắc HIỆP THƯƠNG DÂN CHỦ (không áp đặt hành chính); (d) Đoàn kết lâu dài, chặt chẽ, chân thành, thân ái giúp đỡ nhau cùng tiến bộ.",
+                "• Hình thức tổ chức: Mặt trận Dân tộc Thống nhất. Các mốc tên gọi hay hỏi: Hội Phản đế đồng minh (1930) → MẶT TRẬN VIỆT MINH (5/1941 — tập hợp toàn dân làm CM Tháng Tám 1945) → MẶT TRẬN LIÊN VIỆT (tháng 3/1951 — hợp nhất Việt Minh + Hội Liên hiệp Quốc dân VN) → MẶT TRẬN TỔ QUỐC VIỆT NAM (1955 – hiện nay).\n• Nguyên tắc hoạt động cốt lõi của Mặt trận: NGUYÊN TẮC HIỆP THƯƠNG DÂN CHỦ — mọi vấn đề phải được đem ra bàn bạc công khai, bình đẳng để đi đến nhất trí chung (khác Đảng hoạt động theo Tập trung dân chủ!).",
             },
             {
-              term: "5. 3 Phương thức xây dựng khối đại đoàn kết (SĐTD Ch.5 — nhánh hay sót!)",
+              term: "5. Ba phương thức xây dựng khối đại đoàn kết toàn dân tộc (SĐTD Ch.5)",
               detail:
-                "(1) Làm tốt công tác vận động quần chúng (công tác dân vận — “Dân vận kém thì việc gì cũng kém, dân vận khéo thì việc gì cũng thành công”); (2) Thành lập các đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng (Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ...); (3) Tập hợp, đoàn kết các đoàn thể, tổ chức quần chúng trong Mặt trận Dân tộc Thống nhất.",
+                "(1) Làm tốt công tác vận động quần chúng (công tác DÂN VẬN — gắn câu nói “Dân vận kém thì việc gì cũng kém, dân vận khéo thì việc gì cũng thành công”); (2) Thành lập các đoàn thể, tổ chức của quần chúng phù hợp từng đối tượng; (3) Tập hợp, đoàn kết các đoàn thể trong Mặt trận Dân tộc Thống nhất.",
             },
           ],
         },
@@ -490,32 +524,37 @@ window.TTHCM_STUDY_GUIDE = {
           heading: "II. Tư tưởng Hồ Chí Minh về Đoàn kết quốc tế",
           points: [
             {
-              term: "1. Sự cần thiết phải đoàn kết quốc tế (2 mục tiêu)",
+              term: "1. Sự cần thiết & Mục tiêu của đoàn kết quốc tế",
               detail:
-                "(a) Nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo thành sức mạnh tổng hợp cho cách mạng; (b) Nhằm góp phần cùng nhân dân thế giới thực hiện thắng lợi các mục tiêu cách mạng của thời đại (hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội).",
+                "• Nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại tạo nên sức mạnh tổng hợp (trong kháng chiến chống Pháp–Mỹ nhằm tạo nên chiến thắng cho CMVN).\n• Góp phần thực hiện thắng lợi mục tiêu chung của thời đại: HÒA BÌNH, ĐỘC LẬP DÂN TỘC, DÂN CHỦ VÀ TIẾN BỘ XÃ HỘI.\n• Nhân tố cốt lõi quyết định sự đối đầu, xung đột hay hòa hoãn, đoàn kết, hợp tác trong quan hệ quốc tế: LỢI ÍCH DÂN TỘC (lợi ích quốc gia – dân tộc).",
             },
             {
-              term: "2. 3 Lực lượng & 4 Tầng mặt trận đoàn kết quốc tế",
+              term: "2. Ba lực lượng & Bốn tầng mặt trận đoàn kết quốc tế",
               detail:
-                "• 3 lực lượng: (1) Phong trào cộng sản và công nhân quốc tế; (2) Phong trào đấu tranh giải phóng dân tộc; (3) Các lực lượng tiến bộ, những người yêu chuộng hòa bình, dân chủ, tự do và công lý trên thế giới.\n• 4 tầng mặt trận: (1) Mặt trận đại đoàn kết dân tộc; (2) Mặt trận đoàn kết Việt Nam – Lào – Campuchia; (3) Mặt trận nhân dân Á – Phi đoàn kết với Việt Nam; (4) Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược.",
+                "• 3 lực lượng: (1) Phong trào cộng sản & công nhân quốc tế; (2) Phong trào đấu tranh giải phóng dân tộc; (3) Các lực lượng tiến bộ, yêu chuộng hòa bình, dân chủ trên thế giới (trong kháng chiến chống Mỹ có lực lượng NHÂN DÂN MỸ YÊU CHUỘNG HÒA BÌNH lên tiếng phản đối Chính phủ Mỹ xâm lược VN).\n• 4 tầng mặt trận: (1) Mặt trận đại đoàn kết dân tộc; (2) MẶT TRẬN ĐOÀN KẾT VIỆT NAM – LÀO – CAMPUCHIA (3 nước Đông Dương phối hợp chặt chẽ trong kháng chiến chống Pháp–Mỹ); (3) Mặt trận nhân dân Á – Phi đoàn kết với VN; (4) MẶT TRẬN NHÂN DÂN THẾ GIỚI đoàn kết với Việt Nam chống đế quốc xâm lược.",
             },
             {
-              term: "3. 2 Nguyên tắc đoàn kết quốc tế",
+              term: "3. Hai nguyên tắc đoàn kết quốc tế",
               detail:
-                "• Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích; CÓ LÝ, CÓ TÌNH (có lý = tuân thủ chân lý, luật pháp quốc tế, nguyên tắc CM; có tình = thông cảm, tôn trọng lẫn nhau).\n• Đoàn kết trên cơ sở ĐỘC LẬP, TỰ CHỦ, TỰ LỰC TỰ CƯỜNG (“Muốn người ta giúp cho thì trước mình phải tự giúp lấy mình đã” — nội lực dân tộc giữ vai trò quyết định, ngoại lực giữ vai trò quan trọng).",
+                "• Nguyên tắc ưu tiên hàng đầu: Đoàn kết trên cơ sở THỐNG NHẤT MỤC TIÊU VÀ LỢI ÍCH; CÓ LÝ, CÓ TÌNH.\n• Điều kiện tiên quyết để đoàn kết quốc tế hiệu quả thực chất: ĐỘC LẬP, TỰ CHỦ, TỰ LỰC TỰ CƯỜNG — ĐẤT NƯỚC PHẢI CÓ NỘI LỰC MẠNH, TỰ LỰC CÁNH SINH (“Muốn người ta giúp cho, thì trước mình phải tự giúp lấy mình đã”).",
             },
           ],
         },
+      ],
+      examAnchors: [
+        "Mốc Mặt trận hay hỏi: 5/1941 Việt Minh (tập hợp CM Tháng Tám 1945) · 3/1951 Liên Việt (hợp nhất Việt Minh + Liên Việt) · Hiện nay = Mặt trận Tổ quốc Việt Nam.",
+        "Nhân tố quyết định đối đầu hay hợp tác trong quan hệ quốc tế = Lợi ích dân tộc.",
+        "Bài đọc Đoàn kết quốc tế: Lực lượng phản đối chiến tranh ngay trong lòng Mỹ = Nhân dân Mỹ yêu chuộng hòa bình; Mặt trận quốc tế tạo sức mạnh chống Pháp–Mỹ = Mặt trận nhân dân thế giới (và Mặt trận 3 nước VN–Lào–Campuchia).",
       ],
       milestones: [
         "1930 — Hội Phản đế đồng minh",
         "5/1941 — Mặt trận Việt Minh",
         "1949 — Bài báo 'Dân vận'",
-        "1951 — Mặt trận Liên Việt",
-        "1955 — Mặt trận Tổ quốc VN",
+        "3/1951 — Mặt trận Liên Việt",
+        "1955–nay — Mặt trận Tổ quốc VN",
       ],
       watchOut:
-        "Đừng bao giờ nhầm: (1) Lực lượng = TOÀN DÂN TỘC vs Nền tảng = Liên minh công–nông–trí thức; (2) Mặt trận hoạt động theo nguyên tắc 'Hiệp thương dân chủ' (khác Đảng hoạt động theo 'Tập trung dân chủ'!).",
+        "Tuyệt đối không nhầm 2 cặp: (1) Lực lượng = Toàn dân tộc vs Nền tảng = Liên minh công–nông–trí thức; (2) Mặt trận hoạt động theo 'Hiệp thương dân chủ' (còn Đảng là 'Tập trung dân chủ').",
     },
 
     {
@@ -523,25 +562,25 @@ window.TTHCM_STUDY_GUIDE = {
       tag: "Chương 6",
       title: "Tư tưởng Hồ Chí Minh về Văn hóa, Đạo đức, Con người",
       weightNote:
-        "Chương rất hay ra ở Phần 2 (Cần–Kiệm–Liêm–Chính, Đạo đức là gốc, Văn hóa) và Phần 3 Tự luận (Thế hệ trẻ & Công dân toàn cầu, UNESCO 1987, Văn hóa phục vụ quần chúng). Lưu ý: SĐTD Ch.6 đánh dấu mục Con người là (TỰ HỌC).",
+        "Phủ 100% câu hỏi Chương 6 (14 câu P1 + 4 bài đọc P2 + Tự luận UNESCO 1987, Thế hệ trẻ, Văn hóa phục vụ nhân dân): Văn hóa, 3 vai trò, 4 chuẩn mực đạo đức, 3 nguyên tắc & Con người.",
       sections: [
         {
           heading: "I. Tư tưởng Hồ Chí Minh về Văn hóa",
           points: [
             {
-              term: "Định nghĩa Văn hóa (8/1943 — cuối tập Nhật ký trong tù, nghĩa rộng nhất)",
+              term: "1. Định nghĩa Văn hóa (8/1943 — Nhật ký trong tù) & Tính chất nền văn hóa mới",
               detail:
-                "“Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về mặc, ăn, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa.”",
+                "• Định nghĩa rộng (8/1943): Toàn bộ những sáng tạo và phát minh của loài người về ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật và các công cụ sinh hoạt hằng ngày về mặc, ăn, ở và phương thức sử dụng.\n• 3 TÍNH CHẤT của nền văn hóa Việt Nam mới: DÂN TỘC – KHOA HỌC – ĐẠI CHÚNG.\n• Tổng kết quan điểm xây dựng nền văn hóa mới (Giáo trình tr. 218): Nền văn hóa TOÀN DIỆN, GIỮ GÌN CỐT CÁCH VĂN HÓA DÂN TỘC, BẢO ĐẢM TÍNH KHOA HỌC, TIẾN BỘ VÀ NHÂN VĂN.",
             },
             {
-              term: "Quan hệ giữa Văn hóa với Chính trị, Kinh tế, Xã hội (SĐTD Ch.6)",
+              term: "2. Quan hệ giữa Văn hóa với Chính trị, Kinh tế, Xã hội (SĐTD Ch.6)",
               detail:
-                "Văn hóa đứng NGANG HÀNG, tác động qua lại biện chứng với chính trị, kinh tế, xã hội:\n• Với chính trị & xã hội: Chính trị và xã hội được giải phóng thì văn hóa mới có điều kiện giải phóng; ngược lại văn hóa phải ở trong chính trị và phục vụ nhiệm vụ chính trị.\n• Với kinh tế: Kinh tế thuộc cơ sở hạ tầng là nền tảng xây dựng văn hóa; văn hóa thuộc kiến trúc thượng tầng nhưng tác động tích cực trở lại thúc đẩy phát triển kinh tế (“Văn hóa soi đường cho quốc dân đi”).\n• Giữ gìn bản sắc văn hóa dân tộc gắn liền với tiếp thu tinh hoa văn hóa nhân loại (lấy bản sắc dân tộc làm gốc, không bài ngoại cũng không lai căng mất gốc).",
+                "• Văn hóa KHÔNG ĐỨNG NGOÀI MÀ Ở TRONG KINH TẾ VÀ CHÍNH TRỊ, tác động qua lại biện chứng, ngang hàng với chính trị, kinh tế, xã hội.\n• Điều kiện tiên quyết để giải phóng văn hóa: PHẢI GIẢI PHÓNG CHÍNH TRỊ, GIẢI PHÓNG XÃ HỘI (cách mạng giải phóng dân tộc thắng lợi) thì văn hóa mới có điều kiện phát triển.\n• Với kinh tế: Kinh tế phát triển tạo cơ sở vật chất cho văn hóa; ngược lại văn hóa tác động tích cực thúc đẩy kinh tế phát triển bền vững (“Văn hóa soi đường cho quốc dân đi” — động lực định hướng tinh thần, trí tuệ và hành động cho dân tộc).\n• Với văn hóa nhân loại: Lấy bản sắc văn hóa dân tộc làm gốc, đồng thời tiếp thu có chọn lọc tinh hoa văn hóa nhân loại (“hòa nhập chứ không hòa tan”).",
             },
             {
-              term: "3 Vai trò lớn của văn hóa (SĐTD Ch.6)",
+              term: "3. Ba vai trò lớn của văn hóa (SĐTD Ch.6)",
               detail:
-                "(1) Văn hóa là mục tiêu, động lực của sự nghiệp cách mạng (gồm động lực chính trị, văn nghệ, giáo dục, đạo đức, pháp luật); (2) Văn hóa là một MẶT TRẬN (“Văn hóa nghệ thuật cũng là một mặt trận. Anh chị em là chiến sĩ trên mặt trận ấy” — nhiệm vụ “phò chính trừ tà”); (3) Văn hóa PHỤC VỤ QUẦN CHÚNG NHÂN DÂN (mọi hoạt động văn hóa phải từ cuộc sống nhân dân mà ra, nâng cao dân trí, phục vụ lợi ích quần chúng).",
+                "(a) Văn hóa là MỤC TIÊU, ĐỘNG LỰC của sự nghiệp cách mạng;\n(b) Văn hóa là một MẶT TRẬN: Đấu tranh trên lĩnh vực văn hóa–tư tưởng cũng gay go, quyết liệt như trên mặt trận quân sự; văn nghệ sĩ là chiến sĩ trên mặt trận ấy với nhiệm vụ “phò chính trừ tà”;\n(c) Văn hóa PHỤC VỤ QUẦN CHÚNG NHÂN DÂN: Mọi hoạt động văn hóa phải trở về với cuộc sống thực tại của nhân dân, phản ánh tư tưởng và khát vọng quần chúng, dễ hiểu, thiết thực, vì hạnh phúc của nhân dân.",
             },
           ],
         },
@@ -549,39 +588,39 @@ window.TTHCM_STUDY_GUIDE = {
           heading: "II. Tư tưởng Hồ Chí Minh về Đạo đức",
           points: [
             {
-              term: "1. Đạo đức là GỐC, là nền tảng tinh thần của xã hội và người cách mạng",
+              term: "1. Đạo đức là GỐC & Mối quan hệ giữa Đức và Tài",
               detail:
-                "HCM ví: “Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân.” Đức là GỐC, Tài là QUAN TRỌNG — phải kết hợp cả Đức và Tài (“vừa hồng vừa chuyên”).",
+                "• Đạo đức là GỐC, là nền tảng tinh thần của xã hội và người cách mạng (“Cũng như sông thì có nguồn mới có nước... Cây phải có gốc, không có gốc thì cây héo”).\n• Quan hệ Đức – Tài: ĐỨC LÀ GỐC nhưng phải THỐNG NHẤT GIỮA ĐỨC VÀ TÀI, HỒNG VÀ CHUYÊN (có tài mà không có đức là người vô dụng; có đức mà không có tài thì làm việc gì cũng khó).",
             },
             {
-              term: "3. 3 Nguyên tắc xây dựng đạo đức cách mạng (rất hay hỏi vị trí từng nguyên tắc!)",
+              term: "2. Ba nguyên tắc xây dựng đạo đức cách mạng",
               detail:
-                "• Nói đi đôi với làm, nêu gương về đạo đức: Nguyên tắc QUAN TRỌNG BẬC NHẤT (“Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền”).\n• Xây đi đôi với chống: Xây dựng các giá trị đạo đức mới đồng thời chống lại cái xấu, chủ nghĩa cá nhân (lấy XÂY làm chính).\n• Tu dưỡng đạo đức suốt đời: Rèn luyện kiên trì hằng ngày, bền bỉ trọn đời (“Ngọc càng mài càng sáng, vàng càng luyện càng trong”).",
+                "• NÓI ĐI ĐÔI VỚI LÀM, NÊU GƯƠNG VỀ ĐẠO ĐỨC: Nguyên tắc ĐẦU TIÊN VÀ QUAN TRỌNG BẬC NHẤT (“Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền”).\n• Xây đi đôi với chống (lấy XÂY làm chính, chống chủ nghĩa cá nhân và cái xấu).\n• Tu dưỡng đạo đức suốt đời (kiên trì hằng ngày như “ngọc càng mài càng sáng, vàng càng luyện càng trong”).",
             },
           ],
           table: {
-            caption: "4 Chuẩn mực đạo đức cách mạng & Giải nghĩa chuẩn từng chữ",
-            headers: ["Chuẩn mực đạo đức", "Vị trí / Tính chất", "Nội hàm cốt lõi cần nhớ"],
+            caption: "4 Chuẩn mực đạo đức cách mạng & Giải nghĩa từng chữ hay hỏi trong đề SGU",
+            headers: ["Chuẩn mực đạo đức", "Vị trí / Hình ảnh ví von", "Nội hàm cốt lõi & Lưu ý bẫy đề thi"],
             rows: [
               [
                 "1. Trung với nước, hiếu với dân",
                 "Phẩm chất BAO TRÙM, QUAN TRỌNG NHẤT, chi phối các phẩm chất khác",
-                "Cách mạng hóa chữ 'trung–hiếu' Nho giáo (trung với vua, hiếu với cha mẹ) thành trung thành với Tổ quốc, tận tụy phục vụ nhân dân.",
+                "Kế thừa và cách mạng hóa chữ 'trung–hiếu' Nho giáo thành trung thành với Tổ quốc, tận tụy phục vụ nhân dân.",
               ],
               [
                 "2. Cần, kiệm, liêm, chính, chí công vô tư",
-                "Nội dung CỐT LÕI, gắn với hoạt động hằng ngày của mỗi người",
-                "• Cần: siêng năng, sáng tạo, có kế hoạch.\n• Kiệm: tiết kiệm sức lao động, thời gian, tiền của (không xa xỉ, không bủn xỉn).\n• Liêm: trong sạch, không tham lam địa vị/tiền tài.\n• Chính: thẳng thắn, đứng đắn.\n• Chí công vô tư: đặt lợi ích chung lên trên lợi ích riêng, quét sạch chủ nghĩa cá nhân.",
+                "Nội dung CỐT LÕI, gắn với hoạt động hằng ngày; HCM ví 4 đức đầu như “BỐN MÙA CỦA TRỜI, BỐN PHƯƠNG CỦA ĐẤT”",
+                "• Cần: siêng năng, sáng tạo, có kế hoạch.\n• Kiệm: tiết kiệm sức lao động, thì giờ, tiền của — KHÔNG bao gồm bủn xỉn, keo kiệt, việc đáng làm cũng không chi tiêu!\n• Liêm: TRONG SẠCH, không tham lam địa vị, tiền tài, danh tiếng.\n• Chính: không tà, thẳng thắn, đứng đắn.\n• Chí công vô tư: hoàn toàn vì lợi ích chung, không tư lợi, công bằng công tâm, quét sạch chủ nghĩa cá nhân.",
               ],
               [
                 "3. Thương yêu con người, sống có tình có nghĩa",
                 "Phẩm chất đạo đức cao đẹp nhất, nhân văn sâu sắc",
-                "Bắt đầu từ yêu thương người nghèo khổ, bị áp bức; nghiêm khắc với mình, rộng lượng vị tha với người, giúp người sửa sai tiến bộ.",
+                "Yêu thương trước hết người nghèo khổ, bị áp bức; nghiêm khắc với mình, rộng lượng vị tha với người, giúp người tiến bộ.",
               ],
               [
                 "4. Có tinh thần quốc tế trong sáng",
                 "Phẩm chất của chủ nghĩa quốc tế vô sản",
-                "Đoàn kết với nhân dân lao động và các dân tộc bị áp bức trên thế giới vì hòa bình, độc lập, công lý (“Bốn phương vô sản đều là anh em”).",
+                "Đoàn kết với nhân dân lao động và các dân tộc bị áp bức trên thế giới vì hòa bình, độc lập, công lý.",
               ],
             ],
           },
@@ -590,27 +629,32 @@ window.TTHCM_STUDY_GUIDE = {
           heading: "III. Tư tưởng Hồ Chí Minh về Con người (Ghi chú TỰ HỌC trên SĐTD Ch.6) & IV. Vận dụng",
           points: [
             {
-              term: "2 ý lõi về Con người (vẫn nên nhớ phòng câu mở rộng)",
+              term: "Vai trò của con người & Chiến lược “trồng người”",
               detail:
-                "(1) Con người được nhìn nhận như một chỉnh thể thống nhất (lịch sử – cụ thể, có cả mặt tự nhiên và xã hội), vừa là MỤC TIÊU vừa là ĐỘNG LỰC của cách mạng; (2) Chiến lược “trồng người” là yêu cầu khách quan, vừa cấp bách vừa lâu dài (“Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người”).",
+                "• Vai trò: Con người VỪA LÀ MỤC TIÊU, VỪA LÀ ĐỘNG LỰC của cách mạng.\n• Chiến lược trồng người: “Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người” — là yêu cầu khách quan, vừa cấp bách vừa lâu dài.\n• BIỆN PHÁP QUAN TRỌNG BẬC NHẤT để xây dựng con người Việt Nam mới: GIÁO DỤC (“Hiền dữ phải đâu là tính sẵn, phần nhiều do giáo dục mà nên”).\n• Di chúc (1969): Bác căn dặn “BỒI DƯỠNG THẾ HỆ CÁCH MẠNG CHO ĐỜI SAU là một việc rất quan trọng và rất cần thiết”.",
             },
             {
-              term: "Vận dụng hiện nay (hay ra Phần 3 Tự luận)",
+              term: "Vận dụng hiện nay (tủ Tự luận Chương 6)",
               detail:
-                "Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc; xây dựng con người Việt Nam phát triển toàn diện (trí tuệ, đạo đức, thể chất, thẩm mỹ, kỹ năng số); sinh viên rèn luyện bản lĩnh 'vừa hồng vừa chuyên' để trở thành công dân toàn cầu nhưng không đánh mất gốc văn hóa Việt.",
+                "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; bồi dưỡng thế hệ trẻ phát triển toàn diện (đạo đức, trí tuệ, ngoại ngữ, kỹ năng số) để trở thành công dân toàn cầu nhưng giữ vững gốc văn hóa và bản lĩnh Việt Nam.",
             },
           ],
         },
+      ],
+      examAnchors: [
+        "Tính chất văn hóa VN mới = Dân tộc, khoa học, đại chúng; Tổng kết GT tr.218 = Toàn diện, giữ gìn cốt cách dân tộc, bảo đảm tính khoa học, tiến bộ và nhân văn.",
+        "4 đức tính Cần–Kiệm–Liêm–Chính ví như 'Bốn mùa của trời, bốn phương của đất'; bẫy hay gặp: 'Kiệm' KHÔNG bao gồm bủn xỉn, keo kiệt.",
+        "Biện pháp quan trọng nhất xây dựng con người mới = Giáo dục; Di chúc 1969 căn dặn việc 'rất quan trọng và rất cần thiết' = Bồi dưỡng thế hệ cách mạng cho đời sau.",
       ],
       milestones: [
         "8/1943 — Định nghĩa Văn hóa (NKTT)",
         "1947 — Sửa đổi lối làm việc",
         "1949 — Cần, Kiệm, Liêm, Chính",
-        "1969 — Di chúc ('bồi dưỡng thế hệ CM cho đời sau')",
+        "1969 — Di chúc (Thế hệ cách mạng đời sau)",
         "1987 — UNESCO vinh danh HCM",
       ],
       watchOut:
-        "Phân biệt cực chắc 2 cặp vàng Ch.6: 'Trung với nước, hiếu với dân' = BAO TRÙM, QUAN TRỌNG NHẤT vs 'Cần, kiệm, liêm, chính, chí công vô tư' = CỐT LÕI, gắn hoạt động hằng ngày. Và 'Nói đi đôi với làm, nêu gương' = nguyên tắc xây dựng đạo đức QUAN TRỌNG BẬC NHẤT.",
+        "Phân biệt cực chắc: Trung với nước, hiếu với dân = BAO TRÙM, QUAN TRỌNG NHẤT vs Cần, kiệm, liêm, chính, chí công vô tư = NỘI DUNG CỐT LÕI hằng ngày; và Nói đi đôi với làm, nêu gương = nguyên tắc xây dựng đạo đức QUAN TRỌNG BẬC NHẤT.",
     },
   ],
 

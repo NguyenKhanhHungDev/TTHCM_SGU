@@ -1509,7 +1509,15 @@
           })
           .join(" ");
         const blob = normalizeVi(
-          [ch.tag, ch.title, ch.weightNote, ch.watchOut, ...ch.milestones, secText].join(" ")
+          [
+            ch.tag,
+            ch.title,
+            ch.weightNote,
+            ch.watchOut,
+            ...(ch.examAnchors || []),
+            ...ch.milestones,
+            secText,
+          ].join(" ")
         );
         return blob.includes(q);
       });
@@ -1562,6 +1570,19 @@
                 `
                 )
                 .join("")}
+
+              ${
+                ch.examAnchors && ch.examAnchors.length > 0
+                  ? `
+                <div class="guide-exam-anchors">
+                  <div class="guide-exam-anchors__title">Chi tiết đinh hay ra trực tiếp trong đề thật SGU (học thuộc để không sót điểm)</div>
+                  <ul class="guide-exam-anchors__list">
+                    ${ch.examAnchors.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
+                  </ul>
+                </div>
+              `
+                  : ""
+              }
 
               <div class="guide-milestones">
                 <span class="guide-milestones__label">Mốc năm &amp; tác phẩm trọng tâm:</span>
@@ -2026,6 +2047,11 @@
             `
             )
             .join("")}
+          ${
+            ch.examAnchors && ch.examAnchors.length > 0
+              ? `<p><strong>Chi tiết đinh hay ra trong đề thật SGU:</strong></p><ul>${ch.examAnchors.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>`
+              : ""
+          }
           <p class="pg-warn"><strong>Cảnh báo SGU:</strong> ${escapeHtml(ch.watchOut)}</p>
         </section>
       `

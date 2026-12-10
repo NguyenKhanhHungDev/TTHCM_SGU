@@ -2718,6 +2718,31 @@ textarea {
   color: var(--color-ink);
 }
 
+.guide-exam-anchors {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-correct);
+  background-color: var(--color-correct-soft);
+}
+
+.guide-exam-anchors__title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-correct);
+  margin-bottom: 5px;
+}
+
+.guide-exam-anchors__list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.81rem;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
 .guide-milestones {
   display: flex;
   flex-wrap: wrap;
