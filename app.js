@@ -19,6 +19,7 @@
   let essayText = "";
   let rubricScores = {}; // rubricId -> number
   let essayAutoReport = null; // last auto-grader result object
+  let essayGraderMode = "strict9"; // "strict9" (default anti-inflation SGU 9+ mode) | "standard"
   let essayManuallyAdjusted = false;
   let essayEditAfterSubmit = false;
   let customPart3 = null; // optional user-selected Part 3 essay topic from full 15-topic slide/exam bank
@@ -68,6 +69,8 @@
     bannerEssayLabel: document.getElementById("banner-essay-label"),
     bannerEssayScore: document.getElementById("banner-essay-score"),
     bannerTimeUsed: document.getElementById("banner-time-used"),
+    bannerTargetChip: document.getElementById("banner-target-chip"),
+    bannerTargetStatus: document.getElementById("banner-target-status"),
     jumpRubricBtn: document.getElementById("jump-rubric-btn"),
     retakeBtn: document.getElementById("retake-btn"),
 
@@ -96,6 +99,7 @@
     autosaveHint: document.getElementById("autosave-hint"),
     essayRubricPanel: document.getElementById("essay-rubric-panel"),
     essayAutoReport: document.getElementById("essay-auto-report"),
+    graderModeDesc: document.getElementById("grader-mode-desc"),
     restoreAutoEssayBtn: document.getElementById("restore-auto-essay-btn"),
     rubricScoreDisplay: document.getElementById("rubric-score-display"),
     rubricCriteriaList: document.getElementById("rubric-criteria-list"),
@@ -910,6 +914,29 @@
     "ly luan suong",
   ];
 
+  const CONCRETE_EVIDENCE_MARKERS = [
+    "1930", "1945", "1946", "1960", "1966", "1969", "1986", "1987", "1991", "2011",
+    "unclos", "1982", "hoang sa", "truong sa", "doi moi", "chuyen doi so",
+    "cong nghiep hoa", "hien dai hoa", "hien phap", "tong tuyen cu",
+    "khong co vung cam", "tham nhung", "mang xa hoi", "khong gian mang",
+    "cong dan toan cau", "dai hoi", "nghi quyet", "24c", "luat phap quoc te",
+    "quoc te", "hoi nhap", "viet minh", "duong cach menh", "chanh cuong"
+  ];
+
+  const ACADEMIC_CONNECTORS = [
+    "truoc het", "ben canh do", "hon the nua", "ngoai ra", "dac biet",
+    "dong thoi", "nguoc lai", "tuy nhien", "vi vay", "do do", "tu do",
+    "chinh vi the", "trong boi canh", "thuc tien", "khong chi", "ma con",
+    "tom lai", "la sinh vien", "thu nhat", "thu hai", "mat khac"
+  ];
+
+  const GENERIC_STUDENT_ACTIONS = [
+    "hoc tap", "ren luyen", "tu duong", "phan bac", "mang xa hoi",
+    "khong gian mang", "vua hong vua chuyen", "noi di doi voi lam",
+    "ngoai ngu", "ky nang so", "phap luat", "tinh nguyen", "chung cu",
+    "can kiem liem chinh", "ban sac", "guong mau", "nghien cuu", "trach nhiem"
+  ];
+
   function tokenizeMeaningful(str) {
     const cleaned = normalizeVi(str)
       .replace(/[^a-z0-9\s]/g, " ")
@@ -946,7 +973,9 @@
     return Number(Math.min(maxPoints, Math.max(0, snapped)).toFixed(2));
   }
 
-  function autoGradeEssay(text, part3) {
+  function autoGradeEssay(text, part3, mode) {
+    const activeMode = mode || essayGraderMode || "strict9";
+    const isStrict = activeMode === "strict9";
     const trimmed = String(text || "").trim();
     const words = countWords(trimmed);
     const limit = (currentExam && currentExam.essayWordLimit) || part3.wordLimit || 250;
@@ -966,18 +995,26 @@
         };
       });
       return {
+        mode: activeMode,
         scoresMap: zeroMap,
         totalAutoScore: 0,
         verdict: "Chưa viết bài",
         verdictTone: "low",
         wordCount: 0,
         sentenceCount: 0,
+        gates: [
+          { label: "Độ dài vàng (190–250 từ)", pass: false, detail: "0 từ" },
+          { label: "1 đoạn văn liền mạch (≥ 5 câu)", pass: false, detail: "0 câu" },
+          { label: "Trích dẫn HCM / Dẫn chứng cụ thể", pass: false, detail: "Chưa có" },
+          { label: "Từ nối lập luận học thuật", pass: false, detail: "0 từ nối" },
+          { label: "Liên hệ hành động SV cụ thể", pass: false, detail: "Chưa có" },
+        ],
         hasQuote: false,
         hasStudentLink: false,
         isOverLimit: false,
         strengths: [],
         improvements: [
-          "Bạn chưa viết bài cho Phần 3 Tự luận (2,5 điểm). Hãy bấm “Sửa bài & chấm lại” để tập viết 1 đoạn văn khoảng 210–245 từ.",
+          "Bạn chưa viết bài cho Phần 3 Tự luận (2,5 điểm). Hãy bấm “Sửa bài & chấm lại” để viết 1 đoạn văn chuẩn 195–245 từ.",
         ],
         perCriterion,
       };
@@ -987,44 +1024,73 @@
     const essayTokens = tokenizeMeaningful(trimmed);
     const rawWordsList = essayTokens.raw ? essayTokens.raw.split(" ") : [];
     const uniqueRatio = rawWordsList.length > 0 ? new Set(rawWordsList).size / rawWordsList.length : 0;
-    const isSpam = rawWordsList.length >= 15 && uniqueRatio < 0.22;
+    const isSpam = rawWordsList.length >= 15 && uniqueRatio < 0.24;
 
     const sentences = trimmed
       .split(/[.!?…\n]+/)
       .map((s) => s.trim())
-      .filter((s) => countWords(s) >= 4);
+      .filter((s) => countWords(s) >= 5);
     const sentenceCount = sentences.length;
+    const avgWordsPerSentence = sentenceCount > 0 ? words / sentenceCount : 0;
     const bulletLines = trimmed
       .split("\n")
       .filter((ln) => /^\s*([-*+•]|\d+[.)])\s+/.test(ln)).length;
-    const isBulletHeavy = bulletLines >= 4;
+    const paragraphBreaks = trimmed
+      .split(/\n\s*\n/)
+      .filter((p) => p.trim().length > 0).length;
+    const isBulletHeavy = isStrict ? bulletLines >= 2 : bulletLines >= 4;
 
-    const hasQuoteMarks = /[“”"]/.test(trimmed);
+    const hasExplicitQuote = /[“”"][^“”"]{10,}[“”"]/.test(trimmed);
     const matchedQuoteMarkers = QUOTE_OR_HCM_MARKERS.filter((m) => essayNorm.includes(m));
-    const hasQuote = hasQuoteMarks || matchedQuoteMarkers.length >= 2;
+    const matchedEvidence = CONCRETE_EVIDENCE_MARKERS.filter((m) => essayNorm.includes(m));
+    const hasQuoteOrEvidence =
+      hasExplicitQuote ||
+      (matchedQuoteMarkers.length >= 2 && matchedEvidence.length >= 1) ||
+      matchedEvidence.length >= 2;
+    const hasQuote = hasExplicitQuote || matchedQuoteMarkers.length >= 2;
+
+    const matchedConnectors = ACADEMIC_CONNECTORS.filter((c) => essayNorm.includes(c));
+    const hasAcademicFlow = matchedConnectors.length >= (isStrict ? 3 : 2) && avgWordsPerSentence >= 12;
 
     const matchedStudentMarkers = STUDENT_LINK_MARKERS.filter((m) => essayNorm.includes(m));
-    const hasStudentLink = matchedStudentMarkers.length >= 2;
-    const isOverLimit = words > limit + 15;
+    const matchedSpecificActions = GENERIC_STUDENT_ACTIONS.filter((m) => essayNorm.includes(m));
+    const hasStudentIdentity = /sinh vien|ban than|em |tuoi tre|the he tre/.test(essayNorm);
+    const hasStudentLink = isStrict
+      ? hasStudentIdentity && matchedSpecificActions.length >= 2
+      : matchedStudentMarkers.length >= 2;
+
+    const isOverStrictLimit = words > limit;
+    const isOverHardLimit = words > limit + 20;
+    const isGoldenLength = words >= 185 && words <= limit;
 
     const sampleSentences = String(part3.sampleAnswer || "")
       .split(/(?<=[.!?])\s+/)
       .filter(Boolean);
     const sampleAllTokens = tokenizeMeaningful(part3.sampleAnswer || "");
+    const globalHits = sampleAllTokens.words.filter((w) => essayTokens.words.includes(w));
+    const globalTopicRatio =
+      sampleAllTokens.words.length > 0
+        ? globalHits.length / Math.min(sampleAllTokens.words.length, 30)
+        : 0;
 
+    // Strict SGU length multiplier (no inflated scores for short essays!)
     let lengthFactor = 1.0;
     if (isSpam) {
       lengthFactor = 0;
-    } else if (words < 35) {
-      lengthFactor = 0.28;
-    } else if (words < 75) {
-      lengthFactor = 0.52;
-    } else if (words < 120) {
-      lengthFactor = 0.76;
-    } else if (words < 155) {
-      lengthFactor = 0.9;
-    } else if (words > limit + 40) {
-      lengthFactor = 0.85;
+    } else if (isStrict) {
+      if (words < 45) lengthFactor = 0.2;
+      else if (words < 85) lengthFactor = 0.42;
+      else if (words < 125) lengthFactor = 0.64;
+      else if (words < 160) lengthFactor = 0.8;
+      else if (words < 185) lengthFactor = 0.92;
+      else if (words > limit + 35) lengthFactor = 0.8;
+      else if (words > limit + 15) lengthFactor = 0.9;
+    } else {
+      if (words < 35) lengthFactor = 0.28;
+      else if (words < 75) lengthFactor = 0.52;
+      else if (words < 120) lengthFactor = 0.76;
+      else if (words < 155) lengthFactor = 0.9;
+      else if (words > limit + 40) lengthFactor = 0.85;
     }
 
     const scoresMap = {};
@@ -1052,58 +1118,95 @@
 
       const refBigrams = Array.from(new Set([...refLabelTokens.bigrams, ...refSampleTokens.bigrams]));
       const bigramHits = refBigrams.filter((bg) => essayTokens.raw.includes(bg));
-      const bigramRatio = refBigrams.length > 0 ? bigramHits.length / Math.min(refBigrams.length, 14) : 0;
+      const bigramRatio = refBigrams.length > 0 ? bigramHits.length / Math.min(refBigrams.length, 16) : 0;
 
-      const globalHits = sampleAllTokens.words.filter((w) => essayTokens.words.includes(w));
-      const topicRatio = sampleAllTokens.words.length > 0 ? globalHits.length / Math.min(sampleAllTokens.words.length, 28) : 0;
-
-      let rawRatio = labelRecall * 0.42 + sampleRecall * 0.33 + Math.min(1, bigramRatio) * 0.25;
+      // In strict9 mode, require stronger bigram (domain phrase) accuracy, not just scattered single words
+      let rawRatio = isStrict
+        ? labelRecall * 0.4 + sampleRecall * 0.28 + Math.min(1, bigramRatio) * 0.32
+        : labelRecall * 0.42 + sampleRecall * 0.33 + Math.min(1, bigramRatio) * 0.25;
 
       if (isPersonalCriterion) {
-        const studentScore = Math.min(1, matchedStudentMarkers.length / 4);
-        rawRatio = Math.max(rawRatio, rawRatio * 0.5 + studentScore * 0.55);
+        const actionStrength = isStrict
+          ? (hasStudentIdentity ? 0.4 : 0) + Math.min(0.6, matchedSpecificActions.length * 0.2)
+          : Math.min(1, matchedStudentMarkers.length / 4);
+        rawRatio = isStrict
+          ? rawRatio * 0.55 + actionStrength * 0.45
+          : Math.max(rawRatio, rawRatio * 0.5 + actionStrength * 0.55);
       }
+
       if (isFormatCriterion) {
-        const lenOk = words >= 150 && words <= limit + 10 ? 1.0 : words >= 100 && words <= limit + 30 ? 0.7 : 0.4;
-        const structOk = sentenceCount >= 3 && !isBulletHeavy ? 1.0 : 0.6;
-        rawRatio = rawRatio * 0.65 + (lenOk * 0.6 + structOk * 0.4) * 0.35;
+        const lenOk = isGoldenLength ? 1.0 : words >= 140 && words <= limit + 15 ? 0.72 : 0.4;
+        const structOk =
+          sentenceCount >= (isStrict ? 5 : 3) && !isBulletHeavy && (!isStrict || paragraphBreaks <= 2)
+            ? 1.0
+            : 0.55;
+        const flowOk = hasAcademicFlow ? 1.0 : 0.65;
+        rawRatio = rawRatio * 0.55 + (lenOk * 0.4 + structOk * 0.35 + flowOk * 0.25) * 0.45;
       }
 
-      if (idx === 0 && hasQuote && topicRatio >= 0.2) {
-        rawRatio += 0.1;
+      if (idx === 0 && hasQuoteOrEvidence && globalTopicRatio >= 0.22) {
+        rawRatio += isStrict ? 0.06 : 0.1;
       }
 
-      if (topicRatio < 0.08 && labelRecall < 0.12) {
+      // Off-topic guard
+      if (globalTopicRatio < 0.08 && labelRecall < 0.12) {
         rawRatio = 0;
-      } else if (topicRatio < 0.12 && labelRecall < 0.15) {
+      } else if (globalTopicRatio < 0.14 && labelRecall < 0.18) {
         rawRatio *= 0.25;
       }
 
+      // Calibrated grading curve (strict9 requires significantly deeper concept mastery!)
       let calibrated = 0;
       if (isSpam) {
         calibrated = 0;
-      } else if (rawRatio >= 0.44) {
-        calibrated = 1.0;
-      } else if (rawRatio >= 0.29) {
-        calibrated = 0.78;
-      } else if (rawRatio >= 0.17) {
-        calibrated = 0.55;
-      } else if (rawRatio >= 0.09) {
-        calibrated = 0.3;
+      } else if (isStrict) {
+        if (rawRatio >= 0.54) calibrated = 1.0;
+        else if (rawRatio >= 0.39) calibrated = 0.78;
+        else if (rawRatio >= 0.26) calibrated = 0.55;
+        else if (rawRatio >= 0.15) calibrated = 0.32;
+        else calibrated = 0;
       } else {
-        calibrated = 0;
+        if (rawRatio >= 0.44) calibrated = 1.0;
+        else if (rawRatio >= 0.29) calibrated = 0.78;
+        else if (rawRatio >= 0.17) calibrated = 0.55;
+        else if (rawRatio >= 0.09) calibrated = 0.3;
+        else calibrated = 0;
       }
 
       let score = roundQuarter(r.points * calibrated * lengthFactor, r.points);
 
-      if (idx === rubric.length - 1 && isOverLimit && score >= 0.25) {
+      // Strict9 criterion-level caps mimicking real tough SGU lecturers:
+      if (isStrict) {
+        // Criterion 0 (Core theory): without quote/evidence, cannot get full 100% if r.points >= 0.75
+        if (idx === 0 && !hasQuoteOrEvidence && score >= r.points - 0.01 && r.points >= 0.75) {
+          score = Number(Math.max(0, r.points - 0.25).toFixed(2));
+        }
+        // Personal/last criterion: without concrete student action, cap at r.points - 0.25
+        if (
+          (isPersonalCriterion || idx === rubric.length - 1) &&
+          !hasStudentLink &&
+          score >= r.points - 0.01 &&
+          r.points >= 0.5
+        ) {
+          score = Number(Math.max(0, r.points - 0.25).toFixed(2));
+        }
+        // Strict 250-word limit penalty starting from word 251!
+        if (idx === rubric.length - 1 && isOverStrictLimit && score >= 0.25) {
+          const penalty = isOverHardLimit ? 0.5 : 0.25;
+          score = Number(Math.max(0, score - penalty).toFixed(2));
+        }
+        // Bullet-list penalty when prompt asks for 1 paragraph
+        if (idx === rubric.length - 1 && isBulletHeavy && score >= 0.25) {
+          score = Number(Math.max(0, score - 0.25).toFixed(2));
+        }
+      } else if (idx === rubric.length - 1 && words > limit + 15 && score >= 0.25) {
         score = Number(Math.max(0, score - 0.25).toFixed(2));
       }
 
       scoresMap[r.id] = score;
 
       const status =
-        score >= r.points - 0.01 ? "full" : score > 0 ? "partial" : "low";
+        score >= r.points - 0.01 ? "full" : score >= r.points * 0.5 ? "partial" : "low";
       const displayPhrases = extractDisplayPhrases(r.label);
       const missingPhrase =
         status === "full"
@@ -1111,18 +1214,18 @@
           : displayPhrases.find((ph) => {
               const pt = tokenizeMeaningful(ph);
               const hits = pt.words.filter((w) => essayTokens.words.includes(w)).length;
-              return pt.words.length > 0 && hits / pt.words.length < 0.4;
+              return pt.words.length > 0 && hits / pt.words.length < 0.45;
             }) || r.label;
 
       let note = "";
       if (isSpam) {
-        note = "Phát hiện lặp từ bất thường — chưa chấm điểm nội dung.";
+        note = "Phát hiện lặp từ bất thường — 0 điểm.";
       } else if (status === "full") {
-        note = "Đạt tốt: bài viết đã bám sát luận điểm và từ khóa cốt lõi của tiêu chí này.";
+        note = "Đạt mức tối đa: triển khai sâu, chuẩn thuật ngữ giáo trình và chặt chẽ.";
       } else if (status === "partial") {
-        note = `Đạt một phần: nên bổ sung rõ hơn ý “${missingPhrase}”.`;
+        note = `Đạt mức khá (${formatScore(score)}/${formatScore(r.points)}đ): cần làm sắc nét hơn ý “${missingPhrase}”${isStrict && idx === 0 && !hasQuoteOrEvidence ? " và bổ sung trích dẫn/dẫn chứng cụ thể" : ""}.`;
       } else {
-        note = `Chưa chạm rõ tiêu chí này: cần bổ sung luận điểm về “${missingPhrase}”.`;
+        note = `Còn thiếu ý cốt lõi: cần triển khai rõ luận điểm “${missingPhrase}”.`;
       }
 
       perCriterion.push({
@@ -1135,11 +1238,66 @@
       });
     });
 
-    const totalAutoScore = Number(
+    // Strict9 overall anti-inflation check: cannot score 2.50/2.50 unless ALL 5 quality gates pass!
+    const gates = [
+      {
+        label: `Độ dài vàng (185–${limit} từ)`,
+        pass: isGoldenLength,
+        detail: `${words}/${limit} từ`,
+      },
+      {
+        label: "1 đoạn văn liền mạch (≥ 5 câu, 0 gạch đầu dòng)",
+        pass: sentenceCount >= 5 && !isBulletHeavy && paragraphBreaks <= 2,
+        detail: `${sentenceCount} câu${bulletLines > 0 ? ` · ${bulletLines} gạch đầu dòng` : ""}`,
+      },
+      {
+        label: "Trích dẫn HCM / Dẫn chứng cụ thể",
+        pass: hasQuoteOrEvidence,
+        detail: hasExplicitQuote
+          ? "Có trích dẫn “...”"
+          : matchedEvidence.length > 0
+            ? `${matchedEvidence.length} dẫn chứng`
+            : "Chưa có",
+      },
+      {
+        label: "Từ nối lập luận học thuật (≥ 3)",
+        pass: hasAcademicFlow,
+        detail: `${matchedConnectors.length} từ nối`,
+      },
+      {
+        label: "Liên hệ hành động sinh viên cụ thể",
+        pass: hasStudentLink,
+        detail: hasStudentLink
+          ? `${matchedSpecificActions.length} hành động cụ thể`
+          : "Còn chung chung / thiếu",
+      },
+    ];
+
+    const passedGatesCount = gates.filter((g) => g.pass).length;
+    let totalAutoScore = Number(
       Object.values(scoresMap)
         .reduce((a, b) => a + b, 0)
         .toFixed(2)
     );
+
+    if (isStrict && totalAutoScore >= 2.5 && passedGatesCount < 5) {
+      // Trim 0.25 from the last criterion with score >= 0.25 so 2.50/2.50 is truly earned
+      for (let i = rubric.length - 1; i >= 0; i -= 1) {
+        const rid = rubric[i].id;
+        if (scoresMap[rid] >= 0.25) {
+          scoresMap[rid] = Number((scoresMap[rid] - 0.25).toFixed(2));
+          perCriterion[i].autoScore = scoresMap[rid];
+          perCriterion[i].status = "partial";
+          perCriterion[i].note += " (Chế độ Khắt khe 9+: cần đạt đủ 5/5 tiêu chuẩn vàng mới chấm 2,50 tròn.)";
+          break;
+        }
+      }
+      totalAutoScore = Number(
+        Object.values(scoresMap)
+          .reduce((a, b) => a + b, 0)
+          .toFixed(2)
+      );
+    }
 
     const strengths = [];
     const improvements = [];
@@ -1147,30 +1305,40 @@
     if (isSpam) {
       improvements.push("Bài viết có dấu hiệu lặp từ bất thường — hãy viết bằng câu văn hoàn chỉnh đúng chủ đề.");
     } else {
-      if (words >= 160 && words <= limit) {
-        strengths.push(`Độ dài rất chuẩn (${words}/${limit} từ), vừa đẹp khung 1 đoạn văn SGU.`);
-      } else if (words < 140) {
-        improvements.push(`Bài viết mới đạt ${words} từ — nên mở rộng lên khoảng 190–240 từ để phân tích sâu đủ 3 ý.`);
-      } else if (isOverLimit) {
-        improvements.push(`Bài viết đang dài ${words} từ (vượt giới hạn ${limit} từ) — cần cô đọng lại để tránh bị trừ điểm hình thức.`);
+      if (isGoldenLength) {
+        strengths.push(`Độ dài đạt khung vàng (${words}/${limit} từ), tối ưu mật độ ý mà không bị trừ lỗi vượt từ.`);
+      } else if (words < 185) {
+        improvements.push(`Bài viết mới đạt ${words} từ — để đạt 2,25–2,50đ chuẩn 9+, nên viết trong khung vàng 195–245 từ.`);
+      } else if (isOverStrictLimit) {
+        improvements.push(`Bài viết đang dài ${words} từ — VƯỢT quá giới hạn cứng ${limit} từ ${words - limit} từ (đã trừ ${isOverHardLimit ? "0,50đ" : "0,25đ"} theo chuẩn chấm chặt SGU).`);
       }
 
-      if (hasQuote) {
-        strengths.push("Có trích dẫn hoặc dẫn chiếu đúng luận điểm/tác phẩm của Hồ Chí Minh.");
+      if (hasQuoteOrEvidence) {
+        strengths.push(
+          hasExplicitQuote
+            ? "Có trích dẫn nguyên văn trong ngoặc kép của Hồ Chí Minh — tăng mạnh sức nặng học thuật."
+            : "Có dẫn chiếu mốc lịch sử / văn kiện / bối cảnh thực tiễn cụ thể."
+        );
       } else {
-        improvements.push("Nên gài thêm 1 câu trích dẫn ngắn của Hồ Chí Minh (xem mục 6 câu trích dẫn vạn năng trong Cẩm nang) để bài thuyết phục hơn.");
+        improvements.push("Thiếu trích dẫn nguyên văn trong ngoặc kép (“...”) hoặc dẫn chứng mốc năm/văn kiện cụ thể (chế độ 9+ chặn trần điểm nếu thiếu).");
+      }
+
+      if (hasAcademicFlow) {
+        strengths.push(`Lập luận mạch lạc, sử dụng tốt ${matchedConnectors.length} cụm từ nối học thuật.`);
+      } else {
+        improvements.push("Ít từ nối lập luận — hãy thêm 'Trước hết...', 'Bên cạnh đó...', 'Trong bối cảnh hiện nay...', 'Từ đó...' để đoạn văn chặt chẽ hơn.");
       }
 
       if (hasStudentLink) {
-        strengths.push("Có vế liên hệ trách nhiệm bản thân sinh viên và hành động thực tiễn.");
+        strengths.push("Có vế liên hệ trách nhiệm sinh viên gắn với hành động cụ thể.");
       } else {
-        improvements.push("Chưa thấy rõ câu chốt liên hệ bản thân sinh viên (ví dụ: học tập, rèn luyện 'vừa hồng vừa chuyên', tỉnh táo trên mạng xã hội...).");
+        improvements.push("Phần liên hệ bản thân còn thiếu hoặc quá chung chung — hãy nêu rõ vai trò sinh viên SGU kèm ít nhất 2 hành động cụ thể (học tập, rèn luyện 'vừa hồng vừa chuyên', phản bác tin xấu độc trên mạng xã hội...).");
       }
 
       if (isBulletHeavy) {
-        improvements.push("Đề yêu cầu viết một đoạn văn ngắn — nên nối các gạch đầu dòng thành đoạn văn liền mạch bằng từ nối ('Trước hết...', 'Bên cạnh đó...', 'Từ đó...').");
-      } else if (sentenceCount >= 4) {
-        strengths.push(`Trình bày thành đoạn văn liền mạch (${sentenceCount} câu), đúng yêu cầu hình thức SGU.`);
+        improvements.push(`Phát hiện ${bulletLines} dòng gạch đầu dòng — đề yêu cầu viết 1 đoạn văn ngắn nên đã bị trừ điểm hình thức.`);
+      } else if (sentenceCount >= 5) {
+        strengths.push(`Trình bày chuẩn 1 đoạn văn liền mạch (${sentenceCount} câu), không bị tách gạch đầu dòng.`);
       }
 
       perCriterion
@@ -1180,29 +1348,32 @@
         });
     }
 
-    let verdict = "Cần bổ sung thêm ý";
+    let verdict = "Chưa đạt chuẩn 9+ — cần bổ sung ý lõi";
     let verdictTone = "low";
     if (totalAutoScore >= 2.25) {
-      verdict = "Xuất sắc (chuẩn điểm cao SGU)";
+      verdict = "Đạt chuẩn điểm 9,0–9,5+ thi thật!";
       verdictTone = "high";
     } else if (totalAutoScore >= 1.75) {
-      verdict = "Khá – Tốt (bám sát Rubric)";
+      verdict = "Khá tốt (thi thật dễ đạt 2,00–2,25đ)";
       verdictTone = "good";
     } else if (totalAutoScore >= 1.25) {
-      verdict = "Đạt yêu cầu (có thể nâng thêm 0,5–1,0đ)";
+      verdict = "Mức trung bình khá — cần siết thêm ý & dẫn chứng";
       verdictTone = "mid";
     }
 
     return {
+      mode: activeMode,
       scoresMap,
       totalAutoScore,
       verdict,
       verdictTone,
       wordCount: words,
       sentenceCount,
-      hasQuote,
+      gates,
+      passedGatesCount,
+      hasQuote: hasQuoteOrEvidence,
       hasStudentLink,
-      isOverLimit,
+      isOverLimit: isOverStrictLimit,
       strengths,
       improvements,
       perCriterion,
@@ -1265,6 +1436,28 @@
     const r = essayAutoReport;
     el.restoreAutoEssayBtn.hidden = !essayManuallyAdjusted;
 
+    document.querySelectorAll("[data-grader-mode]").forEach((btn) => {
+      const active = btn.getAttribute("data-grader-mode") === essayGraderMode;
+      btn.classList.toggle("mode-pill--active", active);
+    });
+    if (el.graderModeDesc) {
+      el.graderModeDesc.textContent =
+        essayGraderMode === "strict9"
+          ? "Khắt khe chuẩn 9+ SGU"
+          : "Tiêu chuẩn (tham khảo)";
+    }
+
+    const gatesHtml = (r.gates || [])
+      .map(
+        (g) => `
+        <div class="gate-chip ${g.pass ? "gate-chip--pass" : "gate-chip--fail"}">
+          <span class="gate-chip__icon" aria-hidden="true">${g.pass ? "✓" : "✕"}</span>
+          <span class="gate-chip__text"><strong>${escapeHtml(g.label)}:</strong> ${escapeHtml(g.detail)}</span>
+        </div>
+      `
+      )
+      .join("");
+
     const strengthsHtml =
       r.strengths.length > 0
         ? `
@@ -1279,28 +1472,28 @@
       r.improvements.length > 0
         ? `
           <div class="auto-report__col auto-report__col--warn">
-            <div class="auto-report__col-title">Góp ý để nâng lên 2,50 / 2,5đ</div>
+            <div class="auto-report__col-title">Sửa ngay để chạm 2,25–2,50đ thi thật</div>
             <ul>${r.improvements.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
           </div>
         `
         : `
           <div class="auto-report__col auto-report__col--good">
-            <div class="auto-report__col-title">Nhận xét tổng quát</div>
-            <ul><li>Bài viết đã chạm đủ ý cốt lõi, có trích dẫn và liên hệ bản thân hợp lý trong giới hạn 250 từ.</li></ul>
+            <div class="auto-report__col-title">Đánh giá tổng quát</div>
+            <ul><li>Bài viết đã vượt qua trọn vẹn cả 5 tiêu chuẩn vàng của chế độ Khắt khe 9+ SGU!</li></ul>
           </div>
         `;
 
     el.essayAutoReport.innerHTML = `
       <div class="auto-report__head">
         <div class="auto-report__verdict auto-report__verdict--${escapeHtml(r.verdictTone)}">
-          Máy chấm tự động: <strong>${formatScoreTwo(r.totalAutoScore)} / 2,50đ</strong> — ${escapeHtml(r.verdict)}
+          ${essayGraderMode === "strict9" ? "Chấm Khắt khe 9+" : "Chấm Tiêu chuẩn"}:
+          <strong>${formatScoreTwo(r.totalAutoScore)} / 2,50đ</strong> — ${escapeHtml(r.verdict)}
         </div>
         <div class="auto-report__chips">
-          <span class="auto-chip">${r.wordCount} từ</span>
-          <span class="auto-chip ${r.hasQuote ? "auto-chip--ok" : ""}">${r.hasQuote ? "✓ Có trích dẫn/HCM" : "○ Chưa có trích dẫn"}</span>
-          <span class="auto-chip ${r.hasStudentLink ? "auto-chip--ok" : ""}">${r.hasStudentLink ? "✓ Có liên hệ SV" : "○ Thiếu liên hệ SV"}</span>
+          <span class="auto-chip ${r.passedGatesCount === 5 ? "auto-chip--ok" : ""}">Đạt ${r.passedGatesCount || 0}/5 chuẩn vàng</span>
         </div>
       </div>
+      <div class="gates-grid">${gatesHtml}</div>
       <div class="auto-report__grid">
         ${strengthsHtml}
         ${improveHtml}
@@ -1450,12 +1643,32 @@
     if (el.bannerEssayLabel) {
       el.bannerEssayLabel.textContent = essayManuallyAdjusted
         ? "Tự luận (đã chỉnh tay)"
-        : "Tự luận (máy chấm)";
+        : essayGraderMode === "strict9"
+          ? "Tự luận (Khắt khe 9+)"
+          : "Tự luận (Tiêu chuẩn)";
     }
     el.bannerEssayScore.textContent = `${formatScoreTwo(scores.p3Score)} / ${formatScore(
       currentExam.part3Points
     )}`;
     el.bannerTimeUsed.textContent = formatTime(elapsedOnSubmit);
+
+    if (el.bannerTargetChip && el.bannerTargetStatus) {
+      el.bannerTargetChip.classList.remove("score-chip--hit", "score-chip--miss");
+      if (scores.totalScore >= 9.0) {
+        el.bannerTargetChip.classList.add("score-chip--hit");
+        el.bannerTargetStatus.textContent = "Đạt chuẩn ≥ 9,0đ!";
+      } else {
+        el.bannerTargetChip.classList.add("score-chip--miss");
+        const gap = formatScoreTwo(9.0 - scores.totalScore);
+        const advice =
+          scores.mcqScore < 7.0 && scores.p3Score < 2.0
+            ? "TN + TL"
+            : scores.mcqScore < 7.0
+              ? "cần TN ≥ 7,0đ"
+              : "cần TL ≥ 2,0đ";
+        el.bannerTargetStatus.textContent = `Thiếu ${gap}đ (${advice})`;
+      }
+    }
   }
 
   function renderPaperMeta() {
@@ -2670,6 +2883,21 @@
       renderAnswerMatrix();
       renderResultBanner();
       saveCurrentState();
+    });
+
+    document.querySelectorAll("[data-grader-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextMode = btn.getAttribute("data-grader-mode");
+        if (!nextMode || nextMode === essayGraderMode) return;
+        essayGraderMode = nextMode;
+        if (isSubmitted) {
+          runEssayAutoGrading(true);
+          renderRubricCriteria();
+          renderAnswerMatrix();
+          renderResultBanner();
+          saveCurrentState();
+        }
+      });
     });
 
     // Student profile inputs

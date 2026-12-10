@@ -1376,7 +1376,94 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 4px;
+  gap: 6px;
+}
+
+.grader-mode-toggle {
+  display: inline-flex;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--color-sheet);
+}
+
+.mode-pill {
+  border: 0;
+  background: transparent;
+  padding: 4px 9px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  cursor: pointer;
+}
+
+.mode-pill:hover {
+  color: var(--color-accent);
+}
+
+.mode-pill--active {
+  background-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+.mode-pill--active:hover {
+  color: var(--color-accent-contrast);
+}
+
+.score-chip--hit {
+  background-color: var(--color-correct-soft);
+  border-color: var(--color-correct);
+}
+
+.score-chip--hit .score-chip__value {
+  color: var(--color-correct);
+}
+
+.score-chip--miss {
+  background-color: var(--color-warn-soft);
+  border-color: var(--color-warn);
+}
+
+.score-chip--miss .score-chip__value {
+  color: var(--color-warn);
+}
+
+.gates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 6px;
+}
+
+.gate-chip {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.gate-chip--pass {
+  background-color: var(--color-correct-soft);
+  border-color: var(--color-correct);
+  color: var(--color-correct);
+}
+
+.gate-chip--fail {
+  background-color: var(--color-pen-red-soft);
+  border-color: var(--color-pen-red);
+  color: var(--color-pen-red);
+}
+
+.gate-chip__icon {
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.gate-chip__text {
+  color: var(--color-ink);
 }
 
 .essay-auto-report {

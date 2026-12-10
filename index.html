@@ -155,6 +155,10 @@
           <span class="score-chip__label">Thời gian làm</span>
           <strong class="score-chip__value" id="banner-time-used">00:00</strong>
         </div>
+        <div class="score-chip score-chip--target" id="banner-target-chip">
+          <span class="score-chip__label">Mục tiêu 9,0+</span>
+          <strong class="score-chip__value" id="banner-target-status">—</strong>
+        </div>
       </div>
       <div class="result-banner__actions">
         <button type="button" id="jump-rubric-btn" class="tool-btn">
@@ -328,10 +332,18 @@
               <div>
                 <h3 class="rubric-panel__title">Chấm điểm tự động &amp; Biểu điểm Phần 3 (Tối đa 2,5 điểm)</h3>
                 <p class="rubric-panel__sub">
-                  Hệ thống tự động chấm theo 3 tiêu chí Rubric SGU (độ dài ≤ 250 từ, độ phủ luận điểm cốt lõi, trích dẫn &amp; liên hệ bản thân). Bạn vẫn có thể bấm chọn mức điểm để điều chỉnh lại.
+                  Đang chấm theo chế độ <strong id="grader-mode-desc">Khắt khe chuẩn 9+ SGU</strong> (siết cứng giới hạn ≤ 250 từ, bắt buộc đủ ý cốt lõi, trích dẫn/dẫn chứng cụ thể, từ nối lập luận &amp; liên hệ SV cụ thể — để điểm luyện ở nhà không bị ảo so với thi thật).
                 </p>
               </div>
               <div class="rubric-panel__score-wrap">
+                <div class="grader-mode-toggle" role="group" aria-label="Chế độ chấm Phần 3">
+                  <button type="button" class="mode-pill mode-pill--active" data-grader-mode="strict9">
+                    Khắt khe 9+
+                  </button>
+                  <button type="button" class="mode-pill" data-grader-mode="standard">
+                    Tiêu chuẩn
+                  </button>
+                </div>
                 <div class="rubric-panel__score">
                   Điểm Phần 3: <strong id="rubric-score-display">0,00 / 2,5</strong>
                 </div>
