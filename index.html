@@ -148,7 +148,7 @@
           <strong class="score-chip__value" id="banner-mcq-score">0,00 / 7,5</strong>
         </div>
         <div class="score-chip">
-          <span class="score-chip__label">Tự luận (tự chấm)</span>
+          <span class="score-chip__label" id="banner-essay-label">Tự luận (máy chấm)</span>
           <strong class="score-chip__value" id="banner-essay-score">0,00 / 2,5</strong>
         </div>
         <div class="score-chip">
@@ -301,23 +301,47 @@
               <span class="word-count-status" id="essay-word-status">Chưa viết bài</span>
             </div>
             <div class="essay-meter__right">
+              <button
+                type="button"
+                id="essay-regrade-btn"
+                class="tool-btn tool-btn--compact"
+                hidden
+                title="Chấm tự động lại đoạn văn Phần 3 sau khi sửa"
+              >
+                Chấm lại Tự luận
+              </button>
+              <button
+                type="button"
+                id="essay-edit-toggle-btn"
+                class="text-link-btn"
+                hidden
+              >
+                Sửa bài &amp; chấm lại
+              </button>
               <span class="autosave-hint" id="autosave-hint">Tự động lưu</span>
             </div>
           </div>
 
-          <!-- Post-submission Self-Grading Rubric & Sample Answer -->
+          <!-- Post-submission Auto-Grading Report, Rubric & Sample Answer -->
           <div class="rubric-panel" id="essay-rubric-panel" hidden>
             <div class="rubric-panel__header">
               <div>
-                <h3 class="rubric-panel__title">Biểu điểm tự chấm Phần 3 (Tối đa 2,5 điểm)</h3>
+                <h3 class="rubric-panel__title">Chấm điểm tự động &amp; Biểu điểm Phần 3 (Tối đa 2,5 điểm)</h3>
                 <p class="rubric-panel__sub">
-                  Đối chiếu bài viết của bạn với 3 tiêu chí chấm thi chuẩn giảng viên SGU để cập nhật Tổng điểm chính xác trên tờ đề.
+                  Hệ thống tự động chấm theo 3 tiêu chí Rubric SGU (độ dài ≤ 250 từ, độ phủ luận điểm cốt lõi, trích dẫn &amp; liên hệ bản thân). Bạn vẫn có thể bấm chọn mức điểm để điều chỉnh lại.
                 </p>
               </div>
-              <div class="rubric-panel__score">
-                Điểm Phần 3: <strong id="rubric-score-display">0,00 / 2,5</strong>
+              <div class="rubric-panel__score-wrap">
+                <div class="rubric-panel__score">
+                  Điểm Phần 3: <strong id="rubric-score-display">0,00 / 2,5</strong>
+                </div>
+                <button type="button" id="restore-auto-essay-btn" class="text-link-btn" hidden>
+                  Khôi phục điểm máy chấm
+                </button>
               </div>
             </div>
+
+            <div class="essay-auto-report" id="essay-auto-report"></div>
 
             <div class="rubric-criteria" id="rubric-criteria-list"></div>
 

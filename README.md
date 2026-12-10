@@ -54,7 +54,7 @@
   - Đồng hồ đếm ngược có cảnh báo 5 phút cuối và tạm dừng.
   - **Bút dạ quang** nhấp tô sáng từ khóa trực tiếp trên các đoạn trích Phần 2.
   - Giấy kẻ dòng cho Phần 3 kèm **bộ đếm từ trực tiếp (`0 / 250 từ`)** và tự động lưu bài vào `localStorage`.
-  - Chấm tự động Phần 1 + Phần 2 kèm giải thích theo giáo trình, điền điểm mực đỏ vào khung **Tổng điểm** và mở **Biểu điểm tự chấm Phần 3 (Rubric 2,5đ)** + **Bài viết mẫu tham khảo**.
+  - **Chấm tự động cả 3 phần (10,0 điểm):** Chấm tự động Phần 1 + Phần 2 kèm giải thích theo giáo trình, **tự động chấm Phần 3 Tự luận (2,5đ)** theo 3 tiêu chí Rubric SGU (độ dài ≤ 250 từ, độ phủ luận điểm, trích dẫn HCM, liên hệ sinh viên + phiếu góp ý chi tiết & nút **Sửa bài & chấm lại**), điền thẳng điểm mực đỏ vào khung **Tổng điểm** và vẫn cho phép chỉnh tay mức điểm trên Rubric nếu muốn.
   - Hỗ trợ **In A4 (`window.print()`)** xuất ra bản in sạch đẹp.
 
 ## Cách sử dụng

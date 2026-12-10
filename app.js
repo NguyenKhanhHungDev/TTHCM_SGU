@@ -18,6 +18,9 @@
   let highlights = {}; // `${passageId}-${sentenceIdx}` -> true
   let essayText = "";
   let rubricScores = {}; // rubricId -> number
+  let essayAutoReport = null; // last auto-grader result object
+  let essayManuallyAdjusted = false;
+  let essayEditAfterSubmit = false;
   let customPart3 = null; // optional user-selected Part 3 essay topic from full 15-topic slide/exam bank
   let isSubmitted = false;
   let isHighlighting = false;
@@ -62,6 +65,7 @@
     resultBanner: document.getElementById("result-banner"),
     bannerTotalScore: document.getElementById("banner-total-score"),
     bannerMcqScore: document.getElementById("banner-mcq-score"),
+    bannerEssayLabel: document.getElementById("banner-essay-label"),
     bannerEssayScore: document.getElementById("banner-essay-score"),
     bannerTimeUsed: document.getElementById("banner-time-used"),
     jumpRubricBtn: document.getElementById("jump-rubric-btn"),
@@ -87,8 +91,12 @@
     essayInput: document.getElementById("essay-input"),
     essayWordCount: document.getElementById("essay-word-count"),
     essayWordStatus: document.getElementById("essay-word-status"),
+    essayRegradeBtn: document.getElementById("essay-regrade-btn"),
+    essayEditToggleBtn: document.getElementById("essay-edit-toggle-btn"),
     autosaveHint: document.getElementById("autosave-hint"),
     essayRubricPanel: document.getElementById("essay-rubric-panel"),
+    essayAutoReport: document.getElementById("essay-auto-report"),
+    restoreAutoEssayBtn: document.getElementById("restore-auto-essay-btn"),
     rubricScoreDisplay: document.getElementById("rubric-score-display"),
     rubricCriteriaList: document.getElementById("rubric-criteria-list"),
     sampleEssayContent: document.getElementById("sample-essay-content"),
@@ -840,6 +848,377 @@
     }
   }
 
+  // =========================================================================
+  // PART 3 ESSAY AUTO-GRADER ENGINE (CLIENT-SIDE RUBRIC EVALUATOR)
+  // =========================================================================
+  const VI_STOPWORDS = new Set([
+    "va", "cua", "cac", "nhung", "trong", "voi", "cho", "la", "duoc", "nay",
+    "do", "mot", "co", "khong", "phai", "de", "ve", "theo", "nhu", "thi",
+    "ma", "khi", "da", "se", "dang", "rat", "nhieu", "hon", "nhat", "tai",
+    "tu", "den", "qua", "ra", "vao", "len", "xuong", "lai", "cung",
+    "hay", "hoac", "neu", "vi", "nen", "boi", "nham", "bang", "tren", "duoi",
+    "giua", "sau", "truoc", "moi", "tat", "ca", "tung", "it",
+    "ro", "rang", "dung", "du", "nhau", "minh", "ta", "toi", "em", "anh",
+    "chi", "ban", "viec", "su", "tinh", "cach", "diem", "muc", "phan", "bai",
+    "viet", "doan", "van", "trinh", "bay", "neu", "phan", "tich", "lam",
+    "hien", "nay", "can", "biet", "thay", "luon", "con", "het", "suc",
+    "gioi", "han", "khoang", "toi", "da", "khai", "quat", "ngan", "gon",
+    "so", "noi", "dung", "de", "nghia", "vai", "tro",
+    "thu", "nhat", "hai", "ba", "bon", "nam", "sau", "chuong", "cau"
+  ]);
+
+  const STUDENT_LINK_MARKERS = [
+    "sinh vien",
+    "ban than",
+    "la sinh vien",
+    "dai hoc sai gon",
+    "the he tre",
+    "tuoi tre",
+    "trach nhiem",
+    "hoc tap",
+    "ren luyen",
+    "tu duong",
+    "hanh dong",
+    "mang xa hoi",
+    "khong gian mang",
+    "vua hong vua chuyen",
+    "noi di doi voi lam",
+    "cong dan",
+    "guong mau",
+    "tich cuc",
+    "dong gop",
+    "phan bac",
+  ];
+
+  const QUOTE_OR_HCM_MARKERS = [
+    "ho chi minh",
+    "bac ho",
+    "nguoi khang dinh",
+    "nguoi nhan manh",
+    "nguoi day",
+    "nguoi noi",
+    "nguoi can dan",
+    "di chuc",
+    "tuyen ngon",
+    "unesco",
+    "chu tich",
+    "khong co gi quy hon",
+    "doan ket",
+    "van hoa soi duong",
+    "trong nguoi",
+    "dang ta la dao duc",
+    "ly luan suong",
+  ];
+
+  function tokenizeMeaningful(str) {
+    const cleaned = normalizeVi(str)
+      .replace(/[^a-z0-9\s]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (!cleaned) return { words: [], bigrams: [], raw: "" };
+    const allWords = cleaned.split(" ");
+    const meaningful = allWords.filter((w) => w.length >= 2 && !VI_STOPWORDS.has(w));
+    const bigrams = [];
+    for (let i = 0; i < allWords.length - 1; i += 1) {
+      const a = allWords[i];
+      const b = allWords[i + 1];
+      if (a.length >= 2 && b.length >= 2 && !(VI_STOPWORDS.has(a) && VI_STOPWORDS.has(b))) {
+        bigrams.push(`${a} ${b}`);
+      }
+    }
+    return {
+      words: Array.from(new Set(meaningful)),
+      bigrams: Array.from(new Set(bigrams)),
+      raw: cleaned,
+    };
+  }
+
+  function extractDisplayPhrases(label) {
+    return String(label || "")
+      .split(/[,;:.–—()]+/)
+      .map((s) => s.trim())
+      .filter((s) => s.length >= 6 && s.length <= 68);
+  }
+
+  function roundQuarter(val, maxPoints) {
+    const clamped = Math.max(0, Math.min(maxPoints, val));
+    const snapped = Math.round(clamped / 0.25) * 0.25;
+    return Number(Math.min(maxPoints, Math.max(0, snapped)).toFixed(2));
+  }
+
+  function autoGradeEssay(text, part3) {
+    const trimmed = String(text || "").trim();
+    const words = countWords(trimmed);
+    const limit = (currentExam && currentExam.essayWordLimit) || part3.wordLimit || 250;
+    const rubric = part3.rubric || [];
+
+    if (words === 0) {
+      const zeroMap = {};
+      const perCriterion = rubric.map((r) => {
+        zeroMap[r.id] = 0;
+        return {
+          id: r.id,
+          label: r.label,
+          autoScore: 0,
+          maxPoints: r.points,
+          status: "low",
+          note: "Chưa có bài viết để chấm tiêu chí này.",
+        };
+      });
+      return {
+        scoresMap: zeroMap,
+        totalAutoScore: 0,
+        verdict: "Chưa viết bài",
+        verdictTone: "low",
+        wordCount: 0,
+        sentenceCount: 0,
+        hasQuote: false,
+        hasStudentLink: false,
+        isOverLimit: false,
+        strengths: [],
+        improvements: [
+          "Bạn chưa viết bài cho Phần 3 Tự luận (2,5 điểm). Hãy bấm “Sửa bài & chấm lại” để tập viết 1 đoạn văn khoảng 210–245 từ.",
+        ],
+        perCriterion,
+      };
+    }
+
+    const essayNorm = normalizeVi(trimmed);
+    const essayTokens = tokenizeMeaningful(trimmed);
+    const rawWordsList = essayTokens.raw ? essayTokens.raw.split(" ") : [];
+    const uniqueRatio = rawWordsList.length > 0 ? new Set(rawWordsList).size / rawWordsList.length : 0;
+    const isSpam = rawWordsList.length >= 15 && uniqueRatio < 0.22;
+
+    const sentences = trimmed
+      .split(/[.!?…\n]+/)
+      .map((s) => s.trim())
+      .filter((s) => countWords(s) >= 4);
+    const sentenceCount = sentences.length;
+    const bulletLines = trimmed
+      .split("\n")
+      .filter((ln) => /^\s*([-*+•]|\d+[.)])\s+/.test(ln)).length;
+    const isBulletHeavy = bulletLines >= 4;
+
+    const hasQuoteMarks = /[“”"]/.test(trimmed);
+    const matchedQuoteMarkers = QUOTE_OR_HCM_MARKERS.filter((m) => essayNorm.includes(m));
+    const hasQuote = hasQuoteMarks || matchedQuoteMarkers.length >= 2;
+
+    const matchedStudentMarkers = STUDENT_LINK_MARKERS.filter((m) => essayNorm.includes(m));
+    const hasStudentLink = matchedStudentMarkers.length >= 2;
+    const isOverLimit = words > limit + 15;
+
+    const sampleSentences = String(part3.sampleAnswer || "")
+      .split(/(?<=[.!?])\s+/)
+      .filter(Boolean);
+    const sampleAllTokens = tokenizeMeaningful(part3.sampleAnswer || "");
+
+    let lengthFactor = 1.0;
+    if (isSpam) {
+      lengthFactor = 0;
+    } else if (words < 35) {
+      lengthFactor = 0.28;
+    } else if (words < 75) {
+      lengthFactor = 0.52;
+    } else if (words < 120) {
+      lengthFactor = 0.76;
+    } else if (words < 155) {
+      lengthFactor = 0.9;
+    } else if (words > limit + 40) {
+      lengthFactor = 0.85;
+    }
+
+    const scoresMap = {};
+    const perCriterion = [];
+
+    rubric.forEach((r, idx) => {
+      const rNorm = normalizeVi(r.label);
+      const isPersonalCriterion =
+        /lien he|ban than|sinh vien|chinh kien|trach nhiem|hanh dong|the he tre|thuc te/.test(rNorm);
+      const isFormatCriterion =
+        /250 tu|doan van|hinh thuc|dien dat|mach lac|logic|lap luan/.test(rNorm);
+
+      const sliceStart = Math.floor((idx * sampleSentences.length) / Math.max(1, rubric.length));
+      const sliceEnd = Math.ceil(((idx + 1) * sampleSentences.length) / Math.max(1, rubric.length));
+      const sampleSlice = sampleSentences.slice(sliceStart, Math.max(sliceStart + 1, sliceEnd)).join(" ");
+
+      const refLabelTokens = tokenizeMeaningful(r.label);
+      const refSampleTokens = tokenizeMeaningful(sampleSlice);
+
+      const labelHits = refLabelTokens.words.filter((w) => essayTokens.words.includes(w));
+      const labelRecall = refLabelTokens.words.length > 0 ? labelHits.length / refLabelTokens.words.length : 0;
+
+      const sampleHits = refSampleTokens.words.filter((w) => essayTokens.words.includes(w));
+      const sampleRecall = refSampleTokens.words.length > 0 ? sampleHits.length / refSampleTokens.words.length : 0;
+
+      const refBigrams = Array.from(new Set([...refLabelTokens.bigrams, ...refSampleTokens.bigrams]));
+      const bigramHits = refBigrams.filter((bg) => essayTokens.raw.includes(bg));
+      const bigramRatio = refBigrams.length > 0 ? bigramHits.length / Math.min(refBigrams.length, 14) : 0;
+
+      const globalHits = sampleAllTokens.words.filter((w) => essayTokens.words.includes(w));
+      const topicRatio = sampleAllTokens.words.length > 0 ? globalHits.length / Math.min(sampleAllTokens.words.length, 28) : 0;
+
+      let rawRatio = labelRecall * 0.42 + sampleRecall * 0.33 + Math.min(1, bigramRatio) * 0.25;
+
+      if (isPersonalCriterion) {
+        const studentScore = Math.min(1, matchedStudentMarkers.length / 4);
+        rawRatio = Math.max(rawRatio, rawRatio * 0.5 + studentScore * 0.55);
+      }
+      if (isFormatCriterion) {
+        const lenOk = words >= 150 && words <= limit + 10 ? 1.0 : words >= 100 && words <= limit + 30 ? 0.7 : 0.4;
+        const structOk = sentenceCount >= 3 && !isBulletHeavy ? 1.0 : 0.6;
+        rawRatio = rawRatio * 0.65 + (lenOk * 0.6 + structOk * 0.4) * 0.35;
+      }
+
+      if (idx === 0 && hasQuote && topicRatio >= 0.2) {
+        rawRatio += 0.1;
+      }
+
+      if (topicRatio < 0.08 && labelRecall < 0.12) {
+        rawRatio = 0;
+      } else if (topicRatio < 0.12 && labelRecall < 0.15) {
+        rawRatio *= 0.25;
+      }
+
+      let calibrated = 0;
+      if (isSpam) {
+        calibrated = 0;
+      } else if (rawRatio >= 0.44) {
+        calibrated = 1.0;
+      } else if (rawRatio >= 0.29) {
+        calibrated = 0.78;
+      } else if (rawRatio >= 0.17) {
+        calibrated = 0.55;
+      } else if (rawRatio >= 0.09) {
+        calibrated = 0.3;
+      } else {
+        calibrated = 0;
+      }
+
+      let score = roundQuarter(r.points * calibrated * lengthFactor, r.points);
+
+      if (idx === rubric.length - 1 && isOverLimit && score >= 0.25) {
+        score = Number(Math.max(0, score - 0.25).toFixed(2));
+      }
+
+      scoresMap[r.id] = score;
+
+      const status =
+        score >= r.points - 0.01 ? "full" : score > 0 ? "partial" : "low";
+      const displayPhrases = extractDisplayPhrases(r.label);
+      const missingPhrase =
+        status === "full"
+          ? ""
+          : displayPhrases.find((ph) => {
+              const pt = tokenizeMeaningful(ph);
+              const hits = pt.words.filter((w) => essayTokens.words.includes(w)).length;
+              return pt.words.length > 0 && hits / pt.words.length < 0.4;
+            }) || r.label;
+
+      let note = "";
+      if (isSpam) {
+        note = "Phát hiện lặp từ bất thường — chưa chấm điểm nội dung.";
+      } else if (status === "full") {
+        note = "Đạt tốt: bài viết đã bám sát luận điểm và từ khóa cốt lõi của tiêu chí này.";
+      } else if (status === "partial") {
+        note = `Đạt một phần: nên bổ sung rõ hơn ý “${missingPhrase}”.`;
+      } else {
+        note = `Chưa chạm rõ tiêu chí này: cần bổ sung luận điểm về “${missingPhrase}”.`;
+      }
+
+      perCriterion.push({
+        id: r.id,
+        label: r.label,
+        autoScore: score,
+        maxPoints: r.points,
+        status,
+        note,
+      });
+    });
+
+    const totalAutoScore = Number(
+      Object.values(scoresMap)
+        .reduce((a, b) => a + b, 0)
+        .toFixed(2)
+    );
+
+    const strengths = [];
+    const improvements = [];
+
+    if (isSpam) {
+      improvements.push("Bài viết có dấu hiệu lặp từ bất thường — hãy viết bằng câu văn hoàn chỉnh đúng chủ đề.");
+    } else {
+      if (words >= 160 && words <= limit) {
+        strengths.push(`Độ dài rất chuẩn (${words}/${limit} từ), vừa đẹp khung 1 đoạn văn SGU.`);
+      } else if (words < 140) {
+        improvements.push(`Bài viết mới đạt ${words} từ — nên mở rộng lên khoảng 190–240 từ để phân tích sâu đủ 3 ý.`);
+      } else if (isOverLimit) {
+        improvements.push(`Bài viết đang dài ${words} từ (vượt giới hạn ${limit} từ) — cần cô đọng lại để tránh bị trừ điểm hình thức.`);
+      }
+
+      if (hasQuote) {
+        strengths.push("Có trích dẫn hoặc dẫn chiếu đúng luận điểm/tác phẩm của Hồ Chí Minh.");
+      } else {
+        improvements.push("Nên gài thêm 1 câu trích dẫn ngắn của Hồ Chí Minh (xem mục 6 câu trích dẫn vạn năng trong Cẩm nang) để bài thuyết phục hơn.");
+      }
+
+      if (hasStudentLink) {
+        strengths.push("Có vế liên hệ trách nhiệm bản thân sinh viên và hành động thực tiễn.");
+      } else {
+        improvements.push("Chưa thấy rõ câu chốt liên hệ bản thân sinh viên (ví dụ: học tập, rèn luyện 'vừa hồng vừa chuyên', tỉnh táo trên mạng xã hội...).");
+      }
+
+      if (isBulletHeavy) {
+        improvements.push("Đề yêu cầu viết một đoạn văn ngắn — nên nối các gạch đầu dòng thành đoạn văn liền mạch bằng từ nối ('Trước hết...', 'Bên cạnh đó...', 'Từ đó...').");
+      } else if (sentenceCount >= 4) {
+        strengths.push(`Trình bày thành đoạn văn liền mạch (${sentenceCount} câu), đúng yêu cầu hình thức SGU.`);
+      }
+
+      perCriterion
+        .filter((c) => c.status !== "full")
+        .forEach((c) => {
+          improvements.push(`Tiêu chí (${formatScore(c.autoScore)}/${formatScore(c.maxPoints)}đ): ${c.note}`);
+        });
+    }
+
+    let verdict = "Cần bổ sung thêm ý";
+    let verdictTone = "low";
+    if (totalAutoScore >= 2.25) {
+      verdict = "Xuất sắc (chuẩn điểm cao SGU)";
+      verdictTone = "high";
+    } else if (totalAutoScore >= 1.75) {
+      verdict = "Khá – Tốt (bám sát Rubric)";
+      verdictTone = "good";
+    } else if (totalAutoScore >= 1.25) {
+      verdict = "Đạt yêu cầu (có thể nâng thêm 0,5–1,0đ)";
+      verdictTone = "mid";
+    }
+
+    return {
+      scoresMap,
+      totalAutoScore,
+      verdict,
+      verdictTone,
+      wordCount: words,
+      sentenceCount,
+      hasQuote,
+      hasStudentLink,
+      isOverLimit,
+      strengths,
+      improvements,
+      perCriterion,
+    };
+  }
+
+  function runEssayAutoGrading(applyToScores) {
+    const activePart3 = getActivePart3();
+    essayAutoReport = autoGradeEssay(essayText, activePart3);
+    if (applyToScores) {
+      rubricScores = { ...essayAutoReport.scoresMap };
+      essayManuallyAdjusted = false;
+    }
+    return essayAutoReport;
+  }
+
   function renderPart3() {
     const activePart3 = getActivePart3();
     const topics = getAllUniqueEssayTopics();
@@ -855,16 +1234,78 @@
 
     el.part3Prompt.textContent = activePart3.prompt;
     el.essayInput.value = essayText;
-    el.essayInput.readOnly = isSubmitted;
+    el.essayInput.readOnly = isSubmitted && !essayEditAfterSubmit;
     el.sampleEssayContent.textContent = activePart3.sampleAnswer;
     updateEssayWordMeter();
 
     if (isSubmitted) {
+      el.essayEditToggleBtn.hidden = false;
+      el.essayEditToggleBtn.textContent = essayEditAfterSubmit
+        ? "Khóa ô viết"
+        : "Sửa bài & chấm lại";
+      el.essayRegradeBtn.hidden = !essayEditAfterSubmit;
       el.essayRubricPanel.hidden = false;
+      if (!essayAutoReport) {
+        runEssayAutoGrading(Object.keys(rubricScores).length === 0);
+      }
       renderRubricCriteria();
     } else {
+      el.essayEditToggleBtn.hidden = true;
+      el.essayRegradeBtn.hidden = true;
       el.essayRubricPanel.hidden = true;
     }
+  }
+
+  function renderEssayAutoReport() {
+    if (!el.essayAutoReport) return;
+    if (!essayAutoReport) {
+      el.essayAutoReport.innerHTML = "";
+      return;
+    }
+    const r = essayAutoReport;
+    el.restoreAutoEssayBtn.hidden = !essayManuallyAdjusted;
+
+    const strengthsHtml =
+      r.strengths.length > 0
+        ? `
+          <div class="auto-report__col auto-report__col--good">
+            <div class="auto-report__col-title">Điểm đã làm tốt</div>
+            <ul>${r.strengths.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
+          </div>
+        `
+        : "";
+
+    const improveHtml =
+      r.improvements.length > 0
+        ? `
+          <div class="auto-report__col auto-report__col--warn">
+            <div class="auto-report__col-title">Góp ý để nâng lên 2,50 / 2,5đ</div>
+            <ul>${r.improvements.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
+          </div>
+        `
+        : `
+          <div class="auto-report__col auto-report__col--good">
+            <div class="auto-report__col-title">Nhận xét tổng quát</div>
+            <ul><li>Bài viết đã chạm đủ ý cốt lõi, có trích dẫn và liên hệ bản thân hợp lý trong giới hạn 250 từ.</li></ul>
+          </div>
+        `;
+
+    el.essayAutoReport.innerHTML = `
+      <div class="auto-report__head">
+        <div class="auto-report__verdict auto-report__verdict--${escapeHtml(r.verdictTone)}">
+          Máy chấm tự động: <strong>${formatScoreTwo(r.totalAutoScore)} / 2,50đ</strong> — ${escapeHtml(r.verdict)}
+        </div>
+        <div class="auto-report__chips">
+          <span class="auto-chip">${r.wordCount} từ</span>
+          <span class="auto-chip ${r.hasQuote ? "auto-chip--ok" : ""}">${r.hasQuote ? "✓ Có trích dẫn/HCM" : "○ Chưa có trích dẫn"}</span>
+          <span class="auto-chip ${r.hasStudentLink ? "auto-chip--ok" : ""}">${r.hasStudentLink ? "✓ Có liên hệ SV" : "○ Thiếu liên hệ SV"}</span>
+        </div>
+      </div>
+      <div class="auto-report__grid">
+        ${strengthsHtml}
+        ${improveHtml}
+      </div>
+    `;
   }
 
   function renderRubricCriteria() {
@@ -872,16 +1313,25 @@
     el.rubricScoreDisplay.textContent = `${formatScoreTwo(scores.p3Score)} / ${formatScore(
       currentExam.part3Points
     )}`;
+    renderEssayAutoReport();
 
     el.rubricCriteriaList.innerHTML = getActivePart3().rubric
       .map((item) => {
         const currentVal = Number(rubricScores[item.id] || 0);
-        const half = Number((item.points / 2).toFixed(2));
-        const levels = [
-          { label: "0đ", val: 0 },
-          { label: `${formatScore(half)}đ`, val: half },
-          { label: `${formatScore(item.points)}đ`, val: item.points },
-        ];
+        const autoItem =
+          essayAutoReport &&
+          essayAutoReport.perCriterion.find((c) => c.id === item.id);
+
+        const levels = [];
+        for (let v = 0; v <= item.points + 0.001; v += 0.25) {
+          const rounded = Number(Math.min(item.points, v).toFixed(2));
+          if (!levels.some((lv) => Math.abs(lv.val - rounded) < 0.01)) {
+            levels.push({ label: `${formatScore(rounded)}đ`, val: rounded });
+          }
+        }
+        if (Math.abs(levels[levels.length - 1].val - item.points) >= 0.01) {
+          levels.push({ label: `${formatScore(item.points)}đ`, val: item.points });
+        }
 
         const buttonsHtml = levels
           .map((lv) => {
@@ -900,7 +1350,14 @@
         return `
           <div class="rubric-item">
             <div class="rubric-item__text">
-              <strong>(Tối đa ${formatScore(item.points)}đ)</strong> ${escapeHtml(item.label)}
+              <div>
+                <strong>(Tối đa ${formatScore(item.points)}đ)</strong> ${escapeHtml(item.label)}
+              </div>
+              ${
+                autoItem
+                  ? `<div class="rubric-item__auto-note rubric-item__auto-note--${escapeHtml(autoItem.status)}">Máy chấm <strong>${formatScore(autoItem.autoScore)}đ</strong>: ${escapeHtml(autoItem.note)}</div>`
+                  : ""
+              }
             </div>
             <div class="rubric-item__controls">${buttonsHtml}</div>
           </div>
@@ -990,6 +1447,11 @@
     el.submitBtn.textContent = "Làm lại";
     el.bannerTotalScore.textContent = `${formatScoreTwo(scores.totalScore)} / 10`;
     el.bannerMcqScore.textContent = `${formatScoreTwo(scores.mcqScore)} / 7,5 (${scores.mcqCorrect}/${scores.mcqTotal})`;
+    if (el.bannerEssayLabel) {
+      el.bannerEssayLabel.textContent = essayManuallyAdjusted
+        ? "Tự luận (đã chỉnh tay)"
+        : "Tự luận (máy chấm)";
+    }
     el.bannerEssayScore.textContent = `${formatScoreTwo(scores.p3Score)} / ${formatScore(
       currentExam.part3Points
     )}`;
@@ -1204,6 +1666,9 @@
     highlights = {};
     essayText = "";
     rubricScores = {};
+    essayAutoReport = null;
+    essayManuallyAdjusted = false;
+    essayEditAfterSubmit = false;
     isSubmitted = false;
     timerPaused = false;
     remainingSeconds = exam.durationMinutes * 60;
@@ -1284,9 +1749,13 @@
 
   function finalizeSubmission(autoTimeout) {
     isSubmitted = true;
+    essayEditAfterSubmit = false;
     stopTimer();
     const totalDur = currentExam.durationMinutes * 60;
     elapsedOnSubmit = Math.max(0, totalDur - remainingSeconds);
+
+    // Automatically grade Part 3 essay by Rubric right on submit!
+    runEssayAutoGrading(true);
 
     const scores = computeScores();
     saveHistoryEntry({
@@ -1299,6 +1768,8 @@
         minute: "2-digit",
       }),
       mcqScore: scores.mcqScore,
+      essayScore: scores.p3Score,
+      totalScore: scores.totalScore,
       mcqCorrect: scores.mcqCorrect,
       mcqTotal: scores.mcqTotal,
       essayWords: countWords(essayText),
@@ -1375,7 +1846,11 @@
               <strong>${escapeHtml(item.code)}</strong> — ${escapeHtml(item.date)}
               <span>(${item.mcqCorrect}/${item.mcqTotal} câu TN · Tự luận ${item.essayWords} từ)</span>
             </div>
-            <span class="history-row__score">${formatScoreTwo(item.mcqScore)} / 7,5đ TN</span>
+            <span class="history-row__score">${
+              typeof item.totalScore === "number"
+                ? `${formatScoreTwo(item.totalScore)} / 10đ (TN ${formatScoreTwo(item.mcqScore)} + TL ${formatScoreTwo(item.essayScore || 0)})`
+                : `${formatScoreTwo(item.mcqScore)} / 7,5đ TN`
+            }</span>
           </div>
         `
         )
@@ -2153,17 +2628,48 @@
         return;
       }
 
-      // Rubric self-grading buttons
+      // Rubric manual adjustment buttons
       const rubricBtn = event.target.closest("[data-rubric-id]");
       if (rubricBtn && isSubmitted) {
         const rId = rubricBtn.getAttribute("data-rubric-id");
         const val = Number(rubricBtn.getAttribute("data-rubric-val"));
         rubricScores[rId] = val;
+        essayManuallyAdjusted = true;
         renderRubricCriteria();
         renderAnswerMatrix();
         renderResultBanner();
         saveCurrentState();
       }
+    });
+
+    // Essay edit-after-submit & re-grade buttons
+    el.essayEditToggleBtn.addEventListener("click", () => {
+      if (!isSubmitted) return;
+      essayEditAfterSubmit = !essayEditAfterSubmit;
+      renderPart3();
+      if (essayEditAfterSubmit) {
+        el.essayInput.focus();
+      }
+    });
+
+    el.essayRegradeBtn.addEventListener("click", () => {
+      if (!isSubmitted) return;
+      essayText = el.essayInput.value;
+      runEssayAutoGrading(true);
+      essayEditAfterSubmit = false;
+      renderPart3();
+      renderAnswerMatrix();
+      renderResultBanner();
+      saveCurrentState();
+    });
+
+    el.restoreAutoEssayBtn.addEventListener("click", () => {
+      if (!isSubmitted) return;
+      runEssayAutoGrading(true);
+      renderRubricCriteria();
+      renderAnswerMatrix();
+      renderResultBanner();
+      saveCurrentState();
     });
 
     // Student profile inputs
