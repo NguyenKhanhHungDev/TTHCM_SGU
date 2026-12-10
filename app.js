@@ -4,6 +4,7 @@
   const STORAGE_KEY_STATE = "sgu_tthcm_exam_state_v1";
   const STORAGE_KEY_HISTORY = "sgu_tthcm_exam_history_v1";
   const STORAGE_KEY_PROFILE = "sgu_tthcm_student_profile_v1";
+  const STORAGE_KEY_CHECKLIST = "sgu_tthcm_study_checklist_v1";
 
   const LETTERS_LOWER = ["a", "b", "c", "d"];
   const BANK = window.TTHCM_EXAM_BANK;
@@ -25,9 +26,10 @@
   let timerInterval = null;
   let elapsedOnSubmit = 0;
   let stripFilter = "final"; // "final" | "final-real" | "final-sim" | "midterm"
-  let guideActiveTab = "chapters"; // "chapters" | "traps" | "tips" | "essay"
+  let guideActiveTab = "chapters"; // "chapters" | "traps" | "tips" | "essay" | "checklist"
   let guideChapterFilter = "all"; // "all" | "ch1".."ch6"
   let guideSearchQuery = "";
+  let guideChecklistState = {}; // itemId -> boolean
 
   // =========================================================================
   // DOM REFERENCES
@@ -113,6 +115,7 @@
     studyGuideModal: document.getElementById("study-guide-modal"),
     studyGuideSearch: document.getElementById("study-guide-search"),
     studyGuideContent: document.getElementById("study-guide-content"),
+    printGuideBtn: document.getElementById("print-guide-btn"),
   };
 
   // =========================================================================
@@ -1381,7 +1384,7 @@
   }
 
   // =========================================================================
-  // STUDY GUIDE & TEST-TAKING TIPS MODAL RENDERING
+  // STUDY GUIDE & TEST-TAKING TIPS MODAL RENDERING (v2)
   // =========================================================================
   function normalizeVi(str) {
     return String(str || "")
@@ -1391,6 +1394,26 @@
       .replace(/đ/g, "d");
   }
 
+  function loadGuideChecklist() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY_CHECKLIST);
+      if (raw) guideChecklistState = JSON.parse(raw) || {};
+    } catch {
+      guideChecklistState = {};
+    }
+  }
+
+  function saveGuideChecklist() {
+    try {
+      localStorage.setItem(
+        STORAGE_KEY_CHECKLIST,
+        JSON.stringify(guideChecklistState)
+      );
+    } catch {
+      // ignore storage errors
+    }
+  }
+
   function openStudyGuide(tabName) {
     if (!STUDY_GUIDE) return;
     if (tabName) {
@@ -1398,6 +1421,40 @@
     }
     renderStudyGuide();
     el.studyGuideModal.hidden = false;
+  }
+
+  function renderGuideTableHtml(tbl) {
+    if (!tbl) return "";
+    return `
+      <div class="guide-table-block">
+        ${tbl.caption ? `<div class="guide-table-caption">${escapeHtml(tbl.caption)}</div>` : ""}
+        <div class="trap-table-wrap">
+          <table class="trap-table guide-data-table">
+            <thead>
+              <tr>
+                ${tbl.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}
+              </tr>
+            </thead>
+            <tbody>
+              ${tbl.rows
+                .map(
+                  (row) => `
+                  <tr>
+                    ${row
+                      .map(
+                        (cell, ci) =>
+                          `<td class="${ci === 0 ? "guide-data-table__lead" : ""}">${escapeHtml(cell).replace(/\n/g, "<br />")}</td>`
+                      )
+                      .join("")}
+                  </tr>
+                `
+                )
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
   }
 
   function renderStudyGuide() {
@@ -1411,36 +1468,48 @@
 
     const q = normalizeVi(guideSearchQuery.trim());
 
+    // -----------------------------------------------------------------------
+    // TAB 1: KIẾN THỨC CỐT LÕI 6 CHƯƠNG (CHUẨN SĐTD + BẢNG ĐỐI CHIẾU)
+    // -----------------------------------------------------------------------
     if (guideActiveTab === "chapters") {
       const pillsHtml = `
-        <div class="guide-chapter-pills" role="group" aria-label="Lọc theo chương">
-          <button type="button" class="guide-pill ${guideChapterFilter === "all" ? "guide-pill--active" : ""}" data-guide-ch="all">
-            Tất cả 6 chương
-          </button>
-          ${STUDY_GUIDE.chapters
-            .map(
-              (ch) => `
-              <button type="button" class="guide-pill ${guideChapterFilter === ch.id ? "guide-pill--active" : ""}" data-guide-ch="${ch.id}">
-                ${escapeHtml(ch.tag)}
-              </button>
-            `
-            )
-            .join("")}
+        <div class="guide-subbar">
+          <div class="guide-chapter-pills" role="group" aria-label="Lọc theo chương">
+            <button type="button" class="guide-pill ${guideChapterFilter === "all" ? "guide-pill--active" : ""}" data-guide-ch="all">
+              Tất cả 6 chương
+            </button>
+            ${STUDY_GUIDE.chapters
+              .map(
+                (ch) => `
+                <button type="button" class="guide-pill ${guideChapterFilter === ch.id ? "guide-pill--active" : ""}" data-guide-ch="${ch.id}">
+                  ${escapeHtml(ch.tag)}
+                </button>
+              `
+              )
+              .join("")}
+          </div>
+          <div class="guide-expand-controls">
+            <button type="button" class="text-link-btn" data-guide-expand="open">Mở rộng tất cả</button>
+            <span class="guide-sep">·</span>
+            <button type="button" class="text-link-btn" data-guide-expand="close">Thu gọn</button>
+          </div>
         </div>
       `;
 
       const filtered = STUDY_GUIDE.chapters.filter((ch) => {
         if (guideChapterFilter !== "all" && ch.id !== guideChapterFilter) return false;
         if (!q) return true;
+        const secText = ch.sections
+          .map((sec) => {
+            const pText = (sec.points || []).map((p) => `${p.term} ${p.detail}`).join(" ");
+            const tText = sec.table
+              ? `${sec.table.caption || ""} ${sec.table.headers.join(" ")} ${sec.table.rows.map((r) => r.join(" ")).join(" ")}`
+              : "";
+            return `${sec.heading} ${pText} ${tText}`;
+          })
+          .join(" ");
         const blob = normalizeVi(
-          [
-            ch.tag,
-            ch.title,
-            ch.weightNote,
-            ch.watchOut,
-            ...ch.milestones,
-            ...ch.mustMemorize.map((m) => `${m.label} ${m.detail}`),
-          ].join(" ")
+          [ch.tag, ch.title, ch.weightNote, ch.watchOut, ...ch.milestones, secText].join(" ")
         );
         return blob.includes(q);
       });
@@ -1448,187 +1517,585 @@
       if (filtered.length === 0) {
         el.studyGuideContent.innerHTML =
           pillsHtml +
-          `<div class="guide-empty">Không tìm thấy mục kiến thức nào khớp với "${escapeHtml(guideSearchQuery)}". Thử chuyển sang tab "16 cặp hay bẫy" hoặc "Mẹo khi chưa chắc".</div>`;
+          `<div class="guide-empty">Không tìm thấy nội dung nào khớp với “${escapeHtml(guideSearchQuery)}”. Thử tìm ở tab “Từ khóa &amp; 20 cặp bẫy” hoặc “Mẹo khi chưa chắc”.</div>`;
         return;
       }
 
       const cardsHtml = filtered
         .map(
-          (ch) => `
-          <article class="guide-chapter-card">
-            <header class="guide-chapter-card__head">
-              <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
-              <h3 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h3>
-            </header>
-            <p class="guide-chapter-card__weight">${escapeHtml(ch.weightNote)}</p>
-            <ul class="guide-anchor-list">
-              ${ch.mustMemorize
+          (ch, idx) => `
+          <details class="guide-chapter-card" ${guideChapterFilter !== "all" || idx === 0 || Boolean(q) ? "open" : ""}>
+            <summary class="guide-chapter-summary">
+              <div class="guide-chapter-card__head">
+                <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
+                <h3 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h3>
+              </div>
+              <p class="guide-chapter-card__weight">${escapeHtml(ch.weightNote)}</p>
+            </summary>
+
+            <div class="guide-chapter-body">
+              ${ch.sections
                 .map(
-                  (item) => `
-                  <li>
-                    <strong>${escapeHtml(item.label)}:</strong>
-                    <span>${escapeHtml(item.detail)}</span>
-                  </li>
+                  (sec) => `
+                  <section class="guide-section">
+                    <h4 class="guide-section__heading">${escapeHtml(sec.heading)}</h4>
+                    ${
+                      sec.points && sec.points.length > 0
+                        ? `
+                        <ul class="guide-anchor-list">
+                          ${sec.points
+                            .map(
+                              (item) => `
+                              <li>
+                                <strong>${escapeHtml(item.term)}:</strong>
+                                <span>${escapeHtml(item.detail).replace(/\n/g, "<br />")}</span>
+                              </li>
+                            `
+                            )
+                            .join("")}
+                        </ul>
+                      `
+                        : ""
+                    }
+                    ${renderGuideTableHtml(sec.table)}
+                  </section>
                 `
                 )
                 .join("")}
-            </ul>
-            <div class="guide-milestones">
-              <span class="guide-milestones__label">Mốc năm &amp; tác phẩm:</span>
-              <div class="guide-milestones__chips">
-                ${ch.milestones
-                  .map((m) => `<span class="guide-milestone-chip">${escapeHtml(m)}</span>`)
-                  .join("")}
+
+              <div class="guide-milestones">
+                <span class="guide-milestones__label">Mốc năm &amp; tác phẩm trọng tâm:</span>
+                <div class="guide-milestones__chips">
+                  ${ch.milestones
+                    .map((m) => `<span class="guide-milestone-chip">${escapeHtml(m)}</span>`)
+                    .join("")}
+                </div>
+              </div>
+
+              <div class="guide-watchout">
+                <strong>Cảnh báo rơi điểm thực tế SGU:</strong> ${escapeHtml(ch.watchOut)}
               </div>
             </div>
-            <div class="guide-watchout">
-              <strong>Lưu ý tránh mất điểm:</strong> ${escapeHtml(ch.watchOut)}
-            </div>
-          </article>
+          </details>
         `
         )
         .join("");
 
-      el.studyGuideContent.innerHTML = pillsHtml + `<div class="guide-chapter-grid">${cardsHtml}</div>`;
+      el.studyGuideContent.innerHTML =
+        pillsHtml + `<div class="guide-chapter-grid">${cardsHtml}</div>`;
       return;
     }
 
+    // -----------------------------------------------------------------------
+    // TAB 2: 30 TỪ KHÓA "NHÌN LÀ CHỐT" & 20 CẶP BẪY HAY SAI NHẤT SGU
+    // -----------------------------------------------------------------------
     if (guideActiveTab === "traps") {
-      const filtered = STUDY_GUIDE.traps.filter((t) => {
+      const kwFiltered = (STUDY_GUIDE.keywordTriggers || []).filter((k) => {
+        if (!q) return true;
+        return normalizeVi(`${k.chapter} ${k.trigger} ${k.target}`).includes(q);
+      });
+      const trapsFiltered = (STUDY_GUIDE.traps || []).filter((t) => {
         if (!q) return true;
         return normalizeVi(`${t.chapter} ${t.pairA} ${t.pairB} ${t.rule}`).includes(q);
       });
 
-      if (filtered.length === 0) {
-        el.studyGuideContent.innerHTML = `<div class="guide-empty">Không tìm thấy cặp khái niệm nào khớp với "${escapeHtml(guideSearchQuery)}".</div>`;
+      if (kwFiltered.length === 0 && trapsFiltered.length === 0) {
+        el.studyGuideContent.innerHTML = `<div class="guide-empty">Không tìm thấy từ khóa hoặc cặp bẫy nào khớp với “${escapeHtml(guideSearchQuery)}”.</div>`;
         return;
       }
 
       el.studyGuideContent.innerHTML = `
         <div class="guide-callout">
-          <strong>Vì sao cần học thuộc 16 cặp này?</strong> Phần lớn câu khó ở đề thật SGU không hỏi kiến thức ngoài giáo trình, mà <em>tráo đổi chính xác 1–2 thuật ngữ</em> giữa các cặp khái niệm dưới đây (đã đối chiếu trực tiếp từ ảnh đề chấm mực đỏ SGU).
+          <strong>Cách học siêu tốc:</strong> Đọc lướt <strong>${(STUDY_GUIDE.keywordTriggers || []).length} từ khóa “nhìn thấy → chốt đáp án”</strong> trước khi vào phòng thi, sau đó học kỹ <strong>${(STUDY_GUIDE.traps || []).length} cặp khái niệm hay bị giảng viên SGU tráo chữ</strong> (đã đối chiếu trực tiếp từ ảnh bài thi chấm mực đỏ).
         </div>
-        <div class="trap-table-wrap">
-          <table class="trap-table">
-            <thead>
-              <tr>
-                <th>Chương</th>
-                <th>Cặp khái niệm rất dễ nhầm</th>
-                <th>Chốt phân biệt nhanh để khoanh đúng</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${filtered
-                .map(
-                  (t) => `
-                  <tr>
-                    <td class="trap-table__ch">${escapeHtml(t.chapter)}</td>
-                    <td class="trap-table__pair">
-                      <span class="trap-chip trap-chip--a">${escapeHtml(t.pairA)}</span>
-                      <span class="trap-vs">vs</span>
-                      <span class="trap-chip trap-chip--b">${escapeHtml(t.pairB)}</span>
-                    </td>
-                    <td class="trap-table__rule">${escapeHtml(t.rule)}</td>
-                  </tr>
-                `
-                )
-                .join("")}
-            </tbody>
-          </table>
-        </div>
+
+        ${
+          trapsFiltered.length > 0
+            ? `
+          <h3 class="guide-subhead">A. Bảng ${trapsFiltered.length} cặp khái niệm hay bẫy &amp; dễ nhầm nhất đề SGU</h3>
+          <div class="trap-table-wrap guide-block-gap">
+            <table class="trap-table">
+              <thead>
+                <tr>
+                  <th>Chương</th>
+                  <th>Cặp khái niệm rất dễ nhầm</th>
+                  <th>Chốt phân biệt chuẩn để khoanh đúng</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${trapsFiltered
+                  .map(
+                    (t) => `
+                    <tr>
+                      <td class="trap-table__ch">${escapeHtml(t.chapter)}</td>
+                      <td class="trap-table__pair">
+                        <span class="trap-chip trap-chip--a">${escapeHtml(t.pairA)}</span>
+                        <span class="trap-vs">vs</span>
+                        <span class="trap-chip trap-chip--b">${escapeHtml(t.pairB)}</span>
+                      </td>
+                      <td class="trap-table__rule">${escapeHtml(t.rule)}</td>
+                    </tr>
+                  `
+                  )
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        `
+            : ""
+        }
+
+        ${
+          kwFiltered.length > 0
+            ? `
+          <h3 class="guide-subhead">B. Từ điển ${kwFiltered.length} từ khóa “Nhìn thấy trên đề → Chốt ngay đáp án”</h3>
+          <div class="kw-grid">
+            ${kwFiltered
+              .map(
+                (k) => `
+                <div class="kw-card">
+                  <div class="kw-card__top">
+                    <span class="kw-card__ch">${escapeHtml(k.chapter)}</span>
+                    <strong class="kw-card__trigger">${escapeHtml(k.trigger)}</strong>
+                  </div>
+                  <div class="kw-card__arrow" aria-hidden="true">→</div>
+                  <div class="kw-card__target">${escapeHtml(k.target)}</div>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        `
+            : ""
+        }
       `;
       return;
     }
 
+    // -----------------------------------------------------------------------
+    // TAB 3: MẸO GỠ BÍ KHI CHƯA CHẮC ĐÁP ÁN (FLOWCHART + 10 CASE STUDY + ĐỌC HIỂU)
+    // -----------------------------------------------------------------------
     if (guideActiveTab === "tips") {
-      const filtered = STUDY_GUIDE.tips.filter((tip) => {
+      const flow = STUDY_GUIDE.decisionFlow || [];
+      const filtered = (STUDY_GUIDE.tips || []).filter((tip) => {
         if (!q) return true;
-        return normalizeVi(`${tip.category} ${tip.badge} ${tip.title} ${tip.rule} ${tip.example}`).includes(q);
+        const cs = tip.caseStudy
+          ? `${tip.caseStudy.stem} ${tip.caseStudy.options.join(" ")} ${tip.caseStudy.walkthrough}`
+          : "";
+        return normalizeVi(
+          `${tip.category} ${tip.badge} ${tip.title} ${tip.rule} ${tip.whySgu || ""} ${cs}`
+        ).includes(q);
       });
+      const rw = STUDY_GUIDE.readingWalkthrough;
 
       if (filtered.length === 0) {
-        el.studyGuideContent.innerHTML = `<div class="guide-empty">Không tìm thấy mẹo nào khớp với "${escapeHtml(guideSearchQuery)}".</div>`;
+        el.studyGuideContent.innerHTML = `<div class="guide-empty">Không tìm thấy mẹo nào khớp với “${escapeHtml(guideSearchQuery)}”.</div>`;
         return;
       }
 
       el.studyGuideContent.innerHTML = `
         <div class="guide-callout guide-callout--accent">
-          <strong>Nguyên tắc sử dụng:</strong> Mẹo chỉ dùng làm <em>bộ lọc loại trừ &amp; gỡ bí 50/50</em> khi bạn không nhớ chắc 100% đáp án — luôn kết hợp với kiến thức nền Chương 1–6 để đạt 8,5–9,5 điểm ổn định.
+          <strong>Nguyên tắc vàng:</strong> Mẹo không thay thế việc học bài, mà là <em>quy trình loại trừ khoa học</em> giúp bạn chuyển những câu phân vân 25% → 50% → 85–90% đúng, tối ưu thêm 1,5–2,5 điểm trong phòng thi thật.
         </div>
-        <div class="tips-grid">
+
+        ${
+          !q && flow.length > 0
+            ? `
+          <h3 class="guide-subhead">Quy trình 30 giây gỡ bí khi gặp câu chưa biết chắc đáp án</h3>
+          <div class="flow-grid guide-block-gap">
+            ${flow
+              .map(
+                (f) => `
+                <div class="flow-card">
+                  <span class="flow-card__step">${escapeHtml(f.step)}</span>
+                  <strong class="flow-card__title">${escapeHtml(f.title)}</strong>
+                  <p class="flow-card__detail">${escapeHtml(f.detail)}</p>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        `
+            : ""
+        }
+
+        <h3 class="guide-subhead">${filtered.length} Chiến thuật xử lý thực chiến (kèm ví dụ giải từng bước)</h3>
+        <div class="tips-list guide-block-gap">
           ${filtered
             .map(
               (tip, idx) => `
-              <article class="tip-card">
+              <article class="tip-card tip-card--rich">
                 <div class="tip-card__top">
                   <span class="tip-card__num">Mẹo ${idx + 1}</span>
                   <span class="tip-card__cat">${escapeHtml(tip.category)}</span>
                   <span class="tip-card__badge">${escapeHtml(tip.badge)}</span>
                 </div>
-                <h3 class="tip-card__title">${escapeHtml(tip.title)}</h3>
+                <h4 class="tip-card__title">${escapeHtml(tip.title)}</h4>
                 <p class="tip-card__rule">${escapeHtml(tip.rule).replace(/\n/g, "<br />")}</p>
-                <div class="tip-card__example">${escapeHtml(tip.example)}</div>
+                ${
+                  tip.whySgu
+                    ? `<div class="tip-card__why"><strong>Vì sao hay gặp ở SGU:</strong> ${escapeHtml(tip.whySgu)}</div>`
+                    : ""
+                }
+                ${
+                  tip.caseStudy
+                    ? `
+                    <div class="tip-case">
+                      <div class="tip-case__stem"><strong>Ví dụ thực chiến:</strong> ${escapeHtml(tip.caseStudy.stem)}</div>
+                      <ul class="tip-case__opts">
+                        ${tip.caseStudy.options.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}
+                      </ul>
+                      <div class="tip-case__solve"><strong>Cách loại trừ &amp; chốt:</strong> ${escapeHtml(tip.caseStudy.walkthrough)}</div>
+                    </div>
+                  `
+                    : ""
+                }
               </article>
             `
             )
             .join("")}
         </div>
+
+        ${
+          rw && (!q || normalizeVi(`${rw.title} ${rw.passage}`).includes(q))
+            ? `
+          <h3 class="guide-subhead">${escapeHtml(rw.title)}</h3>
+          <div class="rw-card">
+            <blockquote class="rw-card__passage">${escapeHtml(rw.passage)}</blockquote>
+            <div class="rw-steps">
+              ${rw.steps
+                .map(
+                  (s) => `
+                  <div class="rw-step">
+                    <span class="rw-step__level">${escapeHtml(s.level)}</span>
+                    <div class="rw-step__q">${escapeHtml(s.question)}</div>
+                    <div class="rw-step__how">${escapeHtml(s.howToSpot)}</div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+            : ""
+        }
       `;
       return;
     }
 
-    // Tab 4: Essay Blueprint
-    const bp = STUDY_GUIDE.essayBlueprint;
-    const quotesFiltered = bp.goldenQuotes.filter((item) => {
-      if (!q) return true;
-      return normalizeVi(`${item.chapter} ${item.quote} ${item.useFor}`).includes(q);
-    });
+    // -----------------------------------------------------------------------
+    // TAB 4: TỰ LUẬN ~250 TỪ (2,5Đ) + GIẢI PHẪU BÀI MẪU + 10 ĐỀ TỦ
+    // -----------------------------------------------------------------------
+    if (guideActiveTab === "essay") {
+      const bp = STUDY_GUIDE.essayBlueprint;
+      const sample = bp.dissectedSample;
+      const topTen = (bp.topTenEssayMap || []).filter((item) => {
+        if (!q) return true;
+        return normalizeVi(`${item.topic} ${item.mustHave}`).includes(q);
+      });
+      const quotesFiltered = (bp.goldenQuotes || []).filter((item) => {
+        if (!q) return true;
+        return normalizeVi(`${item.chapter} ${item.quote} ${item.useFor}`).includes(q);
+      });
+
+      el.studyGuideContent.innerHTML = `
+        <div class="guide-callout">
+          <strong>Mục tiêu Phần 3 Tự luận (${escapeHtml(bp.maxPoints)}):</strong>
+          Viết thành <strong>1 đoạn văn liền mạch</strong> dài <strong>${escapeHtml(bp.targetWords)}</strong>, bám đủ 4 mắt xích dưới đây để ăn trọn biểu điểm giảng viên SGU.
+        </div>
+
+        <div class="essay-steps-grid">
+          ${bp.steps
+            .map(
+              (s) => `
+              <div class="essay-step-card">
+                <div class="essay-step-card__head">
+                  <strong>${escapeHtml(s.step)}</strong>
+                  <span class="essay-step-card__pts">${escapeHtml(s.points)}</span>
+                </div>
+                <div class="essay-step-card__words">Độ dài gợi ý: ${escapeHtml(s.words)}</div>
+                <p class="essay-step-card__guide">${escapeHtml(s.guide)}</p>
+              </div>
+            `
+            )
+            .join("")}
+        </div>
+
+        ${
+          sample && !q
+            ? `
+          <h3 class="guide-subhead">Giải phẫu trực quan 1 Bài viết mẫu đạt 2,5/2,5 điểm (${escapeHtml(sample.wordCount)})</h3>
+          <div class="dissect-card guide-block-gap">
+            <div class="dissect-card__prompt"><strong>Đề minh họa:</strong> ${escapeHtml(sample.prompt)}</div>
+            <div class="dissect-segments">
+              ${sample.segments
+                .map(
+                  (seg) => `
+                  <div class="dissect-seg dissect-seg--${escapeHtml(seg.tone)}">
+                    <span class="dissect-seg__label">${escapeHtml(seg.label)}</span>
+                    <p class="dissect-seg__text">${escapeHtml(seg.text)}</p>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+            : ""
+        }
+
+        ${
+          topTen.length > 0
+            ? `
+          <h3 class="guide-subhead">Bản đồ ${topTen.length} nhóm đề Tự luận tủ hay ra nhất SGU (3 ý bắt buộc mỗi đề)</h3>
+          <div class="trap-table-wrap guide-block-gap">
+            <table class="trap-table guide-data-table">
+              <thead>
+                <tr>
+                  <th>Nhóm đề tủ SGU</th>
+                  <th>3 Ý vàng bắt buộc phải có để ăn trọn 2,5 điểm</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${topTen
+                  .map(
+                    (item) => `
+                    <tr>
+                      <td class="guide-data-table__lead">${escapeHtml(item.topic)}</td>
+                      <td>${escapeHtml(item.mustHave)}</td>
+                    </tr>
+                  `
+                  )
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        `
+            : ""
+        }
+
+        ${
+          !q && bp.connectors
+            ? `
+          <h3 class="guide-subhead">Bộ cụm từ nối học thuật giúp đoạn văn mạch lạc</h3>
+          <div class="connectors-grid guide-block-gap">
+            ${bp.connectors
+              .map(
+                (c) => `
+                <div class="connector-card">
+                  <strong>${escapeHtml(c.role)}:</strong>
+                  <span>${escapeHtml(c.phrases)}</span>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        `
+            : ""
+        }
+
+        ${
+          quotesFiltered.length > 0
+            ? `
+          <h3 class="guide-subhead">6 Câu trích dẫn “vạn năng” của Hồ Chí Minh (mỗi chương 1 câu dễ thuộc)</h3>
+          <div class="quotes-grid">
+            ${quotesFiltered
+              .map(
+                (item) => `
+                <div class="quote-card">
+                  <span class="guide-chapter-badge">${escapeHtml(item.chapter)}</span>
+                  <blockquote class="quote-card__text">${escapeHtml(item.quote)}</blockquote>
+                  <div class="quote-card__use"><strong>Dùng cho đề:</strong> ${escapeHtml(item.useFor)}</div>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        `
+            : ""
+        }
+
+        <div class="guide-watchout guide-watchout--spaced">
+          <strong>4 lỗi khiến bài Tự luận bị trừ điểm oan:</strong>
+          <ul class="guide-avoid-list">
+            ${bp.avoidMistakes.map((m) => `<li>${escapeHtml(m)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+      return;
+    }
+
+    // -----------------------------------------------------------------------
+    // TAB 5: CHECKLIST ÔN TẬP CẤP TỐC (LƯU TIẾN ĐỘ TRONG LOCALSTORAGE)
+    // -----------------------------------------------------------------------
+    const groups = STUDY_GUIDE.checklistGroups || [];
+    const allItems = groups.flatMap((g) => g.items);
+    const doneCount = allItems.filter((it) => Boolean(guideChecklistState[it.id])).length;
+    const pct = allItems.length > 0 ? Math.round((doneCount / allItems.length) * 100) : 0;
 
     el.studyGuideContent.innerHTML = `
-      <div class="guide-callout">
-        <strong>Mục tiêu Phần 3 Tự luận (${escapeHtml(bp.maxPoints)}):</strong>
-        Viết thành <strong>1 đoạn văn mạch lạc</strong> dài <strong>${escapeHtml(bp.targetWords)}</strong>, bám đủ 4 mắt xích bên dưới để ăn trọn 3 tiêu chí chấm điểm của giảng viên SGU.
+      <div class="checklist-summary">
+        <div class="checklist-summary__top">
+          <div>
+            <strong>Tiến độ ôn tập của bạn:</strong>
+            <span class="checklist-summary__stat">${doneCount} / ${allItems.length} mục (${pct}%)</span>
+          </div>
+          <button type="button" class="text-link-btn" data-reset-checklist="true">Đặt lại checklist</button>
+        </div>
+        <div class="checklist-bar" aria-hidden="true">
+          <div class="checklist-bar__fill" style="width: ${pct}%"></div>
+        </div>
       </div>
 
-      <div class="essay-steps-grid">
-        ${bp.steps
-          .map(
-            (s) => `
-            <div class="essay-step-card">
-              <div class="essay-step-card__head">
-                <strong>${escapeHtml(s.step)}</strong>
-                <span class="essay-step-card__pts">${escapeHtml(s.points)}</span>
-              </div>
-              <div class="essay-step-card__words">Độ dài gợi ý: ${escapeHtml(s.words)}</div>
-              <p class="essay-step-card__guide">${escapeHtml(s.guide)}</p>
-            </div>
-          `
-          )
+      <div class="checklist-groups">
+        ${groups
+          .map((grp) => {
+            const visibleItems = grp.items.filter(
+              (it) => !q || normalizeVi(`${grp.title} ${it.text}`).includes(q)
+            );
+            if (visibleItems.length === 0) return "";
+            const grpDone = grp.items.filter((it) => Boolean(guideChecklistState[it.id])).length;
+            return `
+              <section class="checklist-group">
+                <div class="checklist-group__head">
+                  <div>
+                    <h3 class="checklist-group__title">${escapeHtml(grp.title)}</h3>
+                    <p class="checklist-group__desc">${escapeHtml(grp.desc)}</p>
+                  </div>
+                  <span class="checklist-group__count">${grpDone}/${grp.items.length}</span>
+                </div>
+                <div class="checklist-items">
+                  ${visibleItems
+                    .map((it) => {
+                      const checked = Boolean(guideChecklistState[it.id]);
+                      return `
+                        <label class="checklist-item ${checked ? "checklist-item--done" : ""}">
+                          <input type="checkbox" data-check-item="${escapeHtml(it.id)}" ${checked ? "checked" : ""} />
+                          <span>${escapeHtml(it.text)}</span>
+                        </label>
+                      `;
+                    })
+                    .join("")}
+                </div>
+              </section>
+            `;
+          })
           .join("")}
-      </div>
-
-      <h3 class="guide-subhead">6 Câu trích dẫn “vạn năng” của Hồ Chí Minh (mỗi chương 1 câu dễ thuộc)</h3>
-      <div class="quotes-grid">
-        ${quotesFiltered
-          .map(
-            (item) => `
-            <div class="quote-card">
-              <span class="guide-chapter-badge">${escapeHtml(item.chapter)}</span>
-              <blockquote class="quote-card__text">${escapeHtml(item.quote)}</blockquote>
-              <div class="quote-card__use"><strong>Dùng cho đề:</strong> ${escapeHtml(item.useFor)}</div>
-            </div>
-          `
-          )
-          .join("")}
-      </div>
-
-      <div class="guide-watchout guide-watchout--spaced">
-        <strong>3 lỗi khiến bài Tự luận bị trừ điểm oan:</strong>
-        <ul class="guide-avoid-list">
-          ${bp.avoidMistakes.map((m) => `<li>${escapeHtml(m)}</li>`).join("")}
-        </ul>
       </div>
     `;
+  }
+
+  function printFullStudyGuide() {
+    if (!STUDY_GUIDE) return;
+    const win = window.open("", "_blank", "width=960,height=780");
+    if (!win) {
+      window.print();
+      return;
+    }
+
+    const chaptersHtml = STUDY_GUIDE.chapters
+      .map(
+        (ch) => `
+        <section class="pg-chapter">
+          <h2>${escapeHtml(ch.tag)}: ${escapeHtml(ch.title)}</h2>
+          <p class="pg-note">${escapeHtml(ch.weightNote)}</p>
+          ${ch.sections
+            .map(
+              (sec) => `
+              <h3>${escapeHtml(sec.heading)}</h3>
+              ${
+                sec.points && sec.points.length > 0
+                  ? `<ul>${sec.points
+                      .map(
+                        (p) =>
+                          `<li><strong>${escapeHtml(p.term)}:</strong> ${escapeHtml(p.detail).replace(/\n/g, "<br />")}</li>`
+                      )
+                      .join("")}</ul>`
+                  : ""
+              }
+              ${
+                sec.table
+                  ? `<table><thead><tr>${sec.table.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}</tr></thead><tbody>${sec.table.rows
+                      .map(
+                        (r) =>
+                          `<tr>${r.map((c) => `<td>${escapeHtml(c).replace(/\n/g, "<br />")}</td>`).join("")}</tr>`
+                      )
+                      .join("")}</tbody></table>`
+                  : ""
+              }
+            `
+            )
+            .join("")}
+          <p class="pg-warn"><strong>Cảnh báo SGU:</strong> ${escapeHtml(ch.watchOut)}</p>
+        </section>
+      `
+      )
+      .join("");
+
+    const trapsHtml = STUDY_GUIDE.traps
+      .map(
+        (t) =>
+          `<tr><td><strong>${escapeHtml(t.chapter)}</strong></td><td>${escapeHtml(t.pairA)} <em>vs</em> ${escapeHtml(t.pairB)}</td><td>${escapeHtml(t.rule)}</td></tr>`
+      )
+      .join("");
+
+    const tipsHtml = STUDY_GUIDE.tips
+      .map(
+        (tip, i) => `
+        <div class="pg-tip">
+          <h4>Mẹo ${i + 1} (${escapeHtml(tip.category)}): ${escapeHtml(tip.title)}</h4>
+          <p>${escapeHtml(tip.rule).replace(/\n/g, "<br />")}</p>
+          ${tip.caseStudy ? `<p class="pg-case"><strong>Ví dụ:</strong> ${escapeHtml(tip.caseStudy.stem)} → <em>${escapeHtml(tip.caseStudy.walkthrough)}</em></p>` : ""}
+        </div>
+      `
+      )
+      .join("");
+
+    const bp = STUDY_GUIDE.essayBlueprint;
+    const essayHtml = `
+      <p><strong>Khung chuẩn (${escapeHtml(bp.targetWords)} — ${escapeHtml(bp.maxPoints)}):</strong></p>
+      <ul>${bp.steps.map((s) => `<li><strong>${escapeHtml(s.step)} (${escapeHtml(s.points)}, ${escapeHtml(s.words)}):</strong> ${escapeHtml(s.guide)}</li>`).join("")}</ul>
+      <h3>6 Câu trích dẫn “vạn năng”</h3>
+      <ul>${bp.goldenQuotes.map((q) => `<li><strong>${escapeHtml(q.chapter)}:</strong> ${escapeHtml(q.quote)} — ${escapeHtml(q.useFor)}</li>`).join("")}</ul>
+    `;
+
+    win.document.write(`<!DOCTYPE html>
+      <html lang="vi">
+      <head>
+        <meta charset="UTF-8" />
+        <title>Cẩm Nang Ôn Thi & Mẹo Làm Bài — TTHCM SGU</title>
+        <style>
+          @page { size: A4 portrait; margin: 14mm; }
+          body { font-family: "Times New Roman", Georgia, serif; font-size: 11pt; line-height: 1.48; color: #171614; margin: 0; }
+          h1 { font-size: 16pt; text-align: center; margin: 0 0 6px; text-transform: uppercase; }
+          .pg-sub { text-align: center; font-size: 10pt; color: #43403a; margin: 0 0 14px; }
+          h2 { font-size: 13pt; margin: 16px 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid #183a6d; color: #183a6d; }
+          h3 { font-size: 11.5pt; margin: 10px 0 4px; color: #171614; }
+          h4 { font-size: 11pt; margin: 8px 0 3px; }
+          p, li { margin: 3px 0; }
+          ul { padding-left: 18px; margin: 4px 0 8px; }
+          table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 10pt; }
+          th, td { border: 1px solid #999; padding: 5px 7px; text-align: left; vertical-align: top; }
+          th { background: #f3f1eb; }
+          .pg-warn { background: #fdf5e6; border-left: 3px solid #9a5b08; padding: 5px 8px; font-size: 10pt; }
+          .pg-case { background: #f6f4ef; padding: 4px 8px; font-size: 10pt; }
+          .pg-tip { page-break-inside: avoid; margin-bottom: 6px; }
+        </style>
+      </head>
+      <body>
+        <h1>Cẩm Nang Ôn Thi &amp; Mẹo Làm Bài — Tư Tưởng Hồ Chí Minh (SGU)</h1>
+        <p class="pg-sub">Bám sát Giáo trình 2021, 6 Sơ đồ tư duy SGU &amp; 21 mã đề thực chiến</p>
+        ${chaptersHtml}
+        <h2>Bảng 20 cặp khái niệm hay bẫy &amp; dễ nhầm nhất đề SGU</h2>
+        <table><thead><tr><th>Chương</th><th>Cặp dễ nhầm</th><th>Chốt phân biệt nhanh</th></tr></thead><tbody>${trapsHtml}</tbody></table>
+        <h2>10 Mẹo gỡ bí khi chưa chắc đáp án</h2>
+        ${tipsHtml}
+        <h2>Công thức viết Tự luận 250 từ (2,5 điểm)</h2>
+        ${essayHtml}
+        <script>window.onload = function () { window.print(); };</script>
+      </body>
+      </html>`);
+    win.document.close();
   }
 
   // =========================================================================
@@ -1794,8 +2261,38 @@
       if (chBtn) {
         guideChapterFilter = chBtn.getAttribute("data-guide-ch") || "all";
         renderStudyGuide();
+        return;
+      }
+
+      const expandBtn = event.target.closest("[data-guide-expand]");
+      if (expandBtn) {
+        const shouldOpen = expandBtn.getAttribute("data-guide-expand") === "open";
+        el.studyGuideContent
+          .querySelectorAll("details.guide-chapter-card")
+          .forEach((d) => {
+            d.open = shouldOpen;
+          });
+        return;
+      }
+
+      const resetBtn = event.target.closest("[data-reset-checklist]");
+      if (resetBtn) {
+        guideChecklistState = {};
+        saveGuideChecklist();
+        renderStudyGuide();
       }
     });
+
+    el.studyGuideContent.addEventListener("change", (event) => {
+      const cb = event.target.closest("[data-check-item]");
+      if (!cb) return;
+      const itemId = cb.getAttribute("data-check-item");
+      guideChecklistState[itemId] = Boolean(cb.checked);
+      saveGuideChecklist();
+      renderStudyGuide();
+    });
+
+    el.printGuideBtn.addEventListener("click", printFullStudyGuide);
 
     el.examListContainer.addEventListener("click", (event) => {
       const card = event.target.closest("[data-pick-exam-id]");
@@ -1872,6 +2369,7 @@
   // =========================================================================
   function init() {
     loadStudentProfile();
+    loadGuideChecklist();
     bindEvents();
 
     const saved = loadSavedState();

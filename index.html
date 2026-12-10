@@ -395,20 +395,23 @@
             <h2 class="rail-card__title">Cẩm nang &amp; Mẹo thi SGU</h2>
           </div>
           <p class="rail-guide-desc">
-            Tóm tắt kiến thức bắt buộc thuộc 6 chương, 16 cặp dễ nhầm &amp; mẹo loại trừ khi chưa chắc đáp án.
+            Kiến thức chuẩn 6 SĐTD, 30 từ khóa chốt nhanh, 20 cặp bẫy, 10 mẹo gỡ bí kèm ví dụ thật &amp; checklist ôn cấp tốc.
           </p>
           <div class="rail-guide-actions">
             <button type="button" class="rail-guide-btn" data-open-guide-tab="chapters">
-              Kiến thức cần nhớ (Ch.1–6)
-            </button>
-            <button type="button" class="rail-guide-btn rail-guide-btn--accent" data-open-guide-tab="tips">
-              Mẹo khoanh khi chưa chắc
+              Kiến thức cốt lõi (Ch.1–6)
             </button>
             <button type="button" class="rail-guide-btn" data-open-guide-tab="traps">
-              16 cặp khái niệm hay bẫy
+              30 từ khóa &amp; 20 cặp bẫy
+            </button>
+            <button type="button" class="rail-guide-btn rail-guide-btn--accent" data-open-guide-tab="tips">
+              10 Mẹo gỡ bí khi chưa chắc
             </button>
             <button type="button" class="rail-guide-btn" data-open-guide-tab="essay">
-              Công thức Tự luận 250 từ
+              Tự luận 250 từ &amp; 10 đề tủ
+            </button>
+            <button type="button" class="rail-guide-btn" data-open-guide-tab="checklist">
+              Checklist ôn cấp tốc
             </button>
           </div>
         </div>
@@ -480,7 +483,7 @@
   </div>
 
   <!-- =====================================================================
-       STUDY GUIDE & TEST-TAKING TIPS MODAL
+       STUDY GUIDE & TEST-TAKING TIPS MODAL (v2 — Comprehensive)
        ===================================================================== -->
   <div class="modal-backdrop" id="study-guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="study-guide-title">
     <div class="modal-dialog modal-dialog--guide">
@@ -488,27 +491,40 @@
         <div>
           <h2 class="modal-title" id="study-guide-title">Cẩm nang Kiến thức Cần Nhớ &amp; Mẹo Làm Bài SGU</h2>
           <p class="modal-subtitle">
-            Hệ thống kiến thức cốt lõi Chương 1–6 (theo Giáo trình 2021 &amp; SĐTD SGU), 16 cặp bẫy hay sai và chiến thuật xử lý khi phân vân đáp án.
+            Bám sát 100% Giáo trình Bộ GD&amp;ĐT (2021), 6 Sơ đồ tư duy SGU và thống kê thực chiến trên 21 mã đề (280 câu).
           </p>
         </div>
-        <button type="button" class="icon-close-btn" data-close-modal="study-guide-modal" aria-label="Đóng cẩm nang">
-          ×
-        </button>
+        <div class="guide-header-actions">
+          <button type="button" id="print-guide-btn" class="tool-btn" title="In hoặc lưu PDF riêng bản Cẩm nang">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9V4H18V9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              <rect x="4" y="9" width="16" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+              <path d="M7 14H17V20H7V14Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+            <span>In Cẩm nang</span>
+          </button>
+          <button type="button" class="icon-close-btn" data-close-modal="study-guide-modal" aria-label="Đóng cẩm nang">
+            ×
+          </button>
+        </div>
       </div>
 
       <div class="guide-toolbar">
         <div class="guide-tabs" role="tablist" aria-label="Mục cẩm nang ôn thi">
           <button type="button" class="guide-tab guide-tab--active" data-guide-tab="chapters" role="tab" aria-selected="true">
-            Kiến thức cần nhớ (6 chương)
+            Kiến thức cốt lõi (6 chương)
           </button>
           <button type="button" class="guide-tab" data-guide-tab="traps" role="tab" aria-selected="false">
-            16 cặp hay bẫy
+            Từ khóa &amp; 20 cặp bẫy
           </button>
           <button type="button" class="guide-tab" data-guide-tab="tips" role="tab" aria-selected="false">
             Mẹo khi chưa chắc đáp án
           </button>
           <button type="button" class="guide-tab" data-guide-tab="essay" role="tab" aria-selected="false">
-            Công thức Tự luận 250 từ
+            Tự luận 250 từ (2,5đ)
+          </button>
+          <button type="button" class="guide-tab" data-guide-tab="checklist" role="tab" aria-selected="false">
+            Checklist ôn cấp tốc
           </button>
         </div>
 
@@ -518,7 +534,7 @@
             type="search"
             id="study-guide-search"
             class="guide-search-input"
-            placeholder="Tìm nhanh từ khóa (VD: lực lượng, 1946, UNESCO, bẫy, 250 từ)..."
+            placeholder="Tìm nhanh (VD: lực lượng, 1946, UNESCO, văn minh, 50/50)..."
             autocomplete="off"
           />
         </label>

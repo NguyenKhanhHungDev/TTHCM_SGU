@@ -44,11 +44,12 @@
     - `TTHCM 01 (GK)` → `TTHCM 04 (GK)`, `TTHCM 2024 (GK)` (11/2024), `TTHCM 06 (GK)` (bản Studocu phổ biến nhất), và `TTHCM 07 (GK)` (tự luận Ưu điểm nguồn nhân lực).
   - **Trọn bộ tủ Tự luận từ 3 slide thảo luận Chương 1–6 (có nút đổi câu Tự luận trực tiếp ngay trên Phần 3):** Đủ toàn bộ các câu hỏi thảo luận giảng viên SGU kèm Rubric 2,5đ và bài viết mẫu ~220 từ (Tâm đắc nhất, Khách quan vs Chủ quan, Phẩm chất cá nhân, So sánh xây dựng CNXH, Đa đảng đối lập, Suy thoái đạo đức, Phòng chống tiêu cực, Nhà nước pháp quyền, Biển đảo, Sức mạnh dân tộc & quốc tế, UNESCO 1987, Thế hệ trẻ & Công dân toàn cầu, Văn hóa nền tảng/động lực, Nguồn nhân lực).
   - **Tạo đề ngẫu nhiên (Chuẩn Cuối kỳ SGU):** Rút ngẫu nhiên từ toàn bộ kho câu hỏi Phần 1 đủ 6 chương, các bài đọc hiểu độc lập và toàn bộ kho đề tự luận, tự đảo thứ tự đáp án A/B/C/D (chọn 45 hoặc 60 phút).
-- **Cẩm nang Ôn thi & Mẹo làm bài tích hợp ngay trên web (1 chạm ở thanh trên cùng hoặc cột bên phải):**
-  - **Kiến thức cốt lõi bắt buộc thuộc Chương 1–6:** Lọc nhanh theo chương, mốc thời gian–tác phẩm và lưu ý tránh mất điểm.
-  - **Bảng 16 cặp khái niệm hay bẫy & dễ nhầm** (đối chiếu trực tiếp từ ảnh đề chấm tay mực đỏ SGU).
-  - **8 Mẹo xử lý khi chưa chắc đáp án:** Quy tắc loại trừ cực đoan, quy tắc 2 vế biện chứng (đúng 54,3% trên 280 câu kho SGU), bẫy "Tất cả đều đúng", kỹ thuật cặp sinh đôi 50/50, chiến thuật bậc thang 3 câu Bài đọc hiểu và mẹo đọc ngược tờ đề.
-  - **Công thức ăn trọn 2,5đ Tự luận ~250 từ** + 6 câu trích dẫn vạn năng (mỗi chương 1 câu) + ô tìm kiếm từ khóa tiếng Việt tức thì.
+- **Cẩm nang Ôn thi & Mẹo làm bài chuyên sâu 5 Tab tích hợp ngay trên web (1 chạm ở thanh trên cùng hoặc cột bên phải, có nút In/Xuất PDF riêng):**
+  - **Kiến thức cốt lõi chuẩn 6 SĐTD Chương 1–6:** Phân mục I/II/III rõ ràng kèm các bảng đối chiếu trực quan (5 nguyên tắc PPL, 6 nguồn cơ sở lý luận, 5 thời kỳ 1911–1969, 4 đặc trưng CNXH, Đảng đạo đức 3 ý vs Đảng văn minh 6 ý, Nhà nước của–do–vì dân, 4 chuẩn mực đạo đức).
+  - **30 Từ khóa “Nhìn thấy → Chốt ngay” & Bảng 20 cặp khái niệm hay bẫy** (đối chiếu trực tiếp từ ảnh đề chấm tay mực đỏ SGU).
+  - **Playbook gỡ bí khi chưa chắc đáp án:** Lưu đồ 30 giây 4 bước, **10 chiến thuật loại trừ kèm ví dụ câu hỏi thật A/B/C/D giải từng bước**, và **mổ xẻ thực chiến 1 Bài đọc hiểu 3 bậc (Nhận biết → Thông hiểu → Vận dụng)**.
+  - **Tự luận 250 từ (2,5đ):** Khung 4 bước + **giải phẫu màu 1 bài viết mẫu 228 từ đạt 2,5/2,5đ** + **bản đồ 10 nhóm đề tủ SGU** + bộ cụm từ nối + 6 câu trích dẫn vạn năng.
+  - **Checklist ôn cấp tốc 26 mục** (3 chặng: 2 giờ trước thi, mục tiêu 8,5–9,5đ, 12 mốc lịch sử) tự lưu tiến độ vào `localStorage`.
 - **Hỗ trợ làm bài & tự chấm:**
   - Đồng hồ đếm ngược có cảnh báo 5 phút cuối và tạm dừng.
   - **Bút dạ quang** nhấp tô sáng từ khóa trực tiếp trên các đoạn trích Phần 2.
