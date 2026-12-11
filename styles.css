@@ -1462,6 +1462,94 @@ textarea {
   flex-shrink: 0;
 }
 
+.auto-chip--topic {
+  border-color: var(--color-accent);
+  background-color: var(--color-pen-blue-soft);
+  color: var(--color-accent);
+  font-family: var(--font-ui);
+  font-weight: 600;
+}
+
+.teacher-comment {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet-tint);
+  border-left: 3px solid var(--color-accent);
+  font-size: 0.81rem;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+.teacher-comment strong {
+  color: var(--color-accent);
+}
+
+.teacher-penalties {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-pen-red-soft);
+  border: 1px solid var(--color-pen-red);
+  font-size: 0.79rem;
+  color: var(--color-ink);
+  line-height: 1.48;
+}
+
+.teacher-penalties__title {
+  font-weight: 700;
+  color: var(--color-pen-red);
+  margin-bottom: 4px;
+}
+
+.teacher-penalties ul {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rubric-subideas {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rubric-subidea {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--color-ink-soft);
+}
+
+.rubric-subidea__badge {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.rubric-subidea--hit .rubric-subidea__badge {
+  background-color: var(--color-correct-soft);
+  color: var(--color-correct);
+}
+
+.rubric-subidea--partial .rubric-subidea__badge {
+  background-color: var(--color-warn-soft);
+  color: var(--color-warn);
+}
+
+.rubric-subidea--missing .rubric-subidea__badge {
+  background-color: var(--color-pen-red-soft);
+  color: var(--color-pen-red);
+}
+
 .gate-chip__text {
   color: var(--color-ink);
 }
