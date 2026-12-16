@@ -1,8 +1,9 @@
 # Học Tập & Phòng Thi Thử — Tư Tưởng Hồ Chí Minh (Chuẩn Cấu Trúc SGU)
 
-Ứng dụng web gồm **2 trang độc lập, chuyển đổi 1 chạm** dành cho môn **Tư tưởng Hồ Chí Minh** tại **Trường Đại học Sài Gòn (SGU)**:
+Ứng dụng web gồm **màn hình chọn chế độ** và **2 không gian chuyên biệt, chuyển đổi 1 chạm** dành cho môn **Tư tưởng Hồ Chí Minh** tại **Trường Đại học Sài Gòn (SGU)**:
+- **Màn hình Chọn chế độ (`index.html`):** Giao diện 2 thẻ lớn rõ ràng ngay khi vào web (*Học & Ôn tập* vs *Phòng thi thử A4*), hiển thị tiến độ học tập và trạng thái bài thi đang làm dở từ `localStorage`, kèm các nút đi thẳng vào Flashcard hoặc Đề thật SGU 102.
 - **Trang Học Tập & Ôn Tập (`study.html`):** Giao diện học toàn màn hình gồm 6 khu vực — Kiến thức cốt lõi 6 chương (kèm công thức nhớ nhanh 30 giây & 7 bảng đối chiếu), **bộ 64 Flashcard lật thẻ học chủ động**, 42 từ khóa chốt nhanh, 22 cặp hay bẫy, 10 mẹo gỡ bí kèm ví dụ thật, công thức Tự luận 250 từ và Checklist 26 mục tự lưu tiến độ.
-- **Phòng Thi Thử A4 (`index.html`):** Mô phỏng đúng định dạng, bố cục tờ giấy thi A4 SGU, đồng hồ 60/30 phút, quy ước tô phiếu `× / ⊗ / ■`, chấm tự động cả Trắc nghiệm & Tự luận (chế độ Giáo viên khó tính 9+).
+- **Phòng Thi Thử A4 (`exam.html`):** Mô phỏng đúng định dạng, bố cục tờ giấy thi A4 SGU, đồng hồ 60/30 phút, quy ước tô phiếu `× / ⊗ / ■`, chấm tự động cả Trắc nghiệm & Tự luận (chế độ Giáo viên khó tính 9+).
 
 ## Cấu trúc đề thi được mô phỏng
 
@@ -68,12 +69,12 @@
 
 ### 1. Chạy trực tiếp trên máy
 Không cần cài đặt thư viện hay bước build:
-- Mở trực tiếp file `study.html` (Trang học & ôn tập) hoặc `index.html` (Phòng thi thử A4) bằng trình duyệt bất kỳ, **hoặc**
+- Mở trực tiếp file `index.html` (Màn hình chọn 2 chế độ), `study.html` (Trang học & ôn tập) hoặc `exam.html` (Phòng thi thử A4) bằng trình duyệt bất kỳ, **hoặc**
 - Chạy máy chủ cục bộ:
   ```bash
   python3 -m http.server 8765
   ```
-  sau đó truy cập `http://localhost:8765/study.html` để ôn tập và `http://localhost:8765/index.html` để vào phòng thi thử.
+  sau đó truy cập `http://localhost:8765` để chọn giữa **Trang Học & Ôn tập** và **Phòng Thi Thử A4**.
 
 ### 2. Triển khai bằng GitHub Pages
 Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọn **Source: Deploy from a branch**, nhánh `main`, thư mục `/ (root)` để mở trực tuyến trên mọi thiết bị.
@@ -82,14 +83,16 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 
 ```text
 .
-├── index.html                         # Phòng Thi Thử A4 SGU (tờ đề thi chuẩn + thanh điều khiển phòng thi)
+├── index.html                         # Màn hình Chọn chế độ (2 thẻ lớn: Học & Ôn tập vs Phòng thi thử A4)
+├── portal.js                          # Hiển thị tiến độ học / trạng thái bài đang làm dở trên màn hình chọn chế độ
 ├── study.html                         # Trang Học Tập & Ôn Tập toàn màn hình (6 chương, 64 Flashcard, bẫy, mẹo, checklist)
-├── styles.css                         # Thiết kế giao diện giấy thi A4, Trang học tập, Flashcard, responsive & bản in A4
+├── study.js                           # Logic Trang học tập: 6 khu vực, 64 Flashcard lật thẻ (Space/←/→), tìm kiếm & tiến độ
+├── exam.html                          # Phòng Thi Thử A4 SGU (tờ đề thi chuẩn + thanh điều khiển phòng thi)
+├── app.js                             # Logic Phòng thi: tô phiếu ×/⊗/■, đồng hồ, dạ quang, chấm điểm & hỗ trợ ?exam=
+├── styles.css                         # Thiết kế màn hình chọn chế độ, thanh chuyển nhanh, giấy thi A4, Flashcard & bản in A4
 ├── exam-data.js                       # Ngân hàng 23 mã đề chuẩn SGU (16 CK + 7 GK) + kho tự luận Chương 1–6
 ├── essay-grader-rules.js              # Bộ đáp án chấm tự động chuyên biệt riêng cho từng câu hỏi (25/25 đề Tự luận)
 ├── study-guide-data.js                # Dữ liệu Cẩm nang kiến thức cần nhớ 6 chương, 42 từ khóa, 22 cặp bẫy & mẹo làm bài
-├── app.js                             # Logic Phòng thi: tô phiếu ×/⊗/■, đồng hồ, dạ quang, chấm điểm & hỗ trợ ?exam=
-├── study.js                           # Logic Trang học tập: 6 khu vực, 64 Flashcard lật thẻ (Space/←/→), tìm kiếm & tiến độ
 ├── Cau_truc_de_thi_cuoi_ky_TTHCM.md   # Tài liệu tổng hợp cấu trúc đề thi cuối kỳ TTHCM SGU
 ├── ngan-hang-cau-hoi/                 # Kho câu hỏi trích xuất & phân loại đầy đủ theo từng mục/chương
 │   ├── README.md                      # Mục lục tổng hợp toàn bộ kho câu hỏi

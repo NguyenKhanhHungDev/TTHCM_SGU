@@ -14,26 +14,46 @@
 </head>
 <body class="study-page">
   <!-- =====================================================================
-       SHARED TOP NAVIGATION BAR (Switch seamlessly between Study & Exam)
+       SHARED SITE MODE BAR — Clean 1-click switcher across all pages
+       ===================================================================== -->
+  <nav class="site-nav" aria-label="Điều hướng chính giữa các chế độ">
+    <div class="site-nav__inner">
+      <a href="./index.html" class="site-nav__brand" title="Về màn hình chọn chế độ">
+        <span class="site-nav__badge">TTHCM · SGU</span>
+        <span class="site-nav__home">Chọn chế độ</span>
+      </a>
+
+      <div class="site-nav__tabs" role="navigation" aria-label="Chuyển giữa Học tập và Phòng thi">
+        <a href="./study.html" class="site-nav__tab site-nav__tab--active" aria-current="page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20V19H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+          <span>Học &amp; Ôn tập</span>
+        </a>
+        <a href="./exam.html" class="site-nav__tab">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 3H15L19 7V21H6V3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M15 3V7H19" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M9 12H16M9 16H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span>Phòng thi thử A4</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       STUDY TOOLBAR — Search & Print Controls
        ===================================================================== -->
   <header class="proctor-bar" role="banner">
     <div class="proctor-bar__inner study-topbar">
       <div class="study-brand">
-        <span class="exam-picker-trigger__badge">TTHCM · SGU</span>
         <div class="study-brand__text">
           <h1 class="study-brand__title">Trang Học Tập &amp; Ôn Thi Toàn Diện</h1>
           <span class="study-brand__sub">6 Chương · Giáo trình 2021 · 6 SĐTD · 6 Giáo án SGU (2025–2026)</span>
         </div>
       </div>
-
-      <nav class="page-switch" aria-label="Chuyển chế độ học và thi">
-        <a href="./study.html" class="page-switch__item page-switch__item--active" aria-current="page">
-          Học &amp; Ôn tập
-        </a>
-        <a href="./index.html" class="page-switch__item">
-          Phòng thi thử A4
-        </a>
-      </nav>
 
       <div class="study-topbar__actions">
         <label class="study-search-box" for="study-page-search">
@@ -136,16 +156,16 @@
             Chuyển sang tờ giấy thi A4 SGU chuẩn 60 phút, có chấm tự động cả Trắc nghiệm &amp; Tự luận (chế độ Giáo viên khó tính 9+).
           </p>
           <div class="study-launch-links">
-            <a href="./index.html?exam=ck-102" class="primary-btn study-launch-primary">
+            <a href="./exam.html?exam=ck-102" class="primary-btn study-launch-primary">
               Làm Đề thật SGU (Mã 102) →
             </a>
-            <a href="./index.html?exam=ck-315" class="rail-guide-btn study-launch-link">
+            <a href="./exam.html?exam=ck-315" class="rail-guide-btn study-launch-link">
               Làm đề theo Giáo án 2025–2026 (Mã 315)
             </a>
-            <a href="./index.html?exam=ck-313" class="rail-guide-btn study-launch-link">
+            <a href="./exam.html?exam=ck-313" class="rail-guide-btn study-launch-link">
               Làm đề theo SĐTD Ch.1–6 (Mã 313)
             </a>
-            <a href="./index.html?exam=random" class="rail-guide-btn rail-guide-btn--accent study-launch-link">
+            <a href="./exam.html?exam=random" class="rail-guide-btn rail-guide-btn--accent study-launch-link">
               Trộn đề Cuối kỳ ngẫu nhiên (60 phút)
             </a>
           </div>
