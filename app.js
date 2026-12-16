@@ -1957,6 +1957,7 @@
       .join("");
 
     // Update pacing guide based on final vs midterm
+    if (!el.railPacingList) return;
     if (currentExam.type === "midterm") {
       el.railPacingList.innerHTML = `
         <li><span>Phần 1 (4 câu TNKQ)</span><strong>4–5 phút</strong></li>
@@ -2066,6 +2067,7 @@
   }
 
   function renderExamStrip() {
+    if (!el.examStripChips) return;
     const finals = BANK.exams.filter((e) => e.type === "final");
     const finalReals = finals.filter((e) => e.origin === "real");
     const finalSims = finals.filter((e) => e.origin === "simulated");
@@ -3450,16 +3452,18 @@
       });
     });
 
-    el.examStripChips.addEventListener("click", (event) => {
-      const chip = event.target.closest("[data-strip-exam-id]");
-      if (!chip) return;
-      const examId = chip.getAttribute("data-strip-exam-id");
-      const found = BANK.exams.find((e) => e.id === examId);
-      if (found) {
-        loadExam(found, null);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      }
-    });
+    if (el.examStripChips) {
+      el.examStripChips.addEventListener("click", (event) => {
+        const chip = event.target.closest("[data-strip-exam-id]");
+        if (!chip) return;
+        const examId = chip.getAttribute("data-strip-exam-id");
+        const found = BANK.exams.find((e) => e.id === examId);
+        if (found) {
+          loadExam(found, null);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+    }
 
     el.quickRandomBtn.addEventListener("click", () => {
       const generated = generateRandomFinalExam(60);

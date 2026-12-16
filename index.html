@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tư Tưởng Hồ Chí Minh (SGU) — Học Tập &amp; Thi Thử</title>
+  <title>Tư Tưởng Hồ Chí Minh (SGU)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -15,70 +15,52 @@
 <body class="portal-page">
   <div class="portal-shell">
     <header class="portal-header">
-      <div class="portal-header__kicker">
-        <span class="site-nav__badge">TTHCM · SGU</span>
-        <span>Đại học Sài Gòn</span>
-      </div>
-      <h1 class="portal-header__title">Học &amp; Thi Thử Tư Tưởng Hồ Chí Minh</h1>
-      <p class="portal-header__sub">
-        Chọn 1 trong 2 không gian gọn gàng bên dưới để bắt đầu ngay.
-      </p>
+      <span class="site-nav__badge">TTHCM · SGU</span>
+      <h1 class="portal-header__title">Tư Tưởng Hồ Chí Minh</h1>
     </header>
 
-    <main class="portal-grid" aria-label="Chọn chế độ học tập hoặc phòng thi thử">
-      <!-- MODE 01: STUDY HUB -->
+    <main class="portal-grid" aria-label="Chọn chế độ">
       <article class="portal-card portal-card--study">
         <div class="portal-card__top">
-          <span class="portal-card__tag">01 · ÔN TẬP &amp; GHI NHỚ</span>
+          <h2 class="portal-card__title">Học &amp; Ôn tập</h2>
           <span class="portal-card__icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
               <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20V19H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
               <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" stroke="currentColor" stroke-width="1.9" />
             </svg>
           </span>
         </div>
 
-        <h2 class="portal-card__title">Học &amp; Ôn tập</h2>
-        <p class="portal-card__lead">Học gọn từng chương, luyện phản xạ và theo dõi độ nắm vững.</p>
-
         <ul class="portal-card__features">
-          <li>6 chương cốt lõi (mẹo nhớ 30 giây &amp; tick nắm vững)</li>
-          <li>64 Flashcard lật thẻ + 123 câu trắc nghiệm giải thích ngay</li>
-          <li>42 từ khóa, 22 cặp bẫy, Tự luận 250 từ &amp; Checklist 9+</li>
+          <li>Kiến thức 6 chương + mẹo nhớ 30 giây</li>
+          <li>64 Flashcard bẫy đề + 123 câu luyện giải thích ngay</li>
+          <li>Mẹo thi, Tự luận 250 từ &amp; Checklist nắm vững</li>
         </ul>
 
         <div class="portal-card__status">
           <div class="portal-card__status-head">
             <span>Độ nắm vững</span>
-            <strong id="portal-study-pct">0% · Sẵn sàng xuất phát</strong>
+            <strong id="portal-study-pct">0%</strong>
           </div>
           <div class="checklist-bar" aria-hidden="true">
             <div class="checklist-bar__fill" id="portal-study-bar" style="width: 0%"></div>
           </div>
           <div class="portal-card__status-meta" id="portal-study-meta">
-            0/16 chuyên đề · 0/26 checklist · 0/64 thẻ Flashcard
+            0/16 chuyên đề · 0/26 mục · 0/64 thẻ
           </div>
         </div>
 
-        <div class="portal-card__actions">
-          <a href="./study.html" class="primary-btn portal-card__cta">
-            <span>Bắt đầu ôn tập</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <div class="portal-card__shortcuts">
-            <a href="./study.html#flashcards" class="portal-shortcut">64 Flashcard</a>
-            <a href="./study.html#quiz" class="portal-shortcut">123 Câu luyện</a>
-            <a href="./study.html#checklist" class="portal-shortcut">Checklist</a>
-          </div>
-        </div>
+        <a href="./study.html" class="primary-btn portal-card__cta">
+          <span>Vào ôn tập</span>
+          <span aria-hidden="true">→</span>
+        </a>
       </article>
 
-      <!-- MODE 02: A4 EXAM ROOM -->
       <article class="portal-card portal-card--exam">
         <div class="portal-card__top">
-          <span class="portal-card__tag portal-card__tag--exam">02 · THI THỬ NHƯ THẬT</span>
+          <h2 class="portal-card__title">Phòng thi thử A4</h2>
           <span class="portal-card__icon portal-card__icon--exam" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
               <path d="M6 3H15L19 7V21H6V3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
               <path d="M15 3V7H19" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
               <path d="M9 12H16M9 16H14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
@@ -86,36 +68,26 @@
           </span>
         </div>
 
-        <h2 class="portal-card__title">Phòng thi thử A4</h2>
-        <p class="portal-card__lead">Làm bài nghiêm túc chuẩn giấy thi SGU, không tài liệu.</p>
-
         <ul class="portal-card__features">
-          <li>23 mã đề chuẩn SGU (16 Cuối kỳ · 7 Giữa kỳ) + Trộn đề</li>
-          <li>Đồng hồ 60/30 phút, tô phiếu ×/⊗/■ &amp; ẩn nguồn khi đang thi</li>
-          <li>Nộp bài mở ngay đáp án mực đỏ &amp; chấm Tự luận 9+</li>
+          <li>23 mã đề chuẩn SGU + Trộn đề 60 phút</li>
+          <li>Tờ giấy thi A4, tô phiếu ×/⊗/■, không tài liệu</li>
+          <li>Nộp bài chấm ngay Trắc nghiệm &amp; Tự luận 9+</li>
         </ul>
 
         <div class="portal-card__status portal-card__status--exam">
           <div class="portal-card__status-head">
-            <span>Phòng thi</span>
+            <span>Trạng thái</span>
             <strong id="portal-exam-badge">23 mã đề</strong>
           </div>
           <div class="portal-card__status-meta" id="portal-exam-meta">
-            Sẵn sàng · 16 đề Cuối kỳ (60p) &amp; 7 đề Giữa kỳ (30p)
+            16 đề Cuối kỳ (60p) · 7 đề Giữa kỳ (30p)
           </div>
         </div>
 
-        <div class="portal-card__actions">
-          <a href="./exam.html" id="portal-exam-cta" class="primary-btn portal-card__cta portal-card__cta--exam">
-            <span id="portal-exam-cta-label">Vào phòng thi thật</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <div class="portal-card__shortcuts">
-            <a href="./exam.html?exam=ck-102" class="portal-shortcut">Đề thật 102</a>
-            <a href="./exam.html?exam=ck-315" class="portal-shortcut">Đề Giáo án 315</a>
-            <a href="./exam.html?exam=random" class="portal-shortcut">Trộn đề 60p</a>
-          </div>
-        </div>
+        <a href="./exam.html" id="portal-exam-cta" class="primary-btn portal-card__cta portal-card__cta--exam">
+          <span id="portal-exam-cta-label">Vào phòng thi</span>
+          <span aria-hidden="true">→</span>
+        </a>
       </article>
     </main>
   </div>

@@ -4135,9 +4135,54 @@ textarea {
 }
 
 .study-canvas__head {
-  padding-bottom: var(--space-4);
-  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-4);
   border-bottom: 1px solid var(--color-border);
+}
+
+.study-progress-card--btn {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.study-progress-card--btn:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-sheet);
+}
+
+.subview-switch {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-sheet-tint);
+  border: 1px solid var(--color-border);
+}
+
+.subview-switch__btn {
+  padding: 7px 14px;
+  border: 0;
+  border-radius: calc(var(--radius-md) - 3px);
+  background-color: transparent;
+  color: var(--color-ink-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.subview-switch__btn:hover {
+  color: var(--color-ink);
+}
+
+.subview-switch__btn--active {
+  background-color: var(--color-sheet);
+  color: var(--color-accent);
+  box-shadow: var(--shadow-card);
 }
 
 .study-canvas__title {
@@ -4711,6 +4756,7 @@ textarea {
 /* =====================================================================
    STRICT REAL-EXAM MODE (exam.html) & CHAPTER QUIZ TRAINER (study.html)
    ===================================================================== */
+body.exam-in-progress .origin-banner,
 body.exam-in-progress .source-pill,
 body.exam-in-progress .reading-group__meta {
   display: none !important;

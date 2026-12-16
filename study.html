@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Học &amp; Ôn Tập — Tư Tưởng Hồ Chí Minh (SGU)</title>
+  <title>Học &amp; Ôn Tập — TTHCM (SGU)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -18,87 +18,65 @@
     <div class="site-nav__inner">
       <a href="./index.html" class="site-nav__brand" title="Về màn hình chọn chế độ">
         <span class="site-nav__badge">TTHCM · SGU</span>
-        <span class="site-nav__home">Trang chủ</span>
       </a>
 
       <nav class="site-nav__tabs" aria-label="Chuyển giữa Học tập và Phòng thi">
         <a href="./study.html" class="site-nav__tab site-nav__tab--active" aria-current="page">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20V19H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
-            <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" stroke="currentColor" stroke-width="1.9" />
-          </svg>
-          <span>Học &amp; Ôn tập</span>
+          Học &amp; Ôn tập
         </a>
         <a href="./exam.html" class="site-nav__tab">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6 3H15L19 7V21H6V3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
-            <path d="M15 3V7H19" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
-            <path d="M9 12H16M9 16H14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
-          </svg>
-          <span>Phòng thi A4</span>
+          Phòng thi A4
         </a>
       </nav>
 
       <div class="site-nav__tools">
         <label class="study-search-box" for="study-page-search">
-          <span class="sr-only">Tìm nhanh kiến thức</span>
+          <span class="sr-only">Tìm nhanh</span>
           <input
             type="search"
             id="study-page-search"
             class="guide-search-input"
-            placeholder="Tìm nhanh từ khóa..."
+            placeholder="Tìm từ khóa..."
             autocomplete="off"
           />
         </label>
         <button type="button" id="study-print-btn" class="tool-btn" title="In hoặc lưu PDF">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6 9V4H18V9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-            <rect x="4" y="9" width="16" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
-            <path d="M7 14H17V20H7V14Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-          </svg>
-          <span class="tool-btn__text">In</span>
+          In
         </button>
       </div>
     </div>
   </header>
 
-  <!-- STUDY WORKSPACE (SLIM SIDEBAR + AIRY CONTENT CANVAS) -->
+  <!-- CLEAN 2-COLUMN WORKSPACE -->
   <main class="study-workspace">
     <div class="study-workspace__grid">
       <aside class="study-sidebar" aria-label="Mục lục ôn tập">
-        <div class="rail-card study-progress-card">
+        <button type="button" class="rail-card study-progress-card study-progress-card--btn" data-jump-section="checklist" title="Mở bảng Checklist & Động lực">
           <div class="rail-card__head">
-            <h2 class="rail-card__title">Độ nắm vững</h2>
+            <span class="rail-card__title">Độ nắm vững</span>
             <span class="rail-card__stat" id="sidebar-progress-pct">0%</span>
-          </div>
-          <div class="study-rank-row">
-            <span class="study-rank-badge" id="sidebar-rank-badge">Sẵn sàng xuất phát</span>
-            <span class="study-forecast-chip" id="sidebar-forecast-chip">Mục tiêu 9,0+</span>
           </div>
           <div class="checklist-bar" aria-hidden="true">
             <div class="checklist-bar__fill" id="sidebar-progress-bar" style="width: 0%"></div>
           </div>
+          <div class="study-rank-row">
+            <span class="study-rank-badge" id="sidebar-rank-badge">Sẵn sàng xuất phát</span>
+          </div>
           <p class="study-progress-card__meta" id="sidebar-progress-meta">
-            0/16 chuyên đề · 0/26 mục · 0/64 thẻ
+            0/16 bài · 0/26 mục · 0/64 thẻ
           </p>
-          <p class="study-progress-card__cheer" id="sidebar-progress-cheer">
-            Bắt đầu từ dấu tick đầu tiên nhé!
-          </p>
-          <button type="button" class="text-link-btn study-progress-card__link" data-jump-section="checklist">
-            Xem bảng đánh giá →
-          </button>
-        </div>
+        </button>
 
-        <nav class="rail-card study-nav-card" aria-label="Các khu vực ôn tập">
+        <nav class="rail-card study-nav-card" aria-label="5 khu vực ôn tập">
           <div class="study-nav-list">
             <button type="button" class="study-nav-btn study-nav-btn--active" data-study-section="chapters">
               <span class="study-nav-btn__num">1</span>
-              <span class="study-nav-btn__label">Kiến thức cốt lõi</span>
-              <span class="study-nav-btn__count">6 ch.</span>
+              <span class="study-nav-btn__label">Kiến thức 6 chương</span>
+              <span class="study-nav-btn__count">6</span>
             </button>
             <button type="button" class="study-nav-btn" data-study-section="flashcards">
               <span class="study-nav-btn__num">2</span>
-              <span class="study-nav-btn__label">Flashcard lật thẻ</span>
+              <span class="study-nav-btn__label">Flashcard &amp; Bẫy đề</span>
               <span class="study-nav-btn__count">64</span>
             </button>
             <button type="button" class="study-nav-btn" data-study-section="quiz">
@@ -106,32 +84,18 @@
               <span class="study-nav-btn__label">Luyện trắc nghiệm</span>
               <span class="study-nav-btn__count">123</span>
             </button>
-            <button type="button" class="study-nav-btn" data-study-section="traps">
-              <span class="study-nav-btn__num">4</span>
-              <span class="study-nav-btn__label">Từ khóa &amp; Bẫy đề</span>
-              <span class="study-nav-btn__count">64</span>
-            </button>
             <button type="button" class="study-nav-btn" data-study-section="tips">
-              <span class="study-nav-btn__num">5</span>
-              <span class="study-nav-btn__label">Mẹo gỡ bí</span>
-              <span class="study-nav-btn__count">10</span>
-            </button>
-            <button type="button" class="study-nav-btn" data-study-section="essay">
-              <span class="study-nav-btn__num">6</span>
-              <span class="study-nav-btn__label">Tự luận 250 từ</span>
+              <span class="study-nav-btn__num">4</span>
+              <span class="study-nav-btn__label">Mẹo thi &amp; Tự luận</span>
               <span class="study-nav-btn__count">2,5đ</span>
             </button>
             <button type="button" class="study-nav-btn" data-study-section="checklist">
-              <span class="study-nav-btn__num">7</span>
-              <span class="study-nav-btn__label">Checklist &amp; Động lực</span>
+              <span class="study-nav-btn__num">5</span>
+              <span class="study-nav-btn__label">Checklist &amp; Tiến độ</span>
               <span class="study-nav-btn__count">9+</span>
             </button>
           </div>
         </nav>
-
-        <a href="./exam.html" class="primary-btn study-launch-primary">
-          Vào Phòng Thi Thử A4 →
-        </a>
       </aside>
 
       <section class="study-canvas" aria-live="polite">
@@ -147,7 +111,7 @@
       <strong class="cheer-toast__title" id="cheer-toast-title"></strong>
       <span class="cheer-toast__msg" id="cheer-toast-msg"></span>
     </div>
-    <button type="button" class="cheer-toast__close" id="cheer-toast-close" aria-label="Đóng thông báo">×</button>
+    <button type="button" class="cheer-toast__close" id="cheer-toast-close" aria-label="Đóng">×</button>
   </div>
 
   <script src="./exam-data.js"></script>

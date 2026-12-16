@@ -63,6 +63,10 @@
             <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </button>
+
+        <button type="button" id="quick-random-btn" class="tool-btn" title="Tạo nhanh 1 đề cuối kỳ ngẫu nhiên đủ 6 chương">
+          Trộn đề
+        </button>
       </div>
 
       <div class="proctor-bar__center">
@@ -120,34 +124,6 @@
       </div>
     </div>
   </header>
-
-  <!-- =====================================================================
-       QUICK EXAM SWITCHER STRIP — Visible 1-click access to all exams
-       ===================================================================== -->
-  <nav class="exam-strip" aria-label="Chuyển nhanh bộ đề thi">
-    <div class="exam-strip__inner">
-      <div class="exam-strip__tabs" role="tablist" aria-label="Phân loại đề thi">
-        <button type="button" class="strip-tab strip-tab--active" data-strip-filter="final" role="tab" aria-selected="true">
-          Cuối kỳ (<span id="count-final">16</span>)
-        </button>
-        <button type="button" class="strip-tab" data-strip-filter="final-real" role="tab" aria-selected="false">
-          CK thật SGU (<span id="count-final-real">3</span>)
-        </button>
-        <button type="button" class="strip-tab" data-strip-filter="final-sim" role="tab" aria-selected="false">
-          CK mô phỏng (<span id="count-final-sim">13</span>)
-        </button>
-        <button type="button" class="strip-tab strip-tab--muted" data-strip-filter="midterm" role="tab" aria-selected="false">
-          Giữa kỳ (<span id="count-midterm">7</span>)
-        </button>
-      </div>
-
-      <div class="exam-strip__chips" id="exam-strip-chips"></div>
-
-      <button type="button" id="quick-random-btn" class="strip-random-btn" title="Tạo đề cuối kỳ ngẫu nhiên đủ 6 chương">
-        Trộn đề mới
-      </button>
-    </div>
-  </nav>
 
   <!-- =====================================================================
        RESULT SUMMARY BANNER (shown only after grading)
@@ -418,59 +394,12 @@
               <span class="essay-jump-btn__words" id="rail-essay-words">0 từ</span>
             </button>
           </div>
-        </div>
 
-        <div class="rail-card">
-          <div class="rail-card__head">
-            <h2 class="rail-card__title">Quy ước tô phiếu SGU</h2>
-          </div>
-          <ul class="rule-legend">
-            <li>
-              <span class="rule-box rule-box--mark" aria-hidden="true">×</span>
-              <span>Nhấp lần 1: Đánh dấu <strong>×</strong> chọn đáp án</span>
-            </li>
-            <li>
-              <span class="rule-box rule-box--cancel" aria-hidden="true">⊗</span>
-              <span>Đổi ý: Ô cũ tự <strong>khoanh tròn</strong> bỏ chọn</span>
-            </li>
-            <li>
-              <span class="rule-box rule-box--reselect" aria-hidden="true">■</span>
-              <span>Chọn lại ô đã bỏ: <strong>Tô đen</strong> cả ô</span>
-            </li>
-          </ul>
           <div class="rail-card__footer">
             <button type="button" id="clean-sheet-marks-btn" class="text-link-btn">
-              Xóa vết khoanh bỏ (giữ đáp án hiện tại)
+              Xóa vết khoanh bỏ (⊗)
             </button>
           </div>
-        </div>
-
-        <div class="rail-card rail-card--proctor">
-          <div class="rail-card__head">
-            <h2 class="rail-card__title">Chế độ Phòng thi thật</h2>
-            <span class="proctor-live-pill" id="proctor-mode-pill">Đang thi</span>
-          </div>
-          <ul class="proctor-rules-list">
-            <li><strong>Không mở tài liệu:</strong> Đã ẩn toàn bộ cẩm nang &amp; nhãn nguồn/chương trong lúc bạn làm bài.</li>
-            <li><strong>Chấm chặt chuẩn 9+:</strong> Nộp bài xong mới hiện đáp án mực đỏ, giải thích giáo trình, nguồn câu &amp; biểu điểm Tự luận.</li>
-          </ul>
-          <div class="rail-card__footer">
-            <a href="./study.html" class="text-link-btn rail-study-escape">
-              Muốn ôn bài trước? Sang mục Học &amp; Ôn tập →
-            </a>
-          </div>
-        </div>
-
-        <div class="rail-card rail-card--guide">
-          <div class="rail-card__head">
-            <h2 class="rail-card__title">Phân bổ thời gian gợi ý</h2>
-          </div>
-          <ol class="pacing-list" id="rail-pacing-list">
-            <li><span>Phần 1 (6 câu TNKQ)</span><strong>5–8 phút</strong></li>
-            <li><span>Phần 2 (3 bài đọc)</span><strong>15–20 phút</strong></li>
-            <li><span>Phần 3 (Đoạn ~250 từ)</span><strong>20–25 phút</strong></li>
-            <li><span>Soát phiếu trả lời</span><strong>5 phút</strong></li>
-          </ol>
         </div>
       </aside>
     </div>

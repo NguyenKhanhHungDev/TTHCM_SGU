@@ -12,8 +12,10 @@
   // =========================================================================
   // STATE
   // =========================================================================
-  let activeSection = "chapters"; // chapters | flashcards | quiz | traps | tips | essay | checklist
+  let activeSection = "chapters"; // chapters | flashcards | quiz | tips | checklist
   let chapterFilter = "ch1"; // Default 1 clean chapter at a time so user is never hit by a wall of text!
+  let fcView = "cards"; // cards | table (combines Flashcards + Traps cleanly)
+  let tipsView = "tips"; // tips | essay (combines Tips + Essay 250w cleanly)
   let searchQuery = "";
   let checklistState = {};
   let knownCards = {};
@@ -42,8 +44,6 @@
     progressBar: document.getElementById("sidebar-progress-bar"),
     progressMeta: document.getElementById("sidebar-progress-meta"),
     rankBadge: document.getElementById("sidebar-rank-badge"),
-    forecastChip: document.getElementById("sidebar-forecast-chip"),
-    progressCheer: document.getElementById("sidebar-progress-cheer"),
     cheerToast: document.getElementById("study-cheer-toast"),
     cheerToastTitle: document.getElementById("cheer-toast-title"),
     cheerToastMsg: document.getElementById("cheer-toast-msg"),
@@ -450,49 +450,20 @@
 
     el.progressPct.textContent = `${stats.overallPct}%`;
     el.progressBar.style.width = `${stats.overallPct}%`;
-    el.progressMeta.textContent = `${stats.doneSections}/${stats.totalSections} chuyên đề · ${stats.doneChecklist}/${stats.totalChecklist} checklist · ${stats.knownCount}/${stats.totalCards} thẻ`;
+    el.progressMeta.textContent = `${stats.doneSections}/${stats.totalSections} bài · ${stats.doneChecklist}/${stats.totalChecklist} mục · ${stats.knownCount}/${stats.totalCards} thẻ`;
 
     if (el.rankBadge) {
       el.rankBadge.textContent = stats.tier.name;
       el.rankBadge.className = `study-rank-badge study-rank-badge--${stats.tier.tone}`;
     }
-    if (el.forecastChip) {
-      el.forecastChip.textContent = stats.tier.forecast;
-    }
-    if (el.progressCheer) {
-      el.progressCheer.textContent = stats.tier.shortCheer;
-    }
   }
 
   const SECTION_META = {
-    chapters: {
-      title: "Kiến thức cốt lõi (Chương 1 – Chương 6)",
-      desc: "Chọn từng chương ở thanh bên dưới để học gọn, đọc mẹo nhớ 30 giây và tick Đã nắm vững ngay từng mục.",
-    },
-    flashcards: {
-      title: "Flashcard lật thẻ chủ động (64 thẻ)",
-      desc: "Bấm vào thẻ hoặc nhấn Space để lật mặt sau · Phím ← / → để qua thẻ.",
-    },
-    quiz: {
-      title: "Luyện trắc nghiệm theo chương (123 câu)",
-      desc: "Chọn đáp án là chấm & hiện giải thích ngay lập tức, không bấm giờ.",
-    },
-    traps: {
-      title: "42 Từ khóa chốt nhanh & 22 Cặp hay bẫy",
-      desc: "Bảng tra siêu tốc những chỗ đề SGU hay tráo chữ nhất.",
-    },
-    tips: {
-      title: "10 Mẹo gỡ bí khi chưa chắc đáp án",
-      desc: "Lưu đồ loại trừ 30 giây, ví dụ câu hỏi thật A/B/C/D & cách làm Bài đọc hiểu 3 bậc.",
-    },
-    essay: {
-      title: "Công thức Tự luận ~250 từ (2,5 điểm)",
-      desc: "Khung 4 bước, bài mẫu giải phẫu 4 màu (243 từ) & 10 nhóm đề tủ SGU.",
-    },
-    checklist: {
-      title: "Checklist nắm vững & Động lực 9,0+",
-      desc: "Theo dõi % nắm vững toàn môn, dự báo điểm và các mốc tiếp theo.",
-    },
+    chapters: { title: "Kiến thức cốt lõi (6 chương)" },
+    flashcards: { title: "Flashcard & Bảng bẫy SGU" },
+    quiz: { title: "Luyện trắc nghiệm theo chương (123 câu)" },
+    tips: { title: "Mẹo gỡ bí & Tự luận 250 từ" },
+    checklist: { title: "Checklist nắm vững & Động lực 9,0+" },
   };
 
   function renderTableHtml(tbl) {
@@ -540,10 +511,7 @@
     });
 
     const meta = SECTION_META[activeSection] || SECTION_META.chapters;
-    el.sectionHeader.innerHTML = `
-      <h2 class="study-canvas__title">${escapeHtml(meta.title)}</h2>
-      <p class="study-canvas__desc">${escapeHtml(meta.desc)}</p>
-    `;
+    el.sectionHeader.innerHTML = `<h2 class="study-canvas__title">${escapeHtml(meta.title)}</h2>`;
 
     const q = normalizeVi(searchQuery.trim());
 
@@ -623,10 +591,9 @@
               <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
               <h3 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h3>
               <span class="chapter-mastery-pill ${chAllDone ? "chapter-mastery-pill--done" : secDone > 0 ? "chapter-mastery-pill--partial" : ""}">
-                ${chAllDone ? `✓ Đã vững (${secDone}/${secTotal})` : `Nắm vững: ${secDone}/${secTotal}`}
+                ${chAllDone ? `✓ ${secDone}/${secTotal}` : `${secDone}/${secTotal}`}
               </span>
             </div>
-            <p class="guide-chapter-card__weight">${escapeHtml(ch.weightNote)}</p>
 
             <div class="guide-chapter-body">
               ${
@@ -740,13 +707,103 @@
     }
 
     // -----------------------------------------------------------------------
-    // 02. INTERACTIVE FLASHCARDS (64 CARDS)
+    // 02. FLASHCARDS + QUICK TRAPS/KEYWORDS TABLE (COMBINED CLEAN TOGGLE)
     // -----------------------------------------------------------------------
     if (activeSection === "flashcards") {
+      const modeSwitchHtml = `
+        <div class="subview-switch" role="tablist">
+          <button type="button" class="subview-switch__btn ${fcView === "cards" ? "subview-switch__btn--active" : ""}" data-fc-view="cards">
+            Lật thẻ Flashcard (64)
+          </button>
+          <button type="button" class="subview-switch__btn ${fcView === "table" ? "subview-switch__btn--active" : ""}" data-fc-view="table">
+            Bảng tra nhanh (42 từ khóa &amp; 22 bẫy)
+          </button>
+        </div>
+      `;
+
+      if (fcView === "table") {
+        const kwFiltered = (GUIDE.keywordTriggers || []).filter(
+          (k) => !q || normalizeVi(`${k.chapter} ${k.trigger} ${k.target}`).includes(q)
+        );
+        const trapsFiltered = (GUIDE.traps || []).filter(
+          (t) => !q || normalizeVi(`${t.chapter} ${t.pairA} ${t.pairB} ${t.rule}`).includes(q)
+        );
+
+        if (kwFiltered.length === 0 && trapsFiltered.length === 0) {
+          el.mainContent.innerHTML =
+            modeSwitchHtml +
+            `<div class="guide-empty">Không tìm thấy từ khóa hoặc cặp bẫy nào khớp với “${escapeHtml(searchQuery)}”.</div>`;
+          return;
+        }
+
+        el.mainContent.innerHTML = `
+          ${modeSwitchHtml}
+          ${
+            trapsFiltered.length > 0
+              ? `
+            <h3 class="guide-subhead">${trapsFiltered.length} Cặp khái niệm hay bẫy nhất đề SGU</h3>
+            <div class="trap-table-wrap guide-block-gap">
+              <table class="trap-table">
+                <thead>
+                  <tr>
+                    <th>Chương</th>
+                    <th>Cặp hay nhầm</th>
+                    <th>Chốt phân biệt nhanh</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${trapsFiltered
+                    .map(
+                      (t) => `
+                      <tr>
+                        <td class="trap-table__ch">${escapeHtml(t.chapter)}</td>
+                        <td class="trap-table__pair">
+                          <span class="trap-chip trap-chip--a">${escapeHtml(t.pairA)}</span>
+                          <span class="trap-vs">vs</span>
+                          <span class="trap-chip trap-chip--b">${escapeHtml(t.pairB)}</span>
+                        </td>
+                        <td class="trap-table__rule">${escapeHtml(t.rule)}</td>
+                      </tr>
+                    `
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          `
+              : ""
+          }
+          ${
+            kwFiltered.length > 0
+              ? `
+            <h3 class="guide-subhead">${kwFiltered.length} Từ khóa nhìn là khoanh</h3>
+            <div class="kw-grid">
+              ${kwFiltered
+                .map(
+                  (k) => `
+                  <div class="kw-card">
+                    <div class="kw-card__top">
+                      <span class="kw-card__ch">${escapeHtml(k.chapter)}</span>
+                      <strong class="kw-card__trigger">${escapeHtml(k.trigger)}</strong>
+                    </div>
+                    <div class="kw-card__arrow" aria-hidden="true">→</div>
+                    <div class="kw-card__target">${escapeHtml(k.target)}</div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          `
+              : ""
+          }
+        `;
+        return;
+      }
+
       const filters = [
         { id: "all", label: "Tất cả (64)" },
         { id: "unknown", label: "Chưa thuộc" },
-        { id: "traps", label: "22 Cặp bẫy SGU" },
+        { id: "traps", label: "22 Bẫy" },
         { id: "Ch.1", label: "Ch.1" },
         { id: "Ch.2", label: "Ch.2" },
         { id: "Ch.3", label: "Ch.3" },
@@ -756,6 +813,7 @@
       ];
 
       const toolbarHtml = `
+        ${modeSwitchHtml}
         <div class="guide-subbar">
           <div class="guide-chapter-pills">
             ${filters
@@ -769,9 +827,9 @@
               .join("")}
           </div>
           <div class="guide-expand-controls">
-            <button type="button" class="text-link-btn" data-fc-action="shuffle">Trộn thứ tự thẻ</button>
+            <button type="button" class="text-link-btn" data-fc-action="shuffle">Trộn thẻ</button>
             <span class="guide-sep">·</span>
-            <button type="button" class="text-link-btn" data-fc-action="reset">Đặt lại đã thuộc</button>
+            <button type="button" class="text-link-btn" data-fc-action="reset">Đặt lại</button>
           </div>
         </div>
       `;
@@ -779,7 +837,7 @@
       if (fcDeck.length === 0) {
         el.mainContent.innerHTML =
           toolbarHtml +
-          `<div class="guide-empty">Không còn thẻ nào trong bộ lọc này (hoặc bạn đã đánh dấu thuộc hết!). Bấm “Tất cả (64)” hoặc “Đặt lại đã thuộc” để ôn lại.</div>`;
+          `<div class="guide-empty">Bạn đã thuộc hết thẻ trong bộ lọc này! Bấm “Tất cả (64)” hoặc “Đặt lại” để ôn lại.</div>`;
         return;
       }
 
@@ -794,29 +852,25 @@
             <span class="fc-counter">Thẻ <strong>${fcIndex + 1}</strong> / ${fcDeck.length}</span>
             <div class="fc-tags">
               <span class="guide-chapter-badge">${escapeHtml(card.chapter)}</span>
-              <span class="auto-chip">${escapeHtml(card.type)}</span>
               ${isKnown ? `<span class="auto-chip auto-chip--ok">✓ Đã thuộc</span>` : ""}
             </div>
           </div>
 
           <button type="button" class="fc-card ${fcFlipped ? "fc-card--flipped" : ""}" data-fc-action="flip" aria-pressed="${fcFlipped}">
             <div class="fc-card__face-label">
-              ${fcFlipped ? "ĐÁP ÁN CHUẨN SGU (Bấm để úp lại)" : "CÂU HỎI / TỪ KHÓA (Bấm hoặc nhấn Space để lật)"}
+              ${fcFlipped ? "ĐÁP ÁN CHUẨN SGU" : "BẤM HOẶC NHẤN SPACE ĐỂ LẬT"}
             </div>
             <div class="fc-card__content">
               ${fcFlipped ? escapeHtml(card.back) : escapeHtml(card.front)}
             </div>
-            <div class="fc-card__hint">
-              ${fcFlipped ? "Tự kiểm tra xem bạn vừa nhẩm có trúng từ khóa này không!" : escapeHtml(card.hint)}
-            </div>
           </button>
 
           <div class="fc-controls">
-            <button type="button" class="tool-btn" data-fc-action="prev">← Thẻ trước</button>
+            <button type="button" class="tool-btn" data-fc-action="prev">← Trước</button>
             <button type="button" class="tool-btn ${isKnown ? "fc-known-btn--active" : ""}" data-fc-action="toggle-known">
-              ${isKnown ? "✓ Đã thuộc (bấm bỏ đánh dấu)" : "Đánh dấu Đã thuộc"}
+              ${isKnown ? "✓ Đã thuộc" : "Đánh dấu Đã thuộc"}
             </button>
-            <button type="button" class="primary-btn" data-fc-action="next">Thẻ tiếp theo →</button>
+            <button type="button" class="primary-btn" data-fc-action="next">Tiếp →</button>
           </div>
         </div>
       `;
@@ -958,93 +1012,126 @@
     }
 
     // -----------------------------------------------------------------------
-    // 04. TRAPS & KEYWORD TRIGGERS
+    // 04. TIPS + ESSAY 250 WORDS (COMBINED CLEAN TOGGLE)
     // -----------------------------------------------------------------------
-    if (activeSection === "traps") {
-      const kwFiltered = (GUIDE.keywordTriggers || []).filter(
-        (k) => !q || normalizeVi(`${k.chapter} ${k.trigger} ${k.target}`).includes(q)
-      );
-      const trapsFiltered = (GUIDE.traps || []).filter(
-        (t) => !q || normalizeVi(`${t.chapter} ${t.pairA} ${t.pairB} ${t.rule}`).includes(q)
-      );
-
-      if (kwFiltered.length === 0 && trapsFiltered.length === 0) {
-        el.mainContent.innerHTML = `<div class="guide-empty">Không tìm thấy từ khóa hoặc cặp bẫy nào khớp với “${escapeHtml(searchQuery)}”.</div>`;
-        return;
-      }
-
-      el.mainContent.innerHTML = `
-        <div class="guide-callout">
-          <strong>Mẹo học siêu tốc trước giờ thi:</strong> Đọc kỹ <strong>${(GUIDE.traps || []).length} cặp khái niệm hay bị tráo chữ</strong> trước, sau đó quét nhanh <strong>${(GUIDE.keywordTriggers || []).length} từ khóa “nhìn là chốt”</strong> (hoặc bấm sang mục <strong>02 · Flashcard</strong> để luyện lật thẻ).
+    if (activeSection === "tips") {
+      const tipsSwitchHtml = `
+        <div class="subview-switch" role="tablist">
+          <button type="button" class="subview-switch__btn ${tipsView === "tips" ? "subview-switch__btn--active" : ""}" data-tips-view="tips">
+            10 Mẹo gỡ bí khi chưa chắc
+          </button>
+          <button type="button" class="subview-switch__btn ${tipsView === "essay" ? "subview-switch__btn--active" : ""}" data-tips-view="essay">
+            Công thức Tự luận 250 từ (2,5đ)
+          </button>
         </div>
+      `;
 
-        ${
-          trapsFiltered.length > 0
-            ? `
-          <h3 class="guide-subhead">A. Bảng ${trapsFiltered.length} cặp khái niệm hay bẫy &amp; dễ nhầm nhất đề SGU</h3>
-          <div class="trap-table-wrap guide-block-gap">
-            <table class="trap-table">
-              <thead>
-                <tr>
-                  <th>Chương</th>
-                  <th>Cặp khái niệm rất dễ nhầm</th>
-                  <th>Chốt phân biệt chuẩn để khoanh đúng</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${trapsFiltered
-                  .map(
-                    (t) => `
-                    <tr>
-                      <td class="trap-table__ch">${escapeHtml(t.chapter)}</td>
-                      <td class="trap-table__pair">
-                        <span class="trap-chip trap-chip--a">${escapeHtml(t.pairA)}</span>
-                        <span class="trap-vs">vs</span>
-                        <span class="trap-chip trap-chip--b">${escapeHtml(t.pairB)}</span>
-                      </td>
-                      <td class="trap-table__rule">${escapeHtml(t.rule)}</td>
-                    </tr>
-                  `
-                  )
-                  .join("")}
-              </tbody>
-            </table>
-          </div>
-        `
-            : ""
-        }
+      if (tipsView === "essay") {
+        const bp = GUIDE.essayBlueprint;
+        const sample = bp.dissectedSample;
+        const topTen = (bp.topTenEssayMap || []).filter(
+          (it) => !q || normalizeVi(`${it.topic} ${it.mustHave}`).includes(q)
+        );
+        const quotesFiltered = (bp.goldenQuotes || []).filter(
+          (it) => !q || normalizeVi(`${it.chapter} ${it.quote} ${it.useFor}`).includes(q)
+        );
 
-        ${
-          kwFiltered.length > 0
-            ? `
-          <h3 class="guide-subhead">B. Từ điển ${kwFiltered.length} từ khóa “Nhìn thấy trên đề → Chốt ngay đáp án”</h3>
-          <div class="kw-grid">
-            ${kwFiltered
+        el.mainContent.innerHTML = `
+          ${tipsSwitchHtml}
+          <div class="essay-steps-grid">
+            ${bp.steps
               .map(
-                (k) => `
-                <div class="kw-card">
-                  <div class="kw-card__top">
-                    <span class="kw-card__ch">${escapeHtml(k.chapter)}</span>
-                    <strong class="kw-card__trigger">${escapeHtml(k.trigger)}</strong>
+                (s) => `
+                <div class="essay-step-card">
+                  <div class="essay-step-card__head">
+                    <strong>${escapeHtml(s.step)}</strong>
+                    <span class="essay-step-card__pts">${escapeHtml(s.points)}</span>
                   </div>
-                  <div class="kw-card__arrow" aria-hidden="true">→</div>
-                  <div class="kw-card__target">${escapeHtml(k.target)}</div>
+                  <div class="essay-step-card__words">${escapeHtml(s.words)}</div>
+                  <p class="essay-step-card__guide">${escapeHtml(s.guide)}</p>
                 </div>
               `
               )
               .join("")}
           </div>
-        `
-            : ""
-        }
-      `;
-      return;
-    }
 
-    // -----------------------------------------------------------------------
-    // 04. TEST-TAKING TIPS PLAYBOOK
-    // -----------------------------------------------------------------------
-    if (activeSection === "tips") {
+          ${
+            sample && !q
+              ? `
+            <h3 class="guide-subhead">Bài mẫu đạt 2,5/2,5đ (${escapeHtml(sample.wordCount)})</h3>
+            <div class="dissect-card guide-block-gap">
+              <div class="dissect-card__prompt"><strong>Đề:</strong> ${escapeHtml(sample.prompt)}</div>
+              <div class="dissect-segments">
+                ${sample.segments
+                  .map(
+                    (seg) => `
+                    <div class="dissect-seg dissect-seg--${escapeHtml(seg.tone)}">
+                      <span class="dissect-seg__label">${escapeHtml(seg.label)}</span>
+                      <p class="dissect-seg__text">${escapeHtml(seg.text)}</p>
+                    </div>
+                  `
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+              : ""
+          }
+
+          ${
+            topTen.length > 0
+              ? `
+            <h3 class="guide-subhead">${topTen.length} Nhóm đề Tự luận tủ SGU</h3>
+            <div class="trap-table-wrap guide-block-gap">
+              <table class="trap-table guide-data-table">
+                <thead>
+                  <tr>
+                    <th>Nhóm đề</th>
+                    <th>3 Ý vàng bắt buộc</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${topTen
+                    .map(
+                      (it) => `
+                      <tr>
+                        <td class="guide-data-table__lead">${escapeHtml(it.topic)}</td>
+                        <td>${escapeHtml(it.mustHave)}</td>
+                      </tr>
+                    `
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          `
+              : ""
+          }
+
+          ${
+            quotesFiltered.length > 0
+              ? `
+            <h3 class="guide-subhead">6 Câu trích dẫn vạn năng</h3>
+            <div class="quotes-grid">
+              ${quotesFiltered
+                .map(
+                  (it) => `
+                  <div class="quote-card">
+                    <span class="guide-chapter-badge">${escapeHtml(it.chapter)}</span>
+                    <blockquote class="quote-card__text">${escapeHtml(it.quote)}</blockquote>
+                    <div class="quote-card__use">${escapeHtml(it.useFor)}</div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          `
+              : ""
+          }
+        `;
+        return;
+      }
+
       const flow = GUIDE.decisionFlow || [];
       const filtered = (GUIDE.tips || []).filter((tip) => {
         if (!q) return true;
@@ -1056,19 +1143,17 @@
       const rw = GUIDE.readingWalkthrough;
 
       if (filtered.length === 0) {
-        el.mainContent.innerHTML = `<div class="guide-empty">Không tìm thấy mẹo nào khớp với “${escapeHtml(searchQuery)}”.</div>`;
+        el.mainContent.innerHTML =
+          tipsSwitchHtml +
+          `<div class="guide-empty">Không tìm thấy mẹo nào khớp với “${escapeHtml(searchQuery)}”.</div>`;
         return;
       }
 
       el.mainContent.innerHTML = `
-        <div class="guide-callout guide-callout--accent">
-          <strong>Nguyên tắc vàng:</strong> Mẹo là <em>quy trình loại trừ khoa học</em> giúp chuyển những câu phân vân từ xác suất 25% → 50% → 85–90% đúng khi đi thi thật.
-        </div>
-
+        ${tipsSwitchHtml}
         ${
           !q && flow.length > 0
             ? `
-          <h3 class="guide-subhead">Quy trình 30 giây gỡ bí khi gặp câu chưa biết chắc đáp án</h3>
           <div class="flow-grid guide-block-gap">
             ${flow
               .map(
@@ -1086,32 +1171,30 @@
             : ""
         }
 
-        <h3 class="guide-subhead">${filtered.length} Chiến thuật xử lý thực chiến (kèm ví dụ giải từng bước)</h3>
         <div class="tips-list guide-block-gap">
           ${filtered
             .map(
               (tip, idx) => `
-              <article class="tip-card tip-card--rich">
-                <div class="tip-card__top">
-                  <span class="tip-card__num">Mẹo ${idx + 1}</span>
-                  <span class="tip-card__cat">${escapeHtml(tip.category)}</span>
+              <details class="study-acc" ${idx < 2 || Boolean(q) ? "open" : ""}>
+                <summary class="study-acc__summary">
+                  <span class="study-acc__title">Mẹo ${idx + 1}: ${escapeHtml(tip.title)}</span>
                   <span class="tip-card__badge">${escapeHtml(tip.badge)}</span>
+                </summary>
+                <div class="study-acc__body">
+                  <p class="tip-card__rule">${escapeHtml(tip.rule).replace(/\n/g, "<br />")}</p>
+                  ${
+                    tip.caseStudy
+                      ? `
+                      <div class="tip-case">
+                        <div class="tip-case__stem"><strong>Ví dụ:</strong> ${escapeHtml(tip.caseStudy.stem)}</div>
+                        <ul class="tip-case__opts">${tip.caseStudy.options.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}</ul>
+                        <div class="tip-case__solve"><strong>Chốt:</strong> ${escapeHtml(tip.caseStudy.walkthrough)}</div>
+                      </div>
+                    `
+                      : ""
+                  }
                 </div>
-                <h4 class="tip-card__title">${escapeHtml(tip.title)}</h4>
-                <p class="tip-card__rule">${escapeHtml(tip.rule).replace(/\n/g, "<br />")}</p>
-                ${tip.whySgu ? `<div class="tip-card__why"><strong>Vì sao hay gặp ở SGU:</strong> ${escapeHtml(tip.whySgu)}</div>` : ""}
-                ${
-                  tip.caseStudy
-                    ? `
-                    <div class="tip-case">
-                      <div class="tip-case__stem"><strong>Ví dụ thực chiến:</strong> ${escapeHtml(tip.caseStudy.stem)}</div>
-                      <ul class="tip-case__opts">${tip.caseStudy.options.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}</ul>
-                      <div class="tip-case__solve"><strong>Cách loại trừ &amp; chốt:</strong> ${escapeHtml(tip.caseStudy.walkthrough)}</div>
-                    </div>
-                  `
-                    : ""
-                }
-              </article>
+              </details>
             `
             )
             .join("")}
@@ -1120,166 +1203,28 @@
         ${
           rw && (!q || normalizeVi(`${rw.title} ${rw.passage}`).includes(q))
             ? `
-          <h3 class="guide-subhead">${escapeHtml(rw.title)}</h3>
-          <div class="rw-card">
-            <blockquote class="rw-card__passage">${escapeHtml(rw.passage)}</blockquote>
-            <div class="rw-steps">
-              ${rw.steps
-                .map(
-                  (s) => `
-                  <div class="rw-step">
-                    <span class="rw-step__level">${escapeHtml(s.level)}</span>
-                    <div class="rw-step__q">${escapeHtml(s.question)}</div>
-                    <div class="rw-step__how">${escapeHtml(s.howToSpot)}</div>
-                  </div>
-                `
-                )
-                .join("")}
-            </div>
-          </div>
-        `
-            : ""
-        }
-      `;
-      return;
-    }
-
-    // -----------------------------------------------------------------------
-    // 05. ESSAY 250 WORDS BLUEPRINT
-    // -----------------------------------------------------------------------
-    if (activeSection === "essay") {
-      const bp = GUIDE.essayBlueprint;
-      const sample = bp.dissectedSample;
-      const topTen = (bp.topTenEssayMap || []).filter(
-        (it) => !q || normalizeVi(`${it.topic} ${it.mustHave}`).includes(q)
-      );
-      const quotesFiltered = (bp.goldenQuotes || []).filter(
-        (it) => !q || normalizeVi(`${it.chapter} ${it.quote} ${it.useFor}`).includes(q)
-      );
-
-      el.mainContent.innerHTML = `
-        <div class="guide-callout">
-          <strong>Mục tiêu Phần 3 Tự luận (${escapeHtml(bp.maxPoints)}):</strong>
-          Viết thành <strong>1 đoạn văn liền mạch</strong> dài <strong>${escapeHtml(bp.targetWords)}</strong>, bám đủ 4 mắt xích dưới đây để ăn trọn biểu điểm giảng viên SGU.
-        </div>
-
-        <div class="essay-steps-grid">
-          ${bp.steps
-            .map(
-              (s) => `
-              <div class="essay-step-card">
-                <div class="essay-step-card__head">
-                  <strong>${escapeHtml(s.step)}</strong>
-                  <span class="essay-step-card__pts">${escapeHtml(s.points)}</span>
-                </div>
-                <div class="essay-step-card__words">Độ dài gợi ý: ${escapeHtml(s.words)}</div>
-                <p class="essay-step-card__guide">${escapeHtml(s.guide)}</p>
-              </div>
-            `
-            )
-            .join("")}
-        </div>
-
-        ${
-          sample && !q
-            ? `
-          <h3 class="guide-subhead">Giải phẫu trực quan 1 Bài viết mẫu đạt 2,5/2,5 điểm (${escapeHtml(sample.wordCount)})</h3>
-          <div class="dissect-card guide-block-gap">
-            <div class="dissect-card__prompt"><strong>Đề minh họa:</strong> ${escapeHtml(sample.prompt)}</div>
-            <div class="dissect-segments">
-              ${sample.segments
-                .map(
-                  (seg) => `
-                  <div class="dissect-seg dissect-seg--${escapeHtml(seg.tone)}">
-                    <span class="dissect-seg__label">${escapeHtml(seg.label)}</span>
-                    <p class="dissect-seg__text">${escapeHtml(seg.text)}</p>
-                  </div>
-                `
-                )
-                .join("")}
-            </div>
-          </div>
-        `
-            : ""
-        }
-
-        ${
-          topTen.length > 0
-            ? `
-          <h3 class="guide-subhead">Bản đồ ${topTen.length} nhóm đề Tự luận tủ hay ra nhất SGU (3 ý bắt buộc mỗi đề)</h3>
-          <div class="trap-table-wrap guide-block-gap">
-            <table class="trap-table guide-data-table">
-              <thead>
-                <tr>
-                  <th>Nhóm đề tủ SGU</th>
-                  <th>3 Ý vàng bắt buộc phải có để ăn trọn 2,5 điểm</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${topTen
+          <details class="study-extra-details">
+            <summary>${escapeHtml(rw.title)}</summary>
+            <div class="rw-card">
+              <blockquote class="rw-card__passage">${escapeHtml(rw.passage)}</blockquote>
+              <div class="rw-steps">
+                ${rw.steps
                   .map(
-                    (it) => `
-                    <tr>
-                      <td class="guide-data-table__lead">${escapeHtml(it.topic)}</td>
-                      <td>${escapeHtml(it.mustHave)}</td>
-                    </tr>
+                    (s) => `
+                    <div class="rw-step">
+                      <span class="rw-step__level">${escapeHtml(s.level)}</span>
+                      <div class="rw-step__q">${escapeHtml(s.question)}</div>
+                      <div class="rw-step__how">${escapeHtml(s.howToSpot)}</div>
+                    </div>
                   `
                   )
                   .join("")}
-              </tbody>
-            </table>
-          </div>
+              </div>
+            </div>
+          </details>
         `
             : ""
         }
-
-        ${
-          !q && bp.connectors
-            ? `
-          <h3 class="guide-subhead">Bộ cụm từ nối học thuật giúp đoạn văn mạch lạc</h3>
-          <div class="connectors-grid guide-block-gap">
-            ${bp.connectors
-              .map(
-                (c) => `
-                <div class="connector-card">
-                  <strong>${escapeHtml(c.role)}:</strong>
-                  <span>${escapeHtml(c.phrases)}</span>
-                </div>
-              `
-              )
-              .join("")}
-          </div>
-        `
-            : ""
-        }
-
-        ${
-          quotesFiltered.length > 0
-            ? `
-          <h3 class="guide-subhead">6 Câu trích dẫn “vạn năng” của Hồ Chí Minh (mỗi chương 1 câu dễ thuộc)</h3>
-          <div class="quotes-grid">
-            ${quotesFiltered
-              .map(
-                (it) => `
-                <div class="quote-card">
-                  <span class="guide-chapter-badge">${escapeHtml(it.chapter)}</span>
-                  <blockquote class="quote-card__text">${escapeHtml(it.quote)}</blockquote>
-                  <div class="quote-card__use"><strong>Dùng cho đề:</strong> ${escapeHtml(it.useFor)}</div>
-                </div>
-              `
-              )
-              .join("")}
-          </div>
-        `
-            : ""
-        }
-
-        <div class="guide-watchout guide-watchout--spaced">
-          <strong>4 lỗi khiến bài Tự luận bị trừ điểm oan:</strong>
-          <ul class="guide-avoid-list">
-            ${bp.avoidMistakes.map((m) => `<li>${escapeHtml(m)}</li>`).join("")}
-          </ul>
-        </div>
       `;
       return;
     }
@@ -1467,6 +1412,16 @@
   // =========================================================================
   function syncSectionFromHash() {
     const hash = window.location.hash.replace(/^#/, "");
+    if (hash === "traps") {
+      activeSection = "flashcards";
+      fcView = "table";
+      return;
+    }
+    if (hash === "essay") {
+      activeSection = "tips";
+      tipsView = "essay";
+      return;
+    }
     if (SECTION_META[hash]) {
       activeSection = hash;
     }
@@ -1620,6 +1575,20 @@
       if (resetBtn) {
         checklistState = {};
         saveChecklist();
+        renderSection();
+        return;
+      }
+
+      const fcViewBtn = event.target.closest("[data-fc-view]");
+      if (fcViewBtn) {
+        fcView = fcViewBtn.getAttribute("data-fc-view") || "cards";
+        renderSection();
+        return;
+      }
+
+      const tipsViewBtn = event.target.closest("[data-tips-view]");
+      if (tipsViewBtn) {
+        tipsView = tipsViewBtn.getAttribute("data-tips-view") || "tips";
         renderSection();
         return;
       }
