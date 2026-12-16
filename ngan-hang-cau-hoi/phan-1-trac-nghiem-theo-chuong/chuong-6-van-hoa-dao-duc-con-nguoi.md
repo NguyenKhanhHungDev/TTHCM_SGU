@@ -1,6 +1,6 @@
 # Chương 6: Tư tưởng Hồ Chí Minh về Văn hóa, Đạo đức, Con người
 
-> **Thống kê:** 14 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 16 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -131,6 +131,24 @@
   - D. Chỉ cần mở rộng giao lưu văn hóa với phương Tây là đủ
 - **Đáp án đúng:** **A**
 - **Giải thích:** Hồ Chí Minh chỉ rõ: xã hội thế nào văn nghệ thế ấy; phải giải phóng chính trị, giải phóng xã hội thì mới mở đường cho văn hóa phát triển, đồng thời văn hóa tác động trở lại phục vụ nhiệm vụ chính trị và xây dựng xã hội mới.
+
+### Câu 15: Trong hệ thống chuẩn mực đạo đức cách mạng theo Giáo án Chương 6, yêu cầu “phải để việc công lên trên, lên trước việc tư” thể hiện trực tiếp nội dung nào?
+- *Nguồn xuất hiện:* TTHCM 315
+  - **A. Chí công vô tư** ✓
+  - B. Tình thương yêu đồng loại chung chung
+  - C. Cần cù trong sản xuất nông nghiệp
+  - D. Khiêm tốn trong giao tiếp xã hội
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích từ Giáo án CHUONG 6.ppt (11/2025): “Chí công vô tư” đòi hỏi phải đặt lợi ích chung, việc công lên trên, lên trước việc tư, kiên quyết quét sạch chủ nghĩa cá nhân.
+
+### Câu 16: “Muôn việc thành công hay thất bại là do cán bộ tốt hay .....”. Anh/Chị hãy chọn từ thích hợp để hoàn thiện câu nói trên của Hồ Chí Minh (nhấn mạnh vai trò con người và đạo đức cán bộ):
+- *Nguồn xuất hiện:* TTHCM 316
+  - A. Xấu
+  - **B. Kém** ✓
+  - C. Yếu
+  - D. Không tốt
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 4.1 (1).ppt & tác phẩm Sửa đổi lối làm việc (1947): “Muôn việc thành công hoặc thất bại, đều do cán bộ tốt hoặc kém.”
 
 ---
 

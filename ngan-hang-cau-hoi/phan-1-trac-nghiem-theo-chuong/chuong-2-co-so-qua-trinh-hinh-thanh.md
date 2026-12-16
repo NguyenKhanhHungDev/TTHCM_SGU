@@ -1,6 +1,6 @@
 # Chương 2: Cơ sở, Quá trình hình thành và Phát triển Tư tưởng Hồ Chí Minh
 
-> **Thống kê:** 21 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 26 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -132,7 +132,25 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** SĐTD CHƯƠNG 2.pptx nêu rõ tinh hoa văn hóa phương Tây gồm tư tưởng dân chủ CM Pháp, Mỹ, lòng nhân ái của Chúa Giêsu và tư tưởng các nhà khai sáng phương Tây (Voltaire, Rousseau, Montesquieu).
 
-### Câu 15: Những nội dung cơ bản tư tưởng về cách mạng Việt Nam của Hồ Chí Minh được hình thành trong thời kỳ nào?
+### Câu 15: Tư tưởng sâu sắc mà Nguyễn Sinh Cung – Nguyễn Tất Thành đã ảnh hưởng từ cha của mình (cụ Nguyễn Sinh Sắc) là:
+- *Nguồn xuất hiện:* TTHCM 315
+  - A. Dân chủ
+  - B. Bình đẳng nam nữ
+  - C. Tự do
+  - **D. Thân dân** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trích trực tiếp từ Giáo án CHUONG 2.PPT: cụ Phó bảng Nguyễn Sinh Sắc là nhà nho yêu nước, ghét chốn quan trường, có tư tưởng “thân dân” sâu sắc (lấy dân làm hậu thuẫn, thương yêu nhân dân) ảnh hưởng lớn tới tuổi thơ của Nguyễn Tất Thành.
+
+### Câu 16: Thời kỳ trước năm 1911 đã tác động như thế nào đối với quá trình hình thành và phát triển tư tưởng Hồ Chí Minh?
+- *Nguồn xuất hiện:* TTHCM 316
+  - **A. Thôi thúc Người ra đi tìm một con đường cứu nước mới cho dân tộc** ✓
+  - B. Giúp Người tìm thấy ngay con đường cách mạng vô sản
+  - C. Giúp Người vượt qua thử thách, kiên trì giữ vững lập trường trước Quốc tế Cộng sản
+  - D. Thôi thúc Người sang Phương Đông tìm một con đường cứu nước mới
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 2.PPT: thời kỳ trước 1911 hình thành tư tưởng yêu nước và thôi thúc Nguyễn Tất Thành sang phương Tây (không phải phương Đông!) tìm đường cứu nước mới.
+
+### Câu 17: Những nội dung cơ bản tư tưởng về cách mạng Việt Nam của Hồ Chí Minh được hình thành trong thời kỳ nào?
 - *Nguồn xuất hiện:* TTHCM 01 (GK)
   - A. Thời kỳ 1911 – 1920
   - B. Thời kỳ 1930 – 1941
@@ -141,7 +159,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Thời kỳ 1920 – 1930 (kết thúc bằng sự kiện thành lập Đảng và Cương lĩnh chính trị đầu tiên 2/1930) là thời kỳ hình thành những nội dung cơ bản tư tưởng Hồ Chí Minh về cách mạng Việt Nam.
 
-### Câu 16: Tư tưởng Hồ Chí Minh được hình thành từ những cơ sở lý luận:
+### Câu 18: Tư tưởng Hồ Chí Minh được hình thành từ những cơ sở lý luận:
 - *Nguồn xuất hiện:* TTHCM 01 (GK), TTHCM 02 (GK)
   - A. Gia đình, quê hương, bối cảnh đất nước
   - B. Dân tộc, Chủ nghĩa Mác – Lênin, Tuyên ngôn của Pháp và Mỹ
@@ -150,7 +168,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Ba cơ sở lý luận đầy đủ là: Giá trị truyền thống tốt đẹp của dân tộc, Tinh hoa văn hóa nhân loại và Chủ nghĩa Mác – Lênin.
 
-### Câu 17: Khẩu hiệu “Độc lập – Tự do – Hạnh phúc” được Bác Hồ kế thừa từ:
+### Câu 19: Khẩu hiệu “Độc lập – Tự do – Hạnh phúc” được Bác Hồ kế thừa từ:
 - *Nguồn xuất hiện:* TTHCM 02 (GK)
   - A. Khẩu hiệu “Tự do – Bình đẳng – Bác ái”
   - B. Tuyên ngôn độc lập của Mỹ
@@ -159,7 +177,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Hồ Chí Minh phát triển sáng tạo Chủ nghĩa Tam dân (Dân tộc độc lập, Dân quyền tự do, Dân sinh hạnh phúc) của Tôn Trung Sơn thành tiêu ngữ Độc lập – Tự do – Hạnh phúc.
 
-### Câu 18: Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy thời kỳ?
+### Câu 20: Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy thời kỳ?
 - *Nguồn xuất hiện:* TTHCM 03 (GK)
   - A. Hai thời kỳ
   - B. Ba thời kỳ
@@ -168,7 +186,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Tư tưởng Hồ Chí Minh hình thành và phát triển qua 5 thời kỳ (Trước 1911; 1911–1920; 1920–1930; 1930–1941; 1941–1969).
 
-### Câu 19: Phong trào yêu nước dưới ngọn cờ “giúp vua cứu nước” đi theo khuynh hướng tư tưởng nào?
+### Câu 21: Phong trào yêu nước dưới ngọn cờ “giúp vua cứu nước” đi theo khuynh hướng tư tưởng nào?
 - *Nguồn xuất hiện:* TTHCM 04 (GK)
   - A. Dân chủ tư sản
   - B. Quân chủ lập hiến
@@ -177,7 +195,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Phong trào Cần Vương ("giúp vua cứu nước") đi theo khuynh hướng tư tưởng phong kiến.
 
-### Câu 20: Tư tưởng yêu nước và chí hướng cứu nước của Hồ Chí Minh được hình thành trong thời kì nào?
+### Câu 22: Tư tưởng yêu nước và chí hướng cứu nước của Hồ Chí Minh được hình thành trong thời kì nào?
 - *Nguồn xuất hiện:* TTHCM 06 (GK)
   - A. Từ 1920 đến 1930
   - B. Từ 1930 đến 1941
@@ -186,7 +204,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Thời kỳ trước năm 1911 là thời kỳ hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới của Hồ Chí Minh.
 
-### Câu 21: “Cương lĩnh chính trị đầu tiên của Đảng” ta do ai khởi thảo?
+### Câu 23: “Cương lĩnh chính trị đầu tiên của Đảng” ta do ai khởi thảo?
 - *Nguồn xuất hiện:* TTHCM 06 (GK)
   - A. Phạm Văn Đồng
   - B. Trần Phú
@@ -194,6 +212,33 @@
   - **D. Hồ Chí Minh** ✓
 - **Đáp án đúng:** **D**
 - **Giải thích:** Nguyễn Ái Quốc (Hồ Chí Minh) là người soạn thảo Chánh cương vắn tắt, Sách lược vắn tắt (Cương lĩnh chính trị đầu tiên tháng 2/1930).
+
+### Câu 24: Hãy điền vào chỗ trống hoàn thiện câu nói của Hồ Chí Minh: “Dân ta có ……… Đó là một truyền thống quý báu của ta. Từ xưa đến nay, mỗi khi Tổ quốc bị xâm lăng, thì tinh thần ấy lại sôi nổi...”
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Một lòng nồng nàn yêu nước** ✓
+  - B. Chủ nghĩa yêu nước
+  - C. Một lòng yêu nước
+  - D. Lòng yêu nước
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 2.PPT và Báo cáo Chính trị tại Đại hội II (1951): “Dân ta có một lòng nồng nàn yêu nước. Đó là một truyền thống quý báu của ta.”
+
+### Câu 25: Sau 30 năm bôn ba hoạt động ở nước ngoài, Hồ Chí Minh chính thức về nước lãnh đạo hoạt động cách mạng vào năm nào?
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Năm 1940
+  - **B. Năm 1941** ✓
+  - C. Năm 1942
+  - D. Năm 1943
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích từ Giáo án CHUONG 2.PPT: ngày 28/1/1941, Hồ Chí Minh vượt qua cột mốc 108 biên giới Việt – Trung về Pác Bó (Cao Bằng) trực tiếp lãnh đạo cách mạng Việt Nam.
+
+### Câu 26: Thử thách chủ yếu nhất mà Hồ Chí Minh phải vượt qua trong giai đoạn 1930 – 1941 là gì?
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Bị đế quốc cầm tù
+  - B. Đời sống khổ cực của người cách mạng khi hoạt động bí mật
+  - **C. Quan điểm “tả khuynh” của Quốc tế Cộng sản thời kỳ đó** ✓
+  - D. Bị bệnh hiểm nghèo
+- **Đáp án đúng:** **C**
+- **Giải thích:** Trích từ Giáo án CHUONG 2.PPT: giai đoạn 1930–1941 là thời kỳ vượt qua thử thách từ khuynh hướng giáo điều “tả khuynh” trong Quốc tế Cộng sản để giữ vững đường lối đúng đắn.
 
 ---
 

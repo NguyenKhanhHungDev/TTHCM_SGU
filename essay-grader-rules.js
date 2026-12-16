@@ -1229,4 +1229,104 @@ window.TTHCM_ESSAY_RULES = [
       },
     ],
   },
+
+  // 24. TTHCM 315 — Câu chuyện “Chiếc đồng hồ” & thực tiễn công tác cán bộ hiện nay
+  {
+    key: "Từ câu chuyện “Chiếc đồng hồ” của Chủ tịch Hồ Chí Minh ",
+    questionType: "Rút bài học tình huống ('Chiếc đồng hồ') + Thực tiễn cán bộ + Liên hệ SV",
+    requiresExample: true,
+    requiresStudentLink: true,
+    topicCore: [
+      ["chiec dong ho", "dong ho", "doan ket", "phoi hop"],
+      ["can bo", "tap the", "cuc bo", "ho chi minh"],
+    ],
+    criteriaSpecs: [
+      {
+        subIdeas: [
+          {
+            label: "Rút ra bài học từ câu chuyện “Chiếc đồng hồ” (1954): nguyên tắc đoàn kết, thống nhất; mọi vị trí/nhiệm vụ đều quan trọng, phối hợp nhịp nhàng vì lợi ích chung, chống kèn cựa cục bộ bè phái",
+            weight: 1.0,
+            anyGroups: [
+              ["chiec dong ho", "1954", "kim", "bo phan"],
+              ["doan ket", "thong nhat", "phoi hop", "nhiem vu chung", "ken cua", "cuc bo", "be phai"],
+            ],
+          },
+        ],
+      },
+      {
+        subIdeas: [
+          {
+            label: "Liên hệ thực tiễn công tác cán bộ hiện nay (“cán bộ tốt hay kém”, chọn đúng người đủ đức đủ tài, chống chạy chức chạy quyền/lợi ích nhóm, đặt lợi ích nhân dân lên trên hết)",
+            weight: 1.0,
+            anyGroups: [
+              ["can bo", "tot hay kem", "du duc du tai", "cong tac can bo"],
+              ["loi ich nhom", "chay chuc", "danh gia", "bo tri", "vi dan", "nhan dan", "trong sach", "hien nay"],
+            ],
+          },
+        ],
+      },
+      {
+        subIdeas: [
+          {
+            label: "Liên hệ trách nhiệm cụ thể của bản thân sinh viên (làm việc nhóm, không đùn đẩy trách nhiệm, trau dồi chuyên môn & đạo đức 'vừa hồng vừa chuyên')",
+            weight: 1.0,
+            anyGroups: [
+              ["sinh vien", "ban than", "em"],
+              ["lam viec nhom", "hop tac", "tap the", "chuyen mon", "vua hong vua chuyen", "trach nhiem", "ren luyen", "hoc tap"],
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // 25. TTHCM 316 — Nguyên tắc thống nhất lý luận với thực tiễn trong học tập sinh viên
+  {
+    key: "Từ nguyên tắc thống nhất lý luận với thực tiễn của Hồ C",
+    questionType: "Giải thích nguyên tắc PPL + Thực tiễn giáo dục đại học + Vận dụng SV",
+    requiresExample: true,
+    requiresStudentLink: true,
+    topicCore: [
+      ["ly luan", "thuc tien"],
+      ["mu quang", "ly luan suong", "hoc di doi voi hanh", "sinh vien"],
+    ],
+    criteriaSpecs: [
+      {
+        subIdeas: [
+          {
+            label: "Giải thích đúng nguyên tắc thống nhất lý luận và thực tiễn (lý luận định hướng thực tiễn khỏi mù quáng/chủ quan; thực tiễn kiểm chứng và làm giàu lý luận, tránh lý luận suông)",
+            weight: 1.0,
+            anyGroups: [
+              ["mu quang", "chu quan", "dinh huong", "soi duong"],
+              ["ly luan suong", "kiem chung", "phong phu", "bien chung"],
+            ],
+          },
+        ],
+      },
+      {
+        subIdeas: [
+          {
+            label: "Phân tích ý nghĩa thực tiễn giáo dục đại học & nhân lực hiện nay (khắc phục học vẹt, học tủ, nặng bằng cấp thiếu thực hành trước chuyển đổi số & thị trường lao động)",
+            weight: 1.0,
+            anyGroups: [
+              ["giao duc", "dai hoc", "thi truong lao dong", "chuyen doi so", "nhan luc"],
+              ["hoc vet", "hoc tu", "thuc hanh", "ky nang", "bang cap", "giai quyet van de"],
+            ],
+          },
+        ],
+      },
+      {
+        subIdeas: [
+          {
+            label: "Nêu cách vận dụng cụ thể của bản thân sinh viên (học đi đôi với hành, đồ án/thực tập/nghiên cứu khoa học, rèn đạo đức 'nói đi đôi với làm')",
+            weight: 1.0,
+            anyGroups: [
+              ["sinh vien", "ban than", "em"],
+              ["hoc di doi voi hanh", "do an", "thuc tap", "nghien cuu khoa hoc", "noi di doi voi lam", "chuyen nganh", "ren luyen"],
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

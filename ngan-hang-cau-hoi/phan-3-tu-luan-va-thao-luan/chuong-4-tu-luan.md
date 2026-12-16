@@ -1,6 +1,6 @@
 # Phần 3 — Tự luận & Thảo luận Chương 4 (Đảng, Nhà nước, Đa đảng & Phòng chống tiêu cực)
 
-> **Thống kê:** 4 chủ đề tự luận trọng tâm (giới hạn thi thật ~250 từ, thang điểm 2,5 điểm/câu), kèm biểu điểm 3 tiêu chí và bài viết mẫu chuẩn cấu trúc SGU.
+> **Thống kê:** 5 chủ đề tự luận trọng tâm (giới hạn thi thật ~250 từ, thang điểm 2,5 điểm/câu), kèm biểu điểm 3 tiêu chí và bài viết mẫu chuẩn cấu trúc SGU.
 
 ---
 
@@ -62,6 +62,23 @@ Thực tế được báo chí chính thống (Báo Nhân Dân, VTV, Tuổi Tr�
 ---
 
 ## Đề 4
+- **Nguồn:** TTHCM 315
+
+**Đề bài:**
+> Từ câu chuyện “Chiếc đồng hồ” của Chủ tịch Hồ Chí Minh và thực tiễn công tác cán bộ nước ta hiện nay, anh/chị hãy viết một đoạn văn (không quá 250 từ) rút ra bài học về tinh thần đoàn kết, phối hợp tập thể và liên hệ trách nhiệm của bản thân để góp phần xây dựng đội ngũ cán bộ, nhân lực đủ đức, đủ tài.
+
+**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
+1. **(0,75đ)** Rút ra đúng bài học từ câu chuyện “Chiếc đồng hồ” (1954) gắn với nguyên tắc đoàn kết, thống nhất trong Đảng và tập thể: mọi vị trí, nhiệm vụ đều quan trọng, phải phối hợp nhịp nhàng vì lợi ích chung, chống kèn cựa, cục bộ, bè phái.
+2. **(1đ)** Liên hệ thực tiễn công tác cán bộ hiện nay theo tư tưởng Hồ Chí Minh (“Muôn việc thành công hay thất bại là do cán bộ tốt hay kém”; cần chọn, dùng đúng người đủ đức đủ tài, chống chạy chức chạy quyền, cục bộ lợi ích nhóm).
+3. **(0,75đ)** Liên hệ trách nhiệm cụ thể của bản thân sinh viên (rèn luyện tinh thần làm việc nhóm, sẵn sàng nhận việc khó vì tập thể, trau dồi chuyên môn và đạo đức “vừa hồng vừa chuyên”), viết gọn 1 đoạn ≤ 250 từ.
+
+**Bài viết mẫu tham khảo (~220 từ):**
+
+Câu chuyện “Chiếc đồng hồ” năm 1954 của Chủ tịch Hồ Chí Minh để lại bài học sâu sắc về nguyên tắc đoàn kết, thống nhất và phối hợp tập thể. Trước hết, Người chỉ rõ mọi cơ quan nhà nước và nhiệm vụ cách mạng đều gắn kết như kim, máy, mặt số trong một chiếc đồng hồ: không bộ phận nào được phép kèn cựa, cục bộ hay đòi đứng chỗ người khác, mà phải phối hợp nhịp nhàng vì mục tiêu chung. Bên cạnh đó, liên hệ với thực tiễn công tác cán bộ hiện nay, chân lý “Muôn việc thành công hay thất bại là do cán bộ tốt hay kém” càng đòi hỏi Đảng và Nhà nước phải kiên quyết chống tư tưởng bè phái, lợi ích nhóm, chạy chức chạy quyền; đồng thời đánh giá, bố trí đúng người đủ đức, đủ tài và biết đặt lợi ích của nhân dân lên trên hết. Khi mỗi cán bộ làm tròn phận sự ở đúng vị trí của mình, cả bộ máy nhà nước mới vận hành minh bạch, hiệu quả. Là sinh viên Trường Đại học Sài Gòn, em cần rèn luyện tinh thần hợp tác chân thành trong học tập và hoạt động nhóm, không đùn đẩy trách nhiệm, đồng thời kiên trì trau dồi chuyên môn, kỹ năng và đạo đức “vừa hồng vừa chuyên” để trở thành nguồn nhân lực chất lượng cao phục vụ Tổ quốc.
+
+---
+
+## Đề 5
 - **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
 
 **Đề bài:**

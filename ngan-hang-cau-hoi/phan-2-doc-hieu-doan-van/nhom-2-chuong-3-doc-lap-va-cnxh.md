@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 2: Độc lập dân tộc, Chủ nghĩa xã hội & Thời kỳ quá độ (Chương 3)
 
-> **Thống kê:** 6 bộ bài đọc hiểu (18 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 7 bộ bài đọc hiểu (21 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -187,3 +187,34 @@
 - D. Quân sự hóa toàn xã hội; xóa bỏ mọi di sản văn hóa dân tộc; đóng cửa biên giới
 - **Đáp án đúng:** **A**
 - **Giải thích:** Giáo trình Chương 3 mục III.3 và SĐTD CHƯƠNG 3.pptx xác định chính xác 3 điều kiện bảo đảm: vai trò lãnh đạo của Đảng, khối đại đoàn kết toàn dân và gắn bó với cách mạng thế giới.
+
+---
+
+## Bài đọc 7 (Chương 3)
+- *Xuất hiện trong mã đề:* TTHCM 315
+
+> Xây dựng chủ nghĩa xã hội ở Việt Nam trong thời kỳ quá độ phải gắn kết chặt chẽ giữa mục tiêu chính trị và mục tiêu kinh tế. Về chính trị, phải xây dựng chế độ dân chủ — nhân dân là chủ và nhân dân làm chủ, trong đó giữ vững và phát huy vai trò lãnh đạo của Đảng là nội dung quan trọng nhất. Về kinh tế, phải xây dựng nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị. Đồng thời, cần nhận thức đúng mâu thuẫn cơ bản của thời kỳ quá độ ở nước ta để đề ra bước đi vững chắc, thận trọng, tránh nóng vội chủ quan. (Theo Giáo án CHƯƠNG 3.ppt SGU, cập nhật 01/2026)
+
+### Câu 1 *(Mức: Nhận biết)*: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), mục tiêu về kinh tế của chủ nghĩa xã hội ở Việt Nam là:
+- A. Có một nền kinh tế hiện đại, sức tăng trưởng cao tách rời chính trị
+- **B. Nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị** ✓
+- C. Phát triển mạnh mẽ khoa học – kỹ thuật đơn thuần
+- D. Chỉ tập trung phát triển nông nghiệp tự cung tự cấp
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHƯƠNG 3.ppt (01/2026): mục tiêu kinh tế của CNXH ở VN là “nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị”.
+
+### Câu 2 *(Mức: Thông hiểu)*: Theo tư tưởng Hồ Chí Minh, nội dung xây dựng chủ nghĩa xã hội quan trọng nhất trong lĩnh vực chính trị là:
+- **A. Giữ vững và phát huy vai trò lãnh đạo của Đảng** ✓
+- B. Củng cố và mở rộng Mặt trận dân tộc thống nhất
+- C. Đảm bảo vai trò quản lý hành chính đơn thuần
+- D. Phát triển các tổ chức xã hội nghề nghiệp
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHƯƠNG 3.ppt (01/2026) & Giáo trình TTHCM (2021): trong lĩnh vực chính trị, nội dung quan trọng nhất là giữ vững và phát huy vai trò lãnh đạo của Đảng Cộng sản Việt Nam.
+
+### Câu 3 *(Mức: Vận dụng)*: Theo tư tưởng Hồ Chí Minh, mâu thuẫn cơ bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là:
+- **A. Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế – xã hội quá thấp kém của nước ta** ✓
+- B. Mâu thuẫn giữa yêu cầu cao của thời đại khoa học – công nghệ và trình độ dân trí
+- C. Mâu thuẫn giữa nhu cầu phát triển cao của đất nước và tốc độ đô thị hóa nhanh
+- D. Mâu thuẫn giữa yêu cầu của khoa học – công nghệ với công bằng xã hội
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHƯƠNG 3.ppt (01/2026): mâu thuẫn cơ bản của TKQĐ lên CNXH ở VN là giữa nhu cầu phát triển cao theo xu hướng tiến bộ với thực trạng kinh tế – xã hội quá thấp kém của nước ta.

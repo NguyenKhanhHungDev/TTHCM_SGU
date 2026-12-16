@@ -1,6 +1,6 @@
 # Chương 5: Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc và Đoàn kết quốc tế
 
-> **Thống kê:** 15 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 4 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 17 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 4 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -140,6 +140,24 @@
   - D. Tập trung xây dựng hệ thống cơ sở hạ tầng giao thông
 - **Đáp án đúng:** **A**
 - **Giải thích:** Làm tốt công tác dân vận là phương thức đầu tiên trong 3 phương thức xây dựng khối đại đoàn kết toàn dân tộc trên SĐTD CHƯƠNG 5.pptx.
+
+### Câu 16: Anh/Chị cho biết tên của tổ chức Mặt trận do Hồ Chí Minh sáng lập (tháng 5/1941)?
+- *Nguồn xuất hiện:* TTHCM 315
+  - A. Mặt trận Đông Dương
+  - B. Mặt trận nhân dân phản đế
+  - **C. Mặt trận Việt Minh** ✓
+  - D. Mặt trận dân tộc giải phóng Đông Dương
+- **Đáp án đúng:** **C**
+- **Giải thích:** Trích trực tiếp từ Giáo án CHUONG 5.ppt: tháng 5/1941 tại Hội nghị Trung ương 8 (Pác Bó), Hồ Chí Minh sáng lập Mặt trận Việt Nam Độc lập Đồng minh (gọi tắt là Mặt trận Việt Minh).
+
+### Câu 17: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 5), lực lượng nòng cốt của đoàn kết quốc tế là:
+- *Nguồn xuất hiện:* TTHCM 316
+  - A. Phong trào công nhân và nông dân thế giới
+  - B. Phong trào đấu tranh giải phóng dân tộc và mọi lực lượng trên thế giới
+  - C. Phong trào đấu tranh giải phóng dân tộc và mọi giai cấp
+  - **D. Phong trào cộng sản và công nhân thế giới** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 5.ppt: trong 3 lực lượng đoàn kết quốc tế, phong trào cộng sản và công nhân thế giới giữ vai trò lực lượng nòng cốt.
 
 ---
 

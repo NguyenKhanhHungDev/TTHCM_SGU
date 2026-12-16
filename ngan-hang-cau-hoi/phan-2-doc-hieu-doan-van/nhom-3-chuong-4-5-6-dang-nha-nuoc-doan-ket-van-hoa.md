@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 3: Đảng, Nhà nước, Đại đoàn kết, Văn hóa & Đạo đức (Chương 4–6)
 
-> **Thống kê:** 12 bộ bài đọc hiểu (36 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 15 bộ bài đọc hiểu (45 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -373,3 +373,96 @@
 - D. Văn hóa kìm hãm tốc độ phát triển của kinh tế hiện đại
 - **Đáp án đúng:** **A**
 - **Giải thích:** Kinh tế thuộc cơ sở hạ tầng tạo tiền đề vật chất cho xây dựng văn hóa; còn văn hóa (kiến trúc thượng tầng) tác động mạnh mẽ trở lại, định hướng và tạo động lực cho kinh tế phát triển bền vững.
+
+---
+
+## Bài đọc 13 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 315
+
+> Năm 1954, Bác Hồ đến thăm Hội nghị rút kinh nghiệm cải cách ruộng đất ở Hà Bắc. Khi biết nhiều cán bộ đều háo hức xin về tiếp quản Thủ đô Hà Nội dẫn đến tư tưởng phân tán, Bác rút trong túi áo chiếc đồng hồ quả quýt và hỏi: “Trong cái đồng hồ, bộ phận nào quan trọng nhất? Nếu bỏ đi một bộ phận thì có được không?”. Khi mọi người đồng thanh đáp không, Bác nói: “Các bộ phận của một chiếc đồng hồ cũng ví như các cơ quan của một Nhà nước, cũng như các nhiệm vụ của cách mạng vậy! Đã là nhiệm vụ của cách mạng thì đều là quan trọng... Trong một chiếc đồng hồ mà anh kim đòi làm anh chữ số, anh máy lại đòi ra ngoài làm cái mặt đồng hồ thì còn là cái đồng hồ được không?”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)
+
+### Câu 1 *(Mức: Nhận biết)*: Trong câu chuyện “Chiếc đồng hồ” (1954), Bác Hồ đã ví các bộ phận của chiếc đồng hồ quả quýt với điều gì?
+- **A. Các cơ quan của một Nhà nước và các nhiệm vụ của cách mạng** ✓
+- B. Các giai cấp đối kháng trong xã hội cũ
+- C. Các tổ chức kinh tế quốc tế
+- D. Các hình thức nghệ thuật dân gian
+- **Đáp án đúng:** **A**
+- **Giải thích:** Bác nêu rõ: “Các bộ phận của một chiếc đồng hồ cũng ví như các cơ quan của một Nhà nước, cũng như các nhiệm vụ của cách mạng vậy!” — mọi vị trí đều quan trọng và không thể thiếu nhau.
+
+### Câu 2 *(Mức: Thông hiểu)*: Câu chuyện “Chiếc đồng hồ” của Chủ tịch Hồ Chí Minh thể hiện sâu sắc nguyên tắc nào trong các nguyên tắc tổ chức, sinh hoạt Đảng?
+- **A. Đoàn kết, thống nhất trong Đảng** ✓
+- B. Quan hệ đối ngoại đa phương hóa
+- C. Nguyên tắc hiệp thương dân chủ
+- D. Nguyên tắc phân quyền tuyệt đối
+- **Đáp án đúng:** **A**
+- **Giải thích:** Giáo án CHUONG 4.1 (1).ppt đưa câu chuyện “Chiếc đồng hồ” vào mục nguyên tắc Đoàn kết, thống nhất trong Đảng: các bộ phận phải phối hợp chặt chẽ thành một khối vì nhiệm vụ chung, chống cục bộ, kèn cựa, bè phái.
+
+### Câu 3 *(Mức: Vận dụng)*: Theo Hồ Chí Minh (Giáo án Chương 4), đoàn kết, thống nhất trong Đảng là điều kiện cốt lõi để xây dựng:
+- A. Liên minh công – nông – trí đơn lẻ
+- **B. Khối đại đoàn kết toàn dân tộc** ✓
+- C. Các tập đoàn kinh tế nhà nước
+- D. Hệ thống hành chính tự trị
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích câu hỏi từ Giáo án CHUONG 4.1 (1).ppt: đoàn kết trong Đảng là hạt nhân, là điều kiện quyết định để xây dựng khối đại đoàn kết toàn dân tộc.
+
+---
+
+## Bài đọc 14 (Chương 4)
+- *Xuất hiện trong mã đề:* TTHCM 316
+
+> Bàn về nguyên tắc tổ chức, sinh hoạt Đảng, Hồ Chí Minh viết: “Một người dù khôn ngoan tài giỏi mấy, dù nhiều kinh nghiệm đến đâu, cũng chỉ trông thấy, chỉ xem xét được một hoặc nhiều mặt của vấn đề, không thể trông thấy và xem xét tất cả mọi mặt của một vấn đề. Vì vậy, cần phải có nhiều người... Góp kinh nghiệm và sự xem xét của nhiều người thì vấn đề đó được thấy rõ khắp mọi mặt.” Đồng thời, khi phân biệt bản chất Nhà nước dân chủ mới, Người phân tách rành mạch hai khía cạnh: Nhà nước của nhân dân khẳng định vị thế “dân là chủ”, còn Nhà nước do nhân dân khẳng định vai trò hành động “dân làm chủ”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)
+
+### Câu 1 *(Mức: Nhận biết)*: Đoạn trích “Một người dù khôn ngoan tài giỏi mấy... cũng chỉ trông thấy một hoặc nhiều mặt của vấn đề” thể hiện nguyên tắc sinh hoạt Đảng nào?
+- **A. Tập thể lãnh đạo, cá nhân phụ trách** ✓
+- B. Tự phê bình và phê bình
+- C. Kỷ luật nghiêm minh, tự giác
+- D. Đoàn kết quốc tế
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 4.1 (1).ppt: đoạn trích giải thích vì sao phải thực hiện nguyên tắc Tập thể lãnh đạo, cá nhân phụ trách (tập hợp trí tuệ nhiều người để thấy rõ mọi mặt).
+
+### Câu 2 *(Mức: Thông hiểu)*: Theo Giáo án Chương 4, cặp khái niệm “Nhà nước của nhân dân” và “Nhà nước do nhân dân” lần lượt tương ứng với hai cụm từ nào của Hồ Chí Minh?
+- **A. Của nhân dân = “Dân là chủ”; Do nhân dân = “Dân làm chủ”** ✓
+- B. Của nhân dân = “Dân làm chủ”; Do nhân dân = “Dân là chủ”
+- C. Cả hai đều chỉ nghĩa Nhà nước bao cấp toàn diện
+- D. Của nhân dân = Nhà nước lập ra dân; Do nhân dân = Nhà nước quản lý dân
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích từ chuỗi 4 câu trắc nghiệm Nhà nước trong Giáo án CHUONG 4.1 (1).ppt: Nhà nước của dân nhấn mạnh ĐỊA VỊ “Dân là chủ” (quyền lực thuộc về dân); Nhà nước do dân nhấn mạnh QUYỀN & NGHĨA VỤ HÀNH ĐỘNG “Dân làm chủ” (dân tổ chức, bầu cử, kiểm soát).
+
+### Câu 3 *(Mức: Vận dụng)*: Trong thực hiện nguyên tắc “Tập thể lãnh đạo, cá nhân phụ trách”, Hồ Chí Minh yêu cầu cần đặc biệt khắc phục hai căn bệnh nào?
+- **A. Tệ độc đoán, chuyên quyền và tệ dựa dẫm, ỷ lại tập thể** ✓
+- B. Tư tưởng phục tùng chân lý và tinh thần kỷ luật
+- C. Thái độ dân chủ thảo luận công khai
+- D. Việc phân công nhiệm vụ rõ ràng cho từng cá nhân
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 4.1 (1).ppt: thiếu tập thể lãnh đạo dễ sinh độc đoán, chuyên quyền; thiếu cá nhân phụ trách dễ sinh dựa dẫm, ỷ lại tập thể, vô trách nhiệm.
+
+---
+
+## Bài đọc 15 (Chương 5)
+- *Xuất hiện trong mã đề:* TTHCM 316
+
+> Tại buổi ra mắt Đảng Lao động Việt Nam (ngày 3/3/1951), Chủ tịch Hồ Chí Minh thay mặt Đảng tuyên bố trước toàn thể dân tộc: “Mục đích của Đảng Lao động Việt Nam có thể gồm trong tám chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC.” Đó là sự đúc kết bài học lớn từ lịch sử hàng nghìn năm dựng nước và giữ nước của dân tộc. Trong khối đại đoàn kết toàn dân tộc, Người xác định nền tảng vững chắc là liên minh công – nông – trí thức, còn trong đoàn kết với các dân tộc trên thế giới, Người giương cao ngọn cờ độc lập dân tộc, tự do và quyền bình đẳng giữa các dân tộc. (Theo Giáo án CHUONG 5.ppt SGU)
+
+### Câu 1 *(Mức: Nhận biết)*: Tám chữ khái quát mục đích của Đảng Lao động Việt Nam do Chủ tịch Hồ Chí Minh tuyên bố trong đoạn trích là gì?
+- **A. Đoàn kết toàn dân, phụng sự Tổ quốc** ✓
+- B. Cần, kiệm, liêm, chính, chí công vô tư
+- C. Trung với nước, hiếu với dân, vì dân
+- D. Tự do cho đồng bào, độc lập Tổ quốc
+- **Đáp án đúng:** **A**
+- **Giải thích:** Đoạn trích từ Giáo án CHUONG 5.ppt nêu rõ tám chữ: “Đoàn kết toàn dân, phụng sự Tổ quốc”.
+
+### Câu 2 *(Mức: Thông hiểu)*: Theo đoạn trích, khi thực hiện đoàn kết với các dân tộc trên thế giới, Hồ Chí Minh giương cao ngọn cờ nào?
+- **A. Độc lập dân tộc, tự do và quyền bình đẳng giữa các dân tộc** ✓
+- B. Liên minh quân sự khép kín theo khu vực
+- C. Cạnh tranh thương mại và bảo hộ mậu dịch
+- D. Đồng hóa văn hóa theo chuẩn mực phương Tây
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh giương cao ngọn cờ độc lập dân tộc gắn liền với tự do và quyền bình đẳng giữa các dân tộc để tập hợp rộng rãi bạn bè quốc tế.
+
+### Câu 3 *(Mức: Vận dụng)*: Quan điểm “Đoàn kết toàn dân, phụng sự Tổ quốc” gợi mở trách nhiệm cốt lõi nào cho sinh viên trong bối cảnh đất nước phát triển và hội nhập hiện nay?
+- **A. Tôn trọng sự đa dạng vùng miền, dân tộc, tôn giáo; giữ gìn đoàn kết tập thể và tích cực học tập đóng góp cho cộng đồng** ✓
+- B. Chỉ kết nối với những người cùng quê hương, cùng chuyên ngành
+- C. Đứng ngoài các hoạt động tập thể để tập trung lợi ích cá nhân
+- D. Bắt chước máy móc lối sống nước ngoài mà bỏ qua truyền thống đoàn kết dân tộc
+- **Đáp án đúng:** **A**
+- **Giải thích:** Sinh viên cụ thể hóa tinh thần đại đoàn kết bằng lối sống tôn trọng khác biệt chính đáng, gắn bó tập thể và cống hiến tri thức phụng sự Tổ quốc.

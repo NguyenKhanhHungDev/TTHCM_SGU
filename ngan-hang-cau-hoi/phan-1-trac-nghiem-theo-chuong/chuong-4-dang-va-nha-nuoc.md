@@ -1,6 +1,6 @@
 # Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân
 
-> **Thống kê:** 13 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 19 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -122,6 +122,60 @@
   - D. Đảng là đạo đức gồm 5 nội dung; Đảng là văn minh gồm 3 nội dung
 - **Đáp án đúng:** **B**
 - **Giải thích:** SĐTD CHƯƠNG 4.pptx mục I.2.a ghi rõ: Đảng là đạo đức (3 nội dung) và Đảng là văn minh (6 nội dung).
+
+### Câu 14: Hồ Chí Minh đã ví chủ nghĩa Mác – Lênin như hình tượng nào sau đây?
+- *Nguồn xuất hiện:* TTHCM 315
+  - A. Trí khôn của con người
+  - B. Quyển kinh thánh thần kỳ
+  - C. Bàn chỉ nam
+  - **D. Cả A và C đều đúng** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trích trực tiếp từ Giáo án CHUONG 4.1 (1).ppt (11/2025) và tác phẩm Đường cách mệnh (1927): Hồ Chí Minh ví chủ nghĩa (Mác – Lênin) như “trí khôn của con người”, như “bàn chỉ nam của tàu thủy”.
+
+### Câu 15: Theo Hồ Chí Minh (Giáo án Chương 4), cơ quan quyền lực Nhà nước cao nhất của Nhà nước ta là:
+- *Nguồn xuất hiện:* TTHCM 316
+  - A. Hội đồng Chính phủ
+  - **B. Quốc hội** ✓
+  - C. Hội đồng nhân dân các cấp
+  - D. Ủy ban nhân dân
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 4.1 (1).ppt (11/2025): Quốc hội do nhân dân cả nước bầu ra qua phổ thông đầu phiếu là cơ quan đại biểu cao nhất của nhân dân và là cơ quan quyền lực Nhà nước cao nhất.
+
+### Câu 16: Đối với việc thực hiện nguyên tắc “Tập thể lãnh đạo, cá nhân phụ trách” trong công tác xây dựng Đảng, theo Hồ Chí Minh cần chú ý khắc phục:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Tư tưởng phục tùng chân lý
+  - B. Thái độ thảo luận dân chủ thẳng thắn
+  - C. Việc phân công nhiệm vụ rõ ràng cho từng người
+  - **D. Tệ độc đoán, chuyên quyền, dựa dẫm tập thể** ✓
+- **Đáp án đúng:** **D**
+- **Giải thích:** Trích từ Giáo án CHUONG 4.1 (1).ppt (11/2025): thực hiện tốt nguyên tắc Tập thể lãnh đạo, cá nhân phụ trách nhằm khắc phục cả tệ độc đoán, chuyên quyền lẫn tệ dựa dẫm, ỷ lại tập thể.
+
+### Câu 17: Theo Hồ Chí Minh (Giáo án Chương 4), đoàn kết trong Đảng là điều kiện để xây dựng:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Liên minh công – nông – trí đơn lẻ
+  - **B. Đoàn kết dân tộc** ✓
+  - C. Đoàn kết quốc tế
+  - D. Quân đội nhân dân
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích từ Giáo án CHUONG 4.1 (1).ppt (11/2025): sự đoàn kết, thống nhất trong Đảng là hạt nhân, điều kiện nền tảng để xây dựng khối đại đoàn kết toàn dân tộc.
+
+### Câu 18: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 4), “Nhà nước của nhân dân” tức là:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Dân làm chủ
+  - **B. Dân là chủ** ✓
+  - C. Dân có trách nhiệm xây dựng bảo vệ Nhà nước
+  - D. Dân tổ chức nên Nhà nước
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích từ Giáo án CHUONG 4.1 (1).ppt (11/2025): phân biệt hai khía cạnh kinh điển — “Nhà nước của nhân dân” khẳng định ĐỊA VỊ “Dân là chủ” (mọi quyền lực thuộc về nhân dân); còn “Nhà nước do nhân dân” nhấn mạnh hành động “Dân làm chủ”.
+
+### Câu 19: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 4), “Nhà nước do dân” còn có nghĩa là:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Nhà nước phục vụ lợi ích của nhân dân
+  - **B. Dân làm chủ** ✓
+  - C. Quyền lực trong Nhà nước thuộc về nhân dân
+  - D. Dân là chủ
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích từ Giáo án CHUONG 4.1 (1).ppt (11/2025): “Nhà nước do nhân dân” khẳng định quyền và nghĩa vụ hành động “Dân làm chủ” — nhân dân tổ chức, bầu cử, kiểm soát và xây dựng Nhà nước.
 
 ---
 

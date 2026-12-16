@@ -1,6 +1,6 @@
 # Cẩm Nang Kiến Thức Cần Nhớ & Mẹo Làm Bài Thi Tư Tưởng Hồ Chí Minh (SGU — Bản Chi Tiết)
 
-> Tổng hợp chuyên sâu theo **Giáo trình Bộ GD&ĐT (2021)**, trọn bộ **6 Sơ đồ tư duy SGU (Chương 1–6)** và phân tích thực chiến trên **21 mã đề (280 câu trắc nghiệm + 23 đề tự luận)**, đối chiếu trực tiếp từ ảnh đề thi chấm mực đỏ thật của giảng viên SGU.
+> Tổng hợp chuyên sâu theo **Giáo trình Bộ GD&ĐT (2021)**, trọn bộ **6 Sơ đồ tư duy SGU (Chương 1–6)** và phân tích thực chiến trên **23 mã đề (280 câu trắc nghiệm + 23 đề tự luận)**, đối chiếu trực tiếp từ ảnh đề thi chấm mực đỏ thật của giảng viên SGU.
 
 ## Mục lục nhanh
 

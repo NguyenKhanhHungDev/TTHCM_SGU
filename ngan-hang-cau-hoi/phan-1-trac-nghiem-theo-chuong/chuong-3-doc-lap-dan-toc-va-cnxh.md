@@ -1,6 +1,6 @@
 # Chương 3: Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội
 
-> **Thống kê:** 19 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 25 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -132,7 +132,25 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** Vai trò lãnh đạo của Đảng Cộng sản Việt Nam là điều kiện tiên quyết hàng đầu bảo đảm cách mạng giữ vững định hướng độc lập dân tộc gắn liền với CNXH.
 
-### Câu 15: Theo Hồ Chí Minh, mục tiêu về xã hội trong xây dựng chủ nghĩa xã hội ở Việt Nam là:
+### Câu 15: Chọn cụm từ thích hợp điền vào chỗ trống trong câu nói của Hồ Chí Minh: “...(1)... cho đồng bào tôi, ...(2)... cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu.”
+- *Nguồn xuất hiện:* TTHCM 315
+  - A. Giải phóng … hòa bình
+  - **B. Tự do … độc lập** ✓
+  - C. Hòa bình … phát triển
+  - D. Tự do … hòa bình
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích trực tiếp từ Giáo án CHƯƠNG 3.ppt (01/2026): “Tự do cho đồng bào tôi, độc lập cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu.”
+
+### Câu 16: Theo quan điểm Hồ Chí Minh (Giáo án Chương 3), độc lập dân tộc phải là nền độc lập:
+- *Nguồn xuất hiện:* TTHCM 316
+  - A. Chỉ có ý nghĩa danh nghĩa trên văn bản ngoại giao
+  - **B. Thật sự, hoàn toàn và triệt để** ✓
+  - C. Phụ thuộc kinh tế vào các nước lớn
+  - D. Chỉ dừng lại ở quyền tự trị hành chính
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích từ Giáo án CHƯƠNG 3.ppt (01/2026): Hồ Chí Minh khẳng định độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để trên mọi lĩnh vực chính trị, kinh tế, quân sự và ngoại giao.
+
+### Câu 17: Theo Hồ Chí Minh, mục tiêu về xã hội trong xây dựng chủ nghĩa xã hội ở Việt Nam là:
 - *Nguồn xuất hiện:* TTHCM 01 (GK)
   - **A. Dân chủ, công bằng, văn minh** ✓
   - B. Ấm no, tự do, hạnh phúc
@@ -141,7 +159,7 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** Trong 4 mục tiêu CNXH ở Việt Nam, mục tiêu về quan hệ xã hội là phải bảo đảm dân chủ, công bằng, văn minh.
 
-### Câu 16: Theo Hồ Chí Minh, khi nào thì sẽ dùng bạo lực cách mạng để chống lại bạo lực phản cách mạng của kẻ thù?
+### Câu 18: Theo Hồ Chí Minh, khi nào thì sẽ dùng bạo lực cách mạng để chống lại bạo lực phản cách mạng của kẻ thù?
 - *Nguồn xuất hiện:* TTHCM 02 (GK), TTHCM 04 (GK), TTHCM 07 (GK)
   - A. Khi kẻ thù sử dụng bạo lực
   - **B. Khi kẻ thù buộc chúng ta phải sử dụng bạo lực** ✓
@@ -150,7 +168,7 @@
 - **Đáp án đúng:** **B**
 - **Giải thích:** Hồ Chí Minh vốn yêu chuộng hòa bình, chỉ sử dụng bạo lực cách mạng "khi kẻ thù buộc chúng ta phải sử dụng bạo lực".
 
-### Câu 17: Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
+### Câu 19: Khó khăn lớn nhất của Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là:
 - *Nguồn xuất hiện:* TTHCM 03 (GK), TTHCM 06 (GK)
   - A. Bị chiến tranh tàn phá
   - B. Không trải qua chế độ tư bản chủ nghĩa
@@ -159,7 +177,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Lưu ý 2 biến thể câu hỏi SGU: khi hỏi "Khó khăn lớn nhất" chọn "Xuất phát từ một nước lạc hậu"; còn khi đề hỏi ngắn "Đặc điểm của Việt Nam trong thời kì quá độ lên CNXH là" (như bản Giải Đề E) thì nhiều lớp khoanh "Không trải qua chế độ tư bản chủ nghĩa" — cả hai đều là hai vế của câu kinh điển trong giáo trình.
 
-### Câu 18: Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
+### Câu 20: Theo Hồ Chí Minh, mục tiêu cuối cùng của việc giành độc lập dân tộc là:
 - *Nguồn xuất hiện:* TTHCM 03 (GK), TTHCM 07 (GK)
   - A. Mang lại tự do cho nhân dân
   - B. Mang lại quyền dân chủ
@@ -168,7 +186,7 @@
 - **Đáp án đúng:** **D**
 - **Giải thích:** Mục tiêu cao nhất, cuối cùng của việc giành độc lập dân tộc là mang lại cuộc sống ấm no, hạnh phúc cho nhân dân.
 
-### Câu 19: Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là:
+### Câu 21: Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là:
 - *Nguồn xuất hiện:* TTHCM 04 (GK)
   - A. Liên minh giai cấp công nhân, nông dân và tầng lớp trí thức
   - B. Những người yêu nước Việt Nam và những người yêu chuộng hòa bình trên thế giới
@@ -176,6 +194,42 @@
   - D. Quân đội nhân dân Việt Nam
 - **Đáp án đúng:** **C**
 - **Giải thích:** Cách mạng giải phóng dân tộc là sự nghiệp của toàn thể dân tộc Việt Nam (đại đoàn kết toàn dân), trong đó nòng cốt/nền tảng là liên minh công – nông (và trí thức).
+
+### Câu 22: Theo quan điểm Hồ Chí Minh (Giáo án Chương 3), độc lập, tự do là:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Quyền thiêng liêng bất khả xâm phạm** ✓
+  - B. Quyền tự trị cục bộ về hành chính
+  - C. Thành quả chỉ dành cho các nước lớn
+  - D. Mục tiêu tạm thời trong thời chiến
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích từ Giáo án CHƯƠNG 3.ppt (01/2026): nội dung thứ nhất về độc lập dân tộc là “Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc”.
+
+### Câu 23: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), mục tiêu về kinh tế của chủ nghĩa xã hội ở Việt Nam là:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - A. Có một nền kinh tế hiện đại, sức tăng trưởng cao tách rời chính trị
+  - **B. Nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị** ✓
+  - C. Phát triển mạnh mẽ khoa học – kỹ thuật đơn thuần
+  - D. Bảo đảm quyền làm chủ của nhân dân lao động
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích từ Giáo án CHƯƠNG 3.ppt (01/2026): mục tiêu về kinh tế của CNXH ở VN là xây dựng “nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị”.
+
+### Câu 24: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), nội dung xây dựng chủ nghĩa xã hội quan trọng nhất trong lĩnh vực chính trị là:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Giữ vững và phát huy vai trò lãnh đạo của Đảng** ✓
+  - B. Củng cố và mở rộng Mặt trận dân tộc thống nhất
+  - C. Đảm bảo quyền làm chủ của nhân dân tách rời sự lãnh đạo
+  - D. Đảm bảo vai trò quản lý hành chính đơn thuần của Nhà nước
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích từ Giáo án CHƯƠNG 3.ppt (01/2026): trong lĩnh vực chính trị, nội dung quan trọng nhất là giữ vững và phát huy vai trò lãnh đạo của Đảng Cộng sản Việt Nam.
+
+### Câu 25: Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), mâu thuẫn cơ bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là:
+- *Nguồn xuất hiện:* Ngân hàng Ôn trắc nghiệm SGU
+  - **A. Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế – xã hội quá thấp kém của nước ta** ✓
+  - B. Mâu thuẫn giữa yêu cầu cao của thời đại khoa học – công nghệ và trình độ dân trí của nước ta còn thấp
+  - C. Mâu thuẫn giữa nhu cầu phát triển cao của đất nước và trình độ dân trí thấp kém
+  - D. Mâu thuẫn giữa yêu cầu của khoa học – công nghệ với tăng trưởng kinh tế và công bằng xã hội
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHƯƠNG 3.ppt (01/2026): mâu thuẫn cơ bản của TKQĐ ở VN là giữa nhu cầu phát triển cao theo xu hướng tiến bộ và thực trạng kinh tế – xã hội quá thấp kém.
 
 ---
 

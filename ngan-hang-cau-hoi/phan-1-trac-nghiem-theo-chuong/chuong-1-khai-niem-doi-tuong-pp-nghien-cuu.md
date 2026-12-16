@@ -1,6 +1,6 @@
 # Chương 1: Khái niệm, Đối tượng, Phương pháp nghiên cứu và Ý nghĩa học tập môn TTHCM
 
-> **Thống kê:** 18 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 20 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 3 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -132,7 +132,25 @@
 - **Đáp án đúng:** **A**
 - **Giải thích:** SO DO CHUONG 1.pptx xác định rõ cơ sở PP luận nghiên cứu là Chủ nghĩa duy vật biện chứng (CNDVBC) và Chủ nghĩa duy vật lịch sử (CNDVLS).
 
-### Câu 15: Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức sử dụng từ khi nào?
+### Câu 15: “Khi nghiên cứu tư tưởng Hồ Chí Minh cần đứng trên lập trường giai cấp công nhân, đường lối của Đảng Cộng sản Việt Nam và phản ánh trung thực, khách quan tư tưởng Hồ Chí Minh.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào?
+- *Nguồn xuất hiện:* TTHCM 315
+  - **A. Thống nhất tính đảng và tính khoa học** ✓
+  - B. Thống nhất lý luận và thực tiễn
+  - C. Quan điểm lịch sử – cụ thể
+  - D. Quan điểm toàn diện và hệ thống
+- **Đáp án đúng:** **A**
+- **Giải thích:** Trích trực tiếp từ Giáo án CHUONG 1.ppt: đứng trên lập trường GCCN và đường lối Đảng (tính đảng) kết hợp phản ánh trung thực, khách quan (tính khoa học) là nguyên tắc Thống nhất tính đảng và tính khoa học.
+
+### Câu 16: “Khi xem xét sự vật, hiện tượng cần phải xem xét toàn bộ quá trình hình thành, phát sinh và phát triển của nó.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào?
+- *Nguồn xuất hiện:* TTHCM 316
+  - A. Thống nhất tính đảng và tính khoa học
+  - B. Thống nhất lý luận và thực tiễn
+  - **C. Quan điểm lịch sử – cụ thể** ✓
+  - D. Quan điểm kế thừa đơn thuần
+- **Đáp án đúng:** **C**
+- **Giải thích:** Trích trực tiếp từ Giáo án CHUONG 1.ppt: Quan điểm lịch sử – cụ thể đòi hỏi phải xem xét sự vật, hiện tượng trong toàn bộ quá trình hình thành, phát sinh, phát triển gắn với hoàn cảnh lịch sử cụ thể.
+
+### Câu 17: Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức sử dụng từ khi nào?
 - *Nguồn xuất hiện:* TTHCM 03 (GK), TTHCM 06 (GK)
   - A. Năm 1945
   - B. Năm 1986
@@ -141,7 +159,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Đảng ta chính thức sử dụng khái niệm Tư tưởng Hồ Chí Minh tại Đại hội đại biểu toàn quốc lần thứ VII năm 1991.
 
-### Câu 16: Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?
+### Câu 18: Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?
 - *Nguồn xuất hiện:* TTHCM 2024 (GK)
   - A. Độc lập dân tộc
   - B. Dân giàu, nước mạnh
@@ -150,7 +168,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Độc lập dân tộc gắn liền với chủ nghĩa xã hội là hạt nhân cốt lõi xuyên suốt toàn bộ hệ thống tư tưởng Hồ Chí Minh.
 
-### Câu 17: Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
+### Câu 19: Tầng 1 Bảo tàng Hồ Chí Minh – Chi nhánh Tp. Hồ Chí Minh (Bến Nhà Rồng) không có nội dung nào sau đây?
 - *Nguồn xuất hiện:* TTHCM 2024 (GK)
   - A. Xe ôtô hiệu Peugeot do Việt kiều Pháp gửi tặng năm 1964
   - B. Bác Hồ với miền Nam – miền Nam với Bác Hồ
@@ -159,7 +177,7 @@
 - **Đáp án đúng:** **C**
 - **Giải thích:** Theo cách đánh số tầng chính thức tại Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM (Bến Nhà Rồng), Tầng 1 (tầng trệt) gồm Phòng tưởng niệm Chủ tịch Hồ Chí Minh, trưng bày xe ôtô Peugeot 404 (1964) và chuyên đề "Bác Hồ với miền Nam – miền Nam với Bác Hồ"; còn nội dung "Hồ Chí Minh và học tập suốt đời" KHÔNG nằm ở Tầng 1 (đối chiếu đúng với bài chữa đề thật SGU tháng 11/2024).
 
-### Câu 18: Tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức xác định là nền tảng lí luận của Đảng vào năm nào?
+### Câu 20: Tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam chính thức xác định là nền tảng lí luận của Đảng vào năm nào?
 - *Nguồn xuất hiện:* TTHCM 07 (GK)
   - **A. Năm 1991** ✓
   - B. Năm 1986

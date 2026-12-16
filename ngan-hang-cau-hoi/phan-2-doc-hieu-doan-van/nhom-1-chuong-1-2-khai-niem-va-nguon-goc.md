@@ -1,6 +1,6 @@
 # Phần 2 — Bài đọc hiểu Nhóm 1: Khái niệm, Phương pháp luận, Cơ sở & Quá trình hình thành (Chương 1–2)
 
-> **Thống kê:** 15 bộ bài đọc hiểu (45 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
+> **Thống kê:** 17 bộ bài đọc hiểu (51 câu hỏi trắc nghiệm phân bậc Nhận biết – Thông hiểu – Vận dụng). *(Các đoạn trích giống nhau nhưng có biến thể bộ câu hỏi khác nhau trong các mã đề SGU đều được giữ lại đầy đủ.)*
 
 ---
 
@@ -377,6 +377,68 @@
 ---
 
 ## Bài đọc 13 (Chương 2)
+- *Xuất hiện trong mã đề:* TTHCM 315
+
+> Trong số đầu tiên của báo Người cùng khổ (Le Paria, 1922), lời chào mừng viết: “Trong lịch sử của quần chúng bản xứ các thuộc địa Pháp chưa có một tờ báo nào lập ra để kêu to sự thống khổ và sự nghèo nàn chung của họ, không phân biệt xứ sở và chủng tộc. Báo Người cùng khổ ra đời do sự thông cảm chung của các đồng chí ở Bắc Phi, Trung Phi và Tây Phi thuộc Pháp, ở Ma-đa-gát-xca, ở Đông Dương…”. Tiếp đó, tác phẩm Bản án chế độ thực dân Pháp (1925) gồm 12 chương không chỉ tố cáo tội ác của chủ nghĩa đế quốc Pháp đối với dân tộc Việt Nam và các thuộc địa khác mà còn nêu lên những luận điểm cơ bản về vấn đề dân tộc và vấn đề thuộc địa. (Theo Giáo án CHUONG 2.PPT SGU)
+
+### Câu 1 *(Mức: Nhận biết)*: Theo đoạn trích từ Giáo án Chương 2, tác phẩm “Bản án chế độ thực dân Pháp” (1925) của Nguyễn Ái Quốc gồm bao nhiêu chương?
+- A. 8 chương
+- B. 10 chương
+- **C. 12 chương** ✓
+- D. 15 chương
+- **Đáp án đúng:** **C**
+- **Giải thích:** Đoạn trích nêu rõ: Bản án chế độ thực dân Pháp gồm 12 chương, trong đó có nhiều bài từng đăng trên báo Le Paria (Người cùng khổ).
+
+### Câu 2 *(Mức: Thông hiểu)*: Thử thách chủ yếu nhất mà Hồ Chí Minh phải vượt qua trong giai đoạn 1930 – 1941 (tiếp sau giai đoạn viết các tác phẩm trên) là gì?
+- A. Bị đế quốc cầm tù
+- B. Đời sống khổ cực trong điều kiện hoạt động bí mật
+- **C. Quan điểm “tả khuynh” của Quốc tế Cộng sản thời kỳ đó** ✓
+- D. Bị bệnh hiểm nghèo
+- **Đáp án đúng:** **C**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 2.PPT: thử thách lớn nhất giai đoạn 1930–1941 là khuynh hướng giáo điều “tả khuynh” trong Quốc tế Cộng sản chưa đánh giá đúng đường lối đặt giải phóng dân tộc lên hàng đầu của Hồ Chí Minh.
+
+### Câu 3 *(Mức: Vận dụng)*: Sau 30 năm bôn ba hoạt động ở nước ngoài, Hồ Chí Minh chính thức về nước trực tiếp lãnh đạo cách mạng Việt Nam vào năm nào?
+- A. Năm 1940
+- **B. Năm 1941** ✓
+- C. Năm 1942
+- D. Năm 1943
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHUONG 2.PPT: ngày 28/1/1941 (từ 5/6/1911 đến 28/1/1941), Hồ Chí Minh về Pác Bó (Cao Bằng) trực tiếp lãnh đạo cách mạng Việt Nam.
+
+---
+
+## Bài đọc 14 (Chương 1)
+- *Xuất hiện trong mã đề:* TTHCM 316
+
+> Trong tác phẩm Sửa đổi lối làm việc và các bài giảng lý luận, Hồ Chí Minh diễn đạt rất mộc mạc: “Lý luận là đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc đấu tranh, xem xét, so sánh thật kỹ lưỡng làm thành kết luận. Rồi đem nó chứng minh trong thực tiễn. Đó chính là lý luận.” Người đồng thời nhấn mạnh mối quan hệ biện chứng không thể tách rời: “Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, dễ mắc bệnh chủ quan. Lý luận mà không liên hệ với thực tiễn là lý luận suông.” (Theo Giáo án CHUONG 1.ppt SGU)
+
+### Câu 1 *(Mức: Nhận biết)*: Theo định nghĩa mộc mạc của Hồ Chí Minh trong đoạn trích, bước kiểm chứng cuối cùng để hoàn thiện lý luận là gì?
+- **A. Đem lý luận đó chứng minh trong thực tiễn** ✓
+- B. Đem lý luận lưu trữ nguyên bản không thay đổi
+- C. Chỉ cần thảo luận trong phạm vi học thuật
+- D. So sánh với các giáo điều có sẵn từ nước ngoài
+- **Đáp án đúng:** **A**
+- **Giải thích:** Đoạn trích ghi rõ: tổng kết thực tế thành kết luận, “rồi đem nó chứng minh trong thực tiễn. Đó chính là lý luận.”
+
+### Câu 2 *(Mức: Thông hiểu)*: Nếu chỉ có thực tiễn mà thiếu lý luận hướng dẫn thì theo Hồ Chí Minh sẽ dẫn tới căn bệnh nào?
+- **A. Thực tiễn mù quáng, dễ mắc bệnh chủ quan** ✓
+- B. Bệnh lý luận suông
+- C. Bệnh giáo điều trích dẫn kinh viện
+- D. Bệnh cầu toàn chậm tiến độ
+- **Đáp án đúng:** **A**
+- **Giải thích:** Hồ Chí Minh phân biệt hai thái cực sai lầm: thiếu lý luận → “thực tiễn mù quáng, dễ mắc bệnh chủ quan”; xa rời thực tiễn → “lý luận suông”.
+
+### Câu 3 *(Mức: Vận dụng)*: Sinh viên vận dụng nguyên tắc thống nhất lý luận với thực tiễn trong học tập môn Tư tưởng Hồ Chí Minh đúng đắn nhất bằng cách nào?
+- A. Học thuộc lòng nguyên văn giáo trình để đối phó kỳ thi
+- **B. Nắm vững kiến thức cốt lõi gắn với phân tích các vấn đề thực tiễn xã hội và rèn luyện phong cách sống hằng ngày** ✓
+- C. Chỉ chú trọng kỹ năng thực hành, bỏ qua nền tảng lý luận chính trị
+- D. Chờ ra trường đi làm mới bắt đầu tìm hiểu thực tiễn
+- **Đáp án đúng:** **B**
+- **Giải thích:** Học đi đôi với hành: hiểu chắc lý luận kết hợp soi chiếu thực tiễn đời sống và chuyển hóa thành hành động rèn luyện cụ thể của sinh viên.
+
+---
+
+## Bài đọc 15 (Chương 2)
 - *Xuất hiện trong mã đề:* TTHCM 03 (GK), TTHCM 06 (GK)
 
 > Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.
@@ -407,7 +469,7 @@
 
 ---
 
-## Bài đọc 14 (Chương 1 & 2)
+## Bài đọc 16 (Chương 1 & 2)
 - *Xuất hiện trong mã đề:* TTHCM 06 (GK)
 
 > “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
@@ -438,7 +500,7 @@
 
 ---
 
-## Bài đọc 15 (Chương 2)
+## Bài đọc 17 (Chương 2)
 - *Xuất hiện trong mã đề:* TTHCM 07 (GK)
 
 > Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.

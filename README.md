@@ -21,8 +21,8 @@
   - Đổi đáp án: ô cũ tự động **khoanh tròn (`⊗`)** để hủy chọn.
   - Chọn lại ô đã hủy: **tô đen cả ô (`■`)**.
   - Đồng bộ hai chiều giữa bảng tô phiếu ở đầu trang và từng câu hỏi bên dưới.
-- **Bộ 21 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm (ưu tiên Cuối kỳ) & Trộn đề ngẫu nhiên:**
-  - **14 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
+- **Bộ 23 mã đề tích hợp sẵn + Thanh chuyển đề nhanh 1 chạm (ưu tiên Cuối kỳ) & Trộn đề ngẫu nhiên:**
+  - **16 Đề Cuối kỳ chuẩn SGU (60 phút — 6 câu P1 + 3 bài đọc P2 + 1 tự luận P3):**
     - *3 Đề thật SGU (ảnh chụp & PDF gốc):*
       - `TTHCM 102` — Đề thi thật HK1 2022–2023 SGU.
       - `TTHCM 101` — Khôi phục nguyên bản Mã đề 101 SGU (6 câu P1 gốc + 3 bài đọc gốc gồm CNXH, Khái niệm TTHCM, Chánh cương vắn tắt 1930 + tự luận gốc).
@@ -40,6 +40,9 @@
     - *2 Đề luyện mô phỏng · theo SĐTD Chương 1–6 (phủ kín 6 nhánh kiến thức trọng tâm trên Sơ đồ tư duy):*
       - `TTHCM 313` — Đề luyện mô phỏng theo SĐTD #1 (3 nhóm phương pháp nghiên cứu Ch.1, tinh hoa văn hóa phương Tây, 4 đặc trưng XH XHCN, nguyên tắc tập thể lãnh đạo–cá nhân phụ trách, 3 phương thức xây dựng đại đoàn kết, văn hóa phục vụ quần chúng nhân dân).
       - `TTHCM 314` — Đề luyện mô phỏng theo SĐTD #2 (Cơ sở PPL CNDVBC/CNDVLS, Giá trị TTHCM đối với CMVN & nhân loại, 3 điều kiện bảo đảm mối quan hệ ĐLDT & CNXH, Nhà nước hợp hiến hợp pháp & Đảng là đạo đức/văn minh, 3 phương thức xây dựng đại đoàn kết, mối quan hệ văn hóa–chính trị–kinh tế–xã hội).
+    - *2 Đề luyện mô phỏng · theo Giáo án SGU 2025–2026 (trích xuất từ 6 file bài giảng `.ppt` trong `giáo án TT HCM.rar`):*
+      - `TTHCM 315` — Theo Giáo án SGU 2025–2026 #1 (Tư tưởng *Thân dân* cụ Nguyễn Sinh Sắc, *Tự do… độc lập*, hình tượng CN Mác–Lênin *Trí khôn & Bàn chỉ nam*, Báo *Người cùng khổ* & 12 chương *Bản án CĐTD Pháp*, Mâu thuẫn cơ bản TKQĐ, Câu chuyện *Chiếc đồng hồ* 1954).
+      - `TTHCM 316` — Theo Giáo án SGU 2025–2026 #2 (Quan điểm lịch sử–cụ thể, tác động thời kỳ trước 1911, *Quốc hội* — cơ quan quyền lực cao nhất, lực lượng nòng cốt đoàn kết quốc tế, *“cán bộ tốt hay kém”*, định nghĩa *Lý luận*, phân biệt *Dân là chủ* vs *Dân làm chủ* & 8 chữ *“Đoàn kết toàn dân, phụng sự Tổ quốc”*).
   - **7 Đề Kiểm tra Giữa kỳ thật SGU (30 phút — 4 câu P1 + 2 bài đọc P2 + 1 tự luận P3):**
     - `TTHCM 01 (GK)` → `TTHCM 04 (GK)`, `TTHCM 2024 (GK)` (11/2024), `TTHCM 06 (GK)` (bản Studocu phổ biến nhất), và `TTHCM 07 (GK)` (tự luận Ưu điểm nguồn nhân lực).
   - **Trọn bộ tủ Tự luận từ 3 slide thảo luận Chương 1–6 (có nút đổi câu Tự luận trực tiếp ngay trên Phần 3):** Đủ toàn bộ các câu hỏi thảo luận giảng viên SGU kèm Rubric 2,5đ và bài viết mẫu ~220 từ (Tâm đắc nhất, Khách quan vs Chủ quan, Phẩm chất cá nhân, So sánh xây dựng CNXH, Đa đảng đối lập, Suy thoái đạo đức, Phòng chống tiêu cực, Nhà nước pháp quyền, Biển đảo, Sức mạnh dân tộc & quốc tế, UNESCO 1987, Thế hệ trẻ & Công dân toàn cầu, Văn hóa nền tảng/động lực, Nguồn nhân lực).
@@ -77,8 +80,8 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 .
 ├── index.html                         # Bố cục tờ đề thi A4 SGU và thanh điều khiển phòng thi
 ├── styles.css                         # Thiết kế giao diện giấy thi, mực bút xanh/đỏ, responsive & bản in A4
-├── exam-data.js                       # Ngân hàng 21 mã đề chuẩn SGU (14 CK + 7 GK) + kho tự luận Chương 1–6
-├── essay-grader-rules.js              # Bộ đáp án chấm tự động chuyên biệt riêng cho từng câu hỏi (23/23 đề Tự luận)
+├── exam-data.js                       # Ngân hàng 23 mã đề chuẩn SGU (16 CK + 7 GK) + kho tự luận Chương 1–6
+├── essay-grader-rules.js              # Bộ đáp án chấm tự động chuyên biệt riêng cho từng câu hỏi (25/25 đề Tự luận)
 ├── study-guide-data.js                # Dữ liệu Cẩm nang kiến thức cần nhớ 6 chương, 20 cặp bẫy & mẹo làm bài
 ├── app.js                             # Logic tô phiếu ×/⊗/■, đồng hồ, dạ quang, đếm từ, chấm điểm & cẩm nang ôn
 ├── Cau_truc_de_thi_cuoi_ky_TTHCM.md   # Tài liệu tổng hợp cấu trúc đề thi cuối kỳ TTHCM SGU
@@ -88,6 +91,6 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 │   ├── phan-1-trac-nghiem-theo-chuong/# 6 file trắc nghiệm + hỏi-đáp ôn nhanh (Chương 1 → Chương 6)
 │   ├── phan-2-doc-hieu-doan-van/      # 3 file bài đọc hiểu phân nhóm theo chương
 │   ├── phan-3-tu-luan-va-thao-luan/   # 6 file tự luận & slide thảo luận kèm Rubric + bài mẫu
-│   └── bo-de-thi-that-sgu/            # 2 file tổng hợp trọn bộ 14 đề Cuối kỳ & 7 đề Giữa kỳ chuẩn SGU
+│   └── bo-de-thi-that-sgu/            # 2 file tổng hợp trọn bộ 16 đề Cuối kỳ & 7 đề Giữa kỳ chuẩn SGU
 └── README.md
 ```
