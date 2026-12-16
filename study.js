@@ -1,49 +1,58 @@
 (() => {
   "use strict";
 
+  const STORAGE_KEY_SECTIONS = "sgu_tthcm_study_sections_v1";
   const STORAGE_KEY_CHECKLIST = "sgu_tthcm_study_checklist_v1";
   const STORAGE_KEY_FLASHCARDS = "sgu_tthcm_flashcards_known_v1";
-  const STORAGE_KEY_SECTIONS = "sgu_tthcm_study_sections_v1";
   const STORAGE_KEY_QUIZ = "sgu_tthcm_study_quiz_v1";
+  const STORAGE_KEY_READING = "sgu_tthcm_study_reading_v1";
+
   const GUIDE = window.TTHCM_STUDY_GUIDE;
   const EXAM_BANK = window.TTHCM_EXAM_BANK;
+  const ESSAY_RULES = window.TTHCM_ESSAY_RULES || [];
   if (!GUIDE) return;
 
   // =========================================================================
-  // STATE
+  // STATE (ONLY 3 CLEAN TOP-LEVEL TABS)
   // =========================================================================
-  let activeSection = "chapters"; // chapters | flashcards | quiz | tips | checklist
-  let chapterFilter = "ch1"; // Default 1 clean chapter at a time so user is never hit by a wall of text!
-  let fcView = "cards"; // cards | table (combines Flashcards + Traps cleanly)
-  let tipsView = "tips"; // tips | essay (combines Tips + Essay 250w cleanly)
+  let activeTab = "chapters"; // chapters | practice | progress
+  let chapterFilter = "ch1";
+  let practiceMode = "mcq"; // mcq | reading | essay | cards
   let searchQuery = "";
+
+  // Persisted mastery states
+  let sectionMastery = {};
   let checklistState = {};
   let knownCards = {};
-  let sectionMasteryState = {};
-  let quizProgress = {}; // qKey -> { selected: number, correct: boolean }
-  let toastTimer = null;
+  let quizProgress = {}; // qKey -> { selected, correct }
+  let readingProgress = {}; // `${pKey}-${qIdx}` -> { selected, correct }
 
-  // Flashcard state
-  let fcFilter = "all"; // all | Ch.1..Ch.6 | traps | unknown
-  let fcDeck = [];
-  let fcIndex = 0;
-  let fcFlipped = false;
-
-  // Chapter Quiz state
+  // Practice sub-states
   let quizFilter = "all"; // all | Ch.1..Ch.6 | wrong | unanswered
   let quizList = [];
   let quizIndex = 0;
   let quizLimit10 = false;
 
+  let readingFilter = "all"; // all | Ch.1..Ch.6
+  let readingList = [];
+  let readingIndex = 0;
+
+  let essayIndex = 0;
+  let essayDraft = "";
+  let essayResult = null;
+
+  let fcFilter = "all"; // all | unknown | traps | Ch.1..Ch.6
+  let fcDeck = [];
+  let fcIndex = 0;
+  let fcFlipped = false;
+
+  let toastTimer = null;
+
   const el = {
     searchInput: document.getElementById("study-page-search"),
-    printBtn: document.getElementById("study-print-btn"),
-    sectionHeader: document.getElementById("study-section-header"),
     mainContent: document.getElementById("study-main-content"),
-    progressPct: document.getElementById("sidebar-progress-pct"),
-    progressBar: document.getElementById("sidebar-progress-bar"),
-    progressMeta: document.getElementById("sidebar-progress-meta"),
-    rankBadge: document.getElementById("sidebar-rank-badge"),
+    topPct: document.getElementById("top-mastery-pct"),
+    topRank: document.getElementById("top-mastery-rank"),
     cheerToast: document.getElementById("study-cheer-toast"),
     cheerToastTitle: document.getElementById("cheer-toast-title"),
     cheerToastMsg: document.getElementById("cheer-toast-msg"),
@@ -51,7 +60,7 @@
   };
 
   // =========================================================================
-  // UTILITIES
+  // UTILITIES & PERSISTENCE
   // =========================================================================
   function escapeHtml(str) {
     return String(str || "")
@@ -78,362 +87,183 @@
     return out;
   }
 
+  function countWords(text) {
+    const cleaned = String(text || "").trim();
+    return cleaned ? cleaned.split(/\s+/).length : 0;
+  }
+
+  function readStorage(key) {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) || {} : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function writeStorage(key, val) {
+    try {
+      localStorage.setItem(key, JSON.stringify(val));
+    } catch {
+      // ignore
+    }
+  }
+
   function loadPersistence() {
-    try {
-      const rawC = localStorage.getItem(STORAGE_KEY_CHECKLIST);
-      if (rawC) checklistState = JSON.parse(rawC) || {};
-    } catch {
-      checklistState = {};
-    }
-    try {
-      const rawF = localStorage.getItem(STORAGE_KEY_FLASHCARDS);
-      if (rawF) knownCards = JSON.parse(rawF) || {};
-    } catch {
-      knownCards = {};
-    }
-    try {
-      const rawS = localStorage.getItem(STORAGE_KEY_SECTIONS);
-      if (rawS) sectionMasteryState = JSON.parse(rawS) || {};
-    } catch {
-      sectionMasteryState = {};
-    }
-    try {
-      const rawQ = localStorage.getItem(STORAGE_KEY_QUIZ);
-      if (rawQ) quizProgress = JSON.parse(rawQ) || {};
-    } catch {
-      quizProgress = {};
-    }
-  }
-
-  function saveChecklist() {
-    try {
-      localStorage.setItem(STORAGE_KEY_CHECKLIST, JSON.stringify(checklistState));
-    } catch {
-      // ignore
-    }
-  }
-
-  function saveKnownCards() {
-    try {
-      localStorage.setItem(STORAGE_KEY_FLASHCARDS, JSON.stringify(knownCards));
-    } catch {
-      // ignore
-    }
-  }
-
-  function saveSectionMastery() {
-    try {
-      localStorage.setItem(STORAGE_KEY_SECTIONS, JSON.stringify(sectionMasteryState));
-    } catch {
-      // ignore
-    }
-  }
-
-  function saveQuizProgress() {
-    try {
-      localStorage.setItem(STORAGE_KEY_QUIZ, JSON.stringify(quizProgress));
-    } catch {
-      // ignore
-    }
+    sectionMastery = readStorage(STORAGE_KEY_SECTIONS);
+    checklistState = readStorage(STORAGE_KEY_CHECKLIST);
+    knownCards = readStorage(STORAGE_KEY_FLASHCARDS);
+    quizProgress = readStorage(STORAGE_KEY_QUIZ);
+    readingProgress = readStorage(STORAGE_KEY_READING);
   }
 
   // =========================================================================
-  // BUILD DEDUPLICATED CHAPTER QUIZ BANK FROM EXAM_BANK (123 UNIQUE MCQS)
+  // DATA POOLS (123 MCQs, 34 Reading Passages, 25 Essays, 64 Flashcards)
   // =========================================================================
-  let cachedQuizPool = null;
-  function getAllQuizQuestions() {
-    if (cachedQuizPool) return cachedQuizPool;
-    if (!EXAM_BANK) {
-      cachedQuizPool = [];
-      return cachedQuizPool;
-    }
+  let cachedMcqs = null;
+  function getAllMcqs() {
+    if (cachedMcqs) return cachedMcqs;
+    if (!EXAM_BANK) return (cachedMcqs = []);
     const seen = new Set();
-    const pool = [];
-
-    function pushQuestion(q, fallbackOrigin) {
+    const list = [];
+    function pushQ(q, fallbackSrc) {
       if (!q || !q.question || !Array.isArray(q.options)) return;
       const norm = normalizeVi(q.question).replace(/\s+/g, " ").trim();
       if (!norm || seen.has(norm)) return;
       seen.add(norm);
       const m = String(q.chapter || "").match(/Chương\s*([1-6])/i);
-      const shortCh = m ? `Ch.${m[1]}` : "Khác";
-      pool.push({
-        key: q.id || `q-${pool.length}`,
-        chapter: shortCh,
+      list.push({
+        key: q.id || `mcq-${list.length}`,
+        chapter: m ? `Ch.${m[1]}` : "Khác",
         chapterFull: q.chapter || "TTHCM",
         question: q.question,
         options: q.options,
         correct: q.correct,
         explanation: q.explanation || "",
-        source: q.source || fallbackOrigin || "Kho câu hỏi TTHCM SGU",
+        source: q.source || fallbackSrc || "Kho SGU",
       });
     }
-
     (EXAM_BANK.exams || []).forEach((ex) => {
-      const label = `${ex.originBadge || (ex.origin === "real" ? "Đề thật SGU" : "Đề mô phỏng")} · ${ex.code}`;
-      (ex.part1 || []).forEach((q) => pushQuestion(q, label));
+      const src = `${ex.originBadge || (ex.origin === "real" ? "Đề thật SGU" : "Đề mô phỏng")} · ${ex.code}`;
+      (ex.part1 || []).forEach((q) => pushQ(q, src));
     });
-    (EXAM_BANK.extraPart1Pool || []).forEach((q) => {
-      pushQuestion(q, q.source || "Kho luyện bổ sung SGU");
-    });
-
-    cachedQuizPool = pool;
-    return cachedQuizPool;
+    (EXAM_BANK.extraPart1Pool || []).forEach((q) => pushQ(q, q.source || "Kho luyện SGU"));
+    return (cachedMcqs = list);
   }
 
-  function rebuildQuizList(shouldShuffle, limitCount) {
-    const all = getAllQuizQuestions();
+  let cachedReadings = null;
+  function getAllReadings() {
+    if (cachedReadings) return cachedReadings;
+    if (!EXAM_BANK) return (cachedReadings = []);
+    const seen = new Set();
+    const list = [];
+    (EXAM_BANK.exams || []).forEach((ex) => {
+      const src = `${ex.originBadge || (ex.origin === "real" ? "Đề thật SGU" : "Đề mô phỏng")} · ${ex.code}`;
+      (ex.part2 || []).forEach((g, idx) => {
+        const keyNorm = normalizeVi(String(g.passage || "").slice(0, 75)).trim();
+        if (!keyNorm || seen.has(keyNorm)) return;
+        seen.add(keyNorm);
+        const m = String(g.chapter || "").match(/Chương\s*([1-6])/i);
+        list.push({
+          key: `${ex.id}-r${idx}`,
+          chapter: m ? `Ch.${m[1]}` : "Khác",
+          chapterFull: g.chapter || "Đọc hiểu SGU",
+          passage: g.passage,
+          source: g.source || src,
+          questions: g.questions || [],
+        });
+      });
+    });
+    return (cachedReadings = list);
+  }
+
+  let cachedEssays = null;
+  function getAllEssays() {
+    if (cachedEssays) return cachedEssays;
+    if (!EXAM_BANK) return (cachedEssays = []);
+    const seen = new Set();
+    const list = [];
+    function pushEssay(p3, src) {
+      if (!p3 || !p3.prompt) return;
+      const key55 = p3.prompt.trim().slice(0, 55);
+      if (seen.has(key55)) return;
+      seen.add(key55);
+      const rule =
+        ESSAY_RULES.find((r) => r.key === key55) ||
+        ESSAY_RULES.find((r) => normalizeVi(p3.prompt).includes(normalizeVi(r.key).slice(0, 42))) ||
+        null;
+      list.push({
+        key: key55,
+        chapter: p3.chapter || "TTHCM",
+        prompt: p3.prompt,
+        sampleAnswer: p3.sampleAnswer || "",
+        source: p3.source || src || "Kho Tự luận SGU",
+        rule,
+      });
+    }
+    (EXAM_BANK.exams || []).forEach((ex) => {
+      if (ex.part3) pushEssay(ex.part3, `${ex.originBadge || "SGU"} · ${ex.code}`);
+    });
+    (EXAM_BANK.extraEssayPrompts || []).forEach((p) => pushEssay(p, p.source || "Slide SGU"));
+    return (cachedEssays = list);
+  }
+
+  function getAllFlashcards() {
+    const kwCards = (GUIDE.keywordTriggers || []).map((k, idx) => ({
+      id: `kw-${idx}`,
+      type: "Từ khóa",
+      chapter: k.chapter,
+      front: k.trigger,
+      back: k.target,
+    }));
+    const trapCards = (GUIDE.traps || []).map((t, idx) => ({
+      id: `trap-${idx}`,
+      type: "Cặp bẫy",
+      chapter: t.chapter.replace("Chương ", "Ch."),
+      front: `${t.pairA}  vs  ${t.pairB}`,
+      back: t.rule,
+    }));
+    return [...kwCards, ...trapCards];
+  }
+
+  function rebuildQuizList(shouldShuffle, limit10) {
     const q = normalizeVi(searchQuery.trim());
-    let list = all.filter((item) => {
-      const rec = quizProgress[item.key];
+    let list = getAllMcqs().filter((it) => {
+      const rec = quizProgress[it.key];
       if (quizFilter === "wrong" && (!rec || rec.correct)) return false;
       if (quizFilter === "unanswered" && rec) return false;
-      if (quizFilter.startsWith("Ch.") && item.chapter !== quizFilter) return false;
+      if (quizFilter.startsWith("Ch.") && it.chapter !== quizFilter) return false;
       if (q) {
-        return normalizeVi(
-          `${item.chapterFull} ${item.question} ${item.options.join(" ")} ${item.explanation}`
-        ).includes(q);
+        return normalizeVi(`${it.chapterFull} ${it.question} ${it.options.join(" ")} ${it.explanation}`).includes(q);
       }
       return true;
     });
     if (shouldShuffle) list = shuffleArray(list);
-    if (limitCount && list.length > limitCount) {
-      list = list.slice(0, limitCount);
-    }
+    if (limit10 && list.length > 10) list = list.slice(0, 10);
     quizList = list;
     quizIndex = 0;
   }
 
-  // =========================================================================
-  // MASTERY TIERS, COMPUTATION & ENCOURAGEMENT ENGINE
-  // =========================================================================
-  const MASTERY_TIERS = [
-    {
-      min: 0,
-      max: 0,
-      name: "Sẵn sàng xuất phát",
-      forecast: "Mục tiêu 9,0+",
-      tone: "neutral",
-      shortCheer: "Bắt đầu từ dấu tick đầu tiên — mỗi mục nắm vững là thêm điểm chắc tay!",
-      cheer:
-        "Hành trình chinh phục 9,0+ bắt đầu từ những bước nhỏ nhất! Hãy đọc Công thức nhớ 30 giây của Chương 1 rồi tick vào chuyên đề đầu tiên — bạn sẽ thấy mình học vào nhanh hơn tưởng tượng rất nhiều.",
-    },
-    {
-      min: 1,
-      max: 24,
-      name: "Khởi động rất tốt",
-      forecast: "Dự kiến ~6,0–6,5đ",
-      tone: "info",
-      shortCheer: "Bước mở đầu cực chuẩn! Cứ giữ đều nhịp tick từng mục nhỏ nhé.",
-      cheer:
-        "Bước khởi đầu rất tuyệt! Bạn đã vượt qua sức ì ban đầu rồi đấy. Cứ học chắc từng chuyên đề nhỏ — chỉ cần chạm mốc 25% là khung kiến thức cốt lõi bắt đầu nối thành hệ thống rõ ràng.",
-    },
-    {
-      min: 25,
-      max: 49,
-      name: "Đang vào guồng mạnh",
-      forecast: "Dự kiến ~7,0–7,5đ",
-      tone: "info",
-      shortCheer: "Đang lên tay rõ rệt! Cố thêm chút nữa để mở khóa mốc 50% (8+).",
-      cheer:
-        "Bạn đang vào guồng rất mượt! Phần lớn các câu nhận biết ở Phần 1 đã nằm trong tầm tay. Đẩy thêm một nhịp nữa sang mốc 50% là bạn chính thức bước vào vùng điểm 8+ vững vàng.",
-    },
-    {
-      min: 50,
-      max: 74,
-      name: "Vững nền tảng 8+",
-      forecast: "Dự kiến ~8,0–8,5đ",
-      tone: "good",
-      shortCheer: "Quá chắc tay! Hơn nửa chặng đường đã thuộc về bạn rồi!",
-      cheer:
-        "Tuyệt vời! Hơn nửa khối kiến thức trọng tâm đã nằm gọn trong đầu bạn. Lúc này bạn đủ sức làm mượt Phần 1 và hầu hết bài đọc Phần 2 — hãy chốt thêm các cặp bẫy & Tự luận để bứt phá lên 9,0+!",
-    },
-    {
-      min: 75,
-      max: 94,
-      name: "Tự tin chạm mốc 9,0+",
-      forecast: "Dự kiến ~9,0–9,25đ",
-      tone: "strong",
-      shortCheer: "Đỉnh quá! Bạn đang đứng ngay trong vùng điểm 9,0+ SGU rồi!",
-      cheer:
-        "Quá xuất sắc! Độ nắm vững của bạn đã ở đúng chuẩn mục tiêu 9,0+. Giờ chỉ cần rà nốt vài thẻ Flashcard còn sót và luyện bấm giờ 1–2 đề thật SGU trong Phòng thi A4 là cực kỳ yên tâm.",
-    },
-    {
-      min: 95,
-      max: 100,
-      name: "Bậc thầy TTHCM · 9,5–10đ",
-      forecast: "Sẵn sàng 9,5–10đ",
-      tone: "master",
-      shortCheer: "Xuất sắc tuyệt đối! Tự tin vào phòng thi và hái điểm 9–10 thôi!",
-      cheer:
-        "Thật sự nể phục sự kiên trì của bạn! Bạn đã phủ kín toàn bộ kiến thức 6 chương, 26 mục trọng tâm và bộ 64 Flashcard bẫy đề SGU. Giữ tinh thần thật thoải mái — điểm 9–10 đang chờ bạn!",
-    },
-  ];
-
-  function getTierForPct(pct) {
-    return (
-      MASTERY_TIERS.find((t) => pct >= t.min && pct <= t.max) ||
-      MASTERY_TIERS[MASTERY_TIERS.length - 1]
-    );
-  }
-
-  function computeMasteryStats() {
-    const chapterStats = (GUIDE.chapters || []).map((ch) => {
-      const items = (ch.sections || []).map((sec, idx) => {
-        const id = `${ch.id}-s${idx + 1}`;
-        return {
-          id,
-          heading: sec.heading,
-          done: Boolean(sectionMasteryState[id]),
-        };
-      });
-      const done = items.filter((it) => it.done).length;
-      const total = items.length;
-      return {
-        id: ch.id,
-        tag: ch.tag,
-        title: ch.title,
-        done,
-        total,
-        pct: total > 0 ? Math.round((done / total) * 100) : 0,
-        items,
-      };
+  function rebuildReadingList() {
+    const q = normalizeVi(searchQuery.trim());
+    readingList = getAllReadings().filter((r) => {
+      if (readingFilter.startsWith("Ch.") && r.chapter !== readingFilter) return false;
+      if (q) {
+        const qText = r.questions.map((x) => `${x.question} ${x.options.join(" ")}`).join(" ");
+        return normalizeVi(`${r.chapterFull} ${r.passage} ${qText}`).includes(q);
+      }
+      return true;
     });
-
-    const totalSections = chapterStats.reduce((sum, c) => sum + c.total, 0);
-    const doneSections = chapterStats.reduce((sum, c) => sum + c.done, 0);
-
-    const allChecklist = (GUIDE.checklistGroups || []).flatMap((g) => g.items);
-    const totalChecklist = allChecklist.length;
-    const doneChecklist = allChecklist.filter((it) => Boolean(checklistState[it.id])).length;
-
-    const allCards = getAllFlashcards();
-    const totalCards = allCards.length;
-    const knownCount = allCards.filter((c) => Boolean(knownCards[c.id])).length;
-
-    const secRatio = totalSections > 0 ? doneSections / totalSections : 0;
-    const chkRatio = totalChecklist > 0 ? doneChecklist / totalChecklist : 0;
-    const fcRatio = totalCards > 0 ? knownCount / totalCards : 0;
-
-    // Weighted mastery: 40% 6 Chapters + 35% 26 Checklist + 25% 64 Flashcards
-    const overallPct = Math.min(
-      100,
-      Math.round(secRatio * 40 + chkRatio * 35 + fcRatio * 25)
-    );
-
-    const tier = getTierForPct(overallPct);
-    const tierIdx = MASTERY_TIERS.indexOf(tier);
-    const nextTier = tierIdx < MASTERY_TIERS.length - 1 ? MASTERY_TIERS[tierIdx + 1] : null;
-    const pctToNext = nextTier ? Math.max(1, nextTier.min - overallPct) : 0;
-
-    const weakestChapter =
-      chapterStats
-        .filter((c) => c.done < c.total)
-        .sort((a, b) => a.pct - b.pct)[0] || null;
-
-    return {
-      chapterStats,
-      totalSections,
-      doneSections,
-      secPct: Math.round(secRatio * 100),
-      totalChecklist,
-      doneChecklist,
-      chkPct: Math.round(chkRatio * 100),
-      totalCards,
-      knownCount,
-      fcPct: Math.round(fcRatio * 100),
-      overallPct,
-      tier,
-      nextTier,
-      pctToNext,
-      weakestChapter,
-    };
-  }
-
-  function showCheerToast(title, message) {
-    if (!el.cheerToast) return;
-    el.cheerToastTitle.textContent = title;
-    el.cheerToastMsg.textContent = message;
-    el.cheerToast.hidden = false;
-    if (toastTimer) clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => {
-      el.cheerToast.hidden = true;
-    }, 4500);
-  }
-
-  function checkAndCelebrate(prevStats, nextStats, context) {
-    if (nextStats.overallPct <= prevStats.overallPct) return;
-
-    if (prevStats.overallPct === 0 && nextStats.overallPct > 0) {
-      showCheerToast(
-        "Khởi đầu quá chuẩn!",
-        "Bạn vừa ghi dấu tick đầu tiên — giữ nhịp này là điểm 9,0+ hoàn toàn trong tầm tay!"
-      );
-      return;
-    }
-
-    if (nextStats.tier.name !== prevStats.tier.name) {
-      showCheerToast(
-        `Lên hạng mới: ${nextStats.tier.name} (${nextStats.overallPct}%)`,
-        `${nextStats.tier.forecast} — ${nextStats.tier.shortCheer}`
-      );
-      return;
-    }
-
-    if (context && context.completedChapterTag) {
-      showCheerToast(
-        `Hoàn thành trọn ${context.completedChapterTag}!`,
-        `Tuyệt vời! Bạn đã nắm vững toàn bộ chuyên đề của ${context.completedChapterTag} — tiếp tục phát huy nhé!`
-      );
-      return;
-    }
-
-    if (context && context.completedGroupTitle) {
-      showCheerToast(
-        "Chốt trọn 1 chặng ôn tập!",
-        `Bạn vừa hoàn thành ${context.completedGroupTitle}. Cực kỳ chắc tay!`
-      );
-    }
-  }
-
-  // =========================================================================
-  // BUILD FLASHCARD DECK (42 Keyword Triggers + 22 SGU Trap Pairs = 64 Cards)
-  // =========================================================================
-  function getAllFlashcards() {
-    const kwCards = (GUIDE.keywordTriggers || []).map((k, idx) => ({
-      id: `kw-${idx}`,
-      type: "Từ khóa chốt nhanh",
-      chapter: k.chapter,
-      front: k.trigger,
-      hint: "Nhìn thấy từ khóa này trên đề SGU → chốt ngay đáp án nào?",
-      back: k.target,
-    }));
-
-    const trapCards = (GUIDE.traps || []).map((t, idx) => {
-      const shortChap = t.chapter.replace("Chương ", "Ch.");
-      return {
-        id: `trap-${idx}`,
-        type: "Cặp hay bẫy SGU",
-        chapter: shortChap,
-        front: `Phân biệt: ${t.pairA}  vs  ${t.pairB}`,
-        hint: "Đề SGU rất hay tráo chữ hai khái niệm này — điểm khác nhau cốt lõi là gì?",
-        back: t.rule,
-      };
-    });
-
-    return [...kwCards, ...trapCards];
+    readingIndex = 0;
   }
 
   function rebuildFlashcardDeck(shouldShuffle) {
-    const all = getAllFlashcards();
     const q = normalizeVi(searchQuery.trim());
-    let list = all.filter((card) => {
-      if (fcFilter === "traps" && card.type !== "Cặp hay bẫy SGU") return false;
-      if (fcFilter === "unknown" && knownCards[card.id]) return false;
-      if (fcFilter.startsWith("Ch.") && card.chapter !== fcFilter) return false;
-      if (q) {
-        return normalizeVi(`${card.chapter} ${card.type} ${card.front} ${card.back}`).includes(q);
-      }
+    let list = getAllFlashcards().filter((c) => {
+      if (fcFilter === "traps" && c.type !== "Cặp bẫy") return false;
+      if (fcFilter === "unknown" && knownCards[c.id]) return false;
+      if (fcFilter.startsWith("Ch.") && c.chapter !== fcFilter) return false;
+      if (q) return normalizeVi(`${c.chapter} ${c.front} ${c.back}`).includes(q);
       return true;
     });
     if (shouldShuffle) list = shuffleArray(list);
@@ -443,29 +273,238 @@
   }
 
   // =========================================================================
-  // SIDEBAR PROGRESS & NAVIGATION
+  // MASTERY & ENCOURAGEMENT ENGINE
   // =========================================================================
-  function updateProgressWidgets() {
-    const stats = computeMasteryStats();
+  const MASTERY_TIERS = [
+    {
+      min: 0,
+      max: 0,
+      name: "Sẵn sàng",
+      forecast: "Mục tiêu 9,0+",
+      tone: "neutral",
+      cheer: "Bắt đầu từ dấu tick đầu tiên hoặc làm thử 5 câu trắc nghiệm — bạn sẽ thấy vào guồng cực nhanh!",
+    },
+    {
+      min: 1,
+      max: 24,
+      name: "Khởi động tốt",
+      forecast: "Dự kiến ~6,0–6,5đ",
+      tone: "info",
+      cheer: "Khởi đầu rất chuẩn! Cứ giữ nhịp học từng chương rồi luyện ngay câu hỏi chương đó nhé.",
+    },
+    {
+      min: 25,
+      max: 49,
+      name: "Đang vào guồng",
+      forecast: "Dự kiến ~7,0–7,5đ",
+      tone: "info",
+      cheer: "Tiến bộ rõ rệt! Đẩy thêm một chút nữa qua mốc 50% là nền tảng điểm 8+ cực vững.",
+    },
+    {
+      min: 50,
+      max: 74,
+      name: "Vững nền 8+",
+      forecast: "Dự kiến ~8,0–8,5đ",
+      tone: "good",
+      cheer: "Tuyệt vời! Bạn đã nắm hơn nửa chặng đường — luyện thêm bài đọc hiểu & câu sai để bứt lên 9,0+!",
+    },
+    {
+      min: 75,
+      max: 94,
+      name: "Tự tin 9,0+",
+      forecast: "Dự kiến ~9,0–9,25đ",
+      tone: "strong",
+      cheer: "Quá đỉnh! Bạn đang ở đúng vùng 9,0+ rồi — vào Phòng thi A4 bấm giờ thử sức ngay thôi!",
+    },
+    {
+      min: 95,
+      max: 100,
+      name: "Sẵn sàng 9,5–10đ",
+      forecast: "Đỉnh cao SGU",
+      tone: "master",
+      cheer: "Xuất sắc tuyệt đối! Bạn đã phủ kín kiến thức, câu hỏi luyện tập và bẫy đề SGU. Tự tin hái 9–10 nhé!",
+    },
+  ];
 
-    el.progressPct.textContent = `${stats.overallPct}%`;
-    el.progressBar.style.width = `${stats.overallPct}%`;
-    el.progressMeta.textContent = `${stats.doneSections}/${stats.totalSections} bài · ${stats.doneChecklist}/${stats.totalChecklist} mục · ${stats.knownCount}/${stats.totalCards} thẻ`;
+  function computeMasteryStats() {
+    const chapterStats = (GUIDE.chapters || []).map((ch) => {
+      const items = (ch.sections || []).map((sec, idx) => {
+        const id = `${ch.id}-s${idx + 1}`;
+        return { id, heading: sec.heading, done: Boolean(sectionMastery[id]) };
+      });
+      const done = items.filter((it) => it.done).length;
+      return {
+        id: ch.id,
+        tag: ch.tag,
+        title: ch.title,
+        done,
+        total: items.length,
+        pct: items.length > 0 ? Math.round((done / items.length) * 100) : 0,
+        items,
+      };
+    });
 
-    if (el.rankBadge) {
-      el.rankBadge.textContent = stats.tier.name;
-      el.rankBadge.className = `study-rank-badge study-rank-badge--${stats.tier.tone}`;
+    const totalSections = chapterStats.reduce((s, c) => s + c.total, 0);
+    const doneSections = chapterStats.reduce((s, c) => s + c.done, 0);
+
+    const allChecklist = (GUIDE.checklistGroups || []).flatMap((g) => g.items);
+    const totalChecklist = allChecklist.length;
+    const doneChecklist = allChecklist.filter((it) => Boolean(checklistState[it.id])).length;
+
+    const allMcqs = getAllMcqs();
+    const correctMcqs = allMcqs.filter((q) => quizProgress[q.key] && quizProgress[q.key].correct).length;
+
+    const allCards = getAllFlashcards();
+    const knownCount = allCards.filter((c) => Boolean(knownCards[c.id])).length;
+
+    // Balanced mastery: 40% 6 Chapters + 30% Quiz Correct + 15% Checklist + 15% Flashcards
+    const secRatio = totalSections > 0 ? doneSections / totalSections : 0;
+    const mcqRatio = allMcqs.length > 0 ? correctMcqs / allMcqs.length : 0;
+    const chkRatio = totalChecklist > 0 ? doneChecklist / totalChecklist : 0;
+    const fcRatio = allCards.length > 0 ? knownCount / allCards.length : 0;
+
+    const overallPct = Math.min(
+      100,
+      Math.round(secRatio * 40 + mcqRatio * 30 + chkRatio * 15 + fcRatio * 15)
+    );
+
+    const tier =
+      MASTERY_TIERS.find((t) => overallPct >= t.min && overallPct <= t.max) ||
+      MASTERY_TIERS[MASTERY_TIERS.length - 1];
+    const tIdx = MASTERY_TIERS.indexOf(tier);
+    const nextTier = tIdx < MASTERY_TIERS.length - 1 ? MASTERY_TIERS[tIdx + 1] : null;
+    const weakestChapter = chapterStats.filter((c) => c.done < c.total).sort((a, b) => a.pct - b.pct)[0] || null;
+
+    return {
+      chapterStats,
+      totalSections,
+      doneSections,
+      secPct: Math.round(secRatio * 100),
+      totalMcqs: allMcqs.length,
+      correctMcqs,
+      mcqPct: Math.round(mcqRatio * 100),
+      totalChecklist,
+      doneChecklist,
+      chkPct: Math.round(chkRatio * 100),
+      totalCards: allCards.length,
+      knownCount,
+      fcPct: Math.round(fcRatio * 100),
+      overallPct,
+      tier,
+      nextTier,
+      pctToNext: nextTier ? Math.max(1, nextTier.min - overallPct) : 0,
+      weakestChapter,
+    };
+  }
+
+  function showToast(title, msg) {
+    if (!el.cheerToast) return;
+    el.cheerToastTitle.textContent = title;
+    el.cheerToastMsg.textContent = msg;
+    el.cheerToast.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.cheerToast.hidden = true;
+    }, 4000);
+  }
+
+  function checkCelebrate(prev, next, extra) {
+    if (next.overallPct <= prev.overallPct) return;
+    if (prev.overallPct === 0 && next.overallPct > 0) {
+      showToast("Khởi đầu quá chuẩn!", "Cứ giữ nhịp này — từng bước nhỏ sẽ đưa bạn tới mốc 9,0+!");
+      return;
+    }
+    if (next.tier.name !== prev.tier.name) {
+      showToast(`Lên hạng: ${next.tier.name} (${next.overallPct}%)`, next.tier.cheer);
+      return;
+    }
+    if (extra && extra.chapterDone) {
+      showToast(`Hoàn thành trọn ${extra.chapterDone}!`, "Quá chắc tay — thử làm vài câu trắc nghiệm chương này ngay nhé!");
     }
   }
 
-  const SECTION_META = {
-    chapters: { title: "Kiến thức cốt lõi (6 chương)" },
-    flashcards: { title: "Flashcard & Bảng bẫy SGU" },
-    quiz: { title: "Luyện trắc nghiệm theo chương (123 câu)" },
-    tips: { title: "Mẹo gỡ bí & Tự luận 250 từ" },
-    checklist: { title: "Checklist nắm vững & Động lực 9,0+" },
-  };
+  // =========================================================================
+  // QUICK ESSAY PRACTICE GRADER (USES QUESTION-SPECIFIC RULES FROM essay-grader-rules.js)
+  // =========================================================================
+  function gradePracticeEssay(essayObj, text) {
+    const words = countWords(text);
+    const norm = normalizeVi(text);
+    const rule = essayObj.rule;
+    const isOneParagraph = text.trim().split(/\n\s*\n/).filter(Boolean).length <= 1;
 
+    if (words < 20) {
+      return {
+        score: 0,
+        words,
+        summary: "Bài viết quá ngắn (dưới 20 từ). Hãy viết đủ ít nhất ~150–250 từ thành 1 đoạn văn liền mạch.",
+        subResults: [],
+      };
+    }
+
+    let ideaHits = 0;
+    const subResults = [];
+    if (rule && Array.isArray(rule.subIdeas)) {
+      rule.subIdeas.forEach((sub) => {
+        const groups = sub.anyGroups || [];
+        let hitGroups = 0;
+        groups.forEach((grp) => {
+          if (grp.some((p) => norm.includes(p))) hitGroups += 1;
+        });
+        const status =
+          groups.length > 0 && hitGroups === groups.length
+            ? "hit"
+            : hitGroups > 0
+              ? "partial"
+              : "missing";
+        if (status === "hit") ideaHits += 1;
+        else if (status === "partial") ideaHits += 0.5;
+        subResults.push({ label: sub.label, status });
+      });
+    }
+
+    const totalIdeas = subResults.length || 3;
+    const ideaRatio = ideaHits / totalIdeas;
+    const hasTopicCore =
+      !rule || !rule.topicCore || rule.topicCore.some((p) => norm.includes(p));
+    const wrongStanceHit =
+      rule && Array.isArray(rule.wrongStance)
+        ? rule.wrongStance.some((p) => norm.includes(p))
+        : false;
+    const hasPersonal = [
+      "sinh vien",
+      "ban than",
+      "the he tre",
+      "hoc tap",
+      "ren luyen",
+      "hanh dong",
+    ].some((p) => norm.includes(p));
+
+    let score = 0;
+    if (wrongStanceHit) {
+      score = 0.5;
+    } else if (!hasTopicCore || ideaHits === 0) {
+      score = 0.25;
+    } else {
+      score = ideaRatio * 1.5 + (hasPersonal ? 0.5 : 0.15) + (words >= 150 && words <= 265 && isOneParagraph ? 0.5 : 0.2);
+      if (words > 265) score -= 0.25;
+      if (!isOneParagraph) score -= 0.25;
+    }
+    score = Math.max(0, Math.min(2.5, Math.round(score * 4) / 4));
+
+    const summary = wrongStanceHit
+      ? "Cảnh báo sai lập trường tư tưởng Hồ Chí Minh (bị khống chế tối đa 0,50đ)."
+      : !hasTopicCore
+        ? "Bài viết chưa chạm đúng từ khóa trọng tâm của đề."
+        : score >= 2.25
+          ? "Rất tốt! Đủ ý trọng tâm, có liên hệ sinh viên và đúng khuôn khổ ~250 từ."
+          : "Đã có hướng đúng — hãy bổ sung thêm các ý còn thiếu bên dưới để chạm 2,25–2,50đ.";
+
+    return { score, words, isOneParagraph, hasPersonal, summary, subResults };
+  }
+
+  // =========================================================================
+  // RENDER HELPERS
+  // =========================================================================
   function renderTableHtml(tbl) {
     if (!tbl) return "";
     return `
@@ -498,309 +537,496 @@
     `;
   }
 
-  // =========================================================================
-  // RENDER ACTIVE STUDY SECTION
-  // =========================================================================
-  function renderSection() {
-    updateProgressWidgets();
+  function updateHeaderMastery() {
+    const stats = computeMasteryStats();
+    if (el.topPct) el.topPct.textContent = `${stats.overallPct}%`;
+    if (el.topRank) el.topRank.textContent = stats.tier.name;
+  }
 
-    document.querySelectorAll("[data-study-section]").forEach((btn) => {
-      const active = btn.getAttribute("data-study-section") === activeSection;
-      btn.classList.toggle("study-nav-btn--active", active);
-      btn.setAttribute("aria-current", active ? "true" : "false");
+  // =========================================================================
+  // MAIN RENDER (3 CLEAN TABS)
+  // =========================================================================
+  function render() {
+    updateHeaderMastery();
+
+    document.querySelectorAll(".study-main-tab").forEach((btn) => {
+      const active = btn.getAttribute("data-study-tab") === activeTab;
+      btn.classList.toggle("study-main-tab--active", active);
+      btn.setAttribute("aria-selected", String(active));
     });
-
-    const meta = SECTION_META[activeSection] || SECTION_META.chapters;
-    el.sectionHeader.innerHTML = `<h2 class="study-canvas__title">${escapeHtml(meta.title)}</h2>`;
 
     const q = normalizeVi(searchQuery.trim());
 
     // -----------------------------------------------------------------------
-    // 01. CHAPTERS (1 CLEAN CHAPTER AT A TIME + COLLAPSIBLE ACCORDIONS)
+    // TAB 1: HỌC 6 CHƯƠNG
     // -----------------------------------------------------------------------
-    if (activeSection === "chapters") {
+    if (activeTab === "chapters") {
       const pillsHtml = `
         <div class="guide-subbar">
-          <div class="guide-chapter-pills" role="group" aria-label="Chọn chương học">
+          <div class="guide-chapter-pills">
             ${GUIDE.chapters
               .map((ch) => {
-                const sDone = ch.sections.filter((_, i) => Boolean(sectionMasteryState[`${ch.id}-s${i + 1}`])).length;
-                const isAll = sDone === ch.sections.length && ch.sections.length > 0;
+                const done = ch.sections.filter((_, i) => Boolean(sectionMastery[`${ch.id}-s${i + 1}`])).length;
+                const full = done === ch.sections.length && ch.sections.length > 0;
                 return `
-                  <button type="button" class="guide-pill ${chapterFilter === ch.id && !q ? "guide-pill--active" : ""}" data-guide-ch="${ch.id}">
-                    ${isAll ? "✓ " : ""}${escapeHtml(ch.tag)}
+                  <button type="button" class="guide-pill ${chapterFilter === ch.id && !q ? "guide-pill--active" : ""}" data-ch="${ch.id}">
+                    ${full ? "✓ " : ""}${escapeHtml(ch.tag)}
                   </button>
                 `;
               })
               .join("")}
-            <button type="button" class="guide-pill ${chapterFilter === "all" && !q ? "guide-pill--active" : ""}" data-guide-ch="all">
-              Xem cả 6 chương
-            </button>
           </div>
           <div class="guide-expand-controls">
-            <button type="button" class="text-link-btn" data-guide-expand="open">Mở hết mục</button>
+            <button type="button" class="text-link-btn" data-expand="open">Mở hết</button>
             <span class="guide-sep">·</span>
-            <button type="button" class="text-link-btn" data-guide-expand="close">Thu gọn</button>
+            <button type="button" class="text-link-btn" data-expand="close">Thu gọn</button>
           </div>
         </div>
       `;
 
-      const filtered = GUIDE.chapters.filter((ch) => {
-        if (!q && chapterFilter !== "all" && ch.id !== chapterFilter) return false;
-        if (!q) return true;
-        const secText = ch.sections
-          .map((sec) => {
-            const pText = (sec.points || []).map((p) => `${p.term} ${p.detail}`).join(" ");
-            const tText = sec.table
-              ? `${sec.table.caption || ""} ${sec.table.headers.join(" ")} ${sec.table.rows.map((r) => r.join(" ")).join(" ")}`
-              : "";
-            return `${sec.heading} ${pText} ${tText}`;
-          })
-          .join(" ");
-        return normalizeVi(
+      const chaptersToShow = GUIDE.chapters.filter((ch) => {
+        if (!q) return ch.id === chapterFilter;
+        const blob = normalizeVi(
           [
             ch.tag,
             ch.title,
             ch.memoryHook || "",
-            ch.weightNote,
-            ch.watchOut,
+            ch.watchOut || "",
             ...(ch.examAnchors || []),
-            ...ch.milestones,
-            secText,
+            ...ch.sections.map((s) => `${s.heading} ${(s.points || []).map((p) => `${p.term} ${p.detail}`).join(" ")}`),
           ].join(" ")
-        ).includes(q);
+        );
+        return blob.includes(q);
       });
 
-      if (filtered.length === 0) {
+      if (chaptersToShow.length === 0) {
         el.mainContent.innerHTML =
-          pillsHtml +
-          `<div class="guide-empty">Không tìm thấy mục kiến thức nào khớp với “${escapeHtml(searchQuery)}”. Thử tìm ở mục Từ khóa &amp; Bẫy hoặc Luyện trắc nghiệm.</div>`;
+          pillsHtml + `<div class="guide-empty">Không tìm thấy nội dung khớp với “${escapeHtml(searchQuery)}”.</div>`;
         return;
       }
 
-      const cardsHtml = filtered
+      const cardsHtml = chaptersToShow
         .map((ch) => {
-          const chIndex = GUIDE.chapters.findIndex((c) => c.id === ch.id);
-          const nextCh = chIndex >= 0 && chIndex < GUIDE.chapters.length - 1 ? GUIDE.chapters[chIndex + 1] : null;
-          const secTotal = ch.sections.length;
-          const secDone = ch.sections.filter((_, sIdx) => Boolean(sectionMasteryState[`${ch.id}-s${sIdx + 1}`])).length;
-          const chAllDone = secTotal > 0 && secDone === secTotal;
-          return `
-          <article class="guide-chapter-card">
-            <div class="guide-chapter-card__head">
-              <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
-              <h3 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h3>
-              <span class="chapter-mastery-pill ${chAllDone ? "chapter-mastery-pill--done" : secDone > 0 ? "chapter-mastery-pill--partial" : ""}">
-                ${chAllDone ? `✓ ${secDone}/${secTotal}` : `${secDone}/${secTotal}`}
-              </span>
-            </div>
+          const idx = GUIDE.chapters.findIndex((c) => c.id === ch.id);
+          const nextCh = idx >= 0 && idx < GUIDE.chapters.length - 1 ? GUIDE.chapters[idx + 1] : null;
+          const shortCh = ch.tag.replace("Chương ", "Ch.");
+          const chTraps = (GUIDE.traps || []).filter((t) => t.chapter === ch.tag);
+          const secDone = ch.sections.filter((_, i) => Boolean(sectionMastery[`${ch.id}-s${i + 1}`])).length;
+          const allDone = secDone === ch.sections.length && ch.sections.length > 0;
 
-            <div class="guide-chapter-body">
+          return `
+            <article class="study-chapter-clean">
+              <div class="guide-chapter-card__head">
+                <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
+                <h2 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h2>
+                <span class="chapter-mastery-pill ${allDone ? "chapter-mastery-pill--done" : secDone > 0 ? "chapter-mastery-pill--partial" : ""}">
+                  ${allDone ? `✓ Đã vững (${secDone}/${ch.sections.length})` : `${secDone}/${ch.sections.length} mục`}
+                </span>
+              </div>
+
               ${
                 ch.memoryHook
                   ? `
                 <div class="guide-memory-hook">
-                  <div class="guide-memory-hook__title">Tóm gọn nhớ nhanh trong 30 giây</div>
+                  <div class="guide-memory-hook__title">Nhớ nhanh ${escapeHtml(ch.tag)} trong 30 giây</div>
                   <div class="guide-memory-hook__text">${escapeHtml(ch.memoryHook)}</div>
                 </div>
               `
                   : ""
               }
 
-              ${ch.sections
-                .map((sec, sIdx) => {
-                  const secId = `${ch.id}-s${sIdx + 1}`;
-                  const secChecked = Boolean(sectionMasteryState[secId]);
-                  const openByDefault = sIdx === 0 || Boolean(q);
-                  return `
-                  <details class="study-acc ${secChecked ? "study-acc--mastered" : ""}" ${openByDefault ? "open" : ""}>
-                    <summary class="study-acc__summary">
-                      <span class="study-acc__title">${escapeHtml(sec.heading)}</span>
-                      <label class="sec-mastery-toggle ${secChecked ? "sec-mastery-toggle--done" : ""}" onclick="event.stopPropagation()">
-                        <input type="checkbox" data-sec-mastery="${secId}" data-sec-chapter="${ch.id}" ${secChecked ? "checked" : ""} />
-                        <span>${secChecked ? "✓ Đã vững" : "Tick đã vững"}</span>
-                      </label>
-                    </summary>
-                    <div class="study-acc__body">
-                      ${
-                        sec.points && sec.points.length > 0
-                          ? `
-                          <ul class="guide-anchor-list">
-                            ${sec.points
+              <div class="guide-chapter-body">
+                ${ch.sections
+                  .map((sec, sIdx) => {
+                    const secId = `${ch.id}-s${sIdx + 1}`;
+                    const checked = Boolean(sectionMastery[secId]);
+                    return `
+                      <details class="study-acc ${checked ? "study-acc--mastered" : ""}" ${sIdx === 0 || Boolean(q) ? "open" : ""}>
+                        <summary class="study-acc__summary">
+                          <span class="study-acc__title">${escapeHtml(sec.heading)}</span>
+                          <label class="sec-mastery-toggle ${checked ? "sec-mastery-toggle--done" : ""}" onclick="event.stopPropagation()">
+                            <input type="checkbox" data-sec-mastery="${secId}" data-sec-chapter="${ch.id}" ${checked ? "checked" : ""} />
+                            <span>${checked ? "✓ Đã vững" : "Tick đã vững"}</span>
+                          </label>
+                        </summary>
+                        <div class="study-acc__body">
+                          ${
+                            sec.points && sec.points.length
+                              ? `<ul class="guide-anchor-list">
+                                  ${sec.points
+                                    .map(
+                                      (p) =>
+                                        `<li><strong>${escapeHtml(p.term)}:</strong> <span>${escapeHtml(p.detail).replace(/\n/g, "<br />")}</span></li>`
+                                    )
+                                    .join("")}
+                                </ul>`
+                              : ""
+                          }
+                          ${renderTableHtml(sec.table)}
+                        </div>
+                      </details>
+                    `;
+                  })
+                  .join("")}
+
+                <details class="study-extra-details" ${q ? "open" : ""}>
+                  <summary>Bẫy hay ra &amp; Chi tiết đinh của ${escapeHtml(ch.tag)} (${chTraps.length} cặp bẫy)</summary>
+                  <div class="guide-chapter-body">
+                    ${
+                      chTraps.length
+                        ? `<ul class="guide-anchor-list">
+                            ${chTraps
                               .map(
-                                (item) => `
-                                <li>
-                                  <strong>${escapeHtml(item.term)}:</strong>
-                                  <span>${escapeHtml(item.detail).replace(/\n/g, "<br />")}</span>
-                                </li>
-                              `
+                                (t) =>
+                                  `<li><strong>${escapeHtml(t.pairA)} vs ${escapeHtml(t.pairB)}:</strong> ${escapeHtml(t.rule)}</li>`
                               )
                               .join("")}
-                          </ul>
-                        `
-                          : ""
-                      }
-                      ${renderTableHtml(sec.table)}
-                    </div>
-                  </details>
-                `;
-                })
-                .join("")}
-
-              <details class="study-extra-details" ${q ? "open" : ""}>
-                <summary>Chi tiết đinh hay ra đề SGU, Mốc năm &amp; Cảnh báo bẫy (${escapeHtml(ch.tag)})</summary>
-                <div class="guide-chapter-body">
-                  ${
-                    ch.examAnchors && ch.examAnchors.length > 0
-                      ? `
-                    <div class="guide-exam-anchors">
-                      <div class="guide-exam-anchors__title">Chi tiết đinh hay ra trực tiếp</div>
-                      <ul class="guide-exam-anchors__list">
-                        ${ch.examAnchors.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
-                      </ul>
-                    </div>
-                  `
-                      : ""
-                  }
-
-                  <div class="guide-milestones">
-                    <span class="guide-milestones__label">Mốc năm &amp; tác phẩm:</span>
-                    <div class="guide-milestones__chips">
-                      ${ch.milestones.map((m) => `<span class="guide-milestone-chip">${escapeHtml(m)}</span>`).join("")}
-                    </div>
+                          </ul>`
+                        : ""
+                    }
+                    ${
+                      ch.examAnchors && ch.examAnchors.length
+                        ? `<div class="guide-exam-anchors">
+                            <div class="guide-exam-anchors__title">Chi tiết đinh hay ra trực tiếp</div>
+                            <ul class="guide-exam-anchors__list">${ch.examAnchors.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>
+                          </div>`
+                        : ""
+                    }
+                    <div class="guide-watchout"><strong>Lưu ý:</strong> ${escapeHtml(ch.watchOut)}</div>
                   </div>
+                </details>
 
-                  <div class="guide-watchout">
-                    <strong>Cảnh báo bẫy SGU:</strong> ${escapeHtml(ch.watchOut)}
-                  </div>
-                </div>
-              </details>
-
-              <div class="chapter-complete-bar">
-                <button
-                  type="button"
-                  class="tool-btn ${chAllDone ? "fc-known-btn--active" : ""}"
-                  data-toggle-chapter-all="${ch.id}"
-                >
-                  ${chAllDone ? `✓ Đã nắm trọn ${escapeHtml(ch.tag)}` : `Tick nắm trọn ${escapeHtml(ch.tag)}`}
-                </button>
-                <div class="guide-expand-controls">
-                  <button type="button" class="tool-btn" data-quiz-chapter="${escapeHtml(ch.tag.replace("Chương ", "Ch."))}">
-                    Luyện câu hỏi ${escapeHtml(ch.tag)}
+                <div class="chapter-complete-bar">
+                  <button type="button" class="tool-btn ${allDone ? "fc-known-btn--active" : ""}" data-toggle-ch-all="${ch.id}">
+                    ${allDone ? `✓ Đã nắm trọn ${escapeHtml(ch.tag)}` : `Tick nắm trọn ${escapeHtml(ch.tag)}`}
                   </button>
-                  ${
-                    nextCh && chapterFilter !== "all"
-                      ? `<button type="button" class="primary-btn" data-guide-ch="${nextCh.id}">Sang ${escapeHtml(nextCh.tag)} →</button>`
-                      : ""
-                  }
+                  <div class="guide-expand-controls">
+                    <button type="button" class="primary-btn" data-practice-ch="${shortCh}">
+                      Luyện câu hỏi ${escapeHtml(ch.tag)} →
+                    </button>
+                    ${
+                      nextCh
+                        ? `<button type="button" class="tool-btn" data-ch="${nextCh.id}">Sang ${escapeHtml(nextCh.tag)}</button>`
+                        : ""
+                    }
+                  </div>
                 </div>
               </div>
-            </div>
-          </article>
-        `;
+            </article>
+          `;
         })
         .join("");
 
-      el.mainContent.innerHTML =
-        pillsHtml + `<div class="guide-chapter-grid">${cardsHtml}</div>`;
+      el.mainContent.innerHTML = pillsHtml + cardsHtml;
       return;
     }
 
     // -----------------------------------------------------------------------
-    // 02. FLASHCARDS + QUICK TRAPS/KEYWORDS TABLE (COMBINED CLEAN TOGGLE)
+    // TAB 2: LUYỆN CÂU HỎI (TRẮC NGHIỆM 123 · ĐỌC HIỂU 34 · TỰ LUẬN 25 · THẺ 64)
     // -----------------------------------------------------------------------
-    if (activeSection === "flashcards") {
-      const modeSwitchHtml = `
+    if (activeTab === "practice") {
+      const modeBar = `
         <div class="subview-switch" role="tablist">
-          <button type="button" class="subview-switch__btn ${fcView === "cards" ? "subview-switch__btn--active" : ""}" data-fc-view="cards">
-            Lật thẻ Flashcard (64)
+          <button type="button" class="subview-switch__btn ${practiceMode === "mcq" ? "subview-switch__btn--active" : ""}" data-pmode="mcq">
+            Trắc nghiệm (${getAllMcqs().length})
           </button>
-          <button type="button" class="subview-switch__btn ${fcView === "table" ? "subview-switch__btn--active" : ""}" data-fc-view="table">
-            Bảng tra nhanh (42 từ khóa &amp; 22 bẫy)
+          <button type="button" class="subview-switch__btn ${practiceMode === "reading" ? "subview-switch__btn--active" : ""}" data-pmode="reading">
+            Đọc hiểu (${getAllReadings().length} bài)
+          </button>
+          <button type="button" class="subview-switch__btn ${practiceMode === "essay" ? "subview-switch__btn--active" : ""}" data-pmode="essay">
+            Viết Tự luận (${getAllEssays().length} đề)
+          </button>
+          <button type="button" class="subview-switch__btn ${practiceMode === "cards" ? "subview-switch__btn--active" : ""}" data-pmode="cards">
+            Lật thẻ nhanh (64)
           </button>
         </div>
       `;
 
-      if (fcView === "table") {
-        const kwFiltered = (GUIDE.keywordTriggers || []).filter(
-          (k) => !q || normalizeVi(`${k.chapter} ${k.trigger} ${k.target}`).includes(q)
-        );
-        const trapsFiltered = (GUIDE.traps || []).filter(
-          (t) => !q || normalizeVi(`${t.chapter} ${t.pairA} ${t.pairB} ${t.rule}`).includes(q)
-        );
+      // 2A. MCQ PRACTICE
+      if (practiceMode === "mcq") {
+        const all = getAllMcqs();
+        const done = all.filter((x) => Boolean(quizProgress[x.key])).length;
+        const ok = all.filter((x) => quizProgress[x.key] && quizProgress[x.key].correct).length;
+        const wrong = done - ok;
 
-        if (kwFiltered.length === 0 && trapsFiltered.length === 0) {
-          el.mainContent.innerHTML =
-            modeSwitchHtml +
-            `<div class="guide-empty">Không tìm thấy từ khóa hoặc cặp bẫy nào khớp với “${escapeHtml(searchQuery)}”.</div>`;
-          return;
-        }
+        const filters = [
+          { id: "all", label: `Tất cả (${all.length})` },
+          { id: "unanswered", label: `Chưa làm (${all.length - done})` },
+          { id: "wrong", label: `Làm sai (${wrong})` },
+          { id: "Ch.1", label: "Ch.1" },
+          { id: "Ch.2", label: "Ch.2" },
+          { id: "Ch.3", label: "Ch.3" },
+          { id: "Ch.4", label: "Ch.4" },
+          { id: "Ch.5", label: "Ch.5" },
+          { id: "Ch.6", label: "Ch.6" },
+        ];
 
-        el.mainContent.innerHTML = `
-          ${modeSwitchHtml}
-          ${
-            trapsFiltered.length > 0
-              ? `
-            <h3 class="guide-subhead">${trapsFiltered.length} Cặp khái niệm hay bẫy nhất đề SGU</h3>
-            <div class="trap-table-wrap guide-block-gap">
-              <table class="trap-table">
-                <thead>
-                  <tr>
-                    <th>Chương</th>
-                    <th>Cặp hay nhầm</th>
-                    <th>Chốt phân biệt nhanh</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${trapsFiltered
-                    .map(
-                      (t) => `
-                      <tr>
-                        <td class="trap-table__ch">${escapeHtml(t.chapter)}</td>
-                        <td class="trap-table__pair">
-                          <span class="trap-chip trap-chip--a">${escapeHtml(t.pairA)}</span>
-                          <span class="trap-vs">vs</span>
-                          <span class="trap-chip trap-chip--b">${escapeHtml(t.pairB)}</span>
-                        </td>
-                        <td class="trap-table__rule">${escapeHtml(t.rule)}</td>
-                      </tr>
-                    `
-                    )
-                    .join("")}
-                </tbody>
-              </table>
+        const topBar = `
+          ${modeBar}
+          <div class="practice-mini-bar">
+            <span>Đã đúng <strong>${ok}/${all.length}</strong> câu${wrong > 0 ? ` · <em>${wrong} câu sai</em>` : ""}</span>
+            <div class="guide-expand-controls">
+              <button type="button" class="tool-btn" data-qact="drill10">Ôn nhanh 10 câu</button>
+              <button type="button" class="text-link-btn" data-qact="shuffle">Trộn</button>
+              <span class="guide-sep">·</span>
+              <button type="button" class="text-link-btn" data-qact="reset">Làm lại</button>
             </div>
-          `
-              : ""
-          }
-          ${
-            kwFiltered.length > 0
-              ? `
-            <h3 class="guide-subhead">${kwFiltered.length} Từ khóa nhìn là khoanh</h3>
-            <div class="kw-grid">
-              ${kwFiltered
+          </div>
+          <div class="guide-subbar">
+            <div class="guide-chapter-pills">
+              ${filters
                 .map(
-                  (k) => `
-                  <div class="kw-card">
-                    <div class="kw-card__top">
-                      <span class="kw-card__ch">${escapeHtml(k.chapter)}</span>
-                      <strong class="kw-card__trigger">${escapeHtml(k.trigger)}</strong>
-                    </div>
-                    <div class="kw-card__arrow" aria-hidden="true">→</div>
-                    <div class="kw-card__target">${escapeHtml(k.target)}</div>
-                  </div>
-                `
+                  (f) =>
+                    `<button type="button" class="guide-pill ${quizFilter === f.id && !quizLimit10 ? "guide-pill--active" : ""}" data-qfilter="${f.id}">${escapeHtml(f.label)}</button>`
                 )
                 .join("")}
             </div>
-          `
-              : ""
-          }
+          </div>
+        `;
+
+        if (quizList.length === 0) {
+          el.mainContent.innerHTML =
+            topBar + `<div class="guide-empty">Không có câu hỏi nào trong bộ lọc này${quizFilter === "wrong" ? " — tuyệt vời, chưa có câu sai!" : "."}</div>`;
+          return;
+        }
+        if (quizIndex >= quizList.length) quizIndex = 0;
+        const item = quizList[quizIndex];
+        const rec = quizProgress[item.key];
+        const letters = ["A", "B", "C", "D"];
+
+        el.mainContent.innerHTML = `
+          ${topBar}
+          <article class="quiz-card">
+            <div class="quiz-card__meta">
+              <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " · Ôn nhanh" : ""}</span>
+              <div class="fc-tags">
+                <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
+                <span class="auto-chip">${escapeHtml(item.source)}</span>
+              </div>
+            </div>
+
+            <h3 class="quiz-card__stem">${escapeHtml(item.question)}</h3>
+
+            <div class="quiz-options">
+              ${item.options
+                .map((opt, idx) => {
+                  let cls = "quiz-opt";
+                  if (rec) {
+                    if (idx === item.correct) cls += " quiz-opt--correct";
+                    else if (idx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
+                  }
+                  return `
+                    <button type="button" class="${cls}" data-qpick="${idx}" ${rec ? "disabled" : ""}>
+                      <span class="quiz-opt__letter">${letters[idx]}</span>
+                      <span class="quiz-opt__text">${escapeHtml(opt)}</span>
+                    </button>
+                  `;
+                })
+                .join("")}
+            </div>
+
+            ${
+              rec
+                ? `
+                <div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                  <div class="quiz-feedback__head">
+                    <strong>${rec.correct ? "✓ Chính xác!" : `✗ Sai — Đáp án đúng là ${letters[item.correct]}`}</strong>
+                    <button type="button" class="text-link-btn" data-qact="retry">Làm lại câu này</button>
+                  </div>
+                  ${item.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(item.explanation)}</p>` : ""}
+                </div>
+              `
+                : ""
+            }
+
+            <div class="fc-controls">
+              <button type="button" class="tool-btn" data-qact="prev">← Câu trước</button>
+              <button type="button" class="primary-btn" data-qact="next">Câu tiếp theo →</button>
+            </div>
+          </article>
         `;
         return;
       }
 
-      const filters = [
+      // 2B. READING PASSAGES PRACTICE (34 PASSAGES · PART 2 SGU)
+      if (practiceMode === "reading") {
+        const filters = ["all", "Ch.1", "Ch.2", "Ch.3", "Ch.4", "Ch.5", "Ch.6"];
+        const topBar = `
+          ${modeBar}
+          <div class="guide-subbar">
+            <div class="guide-chapter-pills">
+              ${filters
+                .map(
+                  (f) =>
+                    `<button type="button" class="guide-pill ${readingFilter === f ? "guide-pill--active" : ""}" data-rfilter="${f}">${f === "all" ? `Tất cả (${getAllReadings().length} bài)` : f}</button>`
+                )
+                .join("")}
+            </div>
+            <button type="button" class="text-link-btn" data-ract="reset">Làm lại bài đọc</button>
+          </div>
+        `;
+
+        if (readingList.length === 0) {
+          el.mainContent.innerHTML = topBar + `<div class="guide-empty">Không có bài đọc nào khớp bộ lọc này.</div>`;
+          return;
+        }
+        if (readingIndex >= readingList.length) readingIndex = 0;
+        const r = readingList[readingIndex];
+        const letters = ["A", "B", "C", "D"];
+
+        el.mainContent.innerHTML = `
+          ${topBar}
+          <article class="quiz-card">
+            <div class="quiz-card__meta">
+              <span class="fc-counter">Bài đọc <strong>${readingIndex + 1}</strong> / ${readingList.length}</span>
+              <div class="fc-tags">
+                <span class="guide-chapter-badge">${escapeHtml(r.chapterFull)}</span>
+                <span class="auto-chip">${escapeHtml(r.source)}</span>
+              </div>
+            </div>
+
+            <blockquote class="practice-passage">${escapeHtml(r.passage)}</blockquote>
+
+            <div class="practice-reading-qs">
+              ${r.questions
+                .map((rq, qi) => {
+                  const rKey = `${r.key}-${qi}`;
+                  const rec = readingProgress[rKey];
+                  return `
+                    <div class="practice-rq">
+                      <div class="practice-rq__head">
+                        <strong>Câu ${qi + 1}:</strong> ${escapeHtml(rq.question)}
+                      </div>
+                      <div class="quiz-options">
+                        ${(rq.options || [])
+                          .map((opt, oi) => {
+                            let cls = "quiz-opt";
+                            if (rec) {
+                              if (oi === rq.correct) cls += " quiz-opt--correct";
+                              else if (oi === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
+                            }
+                            return `
+                              <button type="button" class="${cls}" data-rpick="${qi}:${oi}" ${rec ? "disabled" : ""}>
+                                <span class="quiz-opt__letter">${letters[oi]}</span>
+                                <span class="quiz-opt__text">${escapeHtml(opt)}</span>
+                              </button>
+                            `;
+                          })
+                          .join("")}
+                      </div>
+                      ${
+                        rec
+                          ? `<div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                              <strong>${rec.correct ? "✓ Chính xác!" : `✗ Đáp án đúng: ${letters[rq.correct]}`}</strong>
+                              ${rq.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(rq.explanation)}</p>` : ""}
+                            </div>`
+                          : ""
+                      }
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>
+
+            <div class="fc-controls">
+              <button type="button" class="tool-btn" data-ract="prev">← Bài trước</button>
+              <button type="button" class="primary-btn" data-ract="next">Bài đọc tiếp theo →</button>
+            </div>
+          </article>
+        `;
+        return;
+      }
+
+      // 2C. ESSAY 250-WORD PRACTICE (25 PROMPTS WITH INSTANT 9+ GRADER)
+      if (practiceMode === "essay") {
+        const essays = getAllEssays();
+        if (essayIndex >= essays.length) essayIndex = 0;
+        const cur = essays[essayIndex];
+        const wCount = countWords(essayDraft);
+
+        el.mainContent.innerHTML = `
+          ${modeBar}
+          <article class="quiz-card">
+            <div class="quiz-card__meta">
+              <span class="fc-counter">Đề Tự luận <strong>${essayIndex + 1}</strong> / ${essays.length}</span>
+              <div class="guide-expand-controls">
+                <span class="guide-chapter-badge">${escapeHtml(cur.chapter)}</span>
+                <button type="button" class="text-link-btn" data-eact="random">Đổi đề ngẫu nhiên</button>
+              </div>
+            </div>
+
+            <div class="practice-essay-prompt">${escapeHtml(cur.prompt)}</div>
+
+            <div class="practice-essay-formula">
+              <strong>Khung ăn trọn 2,5đ (1 đoạn văn ≤ 250 từ):</strong>
+              1. Khẳng định mở đoạn (~35 từ) → 2. Trình bày 2–3 ý chính + 1 trích dẫn HCM (~140 từ) → 3. Liên hệ bản thân sinh viên &amp; chốt (~65 từ).
+            </div>
+
+            <div class="practice-essay-editor">
+              <textarea
+                id="practice-essay-input"
+                class="practice-essay-textarea"
+                rows="8"
+                placeholder="Gõ đoạn văn luyện tập của bạn tại đây (mục tiêu 180–250 từ, viết liền 1 đoạn)..."
+              >${escapeHtml(essayDraft)}</textarea>
+              <div class="practice-essay-bar">
+                <span class="fc-counter" id="practice-word-counter"><strong>${wCount}</strong> / 250 từ</span>
+                <div class="guide-expand-controls">
+                  <button type="button" class="tool-btn" data-eact="clear">Xóa nháp</button>
+                  <button type="button" class="primary-btn" data-eact="grade">Chấm thử ngay (9+)</button>
+                </div>
+              </div>
+            </div>
+
+            ${
+              essayResult
+                ? `
+                <div class="quiz-feedback ${essayResult.score >= 2.0 ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                  <div class="quiz-feedback__head">
+                    <strong>Điểm chấm thử: ${essayResult.score.toFixed(2).replace(".", ",")} / 2,50 điểm (${essayResult.words} từ)</strong>
+                  </div>
+                  <p class="quiz-feedback__exp">${escapeHtml(essayResult.summary)}</p>
+                  ${
+                    essayResult.subResults.length
+                      ? `<div class="practice-subideas">
+                          ${essayResult.subResults
+                            .map(
+                              (s) =>
+                                `<span class="auto-chip ${s.status === "hit" ? "auto-chip--ok" : s.status === "partial" ? "auto-chip--warn" : "auto-chip--err"}">
+                                  ${s.status === "hit" ? "✓" : s.status === "partial" ? "~" : "✗"} ${escapeHtml(s.label)}
+                                </span>`
+                            )
+                            .join("")}
+                        </div>`
+                      : ""
+                  }
+                </div>
+              `
+                : ""
+            }
+
+            ${
+              cur.sampleAnswer
+                ? `
+                <details class="study-extra-details">
+                  <summary>Xem bài mẫu tham khảo (~220–240 từ)</summary>
+                  <p class="quiz-feedback__exp">${escapeHtml(cur.sampleAnswer)}</p>
+                </details>
+              `
+                : ""
+            }
+
+            <div class="fc-controls">
+              <button type="button" class="tool-btn" data-eact="prev">← Đề trước</button>
+              <button type="button" class="primary-btn" data-eact="next">Đề tiếp theo →</button>
+            </div>
+          </article>
+        `;
+        return;
+      }
+
+      // 2D. FLASHCARDS (64 CARDS)
+      const fcFilters = [
         { id: "all", label: "Tất cả (64)" },
         { id: "unknown", label: "Chưa thuộc" },
         { id: "traps", label: "22 Bẫy" },
@@ -811,42 +1037,35 @@
         { id: "Ch.5", label: "Ch.5" },
         { id: "Ch.6", label: "Ch.6" },
       ];
-
-      const toolbarHtml = `
-        ${modeSwitchHtml}
+      const fcBar = `
+        ${modeBar}
         <div class="guide-subbar">
           <div class="guide-chapter-pills">
-            ${filters
+            ${fcFilters
               .map(
-                (f) => `
-                <button type="button" class="guide-pill ${fcFilter === f.id ? "guide-pill--active" : ""}" data-fc-filter="${f.id}">
-                  ${escapeHtml(f.label)}
-                </button>
-              `
+                (f) =>
+                  `<button type="button" class="guide-pill ${fcFilter === f.id ? "guide-pill--active" : ""}" data-fcfilter="${f.id}">${escapeHtml(f.label)}</button>`
               )
               .join("")}
           </div>
           <div class="guide-expand-controls">
-            <button type="button" class="text-link-btn" data-fc-action="shuffle">Trộn thẻ</button>
+            <button type="button" class="text-link-btn" data-fcact="shuffle">Trộn thẻ</button>
             <span class="guide-sep">·</span>
-            <button type="button" class="text-link-btn" data-fc-action="reset">Đặt lại</button>
+            <button type="button" class="text-link-btn" data-fcact="reset">Đặt lại</button>
           </div>
         </div>
       `;
 
       if (fcDeck.length === 0) {
-        el.mainContent.innerHTML =
-          toolbarHtml +
-          `<div class="guide-empty">Bạn đã thuộc hết thẻ trong bộ lọc này! Bấm “Tất cả (64)” hoặc “Đặt lại” để ôn lại.</div>`;
+        el.mainContent.innerHTML = fcBar + `<div class="guide-empty">Bạn đã thuộc hết thẻ trong bộ lọc này!</div>`;
         return;
       }
-
       if (fcIndex >= fcDeck.length) fcIndex = 0;
       const card = fcDeck[fcIndex];
       const isKnown = Boolean(knownCards[card.id]);
 
       el.mainContent.innerHTML = `
-        ${toolbarHtml}
+        ${fcBar}
         <div class="fc-stage">
           <div class="fc-meta">
             <span class="fc-counter">Thẻ <strong>${fcIndex + 1}</strong> / ${fcDeck.length}</span>
@@ -856,21 +1075,17 @@
             </div>
           </div>
 
-          <button type="button" class="fc-card ${fcFlipped ? "fc-card--flipped" : ""}" data-fc-action="flip" aria-pressed="${fcFlipped}">
-            <div class="fc-card__face-label">
-              ${fcFlipped ? "ĐÁP ÁN CHUẨN SGU" : "BẤM HOẶC NHẤN SPACE ĐỂ LẬT"}
-            </div>
-            <div class="fc-card__content">
-              ${fcFlipped ? escapeHtml(card.back) : escapeHtml(card.front)}
-            </div>
+          <button type="button" class="fc-card ${fcFlipped ? "fc-card--flipped" : ""}" data-fcact="flip">
+            <div class="fc-card__face-label">${fcFlipped ? "ĐÁP ÁN CHUẨN SGU" : "BẤM HOẶC NHẤN SPACE ĐỂ LẬT"}</div>
+            <div class="fc-card__content">${fcFlipped ? escapeHtml(card.back) : escapeHtml(card.front)}</div>
           </button>
 
           <div class="fc-controls">
-            <button type="button" class="tool-btn" data-fc-action="prev">← Trước</button>
-            <button type="button" class="tool-btn ${isKnown ? "fc-known-btn--active" : ""}" data-fc-action="toggle-known">
+            <button type="button" class="tool-btn" data-fcact="prev">← Trước</button>
+            <button type="button" class="tool-btn ${isKnown ? "fc-known-btn--active" : ""}" data-fcact="known">
               ${isKnown ? "✓ Đã thuộc" : "Đánh dấu Đã thuộc"}
             </button>
-            <button type="button" class="primary-btn" data-fc-action="next">Tiếp →</button>
+            <button type="button" class="primary-btn" data-fcact="next">Tiếp →</button>
           </div>
         </div>
       `;
@@ -878,444 +1093,66 @@
     }
 
     // -----------------------------------------------------------------------
-    // 03. CHAPTER-BY-CHAPTER INSTANT QUIZ TRAINER (123 UNIQUE MCQS)
-    // -----------------------------------------------------------------------
-    if (activeSection === "quiz") {
-      const allQuiz = getAllQuizQuestions();
-      const answeredCount = allQuiz.filter((it) => Boolean(quizProgress[it.key])).length;
-      const correctCount = allQuiz.filter((it) => quizProgress[it.key] && quizProgress[it.key].correct).length;
-      const wrongCount = answeredCount - correctCount;
-      const accPct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
-
-      const filters = [
-        { id: "all", label: `Tất cả (${allQuiz.length})` },
-        { id: "unanswered", label: `Chưa làm (${allQuiz.length - answeredCount})` },
-        { id: "wrong", label: `Câu làm sai (${wrongCount})` },
-        { id: "Ch.1", label: "Ch.1" },
-        { id: "Ch.2", label: "Ch.2" },
-        { id: "Ch.3", label: "Ch.3" },
-        { id: "Ch.4", label: "Ch.4" },
-        { id: "Ch.5", label: "Ch.5" },
-        { id: "Ch.6", label: "Ch.6" },
-      ];
-
-      const statsBarHtml = `
-        <div class="quiz-stats-strip">
-          <div class="quiz-stat-box">
-            <span>Đã luyện</span>
-            <strong>${answeredCount}/${allQuiz.length} câu</strong>
-          </div>
-          <div class="quiz-stat-box quiz-stat-box--ok">
-            <span>Trả lời đúng</span>
-            <strong>${correctCount} câu (${accPct}%)</strong>
-          </div>
-          <div class="quiz-stat-box quiz-stat-box--err">
-            <span>Cần xem lại</span>
-            <strong>${wrongCount} câu</strong>
-          </div>
-          <div class="quiz-stat-actions">
-            <button type="button" class="tool-btn" data-quiz-action="drill10">Ôn nhanh 10 câu ngẫu nhiên</button>
-            <button type="button" class="text-link-btn" data-quiz-action="reset">Làm lại từ đầu</button>
-          </div>
-        </div>
-      `;
-
-      const filterBarHtml = `
-        <div class="guide-subbar">
-          <div class="guide-chapter-pills">
-            ${filters
-              .map(
-                (f) => `
-                <button type="button" class="guide-pill ${quizFilter === f.id && !quizLimit10 ? "guide-pill--active" : ""}" data-quiz-filter="${f.id}">
-                  ${escapeHtml(f.label)}
-                </button>
-              `
-              )
-              .join("")}
-          </div>
-          <div class="guide-expand-controls">
-            <button type="button" class="text-link-btn" data-quiz-action="shuffle">Trộn thứ tự câu</button>
-          </div>
-        </div>
-      `;
-
-      if (quizList.length === 0) {
-        el.mainContent.innerHTML =
-          statsBarHtml +
-          filterBarHtml +
-          `<div class="guide-empty">Không có câu hỏi nào trong bộ lọc này${quizFilter === "wrong" ? " — chúc mừng, bạn chưa có câu sai nào!" : "."} Hãy chọn “Tất cả” hoặc chương khác để tiếp tục luyện.</div>`;
-        return;
-      }
-
-      if (quizIndex >= quizList.length) quizIndex = 0;
-      const item = quizList[quizIndex];
-      const rec = quizProgress[item.key];
-      const letters = ["A", "B", "C", "D"];
-
-      el.mainContent.innerHTML = `
-        ${statsBarHtml}
-        ${filterBarHtml}
-        <article class="quiz-card">
-          <div class="quiz-card__meta">
-            <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " (Bộ ôn nhanh 10 câu)" : ""}</span>
-            <div class="fc-tags">
-              <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
-              <span class="auto-chip">${escapeHtml(item.source)}</span>
-            </div>
-          </div>
-
-          <h3 class="quiz-card__stem">${escapeHtml(item.question)}</h3>
-
-          <div class="quiz-options">
-            ${item.options
-              .map((opt, idx) => {
-                let cls = "quiz-opt";
-                if (rec) {
-                  if (idx === item.correct) cls += " quiz-opt--correct";
-                  else if (idx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
-                }
-                return `
-                  <button type="button" class="${cls}" data-quiz-pick="${idx}" ${rec ? "disabled" : ""}>
-                    <span class="quiz-opt__letter">${letters[idx]}</span>
-                    <span class="quiz-opt__text">${escapeHtml(opt)}</span>
-                  </button>
-                `;
-              })
-              .join("")}
-          </div>
-
-          ${
-            rec
-              ? `
-              <div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
-                <div class="quiz-feedback__head">
-                  <strong>${rec.correct ? "✓ Chính xác! Rất chắc kiến thức!" : `✗ Chưa đúng — Đáp án đúng là ${letters[item.correct]}`}</strong>
-                  <button type="button" class="text-link-btn" data-quiz-action="retry-one">Làm lại câu này</button>
-                </div>
-                ${
-                  item.explanation
-                    ? `<p class="quiz-feedback__exp"><strong>Giải thích:</strong> ${escapeHtml(item.explanation)}</p>`
-                    : ""
-                }
-              </div>
-            `
-              : `<p class="quiz-card__hint">Chọn 1 đáp án A/B/C/D để kiểm tra ngay kèm lời giải thích chi tiết.</p>`
-          }
-
-          <div class="fc-controls">
-            <button type="button" class="tool-btn" data-quiz-action="prev">← Câu trước</button>
-            <button type="button" class="primary-btn" data-quiz-action="next">Câu tiếp theo →</button>
-          </div>
-        </article>
-      `;
-      return;
-    }
-
-    // -----------------------------------------------------------------------
-    // 04. TIPS + ESSAY 250 WORDS (COMBINED CLEAN TOGGLE)
-    // -----------------------------------------------------------------------
-    if (activeSection === "tips") {
-      const tipsSwitchHtml = `
-        <div class="subview-switch" role="tablist">
-          <button type="button" class="subview-switch__btn ${tipsView === "tips" ? "subview-switch__btn--active" : ""}" data-tips-view="tips">
-            10 Mẹo gỡ bí khi chưa chắc
-          </button>
-          <button type="button" class="subview-switch__btn ${tipsView === "essay" ? "subview-switch__btn--active" : ""}" data-tips-view="essay">
-            Công thức Tự luận 250 từ (2,5đ)
-          </button>
-        </div>
-      `;
-
-      if (tipsView === "essay") {
-        const bp = GUIDE.essayBlueprint;
-        const sample = bp.dissectedSample;
-        const topTen = (bp.topTenEssayMap || []).filter(
-          (it) => !q || normalizeVi(`${it.topic} ${it.mustHave}`).includes(q)
-        );
-        const quotesFiltered = (bp.goldenQuotes || []).filter(
-          (it) => !q || normalizeVi(`${it.chapter} ${it.quote} ${it.useFor}`).includes(q)
-        );
-
-        el.mainContent.innerHTML = `
-          ${tipsSwitchHtml}
-          <div class="essay-steps-grid">
-            ${bp.steps
-              .map(
-                (s) => `
-                <div class="essay-step-card">
-                  <div class="essay-step-card__head">
-                    <strong>${escapeHtml(s.step)}</strong>
-                    <span class="essay-step-card__pts">${escapeHtml(s.points)}</span>
-                  </div>
-                  <div class="essay-step-card__words">${escapeHtml(s.words)}</div>
-                  <p class="essay-step-card__guide">${escapeHtml(s.guide)}</p>
-                </div>
-              `
-              )
-              .join("")}
-          </div>
-
-          ${
-            sample && !q
-              ? `
-            <h3 class="guide-subhead">Bài mẫu đạt 2,5/2,5đ (${escapeHtml(sample.wordCount)})</h3>
-            <div class="dissect-card guide-block-gap">
-              <div class="dissect-card__prompt"><strong>Đề:</strong> ${escapeHtml(sample.prompt)}</div>
-              <div class="dissect-segments">
-                ${sample.segments
-                  .map(
-                    (seg) => `
-                    <div class="dissect-seg dissect-seg--${escapeHtml(seg.tone)}">
-                      <span class="dissect-seg__label">${escapeHtml(seg.label)}</span>
-                      <p class="dissect-seg__text">${escapeHtml(seg.text)}</p>
-                    </div>
-                  `
-                  )
-                  .join("")}
-              </div>
-            </div>
-          `
-              : ""
-          }
-
-          ${
-            topTen.length > 0
-              ? `
-            <h3 class="guide-subhead">${topTen.length} Nhóm đề Tự luận tủ SGU</h3>
-            <div class="trap-table-wrap guide-block-gap">
-              <table class="trap-table guide-data-table">
-                <thead>
-                  <tr>
-                    <th>Nhóm đề</th>
-                    <th>3 Ý vàng bắt buộc</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${topTen
-                    .map(
-                      (it) => `
-                      <tr>
-                        <td class="guide-data-table__lead">${escapeHtml(it.topic)}</td>
-                        <td>${escapeHtml(it.mustHave)}</td>
-                      </tr>
-                    `
-                    )
-                    .join("")}
-                </tbody>
-              </table>
-            </div>
-          `
-              : ""
-          }
-
-          ${
-            quotesFiltered.length > 0
-              ? `
-            <h3 class="guide-subhead">6 Câu trích dẫn vạn năng</h3>
-            <div class="quotes-grid">
-              ${quotesFiltered
-                .map(
-                  (it) => `
-                  <div class="quote-card">
-                    <span class="guide-chapter-badge">${escapeHtml(it.chapter)}</span>
-                    <blockquote class="quote-card__text">${escapeHtml(it.quote)}</blockquote>
-                    <div class="quote-card__use">${escapeHtml(it.useFor)}</div>
-                  </div>
-                `
-                )
-                .join("")}
-            </div>
-          `
-              : ""
-          }
-        `;
-        return;
-      }
-
-      const flow = GUIDE.decisionFlow || [];
-      const filtered = (GUIDE.tips || []).filter((tip) => {
-        if (!q) return true;
-        const cs = tip.caseStudy
-          ? `${tip.caseStudy.stem} ${tip.caseStudy.options.join(" ")} ${tip.caseStudy.walkthrough}`
-          : "";
-        return normalizeVi(`${tip.category} ${tip.badge} ${tip.title} ${tip.rule} ${tip.whySgu || ""} ${cs}`).includes(q);
-      });
-      const rw = GUIDE.readingWalkthrough;
-
-      if (filtered.length === 0) {
-        el.mainContent.innerHTML =
-          tipsSwitchHtml +
-          `<div class="guide-empty">Không tìm thấy mẹo nào khớp với “${escapeHtml(searchQuery)}”.</div>`;
-        return;
-      }
-
-      el.mainContent.innerHTML = `
-        ${tipsSwitchHtml}
-        ${
-          !q && flow.length > 0
-            ? `
-          <div class="flow-grid guide-block-gap">
-            ${flow
-              .map(
-                (f) => `
-                <div class="flow-card">
-                  <span class="flow-card__step">${escapeHtml(f.step)}</span>
-                  <strong class="flow-card__title">${escapeHtml(f.title)}</strong>
-                  <p class="flow-card__detail">${escapeHtml(f.detail)}</p>
-                </div>
-              `
-              )
-              .join("")}
-          </div>
-        `
-            : ""
-        }
-
-        <div class="tips-list guide-block-gap">
-          ${filtered
-            .map(
-              (tip, idx) => `
-              <details class="study-acc" ${idx < 2 || Boolean(q) ? "open" : ""}>
-                <summary class="study-acc__summary">
-                  <span class="study-acc__title">Mẹo ${idx + 1}: ${escapeHtml(tip.title)}</span>
-                  <span class="tip-card__badge">${escapeHtml(tip.badge)}</span>
-                </summary>
-                <div class="study-acc__body">
-                  <p class="tip-card__rule">${escapeHtml(tip.rule).replace(/\n/g, "<br />")}</p>
-                  ${
-                    tip.caseStudy
-                      ? `
-                      <div class="tip-case">
-                        <div class="tip-case__stem"><strong>Ví dụ:</strong> ${escapeHtml(tip.caseStudy.stem)}</div>
-                        <ul class="tip-case__opts">${tip.caseStudy.options.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}</ul>
-                        <div class="tip-case__solve"><strong>Chốt:</strong> ${escapeHtml(tip.caseStudy.walkthrough)}</div>
-                      </div>
-                    `
-                      : ""
-                  }
-                </div>
-              </details>
-            `
-            )
-            .join("")}
-        </div>
-
-        ${
-          rw && (!q || normalizeVi(`${rw.title} ${rw.passage}`).includes(q))
-            ? `
-          <details class="study-extra-details">
-            <summary>${escapeHtml(rw.title)}</summary>
-            <div class="rw-card">
-              <blockquote class="rw-card__passage">${escapeHtml(rw.passage)}</blockquote>
-              <div class="rw-steps">
-                ${rw.steps
-                  .map(
-                    (s) => `
-                    <div class="rw-step">
-                      <span class="rw-step__level">${escapeHtml(s.level)}</span>
-                      <div class="rw-step__q">${escapeHtml(s.question)}</div>
-                      <div class="rw-step__how">${escapeHtml(s.howToSpot)}</div>
-                    </div>
-                  `
-                  )
-                  .join("")}
-              </div>
-            </div>
-          </details>
-        `
-            : ""
-        }
-      `;
-      return;
-    }
-
-    // -----------------------------------------------------------------------
-    // 06. MASTERY CHECKLIST & ENCOURAGEMENT DASHBOARD
+    // TAB 3: TIẾN ĐỘ NẮM VỮNG & MẸO THI 9+
     // -----------------------------------------------------------------------
     const stats = computeMasteryStats();
-    const groups = GUIDE.checklistGroups || [];
-
-    const nextStepHtml = stats.nextTier
-      ? `Còn tăng thêm <strong>+${stats.pctToNext}%</strong> nữa là bạn mở khóa hạng <strong>${escapeHtml(stats.nextTier.name)}</strong> (${escapeHtml(stats.nextTier.forecast)}).`
-      : `Bạn đã chạm đỉnh bảng xếp hạng ôn thi — chỉ cần giữ phong độ và làm thêm đề bấm giờ để chốt điểm 9,5–10!`;
+    const nextLine = stats.nextTier
+      ? `Còn thêm <strong>+${stats.pctToNext}%</strong> nữa là mở khóa hạng <strong>${escapeHtml(stats.nextTier.name)}</strong> (${escapeHtml(stats.nextTier.forecast)}).`
+      : `Bạn đã chạm đỉnh — tự tin vào Phòng thi A4 lấy điểm 9–10 thôi!`;
 
     el.mainContent.innerHTML = `
-      <!-- ENCOURAGEMENT & MASTERY HERO -->
       <section class="mastery-hero mastery-hero--${escapeHtml(stats.tier.tone)}">
         <div class="mastery-hero__top">
           <div class="mastery-gauge">
             <div class="mastery-gauge__pct">${stats.overallPct}%</div>
             <div class="mastery-gauge__label">Độ nắm vững</div>
           </div>
-
           <div class="mastery-hero__info">
             <div class="mastery-hero__badges">
               <span class="study-rank-badge study-rank-badge--${escapeHtml(stats.tier.tone)}">${escapeHtml(stats.tier.name)}</span>
               <span class="study-forecast-chip">${escapeHtml(stats.tier.forecast)}</span>
             </div>
             <p class="mastery-hero__cheer">${escapeHtml(stats.tier.cheer)}</p>
-            <p class="mastery-hero__next">${nextStepHtml}</p>
+            <p class="mastery-hero__next">${nextLine}</p>
             <div class="mastery-hero__actions">
               ${
                 stats.weakestChapter
-                  ? `<button type="button" class="primary-btn" data-jump-chapter="${stats.weakestChapter.id}">Ôn tiếp ${escapeHtml(stats.weakestChapter.tag)} (${stats.weakestChapter.pct}%) →</button>`
-                  : `<a href="./exam.html?exam=ck-102" class="primary-btn mastery-hero__exam-link">Vào Phòng Thi Thử SGU 102 →</a>`
+                  ? `<button type="button" class="primary-btn" data-jump-ch="${stats.weakestChapter.id}">Học tiếp ${escapeHtml(stats.weakestChapter.tag)} (${stats.weakestChapter.pct}%) →</button>`
+                  : `<a href="./exam.html" class="primary-btn mastery-hero__exam-link">Vào Phòng Thi Thử A4 →</a>`
               }
-              <button type="button" class="tool-btn" data-jump-section="flashcards">
-                Luyện Flashcard (${stats.totalCards - stats.knownCount} thẻ chưa thuộc)
-              </button>
-              <button type="button" class="text-link-btn" data-reset-all-mastery="true">
-                Đặt lại toàn bộ tiến độ
-              </button>
+              <button type="button" class="tool-btn" data-study-tab="practice">Luyện thêm câu hỏi</button>
+              <button type="button" class="text-link-btn" data-reset-all="true">Đặt lại</button>
             </div>
           </div>
         </div>
 
-        <div class="mastery-pillars">
+        <div class="mastery-pillars mastery-pillars--4">
           <div class="mastery-pillar">
-            <div class="mastery-pillar__head">
-              <span>1. Kiến thức 6 chương (40%)</span>
-              <strong>${stats.doneSections}/${stats.totalSections} chuyên đề</strong>
-            </div>
-            <div class="checklist-bar" aria-hidden="true">
-              <div class="checklist-bar__fill" style="width: ${stats.secPct}%"></div>
-            </div>
+            <div class="mastery-pillar__head"><span>6 Chương</span><strong>${stats.doneSections}/${stats.totalSections}</strong></div>
+            <div class="checklist-bar"><div class="checklist-bar__fill" style="width:${stats.secPct}%"></div></div>
           </div>
-
           <div class="mastery-pillar">
-            <div class="mastery-pillar__head">
-              <span>2. Checklist trọng tâm (35%)</span>
-              <strong>${stats.doneChecklist}/${stats.totalChecklist} mục</strong>
-            </div>
-            <div class="checklist-bar" aria-hidden="true">
-              <div class="checklist-bar__fill" style="width: ${stats.chkPct}%"></div>
-            </div>
+            <div class="mastery-pillar__head"><span>Trắc nghiệm đúng</span><strong>${stats.correctMcqs}/${stats.totalMcqs}</strong></div>
+            <div class="checklist-bar"><div class="checklist-bar__fill" style="width:${stats.mcqPct}%"></div></div>
           </div>
-
           <div class="mastery-pillar">
-            <div class="mastery-pillar__head">
-              <span>3. Flashcard bẫy &amp; từ khóa (25%)</span>
-              <strong>${stats.knownCount}/${stats.totalCards} thẻ</strong>
-            </div>
-            <div class="checklist-bar" aria-hidden="true">
-              <div class="checklist-bar__fill" style="width: ${stats.fcPct}%"></div>
-            </div>
+            <div class="mastery-pillar__head"><span>Thẻ đã thuộc</span><strong>${stats.knownCount}/${stats.totalCards}</strong></div>
+            <div class="checklist-bar"><div class="checklist-bar__fill" style="width:${stats.fcPct}%"></div></div>
+          </div>
+          <div class="mastery-pillar">
+            <div class="mastery-pillar__head"><span>Mục cấp tốc</span><strong>${stats.doneChecklist}/${stats.totalChecklist}</strong></div>
+            <div class="checklist-bar"><div class="checklist-bar__fill" style="width:${stats.chkPct}%"></div></div>
           </div>
         </div>
       </section>
 
-      <!-- A. 6-CHAPTER MASTERY CHECKLIST MATRIX -->
-      <h3 class="guide-subhead">A. Checklist nắm vững theo từng Chương (Ch.1 – Ch.6 · 16 chuyên đề cốt lõi)</h3>
+      <h3 class="guide-subhead">Checklist nắm vững 6 Chương</h3>
       <div class="chapter-mastery-grid guide-block-gap">
         ${stats.chapterStats
           .map((ch) => {
-            const visibleItems = ch.items.filter(
-              (it) => !q || normalizeVi(`${ch.tag} ${ch.title} ${it.heading}`).includes(q)
-            );
-            if (q && visibleItems.length === 0) return "";
-            const isFull = ch.done === ch.total && ch.total > 0;
+            const full = ch.done === ch.total && ch.total > 0;
             return `
-              <article class="chapter-mastery-card ${isFull ? "chapter-mastery-card--done" : ""}">
+              <article class="chapter-mastery-card ${full ? "chapter-mastery-card--done" : ""}">
                 <div class="chapter-mastery-card__head">
                   <div>
                     <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
@@ -1323,11 +1160,9 @@
                   </div>
                   <span class="chapter-mastery-card__pct">${ch.pct}%</span>
                 </div>
-                <div class="checklist-bar" aria-hidden="true">
-                  <div class="checklist-bar__fill" style="width: ${ch.pct}%"></div>
-                </div>
+                <div class="checklist-bar"><div class="checklist-bar__fill" style="width:${ch.pct}%"></div></div>
                 <div class="chapter-mastery-card__items">
-                  ${visibleItems
+                  ${ch.items
                     .map(
                       (it) => `
                       <label class="checklist-item ${it.done ? "checklist-item--done" : ""}">
@@ -1338,49 +1173,45 @@
                     )
                     .join("")}
                 </div>
-                <div class="chapter-mastery-card__foot">
-                  <button type="button" class="text-link-btn" data-jump-chapter="${ch.id}">
-                    Đọc chi tiết ${escapeHtml(ch.tag)} →
-                  </button>
-                  <button type="button" class="text-link-btn" data-toggle-chapter-all="${ch.id}">
-                    ${isFull ? "Bỏ tick cả chương" : "Tick nắm trọn chương"}
-                  </button>
-                </div>
               </article>
             `;
           })
           .join("")}
       </div>
 
-      <!-- B. 3-STAGE 26-ITEM EXAM CHECKLIST -->
-      <div class="checklist-head-row">
-        <h3 class="guide-subhead">B. Checklist ôn cấp tốc 3 chặng (26 mục trọng tâm &amp; 12 mốc vàng)</h3>
-        <button type="button" class="text-link-btn" data-reset-checklist="true">Đặt lại 26 mục cấp tốc</button>
-      </div>
-      <div class="checklist-groups">
-        ${groups
-          .map((grp) => {
-            const visibleItems = grp.items.filter(
-              (it) => !q || normalizeVi(`${grp.title} ${it.text}`).includes(q)
-            );
-            if (visibleItems.length === 0) return "";
-            const grpDone = grp.items.filter((it) => Boolean(checklistState[it.id])).length;
-            return `
+      <details class="study-extra-details guide-block-gap">
+        <summary>Mẹo gỡ bí khi chưa chắc đáp án (${(GUIDE.tips || []).length} mẹo thực chiến)</summary>
+        <div class="tips-list">
+          ${(GUIDE.tips || [])
+            .map(
+              (tip, i) => `
+              <div class="tip-mini">
+                <strong>Mẹo ${i + 1}: ${escapeHtml(tip.title)}</strong>
+                <p>${escapeHtml(tip.rule)}</p>
+              </div>
+            `
+            )
+            .join("")}
+        </div>
+      </details>
+
+      <details class="study-extra-details">
+        <summary>Checklist ôn cấp tốc 26 mục trước giờ thi (${stats.doneChecklist}/${stats.totalChecklist})</summary>
+        <div class="checklist-groups">
+          ${(GUIDE.checklistGroups || [])
+            .map(
+              (grp) => `
               <section class="checklist-group">
                 <div class="checklist-group__head">
-                  <div>
-                    <h3 class="checklist-group__title">${escapeHtml(grp.title)}</h3>
-                    <p class="checklist-group__desc">${escapeHtml(grp.desc)}</p>
-                  </div>
-                  <span class="checklist-group__count">${grpDone}/${grp.items.length}</span>
+                  <h4 class="checklist-group__title">${escapeHtml(grp.title)}</h4>
                 </div>
                 <div class="checklist-items">
-                  ${visibleItems
+                  ${grp.items
                     .map((it) => {
-                      const checked = Boolean(checklistState[it.id]);
+                      const ck = Boolean(checklistState[it.id]);
                       return `
-                        <label class="checklist-item ${checked ? "checklist-item--done" : ""}">
-                          <input type="checkbox" data-check-item="${escapeHtml(it.id)}" data-check-group="${escapeHtml(grp.title)}" ${checked ? "checked" : ""} />
+                        <label class="checklist-item ${ck ? "checklist-item--done" : ""}">
+                          <input type="checkbox" data-check-item="${escapeHtml(it.id)}" ${ck ? "checked" : ""} />
                           <span>${escapeHtml(it.text)}</span>
                         </label>
                       `;
@@ -1388,81 +1219,51 @@
                     .join("")}
                 </div>
               </section>
-            `;
-          })
-          .join("")}
-      </div>
+            `
+            )
+            .join("")}
+        </div>
+      </details>
     `;
   }
 
   // =========================================================================
-  // PRINT FULL STUDY GUIDE
+  // HASH ROUTING & EVENTS
   // =========================================================================
-  function printGuide() {
-    if (activeSection === "chapters") {
-      el.mainContent.querySelectorAll("details.study-acc, details.study-extra-details").forEach((d) => {
-        d.open = true;
-      });
-    }
-    window.print();
-  }
-
-  // =========================================================================
-  // EVENTS & HASH ROUTING
-  // =========================================================================
-  function syncSectionFromHash() {
-    const hash = window.location.hash.replace(/^#/, "");
-    if (hash === "traps") {
-      activeSection = "flashcards";
-      fcView = "table";
-      return;
-    }
-    if (hash === "essay") {
-      activeSection = "tips";
-      tipsView = "essay";
-      return;
-    }
-    if (SECTION_META[hash]) {
-      activeSection = hash;
+  function syncFromHash() {
+    const h = window.location.hash.replace(/^#/, "");
+    if (h === "chapters") activeTab = "chapters";
+    else if (h === "practice" || h === "quiz") {
+      activeTab = "practice";
+      practiceMode = "mcq";
+    } else if (h === "reading") {
+      activeTab = "practice";
+      practiceMode = "reading";
+    } else if (h === "essay") {
+      activeTab = "practice";
+      practiceMode = "essay";
+    } else if (h === "flashcards" || h === "traps") {
+      activeTab = "practice";
+      practiceMode = "cards";
+    } else if (h === "progress" || h === "checklist" || h === "tips") {
+      activeTab = "progress";
     }
   }
 
   function bindEvents() {
     window.addEventListener("hashchange", () => {
-      syncSectionFromHash();
-      if (activeSection === "flashcards" && fcDeck.length === 0) {
-        rebuildFlashcardDeck(false);
-      }
-      renderSection();
-    });
-    document.querySelectorAll("[data-study-section]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeSection = btn.getAttribute("data-study-section") || "chapters";
-        window.history.replaceState(null, "", `#${activeSection}`);
-        if (activeSection === "flashcards" && fcDeck.length === 0) {
-          rebuildFlashcardDeck(false);
-        }
-        if (activeSection === "quiz" && quizList.length === 0) {
-          rebuildQuizList(false, 0);
-        }
-        renderSection();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
+      syncFromHash();
+      render();
     });
 
-    document.querySelectorAll("[data-jump-section]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeSection = btn.getAttribute("data-jump-section") || "checklist";
-        window.history.replaceState(null, "", `#${activeSection}`);
-        if (activeSection === "flashcards" && fcDeck.length === 0) {
-          rebuildFlashcardDeck(false);
-        }
-        if (activeSection === "quiz" && quizList.length === 0) {
-          rebuildQuizList(false, 0);
-        }
-        renderSection();
+    document.addEventListener("click", (event) => {
+      const tabBtn = event.target.closest("[data-study-tab]");
+      if (tabBtn) {
+        activeTab = tabBtn.getAttribute("data-study-tab") || "chapters";
+        window.history.replaceState(null, "", `#${activeTab}`);
+        render();
         window.scrollTo({ top: 0, behavior: "smooth" });
-      });
+      }
     });
 
     if (el.cheerToastClose) {
@@ -1473,282 +1274,310 @@
 
     el.searchInput.addEventListener("input", () => {
       searchQuery = el.searchInput.value;
-      if (activeSection === "flashcards") {
-        rebuildFlashcardDeck(false);
-      }
-      if (activeSection === "quiz") {
-        quizLimit10 = false;
-        rebuildQuizList(false, 0);
-      }
-      renderSection();
+      quizLimit10 = false;
+      rebuildQuizList(false, false);
+      rebuildReadingList();
+      rebuildFlashcardDeck(false);
+      render();
     });
 
-    el.printBtn.addEventListener("click", printGuide);
+    el.mainContent.addEventListener("input", (event) => {
+      if (event.target && event.target.id === "practice-essay-input") {
+        essayDraft = event.target.value;
+        const counter = document.getElementById("practice-word-counter");
+        if (counter) counter.innerHTML = `<strong>${countWords(essayDraft)}</strong> / 250 từ`;
+      }
+    });
 
     el.mainContent.addEventListener("click", (event) => {
-      const chBtn = event.target.closest("[data-guide-ch]");
+      const chBtn = event.target.closest("[data-ch]");
       if (chBtn) {
-        chapterFilter = chBtn.getAttribute("data-guide-ch") || "all";
-        renderSection();
+        chapterFilter = chBtn.getAttribute("data-ch") || "ch1";
+        searchQuery = "";
+        el.searchInput.value = "";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
         return;
       }
 
-      const expBtn = event.target.closest("[data-guide-expand]");
+      const jumpCh = event.target.closest("[data-jump-ch]");
+      if (jumpCh) {
+        chapterFilter = jumpCh.getAttribute("data-jump-ch") || "ch1";
+        activeTab = "chapters";
+        window.history.replaceState(null, "", "#chapters");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      const expBtn = event.target.closest("[data-expand]");
       if (expBtn) {
-        const shouldOpen = expBtn.getAttribute("data-guide-expand") === "open";
+        const open = expBtn.getAttribute("data-expand") === "open";
         el.mainContent.querySelectorAll("details.study-acc, details.study-extra-details").forEach((d) => {
-          d.open = shouldOpen;
+          d.open = open;
         });
         return;
       }
 
-      const quizChBtn = event.target.closest("[data-quiz-chapter]");
-      if (quizChBtn) {
-        quizFilter = quizChBtn.getAttribute("data-quiz-chapter") || "all";
-        quizLimit10 = false;
-        activeSection = "quiz";
-        window.history.replaceState(null, "", "#quiz");
-        rebuildQuizList(false, 0);
-        renderSection();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        return;
-      }
-
-      const jumpSecBtn = event.target.closest("[data-jump-section]");
-      if (jumpSecBtn) {
-        activeSection = jumpSecBtn.getAttribute("data-jump-section") || "chapters";
-        window.history.replaceState(null, "", `#${activeSection}`);
-        if (activeSection === "flashcards" && fcDeck.length === 0) {
-          rebuildFlashcardDeck(false);
-        }
-        renderSection();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        return;
-      }
-
-      const jumpChBtn = event.target.closest("[data-jump-chapter]");
-      if (jumpChBtn) {
-        chapterFilter = jumpChBtn.getAttribute("data-jump-chapter") || "all";
-        activeSection = "chapters";
-        window.history.replaceState(null, "", "#chapters");
-        renderSection();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        return;
-      }
-
-      const toggleChAllBtn = event.target.closest("[data-toggle-chapter-all]");
-      if (toggleChAllBtn) {
-        const chId = toggleChAllBtn.getAttribute("data-toggle-chapter-all");
+      const toggleChAll = event.target.closest("[data-toggle-ch-all]");
+      if (toggleChAll) {
+        const chId = toggleChAll.getAttribute("data-toggle-ch-all");
         const ch = (GUIDE.chapters || []).find((c) => c.id === chId);
         if (ch) {
-          const prevStats = computeMasteryStats();
-          const allChecked = ch.sections.every(
-            (_, idx) => Boolean(sectionMasteryState[`${ch.id}-s${idx + 1}`])
-          );
-          ch.sections.forEach((_, idx) => {
-            sectionMasteryState[`${ch.id}-s${idx + 1}`] = !allChecked;
+          const prev = computeMasteryStats();
+          const allDone = ch.sections.every((_, i) => Boolean(sectionMastery[`${ch.id}-s${i + 1}`]));
+          ch.sections.forEach((_, i) => {
+            sectionMastery[`${ch.id}-s${i + 1}`] = !allDone;
           });
-          saveSectionMastery();
-          const nextStats = computeMasteryStats();
-          if (!allChecked) {
-            checkAndCelebrate(prevStats, nextStats, { completedChapterTag: ch.tag });
-          }
-          renderSection();
+          writeStorage(STORAGE_KEY_SECTIONS, sectionMastery);
+          if (!allDone) checkCelebrate(prev, computeMasteryStats(), { chapterDone: ch.tag });
+          render();
         }
         return;
       }
 
-      const resetAllBtn = event.target.closest("[data-reset-all-mastery]");
-      if (resetAllBtn) {
-        sectionMasteryState = {};
-        checklistState = {};
-        knownCards = {};
-        saveSectionMastery();
-        saveChecklist();
-        saveKnownCards();
-        rebuildFlashcardDeck(false);
-        renderSection();
-        return;
-      }
-
-      const resetBtn = event.target.closest("[data-reset-checklist]");
-      if (resetBtn) {
-        checklistState = {};
-        saveChecklist();
-        renderSection();
-        return;
-      }
-
-      const fcViewBtn = event.target.closest("[data-fc-view]");
-      if (fcViewBtn) {
-        fcView = fcViewBtn.getAttribute("data-fc-view") || "cards";
-        renderSection();
-        return;
-      }
-
-      const tipsViewBtn = event.target.closest("[data-tips-view]");
-      if (tipsViewBtn) {
-        tipsView = tipsViewBtn.getAttribute("data-tips-view") || "tips";
-        renderSection();
-        return;
-      }
-
-      const fcFilterBtn = event.target.closest("[data-fc-filter]");
-      if (fcFilterBtn) {
-        fcFilter = fcFilterBtn.getAttribute("data-fc-filter") || "all";
-        rebuildFlashcardDeck(false);
-        renderSection();
-        return;
-      }
-
-      const fcActionBtn = event.target.closest("[data-fc-action]");
-      if (fcActionBtn) {
-        const act = fcActionBtn.getAttribute("data-fc-action");
-        if (act === "flip") {
-          fcFlipped = !fcFlipped;
-        } else if (act === "prev" && fcDeck.length > 0) {
-          fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
-          fcFlipped = false;
-        } else if (act === "next" && fcDeck.length > 0) {
-          fcIndex = (fcIndex + 1) % fcDeck.length;
-          fcFlipped = false;
-        } else if (act === "toggle-known" && fcDeck[fcIndex]) {
-          const prevStats = computeMasteryStats();
-          const cid = fcDeck[fcIndex].id;
-          const markingKnown = !knownCards[cid];
-          if (knownCards[cid]) delete knownCards[cid];
-          else knownCards[cid] = true;
-          saveKnownCards();
-          if (markingKnown) {
-            checkAndCelebrate(prevStats, computeMasteryStats(), {});
-          }
-        } else if (act === "shuffle") {
-          rebuildFlashcardDeck(true);
-        } else if (act === "reset") {
-          knownCards = {};
-          saveKnownCards();
-          rebuildFlashcardDeck(false);
-        }
-        renderSection();
-        return;
-      }
-
-      const quizFilterBtn = event.target.closest("[data-quiz-filter]");
-      if (quizFilterBtn) {
-        quizFilter = quizFilterBtn.getAttribute("data-quiz-filter") || "all";
+      const pracCh = event.target.closest("[data-practice-ch]");
+      if (pracCh) {
+        quizFilter = pracCh.getAttribute("data-practice-ch") || "all";
         quizLimit10 = false;
-        rebuildQuizList(false, 0);
-        renderSection();
+        activeTab = "practice";
+        practiceMode = "mcq";
+        rebuildQuizList(false, false);
+        window.history.replaceState(null, "", "#practice");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
         return;
       }
 
-      const quizPickBtn = event.target.closest("[data-quiz-pick]");
-      if (quizPickBtn && quizList[quizIndex]) {
-        const chosen = Number(quizPickBtn.getAttribute("data-quiz-pick"));
+      const pmodeBtn = event.target.closest("[data-pmode]");
+      if (pmodeBtn) {
+        practiceMode = pmodeBtn.getAttribute("data-pmode") || "mcq";
+        render();
+        return;
+      }
+
+      // MCQ controls
+      const qFilterBtn = event.target.closest("[data-qfilter]");
+      if (qFilterBtn) {
+        quizFilter = qFilterBtn.getAttribute("data-qfilter") || "all";
+        quizLimit10 = false;
+        rebuildQuizList(false, false);
+        render();
+        return;
+      }
+
+      const qPickBtn = event.target.closest("[data-qpick]");
+      if (qPickBtn && quizList[quizIndex]) {
+        const prev = computeMasteryStats();
+        const chosen = Number(qPickBtn.getAttribute("data-qpick"));
         const item = quizList[quizIndex];
-        quizProgress[item.key] = {
-          selected: chosen,
-          correct: chosen === item.correct,
-        };
-        saveQuizProgress();
-        renderSection();
+        quizProgress[item.key] = { selected: chosen, correct: chosen === item.correct };
+        writeStorage(STORAGE_KEY_QUIZ, quizProgress);
+        if (chosen === item.correct) checkCelebrate(prev, computeMasteryStats(), {});
+        render();
         return;
       }
 
-      const quizActBtn = event.target.closest("[data-quiz-action]");
-      if (quizActBtn) {
-        const act = quizActBtn.getAttribute("data-quiz-action");
-        if (act === "prev" && quizList.length > 0) {
-          quizIndex = (quizIndex - 1 + quizList.length) % quizList.length;
-        } else if (act === "next" && quizList.length > 0) {
-          quizIndex = (quizIndex + 1) % quizList.length;
-        } else if (act === "shuffle") {
-          rebuildQuizList(true, quizLimit10 ? 10 : 0);
-        } else if (act === "drill10") {
+      const qActBtn = event.target.closest("[data-qact]");
+      if (qActBtn) {
+        const act = qActBtn.getAttribute("data-qact");
+        if (act === "prev" && quizList.length) quizIndex = (quizIndex - 1 + quizList.length) % quizList.length;
+        else if (act === "next" && quizList.length) quizIndex = (quizIndex + 1) % quizList.length;
+        else if (act === "shuffle") rebuildQuizList(true, quizLimit10);
+        else if (act === "drill10") {
           quizFilter = "all";
           quizLimit10 = true;
-          rebuildQuizList(true, 10);
-        } else if (act === "retry-one" && quizList[quizIndex]) {
+          rebuildQuizList(true, true);
+        } else if (act === "retry" && quizList[quizIndex]) {
           delete quizProgress[quizList[quizIndex].key];
-          saveQuizProgress();
+          writeStorage(STORAGE_KEY_QUIZ, quizProgress);
         } else if (act === "reset") {
           quizProgress = {};
-          saveQuizProgress();
+          writeStorage(STORAGE_KEY_QUIZ, quizProgress);
           quizLimit10 = false;
-          rebuildQuizList(false, 0);
+          rebuildQuizList(false, false);
         }
-        renderSection();
+        render();
+        return;
+      }
+
+      // Reading controls
+      const rFilterBtn = event.target.closest("[data-rfilter]");
+      if (rFilterBtn) {
+        readingFilter = rFilterBtn.getAttribute("data-rfilter") || "all";
+        rebuildReadingList();
+        render();
+        return;
+      }
+
+      const rPickBtn = event.target.closest("[data-rpick]");
+      if (rPickBtn && readingList[readingIndex]) {
+        const [qiStr, oiStr] = rPickBtn.getAttribute("data-rpick").split(":");
+        const qi = Number(qiStr);
+        const oi = Number(oiStr);
+        const r = readingList[readingIndex];
+        const rq = r.questions[qi];
+        if (rq) {
+          readingProgress[`${r.key}-${qi}`] = { selected: oi, correct: oi === rq.correct };
+          writeStorage(STORAGE_KEY_READING, readingProgress);
+          render();
+        }
+        return;
+      }
+
+      const rActBtn = event.target.closest("[data-ract]");
+      if (rActBtn) {
+        const act = rActBtn.getAttribute("data-ract");
+        if (act === "prev" && readingList.length) readingIndex = (readingIndex - 1 + readingList.length) % readingList.length;
+        else if (act === "next" && readingList.length) readingIndex = (readingIndex + 1) % readingList.length;
+        else if (act === "reset") {
+          readingProgress = {};
+          writeStorage(STORAGE_KEY_READING, readingProgress);
+        }
+        render();
+        return;
+      }
+
+      // Essay controls
+      const eActBtn = event.target.closest("[data-eact]");
+      if (eActBtn) {
+        const essays = getAllEssays();
+        const act = eActBtn.getAttribute("data-eact");
+        if (act === "prev" && essays.length) {
+          essayIndex = (essayIndex - 1 + essays.length) % essays.length;
+          essayDraft = "";
+          essayResult = null;
+        } else if (act === "next" && essays.length) {
+          essayIndex = (essayIndex + 1) % essays.length;
+          essayDraft = "";
+          essayResult = null;
+        } else if (act === "random" && essays.length) {
+          essayIndex = Math.floor(Math.random() * essays.length);
+          essayDraft = "";
+          essayResult = null;
+        } else if (act === "clear") {
+          essayDraft = "";
+          essayResult = null;
+        } else if (act === "grade" && essays[essayIndex]) {
+          essayResult = gradePracticeEssay(essays[essayIndex], essayDraft);
+        }
+        render();
+        return;
+      }
+
+      // Flashcard controls
+      const fcFilterBtn = event.target.closest("[data-fcfilter]");
+      if (fcFilterBtn) {
+        fcFilter = fcFilterBtn.getAttribute("data-fcfilter") || "all";
+        rebuildFlashcardDeck(false);
+        render();
+        return;
+      }
+
+      const fcActBtn = event.target.closest("[data-fcact]");
+      if (fcActBtn) {
+        const act = fcActBtn.getAttribute("data-fcact");
+        if (act === "flip") fcFlipped = !fcFlipped;
+        else if (act === "prev" && fcDeck.length) {
+          fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
+          fcFlipped = false;
+        } else if (act === "next" && fcDeck.length) {
+          fcIndex = (fcIndex + 1) % fcDeck.length;
+          fcFlipped = false;
+        } else if (act === "known" && fcDeck[fcIndex]) {
+          const prev = computeMasteryStats();
+          const cid = fcDeck[fcIndex].id;
+          const marking = !knownCards[cid];
+          if (knownCards[cid]) delete knownCards[cid];
+          else knownCards[cid] = true;
+          writeStorage(STORAGE_KEY_FLASHCARDS, knownCards);
+          if (marking) checkCelebrate(prev, computeMasteryStats(), {});
+        } else if (act === "shuffle") rebuildFlashcardDeck(true);
+        else if (act === "reset") {
+          knownCards = {};
+          writeStorage(STORAGE_KEY_FLASHCARDS, knownCards);
+          rebuildFlashcardDeck(false);
+        }
+        render();
+        return;
+      }
+
+      const resetAll = event.target.closest("[data-reset-all]");
+      if (resetAll) {
+        sectionMastery = {};
+        checklistState = {};
+        knownCards = {};
+        quizProgress = {};
+        readingProgress = {};
+        writeStorage(STORAGE_KEY_SECTIONS, sectionMastery);
+        writeStorage(STORAGE_KEY_CHECKLIST, checklistState);
+        writeStorage(STORAGE_KEY_FLASHCARDS, knownCards);
+        writeStorage(STORAGE_KEY_QUIZ, quizProgress);
+        writeStorage(STORAGE_KEY_READING, readingProgress);
+        rebuildQuizList(false, false);
+        rebuildFlashcardDeck(false);
+        render();
       }
     });
 
     el.mainContent.addEventListener("change", (event) => {
       const secCb = event.target.closest("[data-sec-mastery]");
       if (secCb) {
-        const prevStats = computeMasteryStats();
+        const prev = computeMasteryStats();
         const secId = secCb.getAttribute("data-sec-mastery");
         const chId = secCb.getAttribute("data-sec-chapter");
-        sectionMasteryState[secId] = Boolean(secCb.checked);
-        saveSectionMastery();
-        const nextStats = computeMasteryStats();
-        let completedChapterTag = null;
+        sectionMastery[secId] = Boolean(secCb.checked);
+        writeStorage(STORAGE_KEY_SECTIONS, sectionMastery);
+        const next = computeMasteryStats();
+        let chapterDone = null;
         if (secCb.checked && chId) {
-          const chStat = nextStats.chapterStats.find((c) => c.id === chId);
-          const prevChStat = prevStats.chapterStats.find((c) => c.id === chId);
-          if (chStat && prevChStat && chStat.done === chStat.total && prevChStat.done < prevChStat.total) {
-            completedChapterTag = chStat.tag;
-          }
+          const chN = next.chapterStats.find((c) => c.id === chId);
+          const chP = prev.chapterStats.find((c) => c.id === chId);
+          if (chN && chP && chN.done === chN.total && chP.done < chP.total) chapterDone = chN.tag;
         }
-        checkAndCelebrate(prevStats, nextStats, { completedChapterTag });
-        renderSection();
+        checkCelebrate(prev, next, { chapterDone });
+        render();
         return;
       }
 
-      const cb = event.target.closest("[data-check-item]");
-      if (!cb) return;
-      const prevStats = computeMasteryStats();
-      const itemId = cb.getAttribute("data-check-item");
-      const grpTitle = cb.getAttribute("data-check-group");
-      checklistState[itemId] = Boolean(cb.checked);
-      saveChecklist();
-      const nextStats = computeMasteryStats();
-      let completedGroupTitle = null;
-      if (cb.checked && grpTitle) {
-        const grp = (GUIDE.checklistGroups || []).find((g) => g.title === grpTitle);
-        if (grp && grp.items.every((it) => Boolean(checklistState[it.id]))) {
-          completedGroupTitle = grp.title;
-        }
+      const chkCb = event.target.closest("[data-check-item]");
+      if (chkCb) {
+        const prev = computeMasteryStats();
+        checklistState[chkCb.getAttribute("data-check-item")] = Boolean(chkCb.checked);
+        writeStorage(STORAGE_KEY_CHECKLIST, checklistState);
+        checkCelebrate(prev, computeMasteryStats(), {});
+        render();
       }
-      checkAndCelebrate(prevStats, nextStats, { completedGroupTitle });
-      renderSection();
     });
 
     // Keyboard shortcuts for Flashcards
     document.addEventListener("keydown", (event) => {
-      if (activeSection !== "flashcards" || fcDeck.length === 0) return;
+      if (activeTab !== "practice" || practiceMode !== "cards" || fcDeck.length === 0) return;
       if (document.activeElement === el.searchInput) return;
       if (event.code === "Space") {
         event.preventDefault();
         fcFlipped = !fcFlipped;
-        renderSection();
+        render();
       } else if (event.key === "ArrowRight") {
         fcIndex = (fcIndex + 1) % fcDeck.length;
         fcFlipped = false;
-        renderSection();
+        render();
       } else if (event.key === "ArrowLeft") {
         fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
         fcFlipped = false;
-        renderSection();
+        render();
       }
     });
   }
 
   function init() {
     loadPersistence();
-    syncSectionFromHash();
+    syncFromHash();
+    rebuildQuizList(false, false);
+    rebuildReadingList();
     rebuildFlashcardDeck(false);
-    rebuildQuizList(false, 0);
     bindEvents();
-    renderSection();
+    render();
   }
 
   init();

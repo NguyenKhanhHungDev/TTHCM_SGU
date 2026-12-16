@@ -4990,6 +4990,265 @@ body.exam-in-progress .reading-group__meta {
 }
 
 /* =====================================================================
+   SINGLE-COLUMN 3-TAB STUDY HUB & 4-MODE PRACTICE UI (study.html)
+   ===================================================================== */
+.top-mastery-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-size: 0.78rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.top-mastery-pill:hover {
+  border-color: var(--color-correct);
+  background-color: var(--color-correct-soft);
+}
+
+.top-mastery-pill__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--color-correct);
+}
+
+.top-mastery-pill strong {
+  font-family: var(--font-mono);
+  color: var(--color-correct);
+}
+
+.top-mastery-pill span:last-child {
+  color: var(--color-ink-muted);
+  font-weight: 600;
+}
+
+.study-solo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) 64px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.study-solo__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.study-main-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-sheet);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.study-main-tab {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: calc(var(--radius-md) - 3px);
+  background-color: transparent;
+  color: var(--color-ink-soft);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.study-main-tab:hover {
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+.study-main-tab--active {
+  background-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+.study-main-tab--active:hover {
+  background-color: var(--color-accent-hover);
+  color: var(--color-accent-contrast);
+}
+
+.study-solo__search {
+  flex: 1 1 200px;
+  max-width: 260px;
+  min-width: 0;
+}
+
+.study-solo__canvas {
+  background-color: var(--color-sheet);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sheet);
+  padding: var(--space-6);
+  min-width: 0;
+}
+
+.study-chapter-clean {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.practice-mini-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 10px 14px;
+  margin-bottom: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.practice-mini-bar strong {
+  color: var(--color-correct);
+  font-family: var(--font-mono);
+}
+
+.practice-mini-bar em {
+  font-style: normal;
+  color: var(--color-pen-red);
+  font-weight: 600;
+}
+
+.practice-passage {
+  margin: 0;
+  padding: 14px 16px;
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet);
+  font-family: var(--font-paper);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-ink);
+}
+
+.practice-reading-qs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.practice-rq {
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-sheet);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.practice-rq__head {
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: var(--color-ink);
+}
+
+.practice-essay-prompt {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--color-pen-red);
+  background-color: var(--color-sheet);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.practice-essay-formula {
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-pen-blue-soft);
+  color: var(--color-ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.practice-essay-editor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.practice-essay-textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-sheet);
+  color: var(--color-ink);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+.practice-essay-textarea:focus {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.practice-essay-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.practice-subideas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.mastery-pillars--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tip-mini {
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.tip-mini strong {
+  display: block;
+  color: var(--color-ink);
+  margin-bottom: 3px;
+}
+
+.tip-mini p {
+  margin: 0;
+  color: var(--color-ink-soft);
+}
+
+/* =====================================================================
    RESPONSIVE BREAKPOINTS (VERIFIED FOR 768 / 414 / 375 / 320 px)
    ===================================================================== */
 @media (max-width: 1060px) {
@@ -5154,9 +5413,38 @@ body.exam-in-progress .reading-group__meta {
   }
 
   .mastery-pillars,
+  .mastery-pillars--4,
   .chapter-mastery-grid,
   .quiz-stats-strip {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .study-solo {
+    padding: var(--space-4) var(--space-3) 48px;
+  }
+
+  .study-solo__canvas {
+    padding: var(--space-4);
+  }
+
+  .study-main-tabs {
+    width: 100%;
+  }
+
+  .study-main-tab {
+    flex: 1 1 auto;
+    padding: 8px 10px;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .study-solo__search {
+    max-width: none;
+    flex: 1 1 100%;
+  }
+
+  .top-mastery-pill span:last-child {
+    display: none;
   }
 
   .quiz-stat-actions {

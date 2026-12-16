@@ -12,10 +12,12 @@
   const STORAGE_KEY_CHECKLIST = "sgu_tthcm_study_checklist_v1";
   const STORAGE_KEY_FLASHCARDS = "sgu_tthcm_flashcards_known_v1";
   const STORAGE_KEY_SECTIONS = "sgu_tthcm_study_sections_v1";
+  const STORAGE_KEY_QUIZ = "sgu_tthcm_study_quiz_v1";
   const STORAGE_KEY_STATE = "sgu_tthcm_exam_state_v1";
   const STORAGE_KEY_HISTORY = "sgu_tthcm_exam_history_v1";
 
   const TOTAL_SECTIONS = 16;
+  const TOTAL_MCQS = 123;
   const TOTAL_CHECKLIST = 26;
   const TOTAL_FLASHCARDS = 64;
 
@@ -29,28 +31,31 @@
   }
 
   function getRankName(pct) {
-    if (pct === 0) return "Sẵn sàng xuất phát";
-    if (pct < 25) return "Khởi động rất tốt";
-    if (pct < 50) return "Đang vào guồng mạnh";
-    if (pct < 75) return "Vững nền tảng 8+";
-    if (pct < 95) return "Tự tin chạm mốc 9,0+";
-    return "Bậc thầy TTHCM · 9,5–10đ";
+    if (pct === 0) return "Sẵn sàng";
+    if (pct < 25) return "Khởi động tốt";
+    if (pct < 50) return "Đang vào guồng";
+    if (pct < 75) return "Vững nền 8+";
+    if (pct < 95) return "Tự tin 9,0+";
+    return "Sẵn sàng 9,5–10đ";
   }
 
-  // 1. Hydrate Study Hub progress card (Unified weighted mastery)
+  // 1. Hydrate Study Hub progress card (Matches study.js 4-pillar mastery)
   const sections = safeReadJson(STORAGE_KEY_SECTIONS) || {};
+  const quiz = safeReadJson(STORAGE_KEY_QUIZ) || {};
   const checklist = safeReadJson(STORAGE_KEY_CHECKLIST) || {};
   const flashcards = safeReadJson(STORAGE_KEY_FLASHCARDS) || {};
 
   const doneSections = Object.values(sections).filter(Boolean).length;
+  const correctMcqs = Object.values(quiz).filter((r) => r && r.correct).length;
   const doneChecklist = Object.values(checklist).filter(Boolean).length;
   const knownCards = Object.values(flashcards).filter(Boolean).length;
   const pct = Math.min(
     100,
     Math.round(
       (doneSections / TOTAL_SECTIONS) * 40 +
-        (doneChecklist / TOTAL_CHECKLIST) * 35 +
-        (knownCards / TOTAL_FLASHCARDS) * 25
+        (correctMcqs / TOTAL_MCQS) * 30 +
+        (doneChecklist / TOTAL_CHECKLIST) * 15 +
+        (knownCards / TOTAL_FLASHCARDS) * 15
     )
   );
 
@@ -61,7 +66,7 @@
   if (pctEl) pctEl.textContent = `${pct}% · ${getRankName(pct)}`;
   if (barEl) barEl.style.width = `${pct}%`;
   if (metaEl) {
-    metaEl.textContent = `${doneSections}/${TOTAL_SECTIONS} chuyên đề · ${doneChecklist}/${TOTAL_CHECKLIST} checklist · ${knownCards}/${TOTAL_FLASHCARDS} thẻ Flashcard`;
+    metaEl.textContent = `${doneSections}/${TOTAL_SECTIONS} mục · ${correctMcqs}/${TOTAL_MCQS} câu đúng · ${knownCards}/${TOTAL_FLASHCARDS} thẻ`;
   }
 
   // 2. Hydrate Exam Room status card
