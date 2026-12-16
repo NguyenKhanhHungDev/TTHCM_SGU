@@ -1690,13 +1690,15 @@
     const topics = getAllUniqueEssayTopics();
     const activeKey = activePart3.prompt.slice(0, 55);
 
-    el.essayTopicSelect.innerHTML = topics
-      .map((t) => {
-        const selected = t.key === activeKey ? "selected" : "";
-        return `<option value="${escapeHtml(t.key)}" ${selected}>${escapeHtml(t.title)}</option>`;
-      })
-      .join("");
-    el.essayTopicSelect.disabled = isSubmitted;
+    if (el.essayTopicSelect) {
+      el.essayTopicSelect.innerHTML = topics
+        .map((t) => {
+          const selected = t.key === activeKey ? "selected" : "";
+          return `<option value="${escapeHtml(t.key)}" ${selected}>${escapeHtml(t.title)}</option>`;
+        })
+        .join("");
+      el.essayTopicSelect.disabled = isSubmitted;
+    }
 
     const part3Source = resolveExamItemSource(activePart3, currentExam);
     el.part3Prompt.innerHTML = `${escapeHtml(activePart3.prompt)} <span class="source-pill" title="Nguồn gốc câu tự luận">Nguồn: ${escapeHtml(part3Source)}</span>`;
@@ -3272,21 +3274,23 @@
     el.studentName.addEventListener("input", saveStudentProfile);
     el.studentId.addEventListener("input", saveStudentProfile);
 
-    // Part 3 Essay topic switcher (15+ official SGU slide & past-exam topics)
-    el.essayTopicSelect.addEventListener("change", () => {
-      if (isSubmitted) return;
-      const pickedKey = el.essayTopicSelect.value;
-      const found = getAllUniqueEssayTopics().find((t) => t.key === pickedKey);
-      if (found) {
-        customPart3 =
-          found.key === currentExam.part3.prompt.slice(0, 55)
-            ? null
-            : found.part3;
-        rubricScores = {};
-        renderPart3();
-        saveCurrentState();
-      }
-    });
+    // Part 3 Essay topic switcher (optional — hidden in strict Exam Room)
+    if (el.essayTopicSelect) {
+      el.essayTopicSelect.addEventListener("change", () => {
+        if (isSubmitted) return;
+        const pickedKey = el.essayTopicSelect.value;
+        const found = getAllUniqueEssayTopics().find((t) => t.key === pickedKey);
+        if (found) {
+          customPart3 =
+            found.key === currentExam.part3.prompt.slice(0, 55)
+              ? null
+              : found.part3;
+          rubricScores = {};
+          renderPart3();
+          saveCurrentState();
+        }
+      });
+    }
 
     // Part 3 Essay typing
     el.essayInput.addEventListener("input", () => {
@@ -3381,48 +3385,54 @@
       });
     });
 
-    el.studyGuideSearch.addEventListener("input", () => {
-      guideSearchQuery = el.studyGuideSearch.value;
-      renderStudyGuide();
-    });
-
-    el.studyGuideContent.addEventListener("click", (event) => {
-      const chBtn = event.target.closest("[data-guide-ch]");
-      if (chBtn) {
-        guideChapterFilter = chBtn.getAttribute("data-guide-ch") || "all";
+    if (el.studyGuideSearch) {
+      el.studyGuideSearch.addEventListener("input", () => {
+        guideSearchQuery = el.studyGuideSearch.value;
         renderStudyGuide();
-        return;
-      }
+      });
+    }
 
-      const expandBtn = event.target.closest("[data-guide-expand]");
-      if (expandBtn) {
-        const shouldOpen = expandBtn.getAttribute("data-guide-expand") === "open";
-        el.studyGuideContent
-          .querySelectorAll("details.guide-chapter-card")
-          .forEach((d) => {
-            d.open = shouldOpen;
-          });
-        return;
-      }
+    if (el.studyGuideContent) {
+      el.studyGuideContent.addEventListener("click", (event) => {
+        const chBtn = event.target.closest("[data-guide-ch]");
+        if (chBtn) {
+          guideChapterFilter = chBtn.getAttribute("data-guide-ch") || "all";
+          renderStudyGuide();
+          return;
+        }
 
-      const resetBtn = event.target.closest("[data-reset-checklist]");
-      if (resetBtn) {
-        guideChecklistState = {};
+        const expandBtn = event.target.closest("[data-guide-expand]");
+        if (expandBtn) {
+          const shouldOpen = expandBtn.getAttribute("data-guide-expand") === "open";
+          el.studyGuideContent
+            .querySelectorAll("details.guide-chapter-card")
+            .forEach((d) => {
+              d.open = shouldOpen;
+            });
+          return;
+        }
+
+        const resetBtn = event.target.closest("[data-reset-checklist]");
+        if (resetBtn) {
+          guideChecklistState = {};
+          saveGuideChecklist();
+          renderStudyGuide();
+        }
+      });
+
+      el.studyGuideContent.addEventListener("change", (event) => {
+        const cb = event.target.closest("[data-check-item]");
+        if (!cb) return;
+        const itemId = cb.getAttribute("data-check-item");
+        guideChecklistState[itemId] = Boolean(cb.checked);
         saveGuideChecklist();
         renderStudyGuide();
-      }
-    });
+      });
+    }
 
-    el.studyGuideContent.addEventListener("change", (event) => {
-      const cb = event.target.closest("[data-check-item]");
-      if (!cb) return;
-      const itemId = cb.getAttribute("data-check-item");
-      guideChecklistState[itemId] = Boolean(cb.checked);
-      saveGuideChecklist();
-      renderStudyGuide();
-    });
-
-    el.printGuideBtn.addEventListener("click", printFullStudyGuide);
+    if (el.printGuideBtn) {
+      el.printGuideBtn.addEventListener("click", printFullStudyGuide);
+    }
 
     el.examListContainer.addEventListener("click", (event) => {
       const card = event.target.closest("[data-pick-exam-id]");
@@ -3479,7 +3489,7 @@
       });
     });
 
-    [el.examModal, el.submitModal, el.studyGuideModal].forEach((modal) => {
+    [el.examModal, el.submitModal, el.studyGuideModal].filter(Boolean).forEach((modal) => {
       modal.addEventListener("click", (event) => {
         if (event.target === modal) {
           modal.hidden = true;
@@ -3489,9 +3499,9 @@
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
-        el.examModal.hidden = true;
-        el.submitModal.hidden = true;
-        el.studyGuideModal.hidden = true;
+        if (el.examModal) el.examModal.hidden = true;
+        if (el.submitModal) el.submitModal.hidden = true;
+        if (el.studyGuideModal) el.studyGuideModal.hidden = true;
       }
     });
   }

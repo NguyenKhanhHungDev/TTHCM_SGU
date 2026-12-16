@@ -20,24 +20,14 @@
     <div class="site-nav__inner">
       <a href="./index.html" class="site-nav__brand" title="Về màn hình chọn chế độ">
         <span class="site-nav__badge">TTHCM · SGU</span>
-        <span class="site-nav__home">Trang chủ</span>
       </a>
 
       <div class="site-nav__tabs" role="navigation" aria-label="Chuyển giữa Học tập và Phòng thi">
         <a href="./study.html" class="site-nav__tab">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20V19H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-            <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" stroke="currentColor" stroke-width="1.8" />
-          </svg>
-          <span>Học &amp; Ôn tập</span>
+          Học &amp; Ôn tập
         </a>
         <a href="./exam.html" class="site-nav__tab site-nav__tab--active" aria-current="page">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6 3H15L19 7V21H6V3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-            <path d="M15 3V7H19" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-            <path d="M9 12H16M9 16H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-          </svg>
-          <span>Phòng thi thử A4</span>
+          Phòng thi A4
         </a>
       </div>
     </div>
@@ -276,10 +266,6 @@
               PHẦN 3: TỰ LUẬN (<span id="part3-points-label">2,5 ĐIỂM</span>)
               <span class="section-title__limit" id="part3-limit-label">(Viết đoạn văn — giới hạn trong 250 từ)</span>
             </h2>
-            <label class="essay-topic-picker">
-              <span>Đổi câu Tự luận (Tủ slide Ch.1–6):</span>
-              <select id="essay-topic-select" class="compact-select essay-topic-select"></select>
-            </label>
           </div>
 
           <p class="essay-prompt" id="part3-prompt"></p>
@@ -290,7 +276,7 @@
               id="essay-input"
               class="lined-paper__textarea"
               rows="12"
-              placeholder="Trình bày trực tiếp bài viết của anh/chị tại đây (nên có 3 phần: cơ sở lý luận ngắn gọn → dẫn chứng thực tế từ báo chí chính thống → chính kiến cá nhân & liên hệ bản thân)..."
+              placeholder="Viết đoạn văn trả lời của anh/chị tại đây (giới hạn trong 250 từ)..."
             ></textarea>
           </div>
 
@@ -457,68 +443,6 @@
   </div>
 
   <!-- =====================================================================
-       STUDY GUIDE & TEST-TAKING TIPS MODAL (v2 — Comprehensive)
-       ===================================================================== -->
-  <div class="modal-backdrop" id="study-guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="study-guide-title">
-    <div class="modal-dialog modal-dialog--guide">
-      <div class="modal-header">
-        <div>
-          <h2 class="modal-title" id="study-guide-title">Cẩm nang Kiến thức Cần Nhớ &amp; Mẹo Làm Bài SGU</h2>
-          <p class="modal-subtitle">
-            Bám sát 100% Giáo trình Bộ GD&amp;ĐT (2021), 6 Sơ đồ tư duy, 6 Giáo án SGU (2025–2026) và 23 mã đề thực chiến — trình bày theo công thức dễ nhớ dễ thuộc.
-          </p>
-        </div>
-        <div class="guide-header-actions">
-          <button type="button" id="print-guide-btn" class="tool-btn" title="In hoặc lưu PDF riêng bản Cẩm nang">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M6 9V4H18V9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-              <rect x="4" y="9" width="16" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
-              <path d="M7 14H17V20H7V14Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-            </svg>
-            <span>In Cẩm nang</span>
-          </button>
-          <button type="button" class="icon-close-btn" data-close-modal="study-guide-modal" aria-label="Đóng cẩm nang">
-            ×
-          </button>
-        </div>
-      </div>
-
-      <div class="guide-toolbar">
-        <div class="guide-tabs" role="tablist" aria-label="Mục cẩm nang ôn thi">
-          <button type="button" class="guide-tab guide-tab--active" data-guide-tab="chapters" role="tab" aria-selected="true">
-            Kiến thức cốt lõi (6 chương)
-          </button>
-          <button type="button" class="guide-tab" data-guide-tab="traps" role="tab" aria-selected="false">
-            Từ khóa &amp; 22 cặp bẫy
-          </button>
-          <button type="button" class="guide-tab" data-guide-tab="tips" role="tab" aria-selected="false">
-            Mẹo khi chưa chắc đáp án
-          </button>
-          <button type="button" class="guide-tab" data-guide-tab="essay" role="tab" aria-selected="false">
-            Tự luận 250 từ (2,5đ)
-          </button>
-          <button type="button" class="guide-tab" data-guide-tab="checklist" role="tab" aria-selected="false">
-            Checklist ôn cấp tốc
-          </button>
-        </div>
-
-        <label class="guide-search-wrap" for="study-guide-search">
-          <span class="sr-only">Tìm nhanh trong cẩm nang</span>
-          <input
-            type="search"
-            id="study-guide-search"
-            class="guide-search-input"
-            placeholder="Tìm nhanh (VD: lực lượng, 1946, UNESCO, văn minh, 50/50)..."
-            autocomplete="off"
-          />
-        </label>
-      </div>
-
-      <div class="modal-body guide-body" id="study-guide-content"></div>
-    </div>
-  </div>
-
-  <!-- =====================================================================
        SUBMIT CONFIRMATION MODAL
        ===================================================================== -->
   <div class="modal-backdrop" id="submit-modal" hidden role="dialog" aria-modal="true" aria-labelledby="submit-modal-title">
@@ -546,7 +470,6 @@
 
   <script src="./exam-data.js"></script>
   <script src="./essay-grader-rules.js"></script>
-  <script src="./study-guide-data.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
