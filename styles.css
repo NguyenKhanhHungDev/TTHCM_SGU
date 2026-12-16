@@ -3438,11 +3438,401 @@ textarea {
 }
 
 /* =====================================================================
+   SHARED 2-PAGE SWITCHER & DEDICATED STUDY HUB (study.html)
+   ===================================================================== */
+.page-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-sheet-tint);
+  flex-shrink: 0;
+}
+
+.page-switch__item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 11px;
+  border-radius: calc(var(--radius-md) - 2px);
+  color: var(--color-ink-soft);
+  font-size: 0.81rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.page-switch__item:hover {
+  color: var(--color-ink);
+  background-color: var(--color-sheet);
+}
+
+.page-switch__item--active {
+  background-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+  box-shadow: var(--shadow-card);
+}
+
+.page-switch__item--active:hover {
+  background-color: var(--color-accent-hover);
+  color: var(--color-accent-contrast);
+}
+
+.rail-guide-link {
+  display: block;
+  text-decoration: none;
+}
+
+.study-topbar {
+  max-width: 1260px;
+  gap: var(--space-3);
+}
+
+.study-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.study-brand__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.study-brand__title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.25;
+}
+
+.study-brand__sub {
+  font-size: 0.72rem;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.study-topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  flex: 0 1 380px;
+  justify-content: flex-end;
+}
+
+.study-search-box {
+  display: block;
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.study-workspace {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) 56px;
+}
+
+.study-workspace__grid {
+  display: grid;
+  grid-template-columns: 296px minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.study-sidebar {
+  position: sticky;
+  top: 74px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.rail-card__stat {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.study-progress-card__meta {
+  margin: var(--space-2) 0 0;
+  font-size: 0.76rem;
+  color: var(--color-ink-muted);
+  line-height: 1.45;
+}
+
+.study-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.study-nav-btn {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet);
+  color: var(--color-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.study-nav-btn:hover {
+  border-color: var(--color-accent);
+  background-color: var(--color-pen-blue-soft);
+}
+
+.study-nav-btn--active {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+.study-nav-btn--active:hover {
+  background-color: var(--color-accent-hover);
+  color: var(--color-accent-contrast);
+}
+
+.study-nav-btn__num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet-tint);
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.study-nav-btn--active .study-nav-btn__num {
+  background-color: var(--color-sheet);
+  color: var(--color-accent);
+}
+
+.study-nav-btn__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.study-nav-btn__body strong {
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.study-nav-btn__body small {
+  font-size: 0.72rem;
+  color: var(--color-ink-muted);
+  line-height: 1.35;
+}
+
+.study-nav-btn--active .study-nav-btn__body small {
+  color: var(--color-pen-blue-soft);
+}
+
+.study-launch-links {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.study-launch-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-decoration: none;
+  text-align: center;
+}
+
+.study-launch-link {
+  display: block;
+  text-decoration: none;
+}
+
+.study-canvas {
+  background-color: var(--color-sheet);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sheet);
+  padding: var(--space-6);
+  min-width: 0;
+}
+
+.study-canvas__head {
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.study-canvas__title {
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.35;
+  margin-bottom: 6px;
+}
+
+.study-canvas__desc {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--color-ink-soft);
+  line-height: 1.55;
+}
+
+.study-canvas__body {
+  min-width: 0;
+}
+
+/* =====================================================================
+   INTERACTIVE 64-CARD FLASHCARD TRAINER (study.html)
+   ===================================================================== */
+.fc-stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 760px;
+  margin: var(--space-2) auto 0;
+}
+
+.fc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.fc-counter {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.fc-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.fc-card {
+  width: 100%;
+  min-height: 270px;
+  padding: var(--space-6) var(--space-6);
+  border: 2px solid var(--color-border);
+  border-top: 5px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-card);
+  transition: border-color 160ms ease, background-color 160ms ease, transform 120ms ease;
+}
+
+.fc-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-1px);
+}
+
+.fc-card--flipped {
+  border-color: var(--color-correct);
+  border-top-color: var(--color-correct);
+  background-color: var(--color-correct-soft);
+}
+
+.fc-card--flipped:hover {
+  border-color: var(--color-correct);
+}
+
+.fc-card__face-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.fc-card--flipped .fc-card__face-label {
+  color: var(--color-correct);
+}
+
+.fc-card__content {
+  font-family: var(--font-paper);
+  font-size: 1.28rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--color-ink);
+  max-width: 620px;
+  overflow-wrap: anywhere;
+}
+
+.fc-card__hint {
+  font-size: 0.82rem;
+  color: var(--color-ink-muted);
+  line-height: 1.45;
+  max-width: 560px;
+}
+
+.fc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.fc-known-btn--active {
+  border-color: var(--color-correct);
+  background-color: var(--color-correct-soft);
+  color: var(--color-correct);
+}
+
+.fc-known-btn--active:hover {
+  background-color: var(--color-correct);
+  color: var(--color-accent-contrast);
+}
+
+/* =====================================================================
    RESPONSIVE BREAKPOINTS (VERIFIED FOR 768 / 414 / 375 / 320 px)
    ===================================================================== */
 @media (max-width: 1060px) {
-  .exam-workspace__grid {
+  .exam-workspace__grid,
+  .study-workspace__grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .study-sidebar {
+    position: static;
+  }
+
+  .study-nav-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .exam-rail {
@@ -3481,6 +3871,59 @@ textarea {
 
   .proctor-bar__left {
     flex: 1 1 100%;
+    flex-wrap: wrap;
+  }
+
+  .page-switch {
+    width: 100%;
+  }
+
+  .page-switch__item {
+    flex: 1 1 50%;
+  }
+
+  .study-brand {
+    flex: 1 1 100%;
+  }
+
+  .study-brand__sub {
+    white-space: normal;
+  }
+
+  .study-topbar__actions {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .study-workspace {
+    padding: var(--space-4) var(--space-3) 40px;
+  }
+
+  .study-nav-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .study-canvas {
+    padding: var(--space-4);
+  }
+
+  .fc-card {
+    min-height: 220px;
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .fc-card__content {
+    font-size: 1.08rem;
+  }
+
+  .fc-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fc-controls [data-fc-action="toggle-known"] {
+    grid-column: 1 / -1;
+    order: 3;
   }
 
   .exam-picker-trigger {
@@ -3613,6 +4056,9 @@ textarea {
   .origin-banner,
   .result-banner,
   .exam-rail,
+  .study-sidebar,
+  .guide-subbar,
+  .fc-controls,
   .highlighter-notice,
   .essay-topic-picker,
   .essay-meter,
@@ -3623,14 +4069,22 @@ textarea {
     display: none !important;
   }
 
-  .exam-workspace {
+  .exam-workspace,
+  .study-workspace {
     max-width: none;
     padding: 0;
     margin: 0;
   }
 
-  .exam-workspace__grid {
+  .exam-workspace__grid,
+  .study-workspace__grid {
     display: block;
+  }
+
+  .study-canvas {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
   }
 
   .exam-sheet {

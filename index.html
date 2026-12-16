@@ -19,6 +19,15 @@
   <header class="proctor-bar" role="banner">
     <div class="proctor-bar__inner">
       <div class="proctor-bar__left">
+        <nav class="page-switch" aria-label="Chuyển chế độ học và thi">
+          <a href="./study.html" class="page-switch__item">
+            Học &amp; Ôn tập
+          </a>
+          <a href="./index.html" class="page-switch__item page-switch__item--active" aria-current="page">
+            Phòng thi A4
+          </a>
+        </nav>
+
         <button
           type="button"
           id="open-exam-modal-btn"
@@ -61,13 +70,13 @@
           id="open-study-guide-btn"
           class="tool-btn tool-btn--guide"
           aria-haspopup="dialog"
-          title="Mở Cẩm nang kiến thức cần nhớ & Mẹo làm bài khi chưa chắc đáp án"
+          title="Mở cửa sổ tra cứu nhanh Cẩm nang ngay trong phòng thi (không thoát đề)"
         >
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20V19H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
             <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" stroke="currentColor" stroke-width="1.8" />
           </svg>
-          <span class="tool-btn__text">Cẩm nang ôn</span>
+          <span class="tool-btn__text">Tra nhanh</span>
         </button>
 
         <button
@@ -428,26 +437,34 @@
 
         <div class="rail-card rail-card--guide">
           <div class="rail-card__head">
-            <h2 class="rail-card__title">Cẩm nang &amp; Mẹo thi SGU</h2>
+            <h2 class="rail-card__title">Trang Học &amp; Ôn thi SGU</h2>
           </div>
           <p class="rail-guide-desc">
-            Kiến thức chuẩn 6 SĐTD, 30 từ khóa chốt nhanh, 20 cặp bẫy, 10 mẹo gỡ bí kèm ví dụ thật &amp; checklist ôn cấp tốc.
+            Mở trang học tập toàn màn hình: 6 chương cốt lõi (mẹo nhớ 30s), 64 Flashcard lật thẻ, 42 từ khóa, 22 cặp bẫy &amp; 10 mẹo gỡ bí.
           </p>
           <div class="rail-guide-actions">
-            <button type="button" class="rail-guide-btn" data-open-guide-tab="chapters">
-              Kiến thức cốt lõi (Ch.1–6)
-            </button>
-            <button type="button" class="rail-guide-btn" data-open-guide-tab="traps">
-              42 từ khóa &amp; 22 cặp bẫy
-            </button>
-            <button type="button" class="rail-guide-btn rail-guide-btn--accent" data-open-guide-tab="tips">
-              10 Mẹo gỡ bí khi chưa chắc
-            </button>
-            <button type="button" class="rail-guide-btn" data-open-guide-tab="essay">
-              Tự luận 250 từ &amp; 10 đề tủ
-            </button>
-            <button type="button" class="rail-guide-btn" data-open-guide-tab="checklist">
-              Checklist ôn cấp tốc
+            <a href="./study.html#chapters" class="rail-guide-btn rail-guide-link">
+              01 · Kiến thức cốt lõi (Ch.1–6)
+            </a>
+            <a href="./study.html#flashcards" class="rail-guide-btn rail-guide-btn--accent rail-guide-link">
+              02 · Luyện 64 Flashcard lật thẻ
+            </a>
+            <a href="./study.html#traps" class="rail-guide-btn rail-guide-link">
+              03 · 42 từ khóa &amp; 22 cặp bẫy
+            </a>
+            <a href="./study.html#tips" class="rail-guide-btn rail-guide-link">
+              04 · 10 Mẹo gỡ bí khi chưa chắc
+            </a>
+            <a href="./study.html#essay" class="rail-guide-btn rail-guide-link">
+              05 · Tự luận 250 từ &amp; 10 đề tủ
+            </a>
+            <a href="./study.html#checklist" class="rail-guide-btn rail-guide-link">
+              06 · Checklist ôn cấp tốc (26 mục)
+            </a>
+          </div>
+          <div class="rail-card__footer">
+            <button type="button" class="text-link-btn" data-open-guide-tab="chapters">
+              Hoặc tra nhanh ngay trên trang thi này
             </button>
           </div>
         </div>

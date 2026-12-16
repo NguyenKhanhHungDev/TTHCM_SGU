@@ -3490,6 +3490,20 @@
     loadGuideChecklist();
     bindEvents();
 
+    const urlExamParam = new URLSearchParams(window.location.search).get("exam");
+    if (urlExamParam) {
+      if (urlExamParam === "random") {
+        loadExam(generateRandomFinalExam(60), null);
+      } else {
+        const matchedFromUrl = BANK.exams.find((ex) => ex.id === urlExamParam);
+        loadExam(matchedFromUrl || BANK.exams[0], null);
+      }
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", window.location.pathname);
+      }
+      return;
+    }
+
     const saved = loadSavedState();
     if (saved) {
       const matchedExam =

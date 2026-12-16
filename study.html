@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trang Học &amp; Ôn Tập — Tư Tưởng Hồ Chí Minh (Chuẩn SGU)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="study-page">
+  <!-- =====================================================================
+       SHARED TOP NAVIGATION BAR (Switch seamlessly between Study & Exam)
+       ===================================================================== -->
+  <header class="proctor-bar" role="banner">
+    <div class="proctor-bar__inner study-topbar">
+      <div class="study-brand">
+        <span class="exam-picker-trigger__badge">TTHCM · SGU</span>
+        <div class="study-brand__text">
+          <h1 class="study-brand__title">Trang Học Tập &amp; Ôn Thi Toàn Diện</h1>
+          <span class="study-brand__sub">6 Chương · Giáo trình 2021 · 6 SĐTD · 6 Giáo án SGU (2025–2026)</span>
+        </div>
+      </div>
+
+      <nav class="page-switch" aria-label="Chuyển chế độ học và thi">
+        <a href="./study.html" class="page-switch__item page-switch__item--active" aria-current="page">
+          Học &amp; Ôn tập
+        </a>
+        <a href="./index.html" class="page-switch__item">
+          Phòng thi thử A4
+        </a>
+      </nav>
+
+      <div class="study-topbar__actions">
+        <label class="study-search-box" for="study-page-search">
+          <span class="sr-only">Tìm nhanh kiến thức, từ khóa, bẫy</span>
+          <input
+            type="search"
+            id="study-page-search"
+            class="guide-search-input"
+            placeholder="Tìm nhanh (VD: thân dân, Quốc hội, 1946, Chiếc đồng hồ)..."
+            autocomplete="off"
+          />
+        </label>
+        <button type="button" id="study-print-btn" class="tool-btn" title="In hoặc lưu PDF toàn bộ Cẩm nang ôn thi">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 9V4H18V9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <rect x="4" y="9" width="16" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <path d="M7 14H17V20H7V14Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+          <span class="tool-btn__text">In Cẩm nang</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       STUDY HUB MAIN WORKSPACE (2-COLUMN: STICKY SIDEBAR + WIDE CONTENT)
+       ===================================================================== -->
+  <main class="study-workspace">
+    <div class="study-workspace__grid">
+      <!-- LEFT SIDEBAR: Navigation, Progress & Quick Exam Launchers -->
+      <aside class="study-sidebar" aria-label="Mục lục ôn tập">
+        <div class="rail-card study-progress-card">
+          <div class="rail-card__head">
+            <h2 class="rail-card__title">Tiến độ ôn thi của bạn</h2>
+            <span class="rail-card__stat" id="sidebar-progress-pct">0%</span>
+          </div>
+          <div class="checklist-bar" aria-hidden="true">
+            <div class="checklist-bar__fill" id="sidebar-progress-bar" style="width: 0%"></div>
+          </div>
+          <p class="study-progress-card__meta" id="sidebar-progress-meta">
+            Đã thuộc 0 / 26 mục checklist · 0 thẻ Flashcard
+          </p>
+        </div>
+
+        <nav class="rail-card study-nav-card" aria-label="Các khu vực học tập">
+          <div class="rail-card__head">
+            <h2 class="rail-card__title">Lộ trình học &amp; ôn</h2>
+          </div>
+          <div class="study-nav-list">
+            <button type="button" class="study-nav-btn study-nav-btn--active" data-study-section="chapters">
+              <span class="study-nav-btn__num">01</span>
+              <span class="study-nav-btn__body">
+                <strong>Kiến thức cốt lõi (6 chương)</strong>
+                <small>Công thức nhớ 30s · 7 bảng · phủ 100% đề</small>
+              </span>
+            </button>
+            <button type="button" class="study-nav-btn" data-study-section="flashcards">
+              <span class="study-nav-btn__num">02</span>
+              <span class="study-nav-btn__body">
+                <strong>Luyện Flashcard lật thẻ</strong>
+                <small>64 thẻ từ khóa &amp; bẫy · học chủ động</small>
+              </span>
+            </button>
+            <button type="button" class="study-nav-btn" data-study-section="traps">
+              <span class="study-nav-btn__num">03</span>
+              <span class="study-nav-btn__body">
+                <strong>42 Từ khóa &amp; 22 Cặp hay bẫy</strong>
+                <small>Đối chiếu ảnh đề chấm mực đỏ SGU</small>
+              </span>
+            </button>
+            <button type="button" class="study-nav-btn" data-study-section="tips">
+              <span class="study-nav-btn__num">04</span>
+              <span class="study-nav-btn__body">
+                <strong>Mẹo gỡ bí khi chưa chắc</strong>
+                <small>Lưu đồ 30s · 10 ví dụ thật · Đọc hiểu 3 bậc</small>
+              </span>
+            </button>
+            <button type="button" class="study-nav-btn" data-study-section="essay">
+              <span class="study-nav-btn__num">05</span>
+              <span class="study-nav-btn__body">
+                <strong>Tự luận 250 từ (ăn 2,5đ)</strong>
+                <small>Khung 6 câu · Bài mẫu giải phẫu · 10 đề tủ</small>
+              </span>
+            </button>
+            <button type="button" class="study-nav-btn" data-study-section="checklist">
+              <span class="study-nav-btn__num">06</span>
+              <span class="study-nav-btn__body">
+                <strong>Checklist ôn cấp tốc</strong>
+                <small>3 chặng · 26 mục tự tick lưu tiến độ</small>
+              </span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="rail-card study-launch-card">
+          <div class="rail-card__head">
+            <h2 class="rail-card__title">Học xong? Vào thi thử ngay</h2>
+          </div>
+          <p class="rail-guide-desc">
+            Chuyển sang tờ giấy thi A4 SGU chuẩn 60 phút, có chấm tự động cả Trắc nghiệm &amp; Tự luận (chế độ Giáo viên khó tính 9+).
+          </p>
+          <div class="study-launch-links">
+            <a href="./index.html?exam=ck-102" class="primary-btn study-launch-primary">
+              Làm Đề thật SGU (Mã 102) →
+            </a>
+            <a href="./index.html?exam=ck-315" class="rail-guide-btn study-launch-link">
+              Làm đề theo Giáo án 2025–2026 (Mã 315)
+            </a>
+            <a href="./index.html?exam=ck-313" class="rail-guide-btn study-launch-link">
+              Làm đề theo SĐTD Ch.1–6 (Mã 313)
+            </a>
+            <a href="./index.html?exam=random" class="rail-guide-btn rail-guide-btn--accent study-launch-link">
+              Trộn đề Cuối kỳ ngẫu nhiên (60 phút)
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT MAIN CANVAS: Full-Width Study Content -->
+      <section class="study-canvas" aria-live="polite">
+        <div class="study-canvas__head" id="study-section-header"></div>
+        <div class="study-canvas__body" id="study-main-content"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./study-guide-data.js"></script>
+  <script src="./study.js"></script>
+</body>
+</html>

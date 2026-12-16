@@ -1,6 +1,8 @@
-# Phòng Thi Thử — Tư Tưởng Hồ Chí Minh (Chuẩn Cấu Trúc SGU)
+# Học Tập & Phòng Thi Thử — Tư Tưởng Hồ Chí Minh (Chuẩn Cấu Trúc SGU)
 
-Ứng dụng web luyện thi trực tiếp môn **Tư tưởng Hồ Chí Minh** mô phỏng đúng định dạng, bố cục tờ giấy thi A4 và quy ước tô phiếu trả lời thực tế của **Trường Đại học Sài Gòn (SGU)**.
+Ứng dụng web gồm **2 trang độc lập, chuyển đổi 1 chạm** dành cho môn **Tư tưởng Hồ Chí Minh** tại **Trường Đại học Sài Gòn (SGU)**:
+- **Trang Học Tập & Ôn Tập (`study.html`):** Giao diện học toàn màn hình gồm 6 khu vực — Kiến thức cốt lõi 6 chương (kèm công thức nhớ nhanh 30 giây & 7 bảng đối chiếu), **bộ 64 Flashcard lật thẻ học chủ động**, 42 từ khóa chốt nhanh, 22 cặp hay bẫy, 10 mẹo gỡ bí kèm ví dụ thật, công thức Tự luận 250 từ và Checklist 26 mục tự lưu tiến độ.
+- **Phòng Thi Thử A4 (`index.html`):** Mô phỏng đúng định dạng, bố cục tờ giấy thi A4 SGU, đồng hồ 60/30 phút, quy ước tô phiếu `× / ⊗ / ■`, chấm tự động cả Trắc nghiệm & Tự luận (chế độ Giáo viên khó tính 9+).
 
 ## Cấu trúc đề thi được mô phỏng
 
@@ -47,12 +49,14 @@
     - `TTHCM 01 (GK)` → `TTHCM 04 (GK)`, `TTHCM 2024 (GK)` (11/2024), `TTHCM 06 (GK)` (bản Studocu phổ biến nhất), và `TTHCM 07 (GK)` (tự luận Ưu điểm nguồn nhân lực).
   - **Trọn bộ tủ Tự luận từ 3 slide thảo luận Chương 1–6 (có nút đổi câu Tự luận trực tiếp ngay trên Phần 3):** Đủ toàn bộ các câu hỏi thảo luận giảng viên SGU kèm Rubric 2,5đ và bài viết mẫu ~220 từ (Tâm đắc nhất, Khách quan vs Chủ quan, Phẩm chất cá nhân, So sánh xây dựng CNXH, Đa đảng đối lập, Suy thoái đạo đức, Phòng chống tiêu cực, Nhà nước pháp quyền, Biển đảo, Sức mạnh dân tộc & quốc tế, UNESCO 1987, Thế hệ trẻ & Công dân toàn cầu, Văn hóa nền tảng/động lực, Nguồn nhân lực).
   - **Tạo đề ngẫu nhiên (Chuẩn Cuối kỳ SGU):** Rút ngẫu nhiên từ toàn bộ kho câu hỏi Phần 1 đủ 6 chương, các bài đọc hiểu độc lập và toàn bộ kho đề tự luận, tự đảo thứ tự đáp án A/B/C/D (chọn 45 hoặc 60 phút).
-- **Cẩm nang Ôn thi & Mẹo làm bài chuyên sâu 5 Tab tích hợp ngay trên web (1 chạm ở thanh trên cùng hoặc cột bên phải, có nút In/Xuất PDF riêng):**
-  - **Kiến thức cốt lõi chuẩn 6 SĐTD Chương 1–6:** Phân mục I/II/III rõ ràng kèm các bảng đối chiếu trực quan (5 nguyên tắc PPL, 6 nguồn cơ sở lý luận, 5 thời kỳ 1911–1969, 4 đặc trưng CNXH, Đảng đạo đức 3 ý vs Đảng văn minh 6 ý, Nhà nước của–do–vì dân, 4 chuẩn mực đạo đức).
-  - **30 Từ khóa “Nhìn thấy → Chốt ngay” & Bảng 20 cặp khái niệm hay bẫy** (đối chiếu trực tiếp từ ảnh đề chấm tay mực đỏ SGU).
-  - **Playbook gỡ bí khi chưa chắc đáp án:** Lưu đồ 30 giây 4 bước, **10 chiến thuật loại trừ kèm ví dụ câu hỏi thật A/B/C/D giải từng bước**, và **mổ xẻ thực chiến 1 Bài đọc hiểu 3 bậc (Nhận biết → Thông hiểu → Vận dụng)**.
-  - **Tự luận 250 từ (2,5đ):** Khung 4 bước + **giải phẫu màu 1 bài viết mẫu 228 từ đạt 2,5/2,5đ** + **bản đồ 10 nhóm đề tủ SGU** + bộ cụm từ nối + 6 câu trích dẫn vạn năng.
-  - **Checklist ôn cấp tốc 26 mục** (3 chặng: 2 giờ trước thi, mục tiêu 8,5–9,5đ, 12 mốc lịch sử) tự lưu tiến độ vào `localStorage`.
+- **Trang Học Tập & Ôn Tập độc lập (`study.html`) kết nối 1 chạm với Phòng Thi A4 (`index.html`):**
+  - Thanh chuyển chế độ **`Học & Ôn tập` ↔ `Phòng thi A4`** nằm cố định trên đầu cả 2 trang; cột trái có thanh tiến độ đồng bộ, mục lục 6 khu vực và nút mở thẳng vào các mã đề trọng tâm (`?exam=ck-102`, `?exam=ck-315`, `?exam=ck-313`, `?exam=random`).
+  - **01 · Kiến thức cốt lõi 6 chương (Giáo trình 2021 + 6 SĐTD + 6 Giáo án SGU 2025–2026):** Mỗi chương mở đầu bằng **Mẹo thuộc lòng 30 giây**, phân mục I/II/III rõ ràng, 7 bảng đối chiếu trực quan và hộp *Chi tiết đinh hay ra trực tiếp*.
+  - **02 · Luyện 64 Flashcard lật thẻ chủ động:** Gồm 42 thẻ từ khóa + 22 thẻ cặp bẫy SGU, hỗ trợ lọc theo chương / bẫy / chưa thuộc, trộn thẻ, phím tắt `Space` / `←` / `→` và lưu tiến độ đã thuộc vào `localStorage`.
+  - **03 · 42 Từ khóa “Nhìn thấy → Chốt ngay” & Bảng 22 cặp khái niệm hay bẫy** (đối chiếu trực tiếp từ ảnh đề chấm tay mực đỏ SGU & 6 giáo án).
+  - **04 · Playbook gỡ bí khi chưa chắc đáp án:** Lưu đồ 30 giây 4 bước, **10 chiến thuật loại trừ kèm ví dụ câu hỏi thật A/B/C/D giải từng bước**, và **mổ xẻ thực chiến 1 Bài đọc hiểu 3 bậc (Nhận biết → Thông hiểu → Vận dụng)**.
+  - **05 · Tự luận 250 từ (2,5đ):** Khung 4 bước + **giải phẫu màu 1 bài viết mẫu 243 từ đạt 2,5/2,5đ** + **bản đồ 10 nhóm đề tủ SGU** + bộ cụm từ nối + 6 câu trích dẫn vạn năng.
+  - **06 · Checklist ôn cấp tốc 26 mục** (3 chặng) tự đồng bộ tiến độ giữa cả 2 trang qua `localStorage`, kèm nút **In Cẩm nang** chuẩn khổ A4.
 - **Hỗ trợ làm bài & tự chấm:**
   - Đồng hồ đếm ngược có cảnh báo 5 phút cuối và tạm dừng.
   - **Bút dạ quang** nhấp tô sáng từ khóa trực tiếp trên các đoạn trích Phần 2.
@@ -64,12 +68,12 @@
 
 ### 1. Chạy trực tiếp trên máy
 Không cần cài đặt thư viện hay bước build:
-- Mở trực tiếp file `index.html` bằng trình duyệt bất kỳ, **hoặc**
+- Mở trực tiếp file `study.html` (Trang học & ôn tập) hoặc `index.html` (Phòng thi thử A4) bằng trình duyệt bất kỳ, **hoặc**
 - Chạy máy chủ cục bộ:
   ```bash
   python3 -m http.server 8765
   ```
-  sau đó truy cập `http://localhost:8765`.
+  sau đó truy cập `http://localhost:8765/study.html` để ôn tập và `http://localhost:8765/index.html` để vào phòng thi thử.
 
 ### 2. Triển khai bằng GitHub Pages
 Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọn **Source: Deploy from a branch**, nhánh `main`, thư mục `/ (root)` để mở trực tuyến trên mọi thiết bị.
@@ -78,16 +82,18 @@ Trong trang GitHub của kho lưu trữ này, vào **Settings → Pages**, chọ
 
 ```text
 .
-├── index.html                         # Bố cục tờ đề thi A4 SGU và thanh điều khiển phòng thi
-├── styles.css                         # Thiết kế giao diện giấy thi, mực bút xanh/đỏ, responsive & bản in A4
+├── index.html                         # Phòng Thi Thử A4 SGU (tờ đề thi chuẩn + thanh điều khiển phòng thi)
+├── study.html                         # Trang Học Tập & Ôn Tập toàn màn hình (6 chương, 64 Flashcard, bẫy, mẹo, checklist)
+├── styles.css                         # Thiết kế giao diện giấy thi A4, Trang học tập, Flashcard, responsive & bản in A4
 ├── exam-data.js                       # Ngân hàng 23 mã đề chuẩn SGU (16 CK + 7 GK) + kho tự luận Chương 1–6
 ├── essay-grader-rules.js              # Bộ đáp án chấm tự động chuyên biệt riêng cho từng câu hỏi (25/25 đề Tự luận)
-├── study-guide-data.js                # Dữ liệu Cẩm nang kiến thức cần nhớ 6 chương, 20 cặp bẫy & mẹo làm bài
-├── app.js                             # Logic tô phiếu ×/⊗/■, đồng hồ, dạ quang, đếm từ, chấm điểm & cẩm nang ôn
+├── study-guide-data.js                # Dữ liệu Cẩm nang kiến thức cần nhớ 6 chương, 42 từ khóa, 22 cặp bẫy & mẹo làm bài
+├── app.js                             # Logic Phòng thi: tô phiếu ×/⊗/■, đồng hồ, dạ quang, chấm điểm & hỗ trợ ?exam=
+├── study.js                           # Logic Trang học tập: 6 khu vực, 64 Flashcard lật thẻ (Space/←/→), tìm kiếm & tiến độ
 ├── Cau_truc_de_thi_cuoi_ky_TTHCM.md   # Tài liệu tổng hợp cấu trúc đề thi cuối kỳ TTHCM SGU
 ├── ngan-hang-cau-hoi/                 # Kho câu hỏi trích xuất & phân loại đầy đủ theo từng mục/chương
 │   ├── README.md                      # Mục lục tổng hợp toàn bộ kho câu hỏi
-│   ├── cam-nang-on-thi-va-meo-lam-bai.md # Cẩm nang kiến thức cần nhớ 6 chương, 16 cặp bẫy & mẹo khoanh khi bí
+│   ├── cam-nang-on-thi-va-meo-lam-bai.md # Cẩm nang kiến thức cần nhớ 6 chương, 42 từ khóa, 22 cặp bẫy & mẹo gỡ bí
 │   ├── phan-1-trac-nghiem-theo-chuong/# 6 file trắc nghiệm + hỏi-đáp ôn nhanh (Chương 1 → Chương 6)
 │   ├── phan-2-doc-hieu-doan-van/      # 3 file bài đọc hiểu phân nhóm theo chương
 │   ├── phan-3-tu-luan-va-thao-luan/   # 6 file tự luận & slide thảo luận kèm Rubric + bài mẫu
