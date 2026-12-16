@@ -280,6 +280,15 @@
     }
   }
 
+  function resolveExamItemSource(item, exam) {
+    if (item && item.source) return item.source;
+    if (!exam) return "ÔN TRẮC NGHIỆM (2).pdf (SGU)";
+    const badge =
+      exam.originBadge ||
+      (exam.origin === "real" ? "Đề thật SGU" : "Đề luyện mô phỏng");
+    return `${badge} · ${exam.code}`;
+  }
+
   function getAllUniqueEssayTopics() {
     const map = new Map();
     BANK.exams.forEach((ex) => {
@@ -289,7 +298,10 @@
           key,
           chapter: ex.part3.chapter,
           title: `${ex.part3.chapter} · ${ex.part3.prompt.slice(0, 54)}...`,
-          part3: ex.part3,
+          part3: {
+            ...ex.part3,
+            source: resolveExamItemSource(ex.part3, ex),
+          },
         });
       }
     });
@@ -300,7 +312,10 @@
           key,
           chapter: item.chapter,
           title: item.title,
-          part3: item,
+          part3: {
+            ...item,
+            source: item.source || "Slide Câu hỏi thảo luận / thuyết trình SGU (Ch.1–6)",
+          },
         });
       }
     });
@@ -371,8 +386,16 @@
   // =========================================================================
   function generateRandomFinalExam(durationMinutes) {
     const allPart1 = [
-      ...BANK.exams.flatMap((ex) => ex.part1),
-      ...(BANK.extraPart1Pool || []),
+      ...BANK.exams.flatMap((ex) =>
+        ex.part1.map((q) => ({
+          ...q,
+          source: resolveExamItemSource(q, ex),
+        }))
+      ),
+      ...(BANK.extraPart1Pool || []).map((q) => ({
+        ...q,
+        source: q.source || "ÔN TRẮC NGHIỆM (2).pdf (SGU)",
+      })),
     ];
     const chapters = [
       "Chương 1",
@@ -404,12 +427,17 @@
       }
     });
 
-    // Deduplicate reading passages by first 60 chars
+    // Deduplicate reading passages by first 60 chars while preserving exact origin source
     const passageMap = new Map();
     BANK.exams.forEach((ex) => {
       ex.part2.forEach((p) => {
         const key = p.passage.slice(0, 60);
-        if (!passageMap.has(key)) passageMap.set(key, p);
+        if (!passageMap.has(key)) {
+          passageMap.set(key, {
+            ...p,
+            source: resolveExamItemSource(p, ex),
+          });
+        }
       });
     });
     (BANK.extraReadingPassages || []).forEach((p) => {
@@ -744,6 +772,13 @@
           ? `<span class="question-block__tag">${escapeHtml(q.level)}</span>`
           : "";
 
+    const sourceLabel = !showPointInline
+      ? resolveExamItemSource(q, currentExam)
+      : q.source || "";
+    const sourceBadgeHtml = sourceLabel
+      ? `<span class="source-pill" title="Nguồn gốc câu hỏi">Nguồn: ${escapeHtml(sourceLabel)}</span>`
+      : "";
+
     let explanationHtml = "";
     if (isSubmitted) {
       const correctLetter = LETTERS_LOWER[q.correct].toUpperCase();
@@ -765,7 +800,7 @@
       <div class="question-block ${isWrongAfterGrade ? "question-block--graded-wrong" : ""}" id="q-${q.id}">
         <p class="question-block__stem">
           <span class="question-block__label">Câu ${displayNumber}:</span>
-          ${pointStr}${escapeHtml(q.question)}${tagStr}
+          ${pointStr}${escapeHtml(q.question)}${tagStr}${sourceBadgeHtml}
         </p>
         <div class="options-grid ${singleCol ? "options-grid--single" : ""}">
           ${optionsHtml}
@@ -813,8 +848,12 @@
           )
           .join("");
 
+        const passageSource = resolveExamItemSource(passage, currentExam);
         return `
           <div class="reading-group" id="passage-${passage.id}">
+            <div class="reading-group__meta">
+              <span class="source-pill" title="Nguồn gốc bài đọc">Nguồn: ${escapeHtml(passageSource)}</span>
+            </div>
             <p class="reading-passage">
               <span class="reading-passage__title">Bài đọc ${pIdx + 1}:</span>
               ${passageHtml}
@@ -1659,7 +1698,8 @@
       .join("");
     el.essayTopicSelect.disabled = isSubmitted;
 
-    el.part3Prompt.textContent = activePart3.prompt;
+    const part3Source = resolveExamItemSource(activePart3, currentExam);
+    el.part3Prompt.innerHTML = `${escapeHtml(activePart3.prompt)} <span class="source-pill" title="Nguồn gốc câu tự luận">Nguồn: ${escapeHtml(part3Source)}</span>`;
     el.essayInput.value = essayText;
     el.essayInput.readOnly = isSubmitted && !essayEditAfterSubmit;
     el.sampleEssayContent.textContent = activePart3.sampleAnswer;

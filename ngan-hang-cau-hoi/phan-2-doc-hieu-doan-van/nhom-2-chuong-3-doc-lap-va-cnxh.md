@@ -5,7 +5,7 @@
 ---
 
 ## Bài đọc 1 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 101
+- *Xuất hiện trong mã đề:* TTHCM 101 [Đề thật SGU]
 
 > Trong các tác phẩm của mình, Hồ Chí Minh không để lại một định nghĩa cố định về chủ nghĩa xã hội. Khái niệm chủ nghĩa xã hội được Người tiếp cận ở nhiều góc độ khác nhau bằng cách chỉ ra đặc trưng ở một lĩnh vực nào đó (kinh tế, chính trị, văn hóa, khoa học – kỹ thuật, động lực, nguồn lực...) của chủ nghĩa xã hội, song tất cả đều hướng tới mục tiêu cơ bản mà theo Người: “Nói một cách tóm tắt, mộc mạc, chủ nghĩa xã hội trước hết nhằm làm cho nhân dân lao động thoát nạn bần cùng, làm cho mọi người có công ăn việc làm, được ấm no và sống một đời hạnh phúc”, là làm sao cho dân giàu, nước mạnh.
 
@@ -36,7 +36,7 @@
 ---
 
 ## Bài đọc 2 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 101, TTHCM 308
+- *Xuất hiện trong mã đề:* TTHCM 101 [Đề thật SGU], TTHCM 308 [Đề luyện mô phỏng]
 
 > Năm 1930, trong Chánh cương vắn tắt của Đảng, Hồ Chí Minh xác định rõ ràng mục tiêu đấu tranh cách mạng là: “Làm cho nước Nam được hoàn toàn độc lập... Thủ tiêu hết các thứ quốc trái... Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo... Thi hành luật ngày làm tám giờ”. Cách mạng Tháng Tám năm 1945 thành công, nước nhà được độc lập, một lần nữa Hồ Chí Minh khẳng định độc lập phải gắn liền với tự do và hạnh phúc của nhân dân: “Nếu nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì”.
 
@@ -67,7 +67,7 @@
 ---
 
 ## Bài đọc 3 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 202
+- *Xuất hiện trong mã đề:* TTHCM 202 [Đề thật SGU]
 
 > Hồ Chí Minh tiếp cận chủ nghĩa xã hội một cách mộc mạc, gần gũi với khát vọng thiết thân của nhân dân lao động. Người chỉ rõ: mục tiêu của chủ nghĩa xã hội là làm sao cho dân giàu, nước mạnh, nhân dân lao động thoát nạn bần cùng, mọi người đều có công ăn việc làm, được ấm no và mục tiêu cuối cùng là mang lại cuộc sống hạnh phúc cho nhân dân. Để hiện thực hóa mục tiêu đó, Hồ Chí Minh nhấn mạnh phải xây dựng chế độ chính trị dân chủ — nhân dân là chủ và làm chủ, quyền hành và lực lượng đều ở nơi dân. Chính chế độ chính trị dân chủ, phát huy quyền làm chủ thực sự của nhân dân giữ vai trò quyết định đối với toàn bộ quá trình xây dựng chủ nghĩa xã hội.
 
@@ -98,7 +98,7 @@
 ---
 
 ## Bài đọc 4 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 305, TTHCM 310, TTHCM 2024 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 305 [Đề luyện mô phỏng], TTHCM 310 [Đề luyện mô phỏng], TTHCM 2024 (GK) [Đề thật SGU]
 
 > Theo Hồ Chí Minh, thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là thời kỳ cải biến xã hội cũ thành xã hội mới – một xã hội chưa từng có trong lịch sử dân tộc ta. “Đặc điểm to nhất của ta trong thời kỳ quá độ là từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội không kinh qua giai đoạn phát triển tư bản chủ nghĩa”. Vì vậy, tiến lên chủ nghĩa xã hội không thể một sớm một chiều, không thể làm mau được mà phải làm dần dần; phải học tập kinh nghiệm của các nước anh em song không được áp đặt những kinh nghiệm ấy một cách máy móc mà phải vận dụng nó một cách sáng tạo vào điều kiện cụ thể của Việt Nam.
 
@@ -129,7 +129,7 @@
 ---
 
 ## Bài đọc 5 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 307
+- *Xuất hiện trong mã đề:* TTHCM 307 [Đề luyện mô phỏng]
 
 > Trong tư tưởng Hồ Chí Minh, độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc. Trong Tuyên ngôn Độc lập năm 1945, Người khẳng định chân lý: “Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do”. Đặc biệt, theo Hồ Chí Minh, độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm và hạnh phúc của nhân dân; đồng thời phải là nền độc lập thật sự, hoàn toàn và triệt để trên mọi lĩnh vực, gắn liền với thống nhất và toàn vẹn lãnh thổ. Khi đế quốc Mỹ leo thang chiến tranh năm 1966, Người đã nêu lên chân lý bất hủ của thời đại: “Không có gì quý hơn độc lập, tự do”.
 
@@ -160,7 +160,7 @@
 ---
 
 ## Bài đọc 6 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 313
+- *Xuất hiện trong mã đề:* TTHCM 313 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 > Mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội là trục xuyên suốt trong tư tưởng Hồ Chí Minh. Thứ nhất, độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội: chỉ khi giành được độc lập, giải phóng dân tộc thì nhân dân mới có quyền tự quyết để xây dựng chế độ mới. Thứ hai, chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc: xây dựng thành công CNXH tạo ra tiềm lực kinh tế, chính trị, quốc phòng và hạnh phúc của nhân dân, giữ vững độc lập lâu dài. Để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội, Hồ Chí Minh chỉ rõ ba điều kiện then chốt: phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản; phải củng cố và tăng cường khối đại đoàn kết toàn dân tộc mà nền tảng là liên minh công – nông; và phải đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.
 
@@ -191,7 +191,7 @@
 ---
 
 ## Bài đọc 7 (Chương 3)
-- *Xuất hiện trong mã đề:* TTHCM 315
+- *Xuất hiện trong mã đề:* TTHCM 315 (Giáo án CHƯƠNG 3.ppt (SGU · 01/2026))
 
 > Xây dựng chủ nghĩa xã hội ở Việt Nam trong thời kỳ quá độ phải gắn kết chặt chẽ giữa mục tiêu chính trị và mục tiêu kinh tế. Về chính trị, phải xây dựng chế độ dân chủ — nhân dân là chủ và nhân dân làm chủ, trong đó giữ vững và phát huy vai trò lãnh đạo của Đảng là nội dung quan trọng nhất. Về kinh tế, phải xây dựng nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị. Đồng thời, cần nhận thức đúng mâu thuẫn cơ bản của thời kỳ quá độ ở nước ta để đề ra bước đi vững chắc, thận trọng, tránh nóng vội chủ quan. (Theo Giáo án CHƯƠNG 3.ppt SGU, cập nhật 01/2026)
 

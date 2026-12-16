@@ -5,7 +5,7 @@
 ---
 
 ## Đề 1
-- **Nguồn:** TTHCM 101
+- **Nguồn:** TTHCM 101 [Đề thật SGU]
 
 **Đề bài:**
 > Trong quá trình học tập môn Tư tưởng Hồ Chí Minh, anh/chị cảm thấy tâm đắc với vấn đề nào nhất? Hãy trình bày ngắn gọn quan điểm và ý nghĩa của nội dung đó đối với bản thân.
@@ -24,7 +24,7 @@ Trong bối cảnh xã hội hiện đại, khi mạng xã hội dễ khiến ng
 ---
 
 ## Đề 2
-- **Nguồn:** TTHCM 316
+- **Nguồn:** TTHCM 316 (Giáo án CHUONG 1.ppt (SGU))
 
 **Đề bài:**
 > Từ nguyên tắc thống nhất lý luận với thực tiễn của Hồ Chí Minh (“Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, lý luận mà không liên hệ với thực tiễn là lý luận suông”), anh/chị hãy viết một đoạn văn (không quá 250 từ) trình bày ý nghĩa và cách vận dụng nguyên tắc này trong học tập, rèn luyện của bản thân sinh viên.

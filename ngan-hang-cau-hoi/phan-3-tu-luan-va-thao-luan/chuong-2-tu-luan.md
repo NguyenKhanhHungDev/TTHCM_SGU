@@ -5,7 +5,7 @@
 ---
 
 ## Đề 1
-- **Nguồn:** TTHCM 307
+- **Nguồn:** TTHCM 307 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Theo anh/chị, phẩm chất cá nhân nào giữ vai trò quyết định đối với sự thành công của Hồ Chí Minh trong hành trình tìm đường cứu nước? Giải thích và liên hệ bài học cho bản thân.
@@ -24,7 +24,7 @@ Lịch sử đã chứng minh rõ phẩm chất ấy: đầu thế kỷ XX, dù 
 ---
 
 ## Đề 2
-- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
+- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU (Ch.1–6)
 
 **Đề bài:**
 > Theo anh/chị, cơ sở khách quan hay cơ sở chủ quan sẽ quyết định trực tiếp đến việc hình thành Tư tưởng Hồ Chí Minh? Tại sao?

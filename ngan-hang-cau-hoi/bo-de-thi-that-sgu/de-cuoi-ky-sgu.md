@@ -1798,32 +1798,32 @@
 
 **PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
 
-- **Câu 1:** “Khi nghiên cứu tư tưởng Hồ Chí Minh cần đứng trên lập trường giai cấp công nhân, đường lối của Đảng Cộng sản Việt Nam và phản ánh trung thực, khách quan tư tưởng Hồ Chí Minh.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào?
+- **Câu 1:** “Khi nghiên cứu tư tưởng Hồ Chí Minh cần đứng trên lập trường giai cấp công nhân, đường lối của Đảng Cộng sản Việt Nam và phản ánh trung thực, khách quan tư tưởng Hồ Chí Minh.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào? *(Nguồn: Giáo án CHUONG 1.ppt (SGU))*
   - **A. Thống nhất tính đảng và tính khoa học** ✓
   - B. Thống nhất lý luận và thực tiễn
   - C. Quan điểm lịch sử – cụ thể
   - D. Quan điểm toàn diện và hệ thống
-- **Câu 2:** Tư tưởng sâu sắc mà Nguyễn Sinh Cung – Nguyễn Tất Thành đã ảnh hưởng từ cha của mình (cụ Nguyễn Sinh Sắc) là:
+- **Câu 2:** Tư tưởng sâu sắc mà Nguyễn Sinh Cung – Nguyễn Tất Thành đã ảnh hưởng từ cha của mình (cụ Nguyễn Sinh Sắc) là: *(Nguồn: Giáo án CHUONG 2.PPT (SGU))*
   - A. Dân chủ
   - B. Bình đẳng nam nữ
   - C. Tự do
   - **D. Thân dân** ✓
-- **Câu 3:** Chọn cụm từ thích hợp điền vào chỗ trống trong câu nói của Hồ Chí Minh: “...(1)... cho đồng bào tôi, ...(2)... cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu.”
+- **Câu 3:** Chọn cụm từ thích hợp điền vào chỗ trống trong câu nói của Hồ Chí Minh: “...(1)... cho đồng bào tôi, ...(2)... cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu.” *(Nguồn: Giáo án CHƯƠNG 3.ppt (SGU · 01/2026))*
   - A. Giải phóng … hòa bình
   - **B. Tự do … độc lập** ✓
   - C. Hòa bình … phát triển
   - D. Tự do … hòa bình
-- **Câu 4:** Hồ Chí Minh đã ví chủ nghĩa Mác – Lênin như hình tượng nào sau đây?
+- **Câu 4:** Hồ Chí Minh đã ví chủ nghĩa Mác – Lênin như hình tượng nào sau đây? *(Nguồn: Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))*
   - A. Trí khôn của con người
   - B. Quyển kinh thánh thần kỳ
   - C. Bàn chỉ nam
   - **D. Cả A và C đều đúng** ✓
-- **Câu 5:** Anh/Chị cho biết tên của tổ chức Mặt trận do Hồ Chí Minh sáng lập (tháng 5/1941)?
+- **Câu 5:** Anh/Chị cho biết tên của tổ chức Mặt trận do Hồ Chí Minh sáng lập (tháng 5/1941)? *(Nguồn: Giáo án CHUONG 5.ppt (SGU))*
   - A. Mặt trận Đông Dương
   - B. Mặt trận nhân dân phản đế
   - **C. Mặt trận Việt Minh** ✓
   - D. Mặt trận dân tộc giải phóng Đông Dương
-- **Câu 6:** Trong hệ thống chuẩn mực đạo đức cách mạng theo Giáo án Chương 6, yêu cầu “phải để việc công lên trên, lên trước việc tư” thể hiện trực tiếp nội dung nào?
+- **Câu 6:** Trong hệ thống chuẩn mực đạo đức cách mạng theo Giáo án Chương 6, yêu cầu “phải để việc công lên trên, lên trước việc tư” thể hiện trực tiếp nội dung nào? *(Nguồn: Giáo án CHUONG 6.ppt (SGU · 11/2025))*
   - **A. Chí công vô tư** ✓
   - B. Tình thương yêu đồng loại chung chung
   - C. Cần cù trong sản xuất nông nghiệp
@@ -1831,7 +1831,7 @@
 
 **PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
 
-**Bài đọc 1:**
+**Bài đọc 1: *(Nguồn: Giáo án CHUONG 2.PPT (SGU))***
 > Trong số đầu tiên của báo Người cùng khổ (Le Paria, 1922), lời chào mừng viết: “Trong lịch sử của quần chúng bản xứ các thuộc địa Pháp chưa có một tờ báo nào lập ra để kêu to sự thống khổ và sự nghèo nàn chung của họ, không phân biệt xứ sở và chủng tộc. Báo Người cùng khổ ra đời do sự thông cảm chung của các đồng chí ở Bắc Phi, Trung Phi và Tây Phi thuộc Pháp, ở Ma-đa-gát-xca, ở Đông Dương…”. Tiếp đó, tác phẩm Bản án chế độ thực dân Pháp (1925) gồm 12 chương không chỉ tố cáo tội ác của chủ nghĩa đế quốc Pháp đối với dân tộc Việt Nam và các thuộc địa khác mà còn nêu lên những luận điểm cơ bản về vấn đề dân tộc và vấn đề thuộc địa. (Theo Giáo án CHUONG 2.PPT SGU)
 
 - **Câu 1 (0,5đ):** Theo đoạn trích từ Giáo án Chương 2, tác phẩm “Bản án chế độ thực dân Pháp” (1925) của Nguyễn Ái Quốc gồm bao nhiêu chương?
@@ -1850,7 +1850,7 @@
   - C. Năm 1942
   - D. Năm 1943
 
-**Bài đọc 2:**
+**Bài đọc 2: *(Nguồn: Giáo án CHƯƠNG 3.ppt (SGU · 01/2026))***
 > Xây dựng chủ nghĩa xã hội ở Việt Nam trong thời kỳ quá độ phải gắn kết chặt chẽ giữa mục tiêu chính trị và mục tiêu kinh tế. Về chính trị, phải xây dựng chế độ dân chủ — nhân dân là chủ và nhân dân làm chủ, trong đó giữ vững và phát huy vai trò lãnh đạo của Đảng là nội dung quan trọng nhất. Về kinh tế, phải xây dựng nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị. Đồng thời, cần nhận thức đúng mâu thuẫn cơ bản của thời kỳ quá độ ở nước ta để đề ra bước đi vững chắc, thận trọng, tránh nóng vội chủ quan. (Theo Giáo án CHƯƠNG 3.ppt SGU, cập nhật 01/2026)
 
 - **Câu 1 (0,5đ):** Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), mục tiêu về kinh tế của chủ nghĩa xã hội ở Việt Nam là:
@@ -1869,7 +1869,7 @@
   - C. Mâu thuẫn giữa nhu cầu phát triển cao của đất nước và tốc độ đô thị hóa nhanh
   - D. Mâu thuẫn giữa yêu cầu của khoa học – công nghệ với công bằng xã hội
 
-**Bài đọc 3:**
+**Bài đọc 3: *(Nguồn: Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))***
 > Năm 1954, Bác Hồ đến thăm Hội nghị rút kinh nghiệm cải cách ruộng đất ở Hà Bắc. Khi biết nhiều cán bộ đều háo hức xin về tiếp quản Thủ đô Hà Nội dẫn đến tư tưởng phân tán, Bác rút trong túi áo chiếc đồng hồ quả quýt và hỏi: “Trong cái đồng hồ, bộ phận nào quan trọng nhất? Nếu bỏ đi một bộ phận thì có được không?”. Khi mọi người đồng thanh đáp không, Bác nói: “Các bộ phận của một chiếc đồng hồ cũng ví như các cơ quan của một Nhà nước, cũng như các nhiệm vụ của cách mạng vậy! Đã là nhiệm vụ của cách mạng thì đều là quan trọng... Trong một chiếc đồng hồ mà anh kim đòi làm anh chữ số, anh máy lại đòi ra ngoài làm cái mặt đồng hồ thì còn là cái đồng hồ được không?”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)
 
 - **Câu 1 (0,5đ):** Trong câu chuyện “Chiếc đồng hồ” (1954), Bác Hồ đã ví các bộ phận của chiếc đồng hồ quả quýt với điều gì?
@@ -1888,7 +1888,7 @@
   - C. Các tập đoàn kinh tế nhà nước
   - D. Hệ thống hành chính tự trị
 
-**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ) *(Nguồn: Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))***
 
 > Từ câu chuyện “Chiếc đồng hồ” của Chủ tịch Hồ Chí Minh và thực tiễn công tác cán bộ nước ta hiện nay, anh/chị hãy viết một đoạn văn (không quá 250 từ) rút ra bài học về tinh thần đoàn kết, phối hợp tập thể và liên hệ trách nhiệm của bản thân để góp phần xây dựng đội ngũ cán bộ, nhân lực đủ đức, đủ tài.
 
@@ -1924,32 +1924,32 @@
 
 **PHẦN 1: TRẮC NGHIỆM KHÁCH QUAN (3,0 ĐIỂM)**
 
-- **Câu 1:** “Khi xem xét sự vật, hiện tượng cần phải xem xét toàn bộ quá trình hình thành, phát sinh và phát triển của nó.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào?
+- **Câu 1:** “Khi xem xét sự vật, hiện tượng cần phải xem xét toàn bộ quá trình hình thành, phát sinh và phát triển của nó.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào? *(Nguồn: Giáo án CHUONG 1.ppt (SGU))*
   - A. Thống nhất tính đảng và tính khoa học
   - B. Thống nhất lý luận và thực tiễn
   - **C. Quan điểm lịch sử – cụ thể** ✓
   - D. Quan điểm kế thừa đơn thuần
-- **Câu 2:** Thời kỳ trước năm 1911 đã tác động như thế nào đối với quá trình hình thành và phát triển tư tưởng Hồ Chí Minh?
+- **Câu 2:** Thời kỳ trước năm 1911 đã tác động như thế nào đối với quá trình hình thành và phát triển tư tưởng Hồ Chí Minh? *(Nguồn: Giáo án CHUONG 2.PPT (SGU))*
   - **A. Thôi thúc Người ra đi tìm một con đường cứu nước mới cho dân tộc** ✓
   - B. Giúp Người tìm thấy ngay con đường cách mạng vô sản
   - C. Giúp Người vượt qua thử thách, kiên trì giữ vững lập trường trước Quốc tế Cộng sản
   - D. Thôi thúc Người sang Phương Đông tìm một con đường cứu nước mới
-- **Câu 3:** Theo quan điểm Hồ Chí Minh (Giáo án Chương 3), độc lập dân tộc phải là nền độc lập:
+- **Câu 3:** Theo quan điểm Hồ Chí Minh (Giáo án Chương 3), độc lập dân tộc phải là nền độc lập: *(Nguồn: Giáo án CHƯƠNG 3.ppt (SGU · 01/2026))*
   - A. Chỉ có ý nghĩa danh nghĩa trên văn bản ngoại giao
   - **B. Thật sự, hoàn toàn và triệt để** ✓
   - C. Phụ thuộc kinh tế vào các nước lớn
   - D. Chỉ dừng lại ở quyền tự trị hành chính
-- **Câu 4:** Theo Hồ Chí Minh (Giáo án Chương 4), cơ quan quyền lực Nhà nước cao nhất của Nhà nước ta là:
+- **Câu 4:** Theo Hồ Chí Minh (Giáo án Chương 4), cơ quan quyền lực Nhà nước cao nhất của Nhà nước ta là: *(Nguồn: Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))*
   - A. Hội đồng Chính phủ
   - **B. Quốc hội** ✓
   - C. Hội đồng nhân dân các cấp
   - D. Ủy ban nhân dân
-- **Câu 5:** Theo tư tưởng Hồ Chí Minh (Giáo án Chương 5), lực lượng nòng cốt của đoàn kết quốc tế là:
+- **Câu 5:** Theo tư tưởng Hồ Chí Minh (Giáo án Chương 5), lực lượng nòng cốt của đoàn kết quốc tế là: *(Nguồn: Giáo án CHUONG 5.ppt (SGU))*
   - A. Phong trào công nhân và nông dân thế giới
   - B. Phong trào đấu tranh giải phóng dân tộc và mọi lực lượng trên thế giới
   - C. Phong trào đấu tranh giải phóng dân tộc và mọi giai cấp
   - **D. Phong trào cộng sản và công nhân thế giới** ✓
-- **Câu 6:** “Muôn việc thành công hay thất bại là do cán bộ tốt hay .....”. Anh/Chị hãy chọn từ thích hợp để hoàn thiện câu nói trên của Hồ Chí Minh (nhấn mạnh vai trò con người và đạo đức cán bộ):
+- **Câu 6:** “Muôn việc thành công hay thất bại là do cán bộ tốt hay .....”. Anh/Chị hãy chọn từ thích hợp để hoàn thiện câu nói trên của Hồ Chí Minh (nhấn mạnh vai trò con người và đạo đức cán bộ): *(Nguồn: Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))*
   - A. Xấu
   - **B. Kém** ✓
   - C. Yếu
@@ -1957,7 +1957,7 @@
 
 **PHẦN 2: ĐỌC HIỂU ĐOẠN VĂN (4,5 ĐIỂM)**
 
-**Bài đọc 1:**
+**Bài đọc 1: *(Nguồn: Giáo án CHUONG 1.ppt (SGU))***
 > Trong tác phẩm Sửa đổi lối làm việc và các bài giảng lý luận, Hồ Chí Minh diễn đạt rất mộc mạc: “Lý luận là đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc đấu tranh, xem xét, so sánh thật kỹ lưỡng làm thành kết luận. Rồi đem nó chứng minh trong thực tiễn. Đó chính là lý luận.” Người đồng thời nhấn mạnh mối quan hệ biện chứng không thể tách rời: “Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, dễ mắc bệnh chủ quan. Lý luận mà không liên hệ với thực tiễn là lý luận suông.” (Theo Giáo án CHUONG 1.ppt SGU)
 
 - **Câu 1 (0,5đ):** Theo định nghĩa mộc mạc của Hồ Chí Minh trong đoạn trích, bước kiểm chứng cuối cùng để hoàn thiện lý luận là gì?
@@ -1976,7 +1976,7 @@
   - C. Chỉ chú trọng kỹ năng thực hành, bỏ qua nền tảng lý luận chính trị
   - D. Chờ ra trường đi làm mới bắt đầu tìm hiểu thực tiễn
 
-**Bài đọc 2:**
+**Bài đọc 2: *(Nguồn: Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))***
 > Bàn về nguyên tắc tổ chức, sinh hoạt Đảng, Hồ Chí Minh viết: “Một người dù khôn ngoan tài giỏi mấy, dù nhiều kinh nghiệm đến đâu, cũng chỉ trông thấy, chỉ xem xét được một hoặc nhiều mặt của vấn đề, không thể trông thấy và xem xét tất cả mọi mặt của một vấn đề. Vì vậy, cần phải có nhiều người... Góp kinh nghiệm và sự xem xét của nhiều người thì vấn đề đó được thấy rõ khắp mọi mặt.” Đồng thời, khi phân biệt bản chất Nhà nước dân chủ mới, Người phân tách rành mạch hai khía cạnh: Nhà nước của nhân dân khẳng định vị thế “dân là chủ”, còn Nhà nước do nhân dân khẳng định vai trò hành động “dân làm chủ”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)
 
 - **Câu 1 (0,5đ):** Đoạn trích “Một người dù khôn ngoan tài giỏi mấy... cũng chỉ trông thấy một hoặc nhiều mặt của vấn đề” thể hiện nguyên tắc sinh hoạt Đảng nào?
@@ -1995,7 +1995,7 @@
   - C. Thái độ dân chủ thảo luận công khai
   - D. Việc phân công nhiệm vụ rõ ràng cho từng cá nhân
 
-**Bài đọc 3:**
+**Bài đọc 3: *(Nguồn: Giáo án CHUONG 5.ppt (SGU))***
 > Tại buổi ra mắt Đảng Lao động Việt Nam (ngày 3/3/1951), Chủ tịch Hồ Chí Minh thay mặt Đảng tuyên bố trước toàn thể dân tộc: “Mục đích của Đảng Lao động Việt Nam có thể gồm trong tám chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC.” Đó là sự đúc kết bài học lớn từ lịch sử hàng nghìn năm dựng nước và giữ nước của dân tộc. Trong khối đại đoàn kết toàn dân tộc, Người xác định nền tảng vững chắc là liên minh công – nông – trí thức, còn trong đoàn kết với các dân tộc trên thế giới, Người giương cao ngọn cờ độc lập dân tộc, tự do và quyền bình đẳng giữa các dân tộc. (Theo Giáo án CHUONG 5.ppt SGU)
 
 - **Câu 1 (0,5đ):** Tám chữ khái quát mục đích của Đảng Lao động Việt Nam do Chủ tịch Hồ Chí Minh tuyên bố trong đoạn trích là gì?
@@ -2014,6 +2014,6 @@
   - C. Đứng ngoài các hoạt động tập thể để tập trung lợi ích cá nhân
   - D. Bắt chước máy móc lối sống nước ngoài mà bỏ qua truyền thống đoàn kết dân tộc
 
-**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ)**
+**PHẦN 3: TỰ LUẬN (2,5 ĐIỂM — giới hạn 250 từ) *(Nguồn: Giáo án CHUONG 1.ppt (SGU))***
 
 > Từ nguyên tắc thống nhất lý luận với thực tiễn của Hồ Chí Minh (“Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, lý luận mà không liên hệ với thực tiễn là lý luận suông”), anh/chị hãy viết một đoạn văn (không quá 250 từ) trình bày ý nghĩa và cách vận dụng nguyên tắc này trong học tập, rèn luyện của bản thân sinh viên.

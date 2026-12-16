@@ -5,7 +5,7 @@
 ---
 
 ## Bài đọc 1 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 102, TTHCM 309
+- *Xuất hiện trong mã đề:* TTHCM 102 [Đề thật SGU], TTHCM 309 [Đề luyện mô phỏng]
 
 > “Chỉ có giai cấp công nhân là dũng cảm nhất, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”. Phong trào công nhân và các phong trào yêu nước Việt Nam đầu thế kỉ XX tạo điều kiện thuận lợi để chủ nghĩa Mác – Lênin xâm nhập, truyền bá vào đất nước ta. Hồ Chí Minh là một người dày công truyền bá chủ nghĩa Mác – Lênin vào phong trào công nhân và phong trào yêu nước Việt Nam, chuẩn bị về lý luận chính trị, tư tưởng và tổ chức, sáng lập Đảng Cộng sản Việt Nam, chấm dứt sự khủng hoảng về đường lối cách mạng Việt Nam, đánh dấu bước hình thành cơ bản tư tưởng Hồ Chí Minh về cách mạng Việt Nam.
 
@@ -36,7 +36,7 @@
 ---
 
 ## Bài đọc 2 (Chương 1 & 2)
-- *Xuất hiện trong mã đề:* TTHCM 101
+- *Xuất hiện trong mã đề:* TTHCM 101 [Đề thật SGU]
 
 > “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
 
@@ -67,7 +67,7 @@
 ---
 
 ## Bài đọc 3 (Chương 1 & 2)
-- *Xuất hiện trong mã đề:* TTHCM 202
+- *Xuất hiện trong mã đề:* TTHCM 202 [Đề thật SGU]
 
 > Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại. Trong đó, chủ nghĩa Mác – Lênin là cơ sở thế giới quan và phương pháp luận quyết định bản chất cách mạng, khoa học; còn các giá trị truyền thống tốt đẹp của dân tộc tạo nên nét đặc sắc riêng biệt. Trên nền tảng con đường cách mạng vô sản giải phóng dân tộc, Hồ Chí Minh đã chắt lọc những giá trị tư tưởng tiến bộ trong lịch sử nhân loại — từ tinh hoa văn hóa phương Đông thời phong kiến, tư tưởng dân chủ tự do của giai cấp tư sản cho đến lập trường triệt để của giai cấp công nhân — để phụng sự độc lập dân tộc và hạnh phúc của nhân dân.
 
@@ -98,7 +98,7 @@
 ---
 
 ## Bài đọc 4 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 304
+- *Xuất hiện trong mã đề:* TTHCM 304 [Đề luyện mô phỏng]
 
 > Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
 
@@ -129,7 +129,7 @@
 ---
 
 ## Bài đọc 5 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 305, TTHCM 01 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 305 [Đề luyện mô phỏng], TTHCM 01 (GK) [Đề thật SGU]
 
 > Tiếp thu truyền thống tốt đẹp của quê hương, gia đình, được theo học các vị túc nho và tiếp xúc với nhiều loại sách, báo tiến bộ ở các trường, lớp tại Vinh, tại kinh đô Huế, hiểu rõ tình cảnh nước nhà bị giặc ngoại xâm đô hộ, Hồ Chí Minh sớm có tư tưởng yêu nước và thể hiện rõ trong hành động. Hồ Chí Minh đã tham gia phong trào chống thuế ở Trung Kỳ (năm 1908). Là Thầy giáo ở Trường Dục Thanh, Phan Thiết, khi dạy học cũng như trong sinh hoạt, Hồ Chí Minh thường dành hết tâm huyết truyền thụ cho học sinh lòng yêu nước và những suy nghĩ về vận mệnh nước nhà.
 
@@ -160,7 +160,7 @@
 ---
 
 ## Bài đọc 6 (Chương 1)
-- *Xuất hiện trong mã đề:* TTHCM 305, TTHCM 310
+- *Xuất hiện trong mã đề:* TTHCM 305 [Đề luyện mô phỏng], TTHCM 310 [Đề luyện mô phỏng]
 
 > Hồ Chí Minh nhìn sự vật và hiện tượng trong một tổng thể vận động với những cái chung và cả những cái riêng, trong sự vận động cụ thể của điều kiện hoàn cảnh nhất định nào đó và xem xét chúng trong xu thế chung. Vì coi tính bao quát là một nguyên tắc tư duy và hành động, Hồ Chí Minh luôn xem xét cách mạng Việt Nam trong quan hệ tổng thể với cách mạng thế giới. Trong nghiên cứu tư tưởng Hồ Chí Minh trên bình diện tổng thể hay từng bộ phận, phải luôn luôn quán triệt mối liên hệ qua lại của các yếu tố, các nội dung khác nhau trong hệ thống tư tưởng đó và phải lấy hạt nhân cốt lõi là tư tưởng độc lập, tự do, dân chủ và chủ nghĩa xã hội.
 
@@ -191,7 +191,7 @@
 ---
 
 ## Bài đọc 7 (Chương 1)
-- *Xuất hiện trong mã đề:* TTHCM 306, TTHCM 2024 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 306 [Đề luyện mô phỏng], TTHCM 2024 (GK) [Đề thật SGU]
 
 > “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
 
@@ -222,7 +222,7 @@
 ---
 
 ## Bài đọc 8 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 306, TTHCM 01 (GK), TTHCM 04 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 306 [Đề luyện mô phỏng], TTHCM 01 (GK) [Đề thật SGU], TTHCM 04 (GK) [Đề thật SGU]
 
 > Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc. Sau khi hoàn thành căn bản việc bình định Việt Nam về mặt quân sự, thực dân Pháp bắt tay vào khai thác thuộc địa Việt Nam mạnh mẽ và từng bước biến nước ta từ một nước phong kiến thành nước thuộc địa và phong kiến dẫn tới có sự biến đổi về cơ cấu giai cấp, tầng lớp trong xã hội.
 
@@ -253,7 +253,7 @@
 ---
 
 ## Bài đọc 9 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 307, TTHCM 02 (GK), TTHCM 04 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 307 [Đề luyện mô phỏng], TTHCM 02 (GK) [Đề thật SGU], TTHCM 04 (GK) [Đề thật SGU]
 
 > Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
 
@@ -284,7 +284,7 @@
 ---
 
 ## Bài đọc 10 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 307, TTHCM 02 (GK), TTHCM 03 (GK), TTHCM 07 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 307 [Đề luyện mô phỏng], TTHCM 02 (GK) [Đề thật SGU], TTHCM 03 (GK) [Đề thật SGU], TTHCM 07 (GK) [Đề thật SGU]
 
 > Hồ Chí Minh đã tìm thấy và xác định rõ phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản qua nghiên cứu “Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin, và nhiều tài liệu liên quan đến Quốc tế Cộng sản vào tháng 7-1920. Cùng với việc tích cực tham gia các hoạt động thực tế trong Đảng Xã hội Pháp, Người hiểu biết sâu sắc hơn về chủ nghĩa Lênin, Quốc tế Cộng sản, về cách mạng vô sản, về phong trào giải phóng dân tộc trên thế giới. Với những nhận thức cách mạng mới, Hồ Chí Minh cùng những người phái tả trong Đảng Xã hội Pháp tại Đại hội Tua (từ ngày 25 đến ngày 30-12-1920), bỏ phiếu tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên. Đây là bước ngoặt quan trọng trong cuộc đời Hồ Chí Minh, bước ngoặt chủ nghĩa yêu nước kết hợp chặt chẽ với lập trường cách mạng vô sản.
 
@@ -315,7 +315,7 @@
 ---
 
 ## Bài đọc 11 (Chương 1 & 2)
-- *Xuất hiện trong mã đề:* TTHCM 313
+- *Xuất hiện trong mã đề:* TTHCM 313 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 > Nghiên cứu tư tưởng Hồ Chí Minh phải dựa trên nền tảng phương pháp luận của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, đồng thời vận dụng linh hoạt các phương pháp nghiên cứu cụ thể như kết hợp phương pháp logic với phương pháp lịch sử, phân tích văn bản kết hợp nghiên cứu thực tiễn và phương pháp chuyên ngành, liên ngành. Việc nghiên cứu sâu sắc giúp làm sáng rõ hai giá trị to lớn của tư tưởng Hồ Chí Minh: đối với cách mạng Việt Nam, đó là nền tảng tư tưởng, kim chỉ nam đưa cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác; đối với sự phát triển tiến bộ của nhân loại, tư tưởng của Người đã mở ra cho các dân tộc thuộc địa con đường giải phóng dân tộc gắn liền với tiến bộ xã hội, góp phần tích cực vào cuộc đấu tranh vì độc lập dân tộc, dân chủ, hòa bình và hợp tác phát triển trên thế giới.
 
@@ -346,7 +346,7 @@
 ---
 
 ## Bài đọc 12 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 314
+- *Xuất hiện trong mã đề:* TTHCM 314 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 > Bên cạnh truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa phương Đông, Hồ Chí Minh đã chủ động tiếp thu có chọn lọc tinh hoa văn hóa nhân loại phương Tây. Ngay từ khi còn học ở trường Pháp – Việt và trong gần 30 năm hoạt động ở nước ngoài, Người đã tìm hiểu sâu sắc tư tưởng tự do, bình đẳng, bác ái của Cách mạng tư sản Pháp (1789), tư tưởng dân chủ, nhân quyền trong Tuyên ngôn Độc lập Mỹ (1776), tinh thần nhân ái cao cả của Chúa Giêsu cũng như tư tưởng tiến bộ của các nhà khai sáng phương Tây như Voltaire, Rousseau, Montesquieu. Điểm nổi bật ở Hồ Chí Minh là thái độ tiếp thu có phê phán: chắt lọc những giá trị nhân văn, dân chủ đích thực và kiên quyết vạch trần tính chất hạn chế, giả dối của nền dân chủ tư sản gắn với chủ nghĩa thực dân xâm lược.
 
@@ -377,7 +377,7 @@
 ---
 
 ## Bài đọc 13 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 315
+- *Xuất hiện trong mã đề:* TTHCM 315 (Giáo án CHUONG 2.PPT (SGU))
 
 > Trong số đầu tiên của báo Người cùng khổ (Le Paria, 1922), lời chào mừng viết: “Trong lịch sử của quần chúng bản xứ các thuộc địa Pháp chưa có một tờ báo nào lập ra để kêu to sự thống khổ và sự nghèo nàn chung của họ, không phân biệt xứ sở và chủng tộc. Báo Người cùng khổ ra đời do sự thông cảm chung của các đồng chí ở Bắc Phi, Trung Phi và Tây Phi thuộc Pháp, ở Ma-đa-gát-xca, ở Đông Dương…”. Tiếp đó, tác phẩm Bản án chế độ thực dân Pháp (1925) gồm 12 chương không chỉ tố cáo tội ác của chủ nghĩa đế quốc Pháp đối với dân tộc Việt Nam và các thuộc địa khác mà còn nêu lên những luận điểm cơ bản về vấn đề dân tộc và vấn đề thuộc địa. (Theo Giáo án CHUONG 2.PPT SGU)
 
@@ -408,7 +408,7 @@
 ---
 
 ## Bài đọc 14 (Chương 1)
-- *Xuất hiện trong mã đề:* TTHCM 316
+- *Xuất hiện trong mã đề:* TTHCM 316 (Giáo án CHUONG 1.ppt (SGU))
 
 > Trong tác phẩm Sửa đổi lối làm việc và các bài giảng lý luận, Hồ Chí Minh diễn đạt rất mộc mạc: “Lý luận là đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc đấu tranh, xem xét, so sánh thật kỹ lưỡng làm thành kết luận. Rồi đem nó chứng minh trong thực tiễn. Đó chính là lý luận.” Người đồng thời nhấn mạnh mối quan hệ biện chứng không thể tách rời: “Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, dễ mắc bệnh chủ quan. Lý luận mà không liên hệ với thực tiễn là lý luận suông.” (Theo Giáo án CHUONG 1.ppt SGU)
 
@@ -439,7 +439,7 @@
 ---
 
 ## Bài đọc 15 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 03 (GK), TTHCM 06 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 03 (GK) [Đề thật SGU], TTHCM 06 (GK) [Đề thật SGU]
 
 > Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.
 
@@ -470,7 +470,7 @@
 ---
 
 ## Bài đọc 16 (Chương 1 & 2)
-- *Xuất hiện trong mã đề:* TTHCM 06 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 06 (GK) [Đề thật SGU]
 
 > “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”.
 
@@ -501,7 +501,7 @@
 ---
 
 ## Bài đọc 17 (Chương 2)
-- *Xuất hiện trong mã đề:* TTHCM 07 (GK)
+- *Xuất hiện trong mã đề:* TTHCM 07 (GK) [Đề thật SGU]
 
 > Hồ Chí Minh đã chú ý kế thừa, phát triển tinh thần đấu tranh anh dũng, bất khuất vì độc lập, tự do của Tổ quốc, nhằm bảo vệ chủ quyền quốc gia và sự toàn vẹn lãnh thổ của chủ nghĩa yêu nước Việt Nam. Ngoài ra, Hồ Chí Minh còn chú ý kế thừa, phát triển nhiều ý tưởng của các trường phái khác nhau trong các nhà tư tưởng phương Đông cổ đại như Đức Phật, Khổng Tử, Mặc Tử, Hàn Phi Tử, Quản Tử, v.v… Và, Hồ Chí Minh cũng chú ý tìm hiểu những trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ, Trung Quốc như chủ nghĩa Găngđi, chủ nghĩa Tam dân của Tôn Trung Sơn. Hồ Chí Minh đã phát triển sáng tạo các quan điểm về dân tộc, dân quyền, dân sinh trong cách mạng dân chủ tư sản ở Trung Quốc thành tư tưởng đấu tranh cho Độc lập – Tự do – Hạnh phúc của dân tộc Việt Nam theo con đường cách mạng vô sản.
 

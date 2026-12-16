@@ -4243,6 +4243,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-p1-1",
           chapter: "Chương 1",
+          source: "Giáo án CHUONG 1.ppt (SGU)",
           question:
             "“Khi nghiên cứu tư tưởng Hồ Chí Minh cần đứng trên lập trường giai cấp công nhân, đường lối của Đảng Cộng sản Việt Nam và phản ánh trung thực, khách quan tư tưởng Hồ Chí Minh.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào?",
           options: [
@@ -4258,6 +4259,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-p1-2",
           chapter: "Chương 2",
+          source: "Giáo án CHUONG 2.PPT (SGU)",
           question:
             "Tư tưởng sâu sắc mà Nguyễn Sinh Cung – Nguyễn Tất Thành đã ảnh hưởng từ cha của mình (cụ Nguyễn Sinh Sắc) là:",
           options: ["Dân chủ", "Bình đẳng nam nữ", "Tự do", "Thân dân"],
@@ -4268,6 +4270,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-p1-3",
           chapter: "Chương 3",
+          source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
           question:
             "Chọn cụm từ thích hợp điền vào chỗ trống trong câu nói của Hồ Chí Minh: “...(1)... cho đồng bào tôi, ...(2)... cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu.”",
           options: [
@@ -4283,6 +4286,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-p1-4",
           chapter: "Chương 4",
+          source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
           question:
             "Hồ Chí Minh đã ví chủ nghĩa Mác – Lênin như hình tượng nào sau đây?",
           options: [
@@ -4298,6 +4302,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-p1-5",
           chapter: "Chương 5",
+          source: "Giáo án CHUONG 5.ppt (SGU)",
           question:
             "Anh/Chị cho biết tên của tổ chức Mặt trận do Hồ Chí Minh sáng lập (tháng 5/1941)?",
           options: [
@@ -4313,6 +4318,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-p1-6",
           chapter: "Chương 6",
+          source: "Giáo án CHUONG 6.ppt (SGU · 11/2025)",
           question:
             "Trong hệ thống chuẩn mực đạo đức cách mạng theo Giáo án Chương 6, yêu cầu “phải để việc công lên trên, lên trước việc tư” thể hiện trực tiếp nội dung nào?",
           options: [
@@ -4330,6 +4336,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-r1",
           chapter: "Chương 2",
+          source: "Giáo án CHUONG 2.PPT (SGU)",
           title: "Bài đọc 1",
           passage:
             "Trong số đầu tiên của báo Người cùng khổ (Le Paria, 1922), lời chào mừng viết: “Trong lịch sử của quần chúng bản xứ các thuộc địa Pháp chưa có một tờ báo nào lập ra để kêu to sự thống khổ và sự nghèo nàn chung của họ, không phân biệt xứ sở và chủng tộc. Báo Người cùng khổ ra đời do sự thông cảm chung của các đồng chí ở Bắc Phi, Trung Phi và Tây Phi thuộc Pháp, ở Ma-đa-gát-xca, ở Đông Dương…”. Tiếp đó, tác phẩm Bản án chế độ thực dân Pháp (1925) gồm 12 chương không chỉ tố cáo tội ác của chủ nghĩa đế quốc Pháp đối với dân tộc Việt Nam và các thuộc địa khác mà còn nêu lên những luận điểm cơ bản về vấn đề dân tộc và vấn đề thuộc địa. (Theo Giáo án CHUONG 2.PPT SGU)",
@@ -4374,6 +4381,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-r2",
           chapter: "Chương 3",
+          source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
           title: "Bài đọc 2",
           passage:
             "Xây dựng chủ nghĩa xã hội ở Việt Nam trong thời kỳ quá độ phải gắn kết chặt chẽ giữa mục tiêu chính trị và mục tiêu kinh tế. Về chính trị, phải xây dựng chế độ dân chủ — nhân dân là chủ và nhân dân làm chủ, trong đó giữ vững và phát huy vai trò lãnh đạo của Đảng là nội dung quan trọng nhất. Về kinh tế, phải xây dựng nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị. Đồng thời, cần nhận thức đúng mâu thuẫn cơ bản của thời kỳ quá độ ở nước ta để đề ra bước đi vững chắc, thận trọng, tránh nóng vội chủ quan. (Theo Giáo án CHƯƠNG 3.ppt SGU, cập nhật 01/2026)",
@@ -4428,6 +4436,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck315-r3",
           chapter: "Chương 4",
+          source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
           title: "Bài đọc 3",
           passage:
             "Năm 1954, Bác Hồ đến thăm Hội nghị rút kinh nghiệm cải cách ruộng đất ở Hà Bắc. Khi biết nhiều cán bộ đều háo hức xin về tiếp quản Thủ đô Hà Nội dẫn đến tư tưởng phân tán, Bác rút trong túi áo chiếc đồng hồ quả quýt và hỏi: “Trong cái đồng hồ, bộ phận nào quan trọng nhất? Nếu bỏ đi một bộ phận thì có được không?”. Khi mọi người đồng thanh đáp không, Bác nói: “Các bộ phận của một chiếc đồng hồ cũng ví như các cơ quan của một Nhà nước, cũng như các nhiệm vụ của cách mạng vậy! Đã là nhiệm vụ của cách mạng thì đều là quan trọng... Trong một chiếc đồng hồ mà anh kim đòi làm anh chữ số, anh máy lại đòi ra ngoài làm cái mặt đồng hồ thì còn là cái đồng hồ được không?”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)",
@@ -4482,6 +4491,7 @@ window.TTHCM_EXAM_BANK = {
       ],
       part3: {
         chapter: "Chương 4",
+        source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
         prompt:
           "Từ câu chuyện “Chiếc đồng hồ” của Chủ tịch Hồ Chí Minh và thực tiễn công tác cán bộ nước ta hiện nay, anh/chị hãy viết một đoạn văn (không quá 250 từ) rút ra bài học về tinh thần đoàn kết, phối hợp tập thể và liên hệ trách nhiệm của bản thân để góp phần xây dựng đội ngũ cán bộ, nhân lực đủ đức, đủ tài.",
         rubric: [
@@ -4534,6 +4544,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-p1-1",
           chapter: "Chương 1",
+          source: "Giáo án CHUONG 1.ppt (SGU)",
           question:
             "“Khi xem xét sự vật, hiện tượng cần phải xem xét toàn bộ quá trình hình thành, phát sinh và phát triển của nó.” Quan điểm này thuộc nhóm nguyên tắc phương pháp luận nào?",
           options: [
@@ -4549,6 +4560,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-p1-2",
           chapter: "Chương 2",
+          source: "Giáo án CHUONG 2.PPT (SGU)",
           question:
             "Thời kỳ trước năm 1911 đã tác động như thế nào đối với quá trình hình thành và phát triển tư tưởng Hồ Chí Minh?",
           options: [
@@ -4564,6 +4576,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-p1-3",
           chapter: "Chương 3",
+          source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
           question:
             "Theo quan điểm Hồ Chí Minh (Giáo án Chương 3), độc lập dân tộc phải là nền độc lập:",
           options: [
@@ -4579,6 +4592,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-p1-4",
           chapter: "Chương 4",
+          source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
           question:
             "Theo Hồ Chí Minh (Giáo án Chương 4), cơ quan quyền lực Nhà nước cao nhất của Nhà nước ta là:",
           options: [
@@ -4594,6 +4608,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-p1-5",
           chapter: "Chương 5",
+          source: "Giáo án CHUONG 5.ppt (SGU)",
           question:
             "Theo tư tưởng Hồ Chí Minh (Giáo án Chương 5), lực lượng nòng cốt của đoàn kết quốc tế là:",
           options: [
@@ -4609,6 +4624,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-p1-6",
           chapter: "Chương 6",
+          source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
           question:
             "“Muôn việc thành công hay thất bại là do cán bộ tốt hay .....”. Anh/Chị hãy chọn từ thích hợp để hoàn thiện câu nói trên của Hồ Chí Minh (nhấn mạnh vai trò con người và đạo đức cán bộ):",
           options: ["Xấu", "Kém", "Yếu", "Không tốt"],
@@ -4621,6 +4637,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-r1",
           chapter: "Chương 1",
+          source: "Giáo án CHUONG 1.ppt (SGU)",
           title: "Bài đọc 1",
           passage:
             "Trong tác phẩm Sửa đổi lối làm việc và các bài giảng lý luận, Hồ Chí Minh diễn đạt rất mộc mạc: “Lý luận là đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc đấu tranh, xem xét, so sánh thật kỹ lưỡng làm thành kết luận. Rồi đem nó chứng minh trong thực tiễn. Đó chính là lý luận.” Người đồng thời nhấn mạnh mối quan hệ biện chứng không thể tách rời: “Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, dễ mắc bệnh chủ quan. Lý luận mà không liên hệ với thực tiễn là lý luận suông.” (Theo Giáo án CHUONG 1.ppt SGU)",
@@ -4675,6 +4692,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-r2",
           chapter: "Chương 4",
+          source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
           title: "Bài đọc 2",
           passage:
             "Bàn về nguyên tắc tổ chức, sinh hoạt Đảng, Hồ Chí Minh viết: “Một người dù khôn ngoan tài giỏi mấy, dù nhiều kinh nghiệm đến đâu, cũng chỉ trông thấy, chỉ xem xét được một hoặc nhiều mặt của vấn đề, không thể trông thấy và xem xét tất cả mọi mặt của một vấn đề. Vì vậy, cần phải có nhiều người... Góp kinh nghiệm và sự xem xét của nhiều người thì vấn đề đó được thấy rõ khắp mọi mặt.” Đồng thời, khi phân biệt bản chất Nhà nước dân chủ mới, Người phân tách rành mạch hai khía cạnh: Nhà nước của nhân dân khẳng định vị thế “dân là chủ”, còn Nhà nước do nhân dân khẳng định vai trò hành động “dân làm chủ”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)",
@@ -4729,6 +4747,7 @@ window.TTHCM_EXAM_BANK = {
         {
           id: "ck316-r3",
           chapter: "Chương 5",
+          source: "Giáo án CHUONG 5.ppt (SGU)",
           title: "Bài đọc 3",
           passage:
             "Tại buổi ra mắt Đảng Lao động Việt Nam (ngày 3/3/1951), Chủ tịch Hồ Chí Minh thay mặt Đảng tuyên bố trước toàn thể dân tộc: “Mục đích của Đảng Lao động Việt Nam có thể gồm trong tám chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC.” Đó là sự đúc kết bài học lớn từ lịch sử hàng nghìn năm dựng nước và giữ nước của dân tộc. Trong khối đại đoàn kết toàn dân tộc, Người xác định nền tảng vững chắc là liên minh công – nông – trí thức, còn trong đoàn kết với các dân tộc trên thế giới, Người giương cao ngọn cờ độc lập dân tộc, tự do và quyền bình đẳng giữa các dân tộc. (Theo Giáo án CHUONG 5.ppt SGU)",
@@ -4783,6 +4802,7 @@ window.TTHCM_EXAM_BANK = {
       ],
       part3: {
         chapter: "Chương 1",
+        source: "Giáo án CHUONG 1.ppt (SGU)",
         prompt:
           "Từ nguyên tắc thống nhất lý luận với thực tiễn của Hồ Chí Minh (“Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng, lý luận mà không liên hệ với thực tiễn là lý luận suông”), anh/chị hãy viết một đoạn văn (không quá 250 từ) trình bày ý nghĩa và cách vận dụng nguyên tắc này trong học tập, rèn luyện của bản thân sinh viên.",
         rubric: [
@@ -6470,6 +6490,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c2-1",
       chapter: "Chương 2",
+      source: "Giáo án CHUONG 2.PPT (SGU)",
       question:
         "Hãy điền vào chỗ trống hoàn thiện câu nói của Hồ Chí Minh: “Dân ta có ……… Đó là một truyền thống quý báu của ta. Từ xưa đến nay, mỗi khi Tổ quốc bị xâm lăng, thì tinh thần ấy lại sôi nổi...”",
       options: [
@@ -6485,6 +6506,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c2-2",
       chapter: "Chương 2",
+      source: "Giáo án CHUONG 2.PPT (SGU)",
       question:
         "Sau 30 năm bôn ba hoạt động ở nước ngoài, Hồ Chí Minh chính thức về nước lãnh đạo hoạt động cách mạng vào năm nào?",
       options: ["Năm 1940", "Năm 1941", "Năm 1942", "Năm 1943"],
@@ -6495,6 +6517,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c2-3",
       chapter: "Chương 2",
+      source: "Giáo án CHUONG 2.PPT (SGU)",
       question:
         "Thử thách chủ yếu nhất mà Hồ Chí Minh phải vượt qua trong giai đoạn 1930 – 1941 là gì?",
       options: [
@@ -6510,6 +6533,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c3-1",
       chapter: "Chương 3",
+      source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
       question:
         "Theo quan điểm Hồ Chí Minh (Giáo án Chương 3), độc lập, tự do là:",
       options: [
@@ -6525,6 +6549,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c3-2",
       chapter: "Chương 3",
+      source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
       question:
         "Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), mục tiêu về kinh tế của chủ nghĩa xã hội ở Việt Nam là:",
       options: [
@@ -6540,6 +6565,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c3-3",
       chapter: "Chương 3",
+      source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
       question:
         "Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), nội dung xây dựng chủ nghĩa xã hội quan trọng nhất trong lĩnh vực chính trị là:",
       options: [
@@ -6555,6 +6581,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c3-4",
       chapter: "Chương 3",
+      source: "Giáo án CHƯƠNG 3.ppt (SGU · 01/2026)",
       question:
         "Theo tư tưởng Hồ Chí Minh (Giáo án Chương 3), mâu thuẫn cơ bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là:",
       options: [
@@ -6570,6 +6597,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c4-1",
       chapter: "Chương 4",
+      source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
       question:
         "Đối với việc thực hiện nguyên tắc “Tập thể lãnh đạo, cá nhân phụ trách” trong công tác xây dựng Đảng, theo Hồ Chí Minh cần chú ý khắc phục:",
       options: [
@@ -6585,6 +6613,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c4-2",
       chapter: "Chương 4",
+      source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
       question:
         "Theo Hồ Chí Minh (Giáo án Chương 4), đoàn kết trong Đảng là điều kiện để xây dựng:",
       options: [
@@ -6600,6 +6629,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c4-3",
       chapter: "Chương 4",
+      source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
       question:
         "Theo tư tưởng Hồ Chí Minh (Giáo án Chương 4), “Nhà nước của nhân dân” tức là:",
       options: [
@@ -6615,6 +6645,7 @@ window.TTHCM_EXAM_BANK = {
     {
       id: "ext-ga-c4-4",
       chapter: "Chương 4",
+      source: "Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025)",
       question:
         "Theo tư tưởng Hồ Chí Minh (Giáo án Chương 4), “Nhà nước do dân” còn có nghĩa là:",
       options: [

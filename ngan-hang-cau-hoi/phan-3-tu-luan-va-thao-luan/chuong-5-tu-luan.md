@@ -5,7 +5,7 @@
 ---
 
 ## Đề 1
-- **Nguồn:** TTHCM 309
+- **Nguồn:** TTHCM 309 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Trình bày ngắn gọn những chỉ đạo, hoạt động thực tiễn của Hồ Chí Minh về kết hợp sức mạnh dân tộc với sức mạnh quốc tế trong cách mạng Việt Nam và trách nhiệm của anh/chị trong xây dựng khối đại đoàn kết dân tộc và đoàn kết quốc tế hiện nay?

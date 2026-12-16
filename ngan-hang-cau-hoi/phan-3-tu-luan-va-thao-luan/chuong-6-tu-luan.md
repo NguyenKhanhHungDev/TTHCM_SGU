@@ -5,7 +5,7 @@
 ---
 
 ## Đề 1
-- **Nguồn:** TTHCM 202
+- **Nguồn:** TTHCM 202 [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy trình bày ngắn gọn những ưu điểm và hạn chế của nguồn nhân lực Việt Nam hiện nay. Liên hệ thực tiễn nguồn nhân lực ở ngành nghề anh/chị đang học và đề xuất giải pháp khắc phục.
@@ -24,7 +24,7 @@ Liên hệ thực tiễn ngành học của tôi hiện nay, sinh viên Việt N
 ---
 
 ## Đề 2
-- **Nguồn:** TTHCM 310
+- **Nguồn:** TTHCM 310 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Tại sao Hồ Chí Minh lại đặc biệt quan tâm đến việc bồi dưỡng thế hệ trẻ? Theo anh/chị, để trở thành một công dân toàn cầu hiện nay, sinh viên nên thực hiện những điều gì?
@@ -43,7 +43,7 @@ Trong kỷ nguyên hội nhập và chuyển đổi số hiện nay, để trở
 ---
 
 ## Đề 3
-- **Nguồn:** TTHCM 312
+- **Nguồn:** TTHCM 312 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Năm 1987, tại sao UNESCO vinh danh Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”? Liên hệ ý nghĩa đối với thế hệ trẻ hiện nay.
@@ -62,7 +62,7 @@ Người là “Anh hùng giải phóng dân tộc” vì đã cống hiến tr�
 ---
 
 ## Đề 4
-- **Nguồn:** TTHCM 314
+- **Nguồn:** TTHCM 314 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 **Đề bài:**
 > Anh/Chị hiểu như thế nào về quan điểm “văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực của sự phát triển”? Liên hệ thực tiễn đời sống văn hóa hiện nay.
@@ -81,7 +81,7 @@ Nhìn vào thực tiễn hiện nay, nhiều sản phẩm âm nhạc, điện �
 ---
 
 ## Đề 5
-- **Nguồn:** TTHCM 01 (GK)
+- **Nguồn:** TTHCM 01 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy trình bày ngắn gọn hạn chế lớn nhất của nguồn nhân lực của nước ta hiện nay. Liên hệ thực tiễn nguồn nhân lực ở ngành nghề anh/chị đang học.
@@ -100,7 +100,7 @@ Liên hệ thực tiễn ngành học của tôi hiện nay, thị trường lao
 ---
 
 ## Đề 6
-- **Nguồn:** TTHCM 06 (GK)
+- **Nguồn:** TTHCM 06 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy trình bày ngắn gọn những hạn chế của nguồn nhân lực của nước ta hiện nay.
@@ -119,7 +119,7 @@ Vận dụng tư tưởng Hồ Chí Minh “Vì lợi ích trăm năm thì phả
 ---
 
 ## Đề 7
-- **Nguồn:** TTHCM 07 (GK)
+- **Nguồn:** TTHCM 07 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy trình bày ngắn gọn những ưu điểm của nguồn nhân lực Việt Nam hiện nay. Liên hệ thực tế nguồn nhân lực thuộc ngành học của mình.

@@ -5,7 +5,7 @@
 ---
 
 ## Đề 1
-- **Nguồn:** TTHCM 304
+- **Nguồn:** TTHCM 304 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Theo anh/chị, con đường “Độc lập dân tộc gắn liền với chủ nghĩa xã hội” ở Việt Nam hiện nay có còn đúng đắn không? Hãy nêu dẫn chứng thực tế và liên hệ trách nhiệm của sinh viên trong giai đoạn hiện nay.
@@ -24,7 +24,7 @@ Thực tiễn gần 40 năm Đổi mới đã chứng minh tính đúng đắn �
 ---
 
 ## Đề 2
-- **Nguồn:** TTHCM 305
+- **Nguồn:** TTHCM 305 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Anh/Chị hãy liên hệ trách nhiệm bản thân (với tư cách sinh viên) trong việc giữ gìn chủ quyền biển đảo quốc gia hiện nay.
@@ -43,7 +43,7 @@ Với bản thân mình, trước hết tôi chủ động tìm hiểu kiến th
 ---
 
 ## Đề 3
-- **Nguồn:** TTHCM 306
+- **Nguồn:** TTHCM 306 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Anh/Chị hãy phân tích những thuận lợi và khó khăn của Việt Nam trong quá trình công nghiệp hóa, hiện đại hóa (thời kỳ quá độ lên chủ nghĩa xã hội) hiện nay.
@@ -62,7 +62,7 @@ Tuy nhiên, nước ta cũng đối mặt với không ít khó khăn, thách th
 ---
 
 ## Đề 4
-- **Nguồn:** TTHCM 313
+- **Nguồn:** TTHCM 313 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 **Đề bài:**
 > So sánh điểm giống và khác nhau về điều kiện, đặc điểm xây dựng chủ nghĩa xã hội và con đường quá độ đi lên CNXH lúc sinh thời của Hồ Chí Minh với giai đoạn hiện nay ở Việt Nam?
@@ -81,7 +81,7 @@ Về điểm giống nhau, cả hai giai đoạn đều kiên định mục tiê
 ---
 
 ## Đề 5
-- **Nguồn:** TTHCM 02 (GK)
+- **Nguồn:** TTHCM 02 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy phân tích thuận lợi và khó khăn của Việt Nam trong thời kỳ quá độ lên Chủ nghĩa xã hội.
@@ -100,7 +100,7 @@ Song song đó, Việt Nam cũng phải đối mặt với nhiều khó khăn, t
 ---
 
 ## Đề 6
-- **Nguồn:** TTHCM 03 (GK)
+- **Nguồn:** TTHCM 03 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy liên hệ trách nhiệm bản thân trong việc giữ gìn chủ quyền biển đảo quốc gia.
@@ -119,7 +119,7 @@ Với trách nhiệm của bản thân, tôi chủ động tìm hiểu kiến th
 ---
 
 ## Đề 7
-- **Nguồn:** TTHCM 04 (GK)
+- **Nguồn:** TTHCM 04 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy phân tích những khó khăn của Việt Nam trong thời kỳ CNH, HĐH ở nước ta hiện nay.
@@ -138,7 +138,7 @@ Trước hết là thách thức về chất lượng nguồn nhân lực: tỷ 
 ---
 
 ## Đề 8
-- **Nguồn:** TTHCM 2024 (GK)
+- **Nguồn:** TTHCM 2024 (GK) [Đề thật SGU]
 
 **Đề bài:**
 > Suy nghĩ của anh/chị về con đường cách mạng độc lập dân tộc gắn liền với chủ nghĩa xã hội mà Hồ Chí Minh đã lựa chọn cho dân tộc Việt Nam?

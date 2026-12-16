@@ -5,7 +5,7 @@
 ---
 
 ## Đề 1
-- **Nguồn:** TTHCM 102
+- **Nguồn:** TTHCM 102 [Đề thật SGU]
 
 **Đề bài:**
 > Anh/Chị hãy nêu 1 ví dụ thực tế về tình trạng suy thoái về đạo đức của cán bộ, đảng viên (thông qua tư liệu báo chí chính thống ở Việt Nam). Theo anh/chị, nguồn gốc quan trọng nhất dẫn đến tình trạng suy thoái về đạo đức của cán bộ, đảng viên hiện nay là gì?
@@ -24,7 +24,7 @@ Theo tôi, nguồn gốc quan trọng nhất dẫn đến tình trạng suy tho�
 ---
 
 ## Đề 2
-- **Nguồn:** TTHCM 308
+- **Nguồn:** TTHCM 308 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Hiện nay, có quan điểm cho rằng: Đảng Cộng sản Việt Nam là độc quyền lãnh đạo và cần thiết phải cho đa đảng đối lập thì đất nước mới phát triển. Hãy nêu quan điểm của anh/chị về điều này?
@@ -43,7 +43,7 @@ Thực tiễn thế giới chứng minh số lượng đảng phái không quy�
 ---
 
 ## Đề 3
-- **Nguồn:** TTHCM 311
+- **Nguồn:** TTHCM 311 [Đề luyện mô phỏng]
 
 **Đề bài:**
 > Trình bày thực tế công tác phòng, chống các tiêu cực trong Đảng hiện nay (nêu ví dụ cụ thể từ báo chí chính thống) và rút ra bài học cho bản thân.
@@ -62,7 +62,7 @@ Thực tế được báo chí chính thống (Báo Nhân Dân, VTV, Tuổi Tr�
 ---
 
 ## Đề 4
-- **Nguồn:** TTHCM 315
+- **Nguồn:** TTHCM 315 (Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))
 
 **Đề bài:**
 > Từ câu chuyện “Chiếc đồng hồ” của Chủ tịch Hồ Chí Minh và thực tiễn công tác cán bộ nước ta hiện nay, anh/chị hãy viết một đoạn văn (không quá 250 từ) rút ra bài học về tinh thần đoàn kết, phối hợp tập thể và liên hệ trách nhiệm của bản thân để góp phần xây dựng đội ngũ cán bộ, nhân lực đủ đức, đủ tài.
@@ -79,7 +79,7 @@ Câu chuyện “Chiếc đồng hồ” năm 1954 của Chủ tịch Hồ Chí 
 ---
 
 ## Đề 5
-- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU
+- **Nguồn:** Slide Câu hỏi thuyết trình/thảo luận SGU (Ch.1–6)
 
 **Đề bài:**
 > Trong xây dựng Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân do Đảng lãnh đạo giai đoạn hiện nay theo tư tưởng Hồ Chí Minh cần chú ý những vấn đề gì? Vị trí, vai trò và trách nhiệm của anh/chị?

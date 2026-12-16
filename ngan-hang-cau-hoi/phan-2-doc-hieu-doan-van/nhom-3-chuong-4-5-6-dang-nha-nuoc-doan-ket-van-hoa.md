@@ -5,7 +5,7 @@
 ---
 
 ## Bài đọc 1 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 102, TTHCM 308
+- *Xuất hiện trong mã đề:* TTHCM 102 [Đề thật SGU], TTHCM 308 [Đề luyện mô phỏng]
 
 > Hồ Chí Minh đặc biệt coi trọng công tác cán bộ, vì Người cho rằng: “Cán bộ là những người đem chính sách của Đảng, của Chính phủ giải thích cho dân chúng hiểu rõ và thi hành. Đồng thời đem tình hình của dân chúng báo cáo cho Đảng, cho Chính phủ hiểu rõ, để đặt chính sách cho đúng”; cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại, đều do cán bộ tốt hoặc kém”. Trong công tác cán bộ, Hồ Chí Minh yêu cầu: phải hiểu và đánh giá đúng cán bộ; phải chú trọng huấn luyện cán bộ, huấn luyện một cách thiết thực, có hiệu quả; phải đề bạt đúng cán bộ; phải sắp xếp, sử dụng cán bộ cho đúng; phải kết hợp cán bộ cấp trên phái đến và cán bộ địa phương; phải chống bệnh địa phương cục bộ; phải kết hợp cán bộ trẻ với cán bộ cũ; phải phòng và chống các tiêu cực trong công tác cán bộ; phải thường xuyên kiểm tra, giúp đỡ cán bộ.
 
@@ -36,7 +36,7 @@
 ---
 
 ## Bài đọc 2 (Chương 5)
-- *Xuất hiện trong mã đề:* TTHCM 102, TTHCM 309
+- *Xuất hiện trong mã đề:* TTHCM 102 [Đề thật SGU], TTHCM 309 [Đề luyện mô phỏng]
 
 > Trong kháng chiến chống thực dân Pháp và chống đế quốc Mỹ, bằng hoạt động ngoại giao không mệt mỏi, Hồ Chí Minh đã nâng cao vị thế của Việt Nam trên trường quốc tế, tranh thủ được sự đồng tình, ủng hộ của các nước xã hội chủ nghĩa, của bạn bè quốc tế và nhân loại tiến bộ, trong đó có cả nhân dân yêu chuộng hòa bình Pháp trong kháng chiến chống Pháp và cả nhân dân yêu chuộng hòa bình Mỹ trong kháng chiến chống Mỹ, hình thành Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược. Như vậy, tư tưởng đoàn kết vì thắng lợi của cách mạng Việt Nam đã định hướng cho việc hình thành bốn tầng mặt trận: Mặt trận đại đoàn kết dân tộc, Mặt trận đoàn kết Việt Nam – Lào – Campuchia, Mặt trận nhân dân Á – Phi đoàn kết với Việt Nam, Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược. Đây thực sự là sự phát triển rực rỡ nhất và thắng lợi to lớn nhất của tư tưởng Hồ Chí Minh về đại đoàn kết.
 
@@ -67,7 +67,7 @@
 ---
 
 ## Bài đọc 3 (Chương 6)
-- *Xuất hiện trong mã đề:* TTHCM 202, TTHCM 308
+- *Xuất hiện trong mã đề:* TTHCM 202 [Đề thật SGU], TTHCM 308 [Đề luyện mô phỏng]
 
 > Hồ Chí Minh khẳng định đạo đức là gốc, là nền tảng tinh thần của người cách mạng: “Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân”. Để xây dựng nền đạo đức mới, Người đề ra ba nguyên tắc cơ bản: nói đi đôi với làm, phải nêu gương về đạo đức; xây đi đôi với chống; và phải tu dưỡng đạo đức suốt đời. Theo Người, đạo đức cách mạng không phải trên trời sa xuống, mà do đấu tranh, rèn luyện bền bỉ hằng ngày mà phát triển và củng cố, cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong.
 
@@ -98,7 +98,7 @@
 ---
 
 ## Bài đọc 4 (Chương 6)
-- *Xuất hiện trong mã đề:* TTHCM 304, TTHCM 309
+- *Xuất hiện trong mã đề:* TTHCM 304 [Đề luyện mô phỏng], TTHCM 309 [Đề luyện mô phỏng]
 
 > Trong tư tưởng Hồ Chí Minh, văn hóa giữ vị trí đặc biệt quan trọng đối với sự phát triển bền vững của đất nước. Người khẳng định văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị; văn hóa phải phục vụ nhiệm vụ chính trị và thúc đẩy xây dựng, phát triển kinh tế. Đồng thời, văn hóa là mục tiêu và động lực của sự nghiệp cách mạng: là mục tiêu vì hướng tới giá trị chân – thiện – mỹ, nâng cao đời sống tinh thần và giải phóng con người; là động lực vì khơi dậy lòng yêu nước, ý chí tự cường, soi đường cho quốc dân đi, nâng cao dân trí và bồi dưỡng phẩm chất đạo đức cách mạng cho nhân dân.
 
@@ -129,7 +129,7 @@
 ---
 
 ## Bài đọc 5 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 304
+- *Xuất hiện trong mã đề:* TTHCM 304 [Đề luyện mô phỏng]
 
 > Hồ Chí Minh khẳng định Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước. Đảng vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân. Để giữ vững vai trò lãnh đạo, Đảng phải luôn tự đổi mới, tự chỉnh đốn; giữ gìn sự đoàn kết thống nhất trong Đảng như giữ gìn con ngươi của mắt mình; liên hệ mật thiết với nhân dân; và đặc biệt, mỗi cán bộ, đảng viên phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư, giữ gìn Đảng ta thật trong sạch, xứng đáng với niềm tin của nhân dân.
 
@@ -160,7 +160,7 @@
 ---
 
 ## Bài đọc 6 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 306, TTHCM 310
+- *Xuất hiện trong mã đề:* TTHCM 306 [Đề luyện mô phỏng], TTHCM 310 [Đề luyện mô phỏng]
 
 > Xây dựng Nhà nước trong sạch, vững mạnh theo tư tưởng Hồ Chí Minh đòi hỏi phải kiểm soát chặt chẽ quyền lực nhà nước và kiên quyết phòng, chống tiêu cực trong bộ máy nhà nước. Hồ Chí Minh đặc biệt lên án ba căn bệnh nguy hiểm mà Người gọi là “giặc nội xâm”, “giặc ở trong lòng” — đó là tham ô, lãng phí và quan liêu. Người chỉ rõ: quan liêu là mảnh đất màu mỡ dung dưỡng cho tham ô và lãng phí phát sinh; tham ô là hành động ăn cắp của công làm của tư, còn lãng phí tuy không lấy của công đút túi nhưng nhiều khi còn gây thiệt hại lớn hơn cả tham ô. Bên cạnh xử lý nghiêm minh theo pháp luật, Hồ Chí Minh nhấn mạnh phải xây dựng Nhà nước pháp quyền nhân nghĩa, tôn trọng và bảo đảm quyền con người, lấy đức trị kết hợp với pháp trị.
 
@@ -191,7 +191,7 @@
 ---
 
 ## Bài đọc 7 (Chương 6)
-- *Xuất hiện trong mã đề:* TTHCM 311, TTHCM 312
+- *Xuất hiện trong mã đề:* TTHCM 311 [Đề luyện mô phỏng], TTHCM 312 [Đề luyện mô phỏng]
 
 > Hồ Chí Minh đặc biệt coi trọng chuẩn mực “Cần, kiệm, liêm, chính, chí công vô tư” và coi đó là nền tảng của đời sống mới, của thi đua ái quốc. Người giải thích: “Cần” tức là siêng năng, chăm chỉ, cố gắng dẻo dai, làm việc có kế hoạch, sáng tạo, có năng suất cao; “Kiệm” tức là tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân, không xa xỉ, không hoang phí; “Liêm” tức là trong sạch, không tham lam, luôn tôn trọng của công và của dân; “Chính” nghĩa là không tà, nghĩa là thẳng thắn, đứng đắn. Bốn đức tính ấy gắn bó chặt chẽ với nhau như bốn mùa của trời, bốn phương của đất: thiếu một mùa thì không thành trời, thiếu một phương thì không thành đất, thiếu một đức thì không thành người.
 
@@ -222,7 +222,7 @@
 ---
 
 ## Bài đọc 8 (Chương 5)
-- *Xuất hiện trong mã đề:* TTHCM 311, TTHCM 312
+- *Xuất hiện trong mã đề:* TTHCM 311 [Đề luyện mô phỏng], TTHCM 312 [Đề luyện mô phỏng]
 
 > Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc không phải là khẩu hiệu chung chung mà phải được tổ chức thành một khối vững chắc trong Mặt trận dân tộc thống nhất. Chủ thể của khối đại đoàn kết là toàn thể nhân dân Việt Nam yêu nước, không phân biệt giai cấp, dân tộc, tôn giáo, đảng phái, trong nước hay kiều bào ở nước ngoài; trong đó, liên minh công nhân – nông dân – trí thức giữ vai trò là nền tảng. Mặt trận dân tộc thống nhất phải đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, hoạt động theo nguyên tắc hiệp thương dân chủ, đoàn kết lâu dài, chặt chẽ, chân thành, thân ái giúp đỡ nhau cùng tiến bộ.
 
@@ -253,7 +253,7 @@
 ---
 
 ## Bài đọc 9 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 311, TTHCM 312
+- *Xuất hiện trong mã đề:* TTHCM 311 [Đề luyện mô phỏng], TTHCM 312 [Đề luyện mô phỏng]
 
 > Trong tư tưởng Hồ Chí Minh, Nhà nước Việt Nam mới là Nhà nước dân chủ — Nhà nước của nhân dân, do nhân dân và vì nhân dân. Nhà nước của nhân dân là Nhà nước mà tất cả mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân; nhân dân là chủ thể tối cao của quyền lực nhà nước. Nhà nước do nhân dân là Nhà nước do nhân dân lập nên sau thắng lợi của sự nghiệp cách mạng, do nhân dân bầu ra đại diện của mình, nhân dân ủng hộ, giúp đỡ, đóng thuế để Nhà nước hoạt động, đồng thời nhân dân có quyền kiểm soát, giám sát và bãi miễn nếu đại biểu không xứng đáng. Nhà nước vì nhân dân là Nhà nước lấy lợi ích chính đáng của nhân dân làm mục tiêu phục vụ duy nhất.
 
@@ -284,7 +284,7 @@
 ---
 
 ## Bài đọc 10 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 313
+- *Xuất hiện trong mã đề:* TTHCM 313 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 > Ngay sau khi Cách mạng Tháng Tám năm 1945 thành công, Hồ Chí Minh đã đặc biệt chăm lo xây dựng Nhà nước pháp quyền hợp hiến, hợp pháp. Trong phiên họp đầu tiên của Chính phủ lâm thời (ngày 3/9/1945), Người đề nghị tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu để lập nên Quốc hội và xây dựng Hiến pháp dân chủ. Ngày 6/1/1946, cuộc Tổng tuyển cử đầu tiên diễn ra thắng lợi trong cả nước; tiếp đó Quốc hội khóa I đã thông qua bản Hiến pháp đầu tiên năm 1946, đặt nền móng vững chắc cho Nhà nước hợp hiến, hợp pháp, thượng tôn pháp luật và pháp quyền nhân nghĩa của nước Việt Nam mới.
 
@@ -315,7 +315,7 @@
 ---
 
 ## Bài đọc 11 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 314
+- *Xuất hiện trong mã đề:* TTHCM 314 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 > Tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (năm 1960), Chủ tịch Hồ Chí Minh khẳng định: “Đảng ta là đạo đức, là văn minh”. Theo giáo trình, “Đảng là đạo đức” thể hiện trên 3 nội dung: mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người; cương lĩnh, đường lối, chủ trương và mọi hoạt động thực tiễn của Đảng đều nhằm thực hiện mục đích đó; và đội ngũ đảng viên phải luôn thấm nhuần đạo đức cách mạng, suốt đời phấn đấu cho lợi ích của dân, của nước. Đồng thời, “Đảng là văn minh” thể hiện trên 6 nội dung tiêu biểu: Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc; ra đời là tất yếu phù hợp quy luật; luôn trong sạch, vững mạnh; hoạt động trong khuôn khổ Hiến pháp và pháp luật; đội ngũ đảng viên gương mẫu; và Đảng có quan hệ quốc tế trong sáng.
 
@@ -346,7 +346,7 @@
 ---
 
 ## Bài đọc 12 (Chương 6)
-- *Xuất hiện trong mã đề:* TTHCM 314
+- *Xuất hiện trong mã đề:* TTHCM 314 [Đề luyện mô phỏng · theo SĐTD Chương 1–6]
 
 > Trong hệ thống quan điểm về văn hóa, Hồ Chí Minh phân tích sâu sắc mối quan hệ biện chứng giữa văn hóa với chính trị, kinh tế và xã hội, đồng thời khẳng định ba vai trò lớn của văn hóa: văn hóa là mục tiêu và động lực của sự nghiệp cách mạng; văn hóa là một mặt trận; và văn hóa phục vụ quần chúng nhân dân. Người nhấn mạnh văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị; phải giải phóng chính trị, giải phóng xã hội thì văn hóa mới được giải phóng, và ngược lại văn hóa phải phục vụ nhiệm vụ chính trị, thúc đẩy phát triển kinh tế và giữ gìn bản sắc văn hóa dân tộc gắn liền với tiếp thu có chọn lọc tinh hoa văn hóa nhân loại.
 
@@ -377,7 +377,7 @@
 ---
 
 ## Bài đọc 13 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 315
+- *Xuất hiện trong mã đề:* TTHCM 315 (Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))
 
 > Năm 1954, Bác Hồ đến thăm Hội nghị rút kinh nghiệm cải cách ruộng đất ở Hà Bắc. Khi biết nhiều cán bộ đều háo hức xin về tiếp quản Thủ đô Hà Nội dẫn đến tư tưởng phân tán, Bác rút trong túi áo chiếc đồng hồ quả quýt và hỏi: “Trong cái đồng hồ, bộ phận nào quan trọng nhất? Nếu bỏ đi một bộ phận thì có được không?”. Khi mọi người đồng thanh đáp không, Bác nói: “Các bộ phận của một chiếc đồng hồ cũng ví như các cơ quan của một Nhà nước, cũng như các nhiệm vụ của cách mạng vậy! Đã là nhiệm vụ của cách mạng thì đều là quan trọng... Trong một chiếc đồng hồ mà anh kim đòi làm anh chữ số, anh máy lại đòi ra ngoài làm cái mặt đồng hồ thì còn là cái đồng hồ được không?”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)
 
@@ -408,7 +408,7 @@
 ---
 
 ## Bài đọc 14 (Chương 4)
-- *Xuất hiện trong mã đề:* TTHCM 316
+- *Xuất hiện trong mã đề:* TTHCM 316 (Giáo án CHUONG 4.1 (1).ppt (SGU · 11/2025))
 
 > Bàn về nguyên tắc tổ chức, sinh hoạt Đảng, Hồ Chí Minh viết: “Một người dù khôn ngoan tài giỏi mấy, dù nhiều kinh nghiệm đến đâu, cũng chỉ trông thấy, chỉ xem xét được một hoặc nhiều mặt của vấn đề, không thể trông thấy và xem xét tất cả mọi mặt của một vấn đề. Vì vậy, cần phải có nhiều người... Góp kinh nghiệm và sự xem xét của nhiều người thì vấn đề đó được thấy rõ khắp mọi mặt.” Đồng thời, khi phân biệt bản chất Nhà nước dân chủ mới, Người phân tách rành mạch hai khía cạnh: Nhà nước của nhân dân khẳng định vị thế “dân là chủ”, còn Nhà nước do nhân dân khẳng định vai trò hành động “dân làm chủ”. (Theo Giáo án CHUONG 4.1 (1).ppt SGU, cập nhật 11/2025)
 
@@ -439,7 +439,7 @@
 ---
 
 ## Bài đọc 15 (Chương 5)
-- *Xuất hiện trong mã đề:* TTHCM 316
+- *Xuất hiện trong mã đề:* TTHCM 316 (Giáo án CHUONG 5.ppt (SGU))
 
 > Tại buổi ra mắt Đảng Lao động Việt Nam (ngày 3/3/1951), Chủ tịch Hồ Chí Minh thay mặt Đảng tuyên bố trước toàn thể dân tộc: “Mục đích của Đảng Lao động Việt Nam có thể gồm trong tám chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC.” Đó là sự đúc kết bài học lớn từ lịch sử hàng nghìn năm dựng nước và giữ nước của dân tộc. Trong khối đại đoàn kết toàn dân tộc, Người xác định nền tảng vững chắc là liên minh công – nông – trí thức, còn trong đoàn kết với các dân tộc trên thế giới, Người giương cao ngọn cờ độc lập dân tộc, tự do và quyền bình đẳng giữa các dân tộc. (Theo Giáo án CHUONG 5.ppt SGU)
 

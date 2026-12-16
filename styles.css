@@ -1065,6 +1065,31 @@ textarea {
   text-indent: 0;
 }
 
+.source-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-pen-blue-soft);
+  border: 1px solid var(--color-border);
+  font-family: var(--font-ui);
+  font-size: 0.69rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  vertical-align: middle;
+  text-indent: 0;
+}
+
+.reading-group__meta {
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reading-group__meta .source-pill {
+  margin-left: 0;
+}
+
 /* Options Grid — 2 columns for concise options (matches SGU printed sheet), 1 col for long */
 .options-grid {
   display: grid;
@@ -3568,6 +3593,8 @@ textarea {
   .essay-topic-picker,
   .essay-meter,
   .rubric-panel,
+  .source-pill,
+  .reading-group__meta,
   .modal-backdrop {
     display: none !important;
   }
