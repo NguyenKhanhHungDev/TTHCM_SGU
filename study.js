@@ -4,18 +4,21 @@
   const STORAGE_KEY_CHECKLIST = "sgu_tthcm_study_checklist_v1";
   const STORAGE_KEY_FLASHCARDS = "sgu_tthcm_flashcards_known_v1";
   const STORAGE_KEY_SECTIONS = "sgu_tthcm_study_sections_v1";
+  const STORAGE_KEY_QUIZ = "sgu_tthcm_study_quiz_v1";
   const GUIDE = window.TTHCM_STUDY_GUIDE;
+  const EXAM_BANK = window.TTHCM_EXAM_BANK;
   if (!GUIDE) return;
 
   // =========================================================================
   // STATE
   // =========================================================================
-  let activeSection = "chapters"; // chapters | flashcards | traps | tips | essay | checklist
+  let activeSection = "chapters"; // chapters | flashcards | quiz | traps | tips | essay | checklist
   let chapterFilter = "all";
   let searchQuery = "";
   let checklistState = {};
   let knownCards = {};
   let sectionMasteryState = {};
+  let quizProgress = {}; // qKey -> { selected: number, correct: boolean }
   let toastTimer = null;
 
   // Flashcard state
@@ -23,6 +26,12 @@
   let fcDeck = [];
   let fcIndex = 0;
   let fcFlipped = false;
+
+  // Chapter Quiz state
+  let quizFilter = "all"; // all | Ch.1..Ch.6 | wrong | unanswered
+  let quizList = [];
+  let quizIndex = 0;
+  let quizLimit10 = false;
 
   const el = {
     searchInput: document.getElementById("study-page-search"),
@@ -88,6 +97,12 @@
     } catch {
       sectionMasteryState = {};
     }
+    try {
+      const rawQ = localStorage.getItem(STORAGE_KEY_QUIZ);
+      if (rawQ) quizProgress = JSON.parse(rawQ) || {};
+    } catch {
+      quizProgress = {};
+    }
   }
 
   function saveChecklist() {
@@ -112,6 +127,81 @@
     } catch {
       // ignore
     }
+  }
+
+  function saveQuizProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY_QUIZ, JSON.stringify(quizProgress));
+    } catch {
+      // ignore
+    }
+  }
+
+  // =========================================================================
+  // BUILD DEDUPLICATED CHAPTER QUIZ BANK FROM EXAM_BANK (123 UNIQUE MCQS)
+  // =========================================================================
+  let cachedQuizPool = null;
+  function getAllQuizQuestions() {
+    if (cachedQuizPool) return cachedQuizPool;
+    if (!EXAM_BANK) {
+      cachedQuizPool = [];
+      return cachedQuizPool;
+    }
+    const seen = new Set();
+    const pool = [];
+
+    function pushQuestion(q, fallbackOrigin) {
+      if (!q || !q.question || !Array.isArray(q.options)) return;
+      const norm = normalizeVi(q.question).replace(/\s+/g, " ").trim();
+      if (!norm || seen.has(norm)) return;
+      seen.add(norm);
+      const m = String(q.chapter || "").match(/Chương\s*([1-6])/i);
+      const shortCh = m ? `Ch.${m[1]}` : "Khác";
+      pool.push({
+        key: q.id || `q-${pool.length}`,
+        chapter: shortCh,
+        chapterFull: q.chapter || "TTHCM",
+        question: q.question,
+        options: q.options,
+        correct: q.correct,
+        explanation: q.explanation || "",
+        source: q.source || fallbackOrigin || "Kho câu hỏi TTHCM SGU",
+      });
+    }
+
+    (EXAM_BANK.exams || []).forEach((ex) => {
+      const label = `${ex.originBadge || (ex.origin === "real" ? "Đề thật SGU" : "Đề mô phỏng")} · ${ex.code}`;
+      (ex.part1 || []).forEach((q) => pushQuestion(q, label));
+    });
+    (EXAM_BANK.extraPart1Pool || []).forEach((q) => {
+      pushQuestion(q, q.source || "Kho luyện bổ sung SGU");
+    });
+
+    cachedQuizPool = pool;
+    return cachedQuizPool;
+  }
+
+  function rebuildQuizList(shouldShuffle, limitCount) {
+    const all = getAllQuizQuestions();
+    const q = normalizeVi(searchQuery.trim());
+    let list = all.filter((item) => {
+      const rec = quizProgress[item.key];
+      if (quizFilter === "wrong" && (!rec || rec.correct)) return false;
+      if (quizFilter === "unanswered" && rec) return false;
+      if (quizFilter.startsWith("Ch.") && item.chapter !== quizFilter) return false;
+      if (q) {
+        return normalizeVi(
+          `${item.chapterFull} ${item.question} ${item.options.join(" ")} ${item.explanation}`
+        ).includes(q);
+      }
+      return true;
+    });
+    if (shouldShuffle) list = shuffleArray(list);
+    if (limitCount && list.length > limitCount) {
+      list = list.slice(0, limitCount);
+    }
+    quizList = list;
+    quizIndex = 0;
   }
 
   // =========================================================================
@@ -383,20 +473,24 @@
       title: "02 · Luyện Flashcard lật thẻ (64 thẻ học chủ động)",
       desc: "Bấm vào thẻ hoặc nhấn phím Space để lật mặt sau; dùng phím ← / → để chuyển thẻ và đánh dấu thẻ đã thuộc.",
     },
+    quiz: {
+      title: "03 · Luyện trắc nghiệm theo từng chương (123 câu · Giải thích ngay)",
+      desc: "Học đến chương nào luyện ngay câu hỏi chương đó — chọn đáp án là chấm tức thì kèm giải thích giáo trình & nguồn câu, không áp lực đồng hồ.",
+    },
     traps: {
-      title: "03 · Từ điển 42 Từ khóa chốt nhanh & 22 Cặp khái niệm hay bẫy",
+      title: "04 · Từ điển 42 Từ khóa chốt nhanh & 22 Cặp khái niệm hay bẫy",
       desc: "Quét nhanh 42 từ khóa “nhìn là khoanh” và 22 cặp hay bị tráo chữ nhất trong đề thật SGU (đối chiếu từ ảnh bài thi chấm mực đỏ).",
     },
     tips: {
-      title: "04 · Playbook gỡ bí khi chưa biết chắc đáp án",
+      title: "05 · Playbook gỡ bí khi chưa biết chắc đáp án",
       desc: "Lưu đồ loại trừ 30 giây, 10 chiến thuật kèm ví dụ câu hỏi thật A/B/C/D giải từng bước và mổ xẻ Bài đọc hiểu 3 bậc.",
     },
     essay: {
-      title: "05 · Công thức Tự luận ~250 từ (ăn trọn 2,5 điểm)",
+      title: "06 · Công thức Tự luận ~250 từ (ăn trọn 2,5 điểm)",
       desc: "Khung 4 bước / 6 câu vàng, bài mẫu giải phẫu 4 màu (243 từ), bản đồ 10 nhóm đề tủ SGU, bộ cụm từ nối và 6 câu trích dẫn vạn năng.",
     },
     checklist: {
-      title: "06 · Checklist Đánh Giá Độ Nắm Vững & Cổ Vũ Học Tập",
+      title: "07 · Checklist Đánh Giá Độ Nắm Vững & Cổ Vũ Học Tập",
       desc: "Tự tick từng chuyên đề 6 chương & 26 mục trọng tâm để biết chính xác bạn đang nắm vững bao nhiêu % toàn môn, dự báo mốc điểm và mục tiêu cần chốt tiếp theo.",
     },
   };
@@ -717,7 +811,141 @@
     }
 
     // -----------------------------------------------------------------------
-    // 03. TRAPS & KEYWORD TRIGGERS
+    // 03. CHAPTER-BY-CHAPTER INSTANT QUIZ TRAINER (123 UNIQUE MCQS)
+    // -----------------------------------------------------------------------
+    if (activeSection === "quiz") {
+      const allQuiz = getAllQuizQuestions();
+      const answeredCount = allQuiz.filter((it) => Boolean(quizProgress[it.key])).length;
+      const correctCount = allQuiz.filter((it) => quizProgress[it.key] && quizProgress[it.key].correct).length;
+      const wrongCount = answeredCount - correctCount;
+      const accPct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+
+      const filters = [
+        { id: "all", label: `Tất cả (${allQuiz.length})` },
+        { id: "unanswered", label: `Chưa làm (${allQuiz.length - answeredCount})` },
+        { id: "wrong", label: `Câu làm sai (${wrongCount})` },
+        { id: "Ch.1", label: "Ch.1" },
+        { id: "Ch.2", label: "Ch.2" },
+        { id: "Ch.3", label: "Ch.3" },
+        { id: "Ch.4", label: "Ch.4" },
+        { id: "Ch.5", label: "Ch.5" },
+        { id: "Ch.6", label: "Ch.6" },
+      ];
+
+      const statsBarHtml = `
+        <div class="quiz-stats-strip">
+          <div class="quiz-stat-box">
+            <span>Đã luyện</span>
+            <strong>${answeredCount}/${allQuiz.length} câu</strong>
+          </div>
+          <div class="quiz-stat-box quiz-stat-box--ok">
+            <span>Trả lời đúng</span>
+            <strong>${correctCount} câu (${accPct}%)</strong>
+          </div>
+          <div class="quiz-stat-box quiz-stat-box--err">
+            <span>Cần xem lại</span>
+            <strong>${wrongCount} câu</strong>
+          </div>
+          <div class="quiz-stat-actions">
+            <button type="button" class="tool-btn" data-quiz-action="drill10">Ôn nhanh 10 câu ngẫu nhiên</button>
+            <button type="button" class="text-link-btn" data-quiz-action="reset">Làm lại từ đầu</button>
+          </div>
+        </div>
+      `;
+
+      const filterBarHtml = `
+        <div class="guide-subbar">
+          <div class="guide-chapter-pills">
+            ${filters
+              .map(
+                (f) => `
+                <button type="button" class="guide-pill ${quizFilter === f.id && !quizLimit10 ? "guide-pill--active" : ""}" data-quiz-filter="${f.id}">
+                  ${escapeHtml(f.label)}
+                </button>
+              `
+              )
+              .join("")}
+          </div>
+          <div class="guide-expand-controls">
+            <button type="button" class="text-link-btn" data-quiz-action="shuffle">Trộn thứ tự câu</button>
+          </div>
+        </div>
+      `;
+
+      if (quizList.length === 0) {
+        el.mainContent.innerHTML =
+          statsBarHtml +
+          filterBarHtml +
+          `<div class="guide-empty">Không có câu hỏi nào trong bộ lọc này${quizFilter === "wrong" ? " — chúc mừng, bạn chưa có câu sai nào!" : "."} Hãy chọn “Tất cả” hoặc chương khác để tiếp tục luyện.</div>`;
+        return;
+      }
+
+      if (quizIndex >= quizList.length) quizIndex = 0;
+      const item = quizList[quizIndex];
+      const rec = quizProgress[item.key];
+      const letters = ["A", "B", "C", "D"];
+
+      el.mainContent.innerHTML = `
+        ${statsBarHtml}
+        ${filterBarHtml}
+        <article class="quiz-card">
+          <div class="quiz-card__meta">
+            <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " (Bộ ôn nhanh 10 câu)" : ""}</span>
+            <div class="fc-tags">
+              <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
+              <span class="auto-chip">${escapeHtml(item.source)}</span>
+            </div>
+          </div>
+
+          <h3 class="quiz-card__stem">${escapeHtml(item.question)}</h3>
+
+          <div class="quiz-options">
+            ${item.options
+              .map((opt, idx) => {
+                let cls = "quiz-opt";
+                if (rec) {
+                  if (idx === item.correct) cls += " quiz-opt--correct";
+                  else if (idx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
+                }
+                return `
+                  <button type="button" class="${cls}" data-quiz-pick="${idx}" ${rec ? "disabled" : ""}>
+                    <span class="quiz-opt__letter">${letters[idx]}</span>
+                    <span class="quiz-opt__text">${escapeHtml(opt)}</span>
+                  </button>
+                `;
+              })
+              .join("")}
+          </div>
+
+          ${
+            rec
+              ? `
+              <div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                <div class="quiz-feedback__head">
+                  <strong>${rec.correct ? "✓ Chính xác! Rất chắc kiến thức!" : `✗ Chưa đúng — Đáp án đúng là ${letters[item.correct]}`}</strong>
+                  <button type="button" class="text-link-btn" data-quiz-action="retry-one">Làm lại câu này</button>
+                </div>
+                ${
+                  item.explanation
+                    ? `<p class="quiz-feedback__exp"><strong>Giải thích:</strong> ${escapeHtml(item.explanation)}</p>`
+                    : ""
+                }
+              </div>
+            `
+              : `<p class="quiz-card__hint">Chọn 1 đáp án A/B/C/D để kiểm tra ngay kèm lời giải thích chi tiết.</p>`
+          }
+
+          <div class="fc-controls">
+            <button type="button" class="tool-btn" data-quiz-action="prev">← Câu trước</button>
+            <button type="button" class="primary-btn" data-quiz-action="next">Câu tiếp theo →</button>
+          </div>
+        </article>
+      `;
+      return;
+    }
+
+    // -----------------------------------------------------------------------
+    // 04. TRAPS & KEYWORD TRIGGERS
     // -----------------------------------------------------------------------
     if (activeSection === "traps") {
       const kwFiltered = (GUIDE.keywordTriggers || []).filter(
@@ -1246,6 +1474,9 @@
         if (activeSection === "flashcards" && fcDeck.length === 0) {
           rebuildFlashcardDeck(false);
         }
+        if (activeSection === "quiz" && quizList.length === 0) {
+          rebuildQuizList(false, 0);
+        }
         renderSection();
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
@@ -1257,6 +1488,9 @@
         window.history.replaceState(null, "", `#${activeSection}`);
         if (activeSection === "flashcards" && fcDeck.length === 0) {
           rebuildFlashcardDeck(false);
+        }
+        if (activeSection === "quiz" && quizList.length === 0) {
+          rebuildQuizList(false, 0);
         }
         renderSection();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1273,6 +1507,10 @@
       searchQuery = el.searchInput.value;
       if (activeSection === "flashcards") {
         rebuildFlashcardDeck(false);
+      }
+      if (activeSection === "quiz") {
+        quizLimit10 = false;
+        rebuildQuizList(false, 0);
       }
       renderSection();
     });
@@ -1398,6 +1636,54 @@
           rebuildFlashcardDeck(false);
         }
         renderSection();
+        return;
+      }
+
+      const quizFilterBtn = event.target.closest("[data-quiz-filter]");
+      if (quizFilterBtn) {
+        quizFilter = quizFilterBtn.getAttribute("data-quiz-filter") || "all";
+        quizLimit10 = false;
+        rebuildQuizList(false, 0);
+        renderSection();
+        return;
+      }
+
+      const quizPickBtn = event.target.closest("[data-quiz-pick]");
+      if (quizPickBtn && quizList[quizIndex]) {
+        const chosen = Number(quizPickBtn.getAttribute("data-quiz-pick"));
+        const item = quizList[quizIndex];
+        quizProgress[item.key] = {
+          selected: chosen,
+          correct: chosen === item.correct,
+        };
+        saveQuizProgress();
+        renderSection();
+        return;
+      }
+
+      const quizActBtn = event.target.closest("[data-quiz-action]");
+      if (quizActBtn) {
+        const act = quizActBtn.getAttribute("data-quiz-action");
+        if (act === "prev" && quizList.length > 0) {
+          quizIndex = (quizIndex - 1 + quizList.length) % quizList.length;
+        } else if (act === "next" && quizList.length > 0) {
+          quizIndex = (quizIndex + 1) % quizList.length;
+        } else if (act === "shuffle") {
+          rebuildQuizList(true, quizLimit10 ? 10 : 0);
+        } else if (act === "drill10") {
+          quizFilter = "all";
+          quizLimit10 = true;
+          rebuildQuizList(true, 10);
+        } else if (act === "retry-one" && quizList[quizIndex]) {
+          delete quizProgress[quizList[quizIndex].key];
+          saveQuizProgress();
+        } else if (act === "reset") {
+          quizProgress = {};
+          saveQuizProgress();
+          quizLimit10 = false;
+          rebuildQuizList(false, 0);
+        }
+        renderSection();
       }
     });
 
@@ -1466,6 +1752,7 @@
     loadPersistence();
     syncSectionFromHash();
     rebuildFlashcardDeck(false);
+    rebuildQuizList(false, 0);
     bindEvents();
     renderSection();
   }

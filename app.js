@@ -2115,6 +2115,14 @@
   }
 
   function renderAll() {
+    document.body.classList.toggle("exam-in-progress", !isSubmitted);
+    document.body.classList.toggle("exam-submitted", isSubmitted);
+    const proctorPill = document.getElementById("proctor-mode-pill");
+    if (proctorPill) {
+      proctorPill.textContent = isSubmitted ? "Đã nộp bài" : "Đang thi";
+      proctorPill.classList.toggle("proctor-live-pill--done", isSubmitted);
+    }
+
     renderPaperMeta();
     renderOriginBanner();
     renderExamStrip();
@@ -3350,10 +3358,12 @@
       el.examModal.hidden = false;
     });
 
-    // Study Guide & Test-Taking Tips Modal
-    el.openStudyGuideBtn.addEventListener("click", () => {
-      openStudyGuide("chapters");
-    });
+    // Study Guide & Test-Taking Tips Modal (guarded — hidden in strict Exam Room)
+    if (el.openStudyGuideBtn) {
+      el.openStudyGuideBtn.addEventListener("click", () => {
+        openStudyGuide("chapters");
+      });
+    }
 
     document.querySelectorAll("[data-open-guide-tab]").forEach((btn) => {
       btn.addEventListener("click", () => {

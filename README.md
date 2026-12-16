@@ -2,8 +2,8 @@
 
 Ứng dụng web gồm **màn hình chọn chế độ** và **2 không gian chuyên biệt, chuyển đổi 1 chạm** dành cho môn **Tư tưởng Hồ Chí Minh** tại **Trường Đại học Sài Gòn (SGU)**:
 - **Màn hình Chọn chế độ (`index.html`):** Giao diện 2 thẻ lớn rõ ràng ngay khi vào web (*Học & Ôn tập* vs *Phòng thi thử A4*), hiển thị tiến độ học tập và trạng thái bài thi đang làm dở từ `localStorage`, kèm các nút đi thẳng vào Flashcard hoặc Đề thật SGU 102.
-- **Trang Học Tập & Ôn Tập (`study.html`):** Giao diện học toàn màn hình gồm 6 khu vực — Kiến thức cốt lõi 6 chương (kèm công thức nhớ nhanh 30 giây & 7 bảng đối chiếu), **bộ 64 Flashcard lật thẻ học chủ động**, 42 từ khóa chốt nhanh, 22 cặp hay bẫy, 10 mẹo gỡ bí kèm ví dụ thật, công thức Tự luận 250 từ và Checklist 26 mục tự lưu tiến độ.
-- **Phòng Thi Thử A4 (`exam.html`):** Mô phỏng đúng định dạng, bố cục tờ giấy thi A4 SGU, đồng hồ 60/30 phút, quy ước tô phiếu `× / ⊗ / ■`, chấm tự động cả Trắc nghiệm & Tự luận (chế độ Giáo viên khó tính 9+).
+- **Trang Học Tập & Ôn Tập (`study.html`):** Giao diện học toàn màn hình gồm 7 khu vực — Kiến thức cốt lõi 6 chương (kèm công thức nhớ 30s, 7 bảng & tick *Đã vững* từng chuyên đề), **64 Flashcard lật thẻ**, **123 câu trắc nghiệm luyện theo từng chương (chấm & giải thích ngay)**, 42 từ khóa, 22 cặp bẫy, 10 mẹo gỡ bí, Tự luận 250 từ và **Checklist nắm vững & Cổ vũ 6 cấp bậc**.
+- **Phòng Thi Thử A4 (`exam.html`):** Môi trường **thi thật nghiêm túc 100%** — bỏ bảng tra tài liệu và ẩn nhãn nguồn/chương khi đang làm bài; tờ giấy thi A4 SGU, đồng hồ 60/30 phút, tô phiếu `× / ⊗ / ■`, nộp bài mới mở đáp án mực đỏ, lời giải thích & chấm Tự luận chế độ *Giáo viên khó tính 9+*.
 
 ## Cấu trúc đề thi được mô phỏng
 
