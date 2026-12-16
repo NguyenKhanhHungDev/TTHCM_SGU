@@ -3069,6 +3069,30 @@ textarea {
   color: var(--color-ink);
 }
 
+.guide-memory-hook {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-accent);
+  border-left: 4px solid var(--color-accent);
+  background-color: var(--color-pen-blue-soft);
+}
+
+.guide-memory-hook__title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 4px;
+}
+
+.guide-memory-hook__text {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.55;
+}
+
 .guide-exam-anchors {
   padding: 10px 14px;
   border-radius: var(--radius-sm);

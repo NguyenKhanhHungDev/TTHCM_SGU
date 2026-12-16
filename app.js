@@ -2546,6 +2546,7 @@
           [
             ch.tag,
             ch.title,
+            ch.memoryHook || "",
             ch.weightNote,
             ch.watchOut,
             ...(ch.examAnchors || []),
@@ -2576,6 +2577,16 @@
             </summary>
 
             <div class="guide-chapter-body">
+              ${
+                ch.memoryHook
+                  ? `
+                <div class="guide-memory-hook">
+                  <div class="guide-memory-hook__title">Mẹo thuộc lòng cả ${escapeHtml(ch.tag)} trong 30 giây</div>
+                  <div class="guide-memory-hook__text">${escapeHtml(ch.memoryHook)}</div>
+                </div>
+              `
+                  : ""
+              }
               ${ch.sections
                 .map(
                   (sec) => `
@@ -3053,6 +3064,7 @@
         (ch) => `
         <section class="pg-chapter">
           <h2>${escapeHtml(ch.tag)}: ${escapeHtml(ch.title)}</h2>
+          ${ch.memoryHook ? `<p class="pg-hook"><strong>Mẹo nhớ nhanh 30 giây:</strong> ${escapeHtml(ch.memoryHook)}</p>` : ""}
           <p class="pg-note">${escapeHtml(ch.weightNote)}</p>
           ${ch.sections
             .map(
