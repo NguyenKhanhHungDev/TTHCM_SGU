@@ -3,6 +3,7 @@
 
   const STORAGE_KEY_CHECKLIST = "sgu_tthcm_study_checklist_v1";
   const STORAGE_KEY_FLASHCARDS = "sgu_tthcm_flashcards_known_v1";
+  const STORAGE_KEY_SECTIONS = "sgu_tthcm_study_sections_v1";
   const GUIDE = window.TTHCM_STUDY_GUIDE;
   if (!GUIDE) return;
 
@@ -14,6 +15,8 @@
   let searchQuery = "";
   let checklistState = {};
   let knownCards = {};
+  let sectionMasteryState = {};
+  let toastTimer = null;
 
   // Flashcard state
   let fcFilter = "all"; // all | Ch.1..Ch.6 | traps | unknown
@@ -29,6 +32,13 @@
     progressPct: document.getElementById("sidebar-progress-pct"),
     progressBar: document.getElementById("sidebar-progress-bar"),
     progressMeta: document.getElementById("sidebar-progress-meta"),
+    rankBadge: document.getElementById("sidebar-rank-badge"),
+    forecastChip: document.getElementById("sidebar-forecast-chip"),
+    progressCheer: document.getElementById("sidebar-progress-cheer"),
+    cheerToast: document.getElementById("study-cheer-toast"),
+    cheerToastTitle: document.getElementById("cheer-toast-title"),
+    cheerToastMsg: document.getElementById("cheer-toast-msg"),
+    cheerToastClose: document.getElementById("cheer-toast-close"),
   };
 
   // =========================================================================
@@ -72,6 +82,12 @@
     } catch {
       knownCards = {};
     }
+    try {
+      const rawS = localStorage.getItem(STORAGE_KEY_SECTIONS);
+      if (rawS) sectionMasteryState = JSON.parse(rawS) || {};
+    } catch {
+      sectionMasteryState = {};
+    }
   }
 
   function saveChecklist() {
@@ -87,6 +103,206 @@
       localStorage.setItem(STORAGE_KEY_FLASHCARDS, JSON.stringify(knownCards));
     } catch {
       // ignore
+    }
+  }
+
+  function saveSectionMastery() {
+    try {
+      localStorage.setItem(STORAGE_KEY_SECTIONS, JSON.stringify(sectionMasteryState));
+    } catch {
+      // ignore
+    }
+  }
+
+  // =========================================================================
+  // MASTERY TIERS, COMPUTATION & ENCOURAGEMENT ENGINE
+  // =========================================================================
+  const MASTERY_TIERS = [
+    {
+      min: 0,
+      max: 0,
+      name: "Sẵn sàng xuất phát",
+      forecast: "Mục tiêu 9,0+",
+      tone: "neutral",
+      shortCheer: "Bắt đầu từ dấu tick đầu tiên — mỗi mục nắm vững là thêm điểm chắc tay!",
+      cheer:
+        "Hành trình chinh phục 9,0+ bắt đầu từ những bước nhỏ nhất! Hãy đọc Công thức nhớ 30 giây của Chương 1 rồi tick vào chuyên đề đầu tiên — bạn sẽ thấy mình học vào nhanh hơn tưởng tượng rất nhiều.",
+    },
+    {
+      min: 1,
+      max: 24,
+      name: "Khởi động rất tốt",
+      forecast: "Dự kiến ~6,0–6,5đ",
+      tone: "info",
+      shortCheer: "Bước mở đầu cực chuẩn! Cứ giữ đều nhịp tick từng mục nhỏ nhé.",
+      cheer:
+        "Bước khởi đầu rất tuyệt! Bạn đã vượt qua sức ì ban đầu rồi đấy. Cứ học chắc từng chuyên đề nhỏ — chỉ cần chạm mốc 25% là khung kiến thức cốt lõi bắt đầu nối thành hệ thống rõ ràng.",
+    },
+    {
+      min: 25,
+      max: 49,
+      name: "Đang vào guồng mạnh",
+      forecast: "Dự kiến ~7,0–7,5đ",
+      tone: "info",
+      shortCheer: "Đang lên tay rõ rệt! Cố thêm chút nữa để mở khóa mốc 50% (8+).",
+      cheer:
+        "Bạn đang vào guồng rất mượt! Phần lớn các câu nhận biết ở Phần 1 đã nằm trong tầm tay. Đẩy thêm một nhịp nữa sang mốc 50% là bạn chính thức bước vào vùng điểm 8+ vững vàng.",
+    },
+    {
+      min: 50,
+      max: 74,
+      name: "Vững nền tảng 8+",
+      forecast: "Dự kiến ~8,0–8,5đ",
+      tone: "good",
+      shortCheer: "Quá chắc tay! Hơn nửa chặng đường đã thuộc về bạn rồi!",
+      cheer:
+        "Tuyệt vời! Hơn nửa khối kiến thức trọng tâm đã nằm gọn trong đầu bạn. Lúc này bạn đủ sức làm mượt Phần 1 và hầu hết bài đọc Phần 2 — hãy chốt thêm các cặp bẫy & Tự luận để bứt phá lên 9,0+!",
+    },
+    {
+      min: 75,
+      max: 94,
+      name: "Tự tin chạm mốc 9,0+",
+      forecast: "Dự kiến ~9,0–9,25đ",
+      tone: "strong",
+      shortCheer: "Đỉnh quá! Bạn đang đứng ngay trong vùng điểm 9,0+ SGU rồi!",
+      cheer:
+        "Quá xuất sắc! Độ nắm vững của bạn đã ở đúng chuẩn mục tiêu 9,0+. Giờ chỉ cần rà nốt vài thẻ Flashcard còn sót và luyện bấm giờ 1–2 đề thật SGU trong Phòng thi A4 là cực kỳ yên tâm.",
+    },
+    {
+      min: 95,
+      max: 100,
+      name: "Bậc thầy TTHCM · 9,5–10đ",
+      forecast: "Sẵn sàng 9,5–10đ",
+      tone: "master",
+      shortCheer: "Xuất sắc tuyệt đối! Tự tin vào phòng thi và hái điểm 9–10 thôi!",
+      cheer:
+        "Thật sự nể phục sự kiên trì của bạn! Bạn đã phủ kín toàn bộ kiến thức 6 chương, 26 mục trọng tâm và bộ 64 Flashcard bẫy đề SGU. Giữ tinh thần thật thoải mái — điểm 9–10 đang chờ bạn!",
+    },
+  ];
+
+  function getTierForPct(pct) {
+    return (
+      MASTERY_TIERS.find((t) => pct >= t.min && pct <= t.max) ||
+      MASTERY_TIERS[MASTERY_TIERS.length - 1]
+    );
+  }
+
+  function computeMasteryStats() {
+    const chapterStats = (GUIDE.chapters || []).map((ch) => {
+      const items = (ch.sections || []).map((sec, idx) => {
+        const id = `${ch.id}-s${idx + 1}`;
+        return {
+          id,
+          heading: sec.heading,
+          done: Boolean(sectionMasteryState[id]),
+        };
+      });
+      const done = items.filter((it) => it.done).length;
+      const total = items.length;
+      return {
+        id: ch.id,
+        tag: ch.tag,
+        title: ch.title,
+        done,
+        total,
+        pct: total > 0 ? Math.round((done / total) * 100) : 0,
+        items,
+      };
+    });
+
+    const totalSections = chapterStats.reduce((sum, c) => sum + c.total, 0);
+    const doneSections = chapterStats.reduce((sum, c) => sum + c.done, 0);
+
+    const allChecklist = (GUIDE.checklistGroups || []).flatMap((g) => g.items);
+    const totalChecklist = allChecklist.length;
+    const doneChecklist = allChecklist.filter((it) => Boolean(checklistState[it.id])).length;
+
+    const allCards = getAllFlashcards();
+    const totalCards = allCards.length;
+    const knownCount = allCards.filter((c) => Boolean(knownCards[c.id])).length;
+
+    const secRatio = totalSections > 0 ? doneSections / totalSections : 0;
+    const chkRatio = totalChecklist > 0 ? doneChecklist / totalChecklist : 0;
+    const fcRatio = totalCards > 0 ? knownCount / totalCards : 0;
+
+    // Weighted mastery: 40% 6 Chapters + 35% 26 Checklist + 25% 64 Flashcards
+    const overallPct = Math.min(
+      100,
+      Math.round(secRatio * 40 + chkRatio * 35 + fcRatio * 25)
+    );
+
+    const tier = getTierForPct(overallPct);
+    const tierIdx = MASTERY_TIERS.indexOf(tier);
+    const nextTier = tierIdx < MASTERY_TIERS.length - 1 ? MASTERY_TIERS[tierIdx + 1] : null;
+    const pctToNext = nextTier ? Math.max(1, nextTier.min - overallPct) : 0;
+
+    const weakestChapter =
+      chapterStats
+        .filter((c) => c.done < c.total)
+        .sort((a, b) => a.pct - b.pct)[0] || null;
+
+    return {
+      chapterStats,
+      totalSections,
+      doneSections,
+      secPct: Math.round(secRatio * 100),
+      totalChecklist,
+      doneChecklist,
+      chkPct: Math.round(chkRatio * 100),
+      totalCards,
+      knownCount,
+      fcPct: Math.round(fcRatio * 100),
+      overallPct,
+      tier,
+      nextTier,
+      pctToNext,
+      weakestChapter,
+    };
+  }
+
+  function showCheerToast(title, message) {
+    if (!el.cheerToast) return;
+    el.cheerToastTitle.textContent = title;
+    el.cheerToastMsg.textContent = message;
+    el.cheerToast.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.cheerToast.hidden = true;
+    }, 4500);
+  }
+
+  function checkAndCelebrate(prevStats, nextStats, context) {
+    if (nextStats.overallPct <= prevStats.overallPct) return;
+
+    if (prevStats.overallPct === 0 && nextStats.overallPct > 0) {
+      showCheerToast(
+        "Khởi đầu quá chuẩn!",
+        "Bạn vừa ghi dấu tick đầu tiên — giữ nhịp này là điểm 9,0+ hoàn toàn trong tầm tay!"
+      );
+      return;
+    }
+
+    if (nextStats.tier.name !== prevStats.tier.name) {
+      showCheerToast(
+        `Lên hạng mới: ${nextStats.tier.name} (${nextStats.overallPct}%)`,
+        `${nextStats.tier.forecast} — ${nextStats.tier.shortCheer}`
+      );
+      return;
+    }
+
+    if (context && context.completedChapterTag) {
+      showCheerToast(
+        `Hoàn thành trọn ${context.completedChapterTag}!`,
+        `Tuyệt vời! Bạn đã nắm vững toàn bộ chuyên đề của ${context.completedChapterTag} — tiếp tục phát huy nhé!`
+      );
+      return;
+    }
+
+    if (context && context.completedGroupTitle) {
+      showCheerToast(
+        "Chốt trọn 1 chặng ôn tập!",
+        `Bạn vừa hoàn thành ${context.completedGroupTitle}. Cực kỳ chắc tay!`
+      );
     }
   }
 
@@ -140,16 +356,22 @@
   // SIDEBAR PROGRESS & NAVIGATION
   // =========================================================================
   function updateProgressWidgets() {
-    const allChecklist = (GUIDE.checklistGroups || []).flatMap((g) => g.items);
-    const doneChecklist = allChecklist.filter((it) => Boolean(checklistState[it.id])).length;
-    const pct = allChecklist.length > 0 ? Math.round((doneChecklist / allChecklist.length) * 100) : 0;
+    const stats = computeMasteryStats();
 
-    const allCards = getAllFlashcards();
-    const knownCount = allCards.filter((c) => Boolean(knownCards[c.id])).length;
+    el.progressPct.textContent = `${stats.overallPct}%`;
+    el.progressBar.style.width = `${stats.overallPct}%`;
+    el.progressMeta.textContent = `${stats.doneSections}/${stats.totalSections} chuyên đề · ${stats.doneChecklist}/${stats.totalChecklist} checklist · ${stats.knownCount}/${stats.totalCards} thẻ`;
 
-    el.progressPct.textContent = `${pct}%`;
-    el.progressBar.style.width = `${pct}%`;
-    el.progressMeta.textContent = `Đã thuộc ${doneChecklist}/${allChecklist.length} mục checklist · ${knownCount}/${allCards.length} thẻ Flashcard`;
+    if (el.rankBadge) {
+      el.rankBadge.textContent = stats.tier.name;
+      el.rankBadge.className = `study-rank-badge study-rank-badge--${stats.tier.tone}`;
+    }
+    if (el.forecastChip) {
+      el.forecastChip.textContent = stats.tier.forecast;
+    }
+    if (el.progressCheer) {
+      el.progressCheer.textContent = stats.tier.shortCheer;
+    }
   }
 
   const SECTION_META = {
@@ -174,8 +396,8 @@
       desc: "Khung 4 bước / 6 câu vàng, bài mẫu giải phẫu 4 màu (243 từ), bản đồ 10 nhóm đề tủ SGU, bộ cụm từ nối và 6 câu trích dẫn vạn năng.",
     },
     checklist: {
-      title: "06 · Checklist ôn tập cấp tốc (3 chặng · 26 mục)",
-      desc: "Tick chọn từng mục đã thuộc lòng (tự lưu trên trình duyệt) để kiểm soát độ sẵn sàng cho mục tiêu 9,0+.",
+      title: "06 · Checklist Đánh Giá Độ Nắm Vững & Cổ Vũ Học Tập",
+      desc: "Tự tick từng chuyên đề 6 chương & 26 mục trọng tâm để biết chính xác bạn đang nắm vững bao nhiêu % toàn môn, dự báo mốc điểm và mục tiêu cần chốt tiếp theo.",
     },
   };
 
@@ -293,13 +515,19 @@
       }
 
       const cardsHtml = filtered
-        .map(
-          (ch, idx) => `
+        .map((ch, idx) => {
+          const secTotal = ch.sections.length;
+          const secDone = ch.sections.filter((_, sIdx) => Boolean(sectionMasteryState[`${ch.id}-s${sIdx + 1}`])).length;
+          const chAllDone = secTotal > 0 && secDone === secTotal;
+          return `
           <details class="guide-chapter-card" ${chapterFilter !== "all" || idx === 0 || Boolean(q) ? "open" : ""}>
             <summary class="guide-chapter-summary">
               <div class="guide-chapter-card__head">
                 <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
                 <h3 class="guide-chapter-card__title">${escapeHtml(ch.title)}</h3>
+                <span class="chapter-mastery-pill ${chAllDone ? "chapter-mastery-pill--done" : secDone > 0 ? "chapter-mastery-pill--partial" : ""}">
+                  ${chAllDone ? `✓ Đã vững (${secDone}/${secTotal})` : `Nắm vững: ${secDone}/${secTotal}`}
+                </span>
               </div>
               <p class="guide-chapter-card__weight">${escapeHtml(ch.weightNote)}</p>
             </summary>
@@ -317,10 +545,18 @@
               }
 
               ${ch.sections
-                .map(
-                  (sec) => `
-                  <section class="guide-section">
-                    <h4 class="guide-section__heading">${escapeHtml(sec.heading)}</h4>
+                .map((sec, sIdx) => {
+                  const secId = `${ch.id}-s${sIdx + 1}`;
+                  const secChecked = Boolean(sectionMasteryState[secId]);
+                  return `
+                  <section class="guide-section ${secChecked ? "guide-section--mastered" : ""}">
+                    <div class="guide-section__head-row">
+                      <h4 class="guide-section__heading">${escapeHtml(sec.heading)}</h4>
+                      <label class="sec-mastery-toggle ${secChecked ? "sec-mastery-toggle--done" : ""}">
+                        <input type="checkbox" data-sec-mastery="${secId}" data-sec-chapter="${ch.id}" ${secChecked ? "checked" : ""} />
+                        <span>${secChecked ? "✓ Đã nắm vững" : "Tick đã vững"}</span>
+                      </label>
+                    </div>
                     ${
                       sec.points && sec.points.length > 0
                         ? `
@@ -341,8 +577,8 @@
                     }
                     ${renderTableHtml(sec.table)}
                   </section>
-                `
-                )
+                `;
+                })
                 .join("")}
 
               ${
@@ -368,10 +604,27 @@
               <div class="guide-watchout">
                 <strong>Cảnh báo rơi điểm thực tế SGU:</strong> ${escapeHtml(ch.watchOut)}
               </div>
+
+              <div class="chapter-complete-bar">
+                <span class="chapter-complete-bar__hint">
+                  ${
+                    chAllDone
+                      ? `Bạn đã nắm trọn ${escapeHtml(ch.tag)} (${secDone}/${secTotal} chuyên đề) — quá tuyệt!`
+                      : `Học xong ${escapeHtml(ch.tag)} rồi? Tick xác nhận để cộng ngay điểm nắm vững:`
+                  }
+                </span>
+                <button
+                  type="button"
+                  class="tool-btn ${chAllDone ? "fc-known-btn--active" : ""}"
+                  data-toggle-chapter-all="${ch.id}"
+                >
+                  ${chAllDone ? `✓ Đã hoàn thành ${escapeHtml(ch.tag)}` : `Đánh dấu nắm trọn ${escapeHtml(ch.tag)}`}
+                </button>
+              </div>
             </div>
           </details>
-        `
-        )
+        `;
+        })
         .join("");
 
       el.mainContent.innerHTML =
@@ -791,27 +1044,133 @@
     }
 
     // -----------------------------------------------------------------------
-    // 06. CHECKLIST
+    // 06. MASTERY CHECKLIST & ENCOURAGEMENT DASHBOARD
     // -----------------------------------------------------------------------
+    const stats = computeMasteryStats();
     const groups = GUIDE.checklistGroups || [];
-    const allItems = groups.flatMap((g) => g.items);
-    const doneCount = allItems.filter((it) => Boolean(checklistState[it.id])).length;
-    const pct = allItems.length > 0 ? Math.round((doneCount / allItems.length) * 100) : 0;
+
+    const nextStepHtml = stats.nextTier
+      ? `Còn tăng thêm <strong>+${stats.pctToNext}%</strong> nữa là bạn mở khóa hạng <strong>${escapeHtml(stats.nextTier.name)}</strong> (${escapeHtml(stats.nextTier.forecast)}).`
+      : `Bạn đã chạm đỉnh bảng xếp hạng ôn thi — chỉ cần giữ phong độ và làm thêm đề bấm giờ để chốt điểm 9,5–10!`;
 
     el.mainContent.innerHTML = `
-      <div class="checklist-summary">
-        <div class="checklist-summary__top">
-          <div>
-            <strong>Tiến độ ôn tập của bạn:</strong>
-            <span class="checklist-summary__stat">${doneCount} / ${allItems.length} mục (${pct}%)</span>
+      <!-- ENCOURAGEMENT & MASTERY HERO -->
+      <section class="mastery-hero mastery-hero--${escapeHtml(stats.tier.tone)}">
+        <div class="mastery-hero__top">
+          <div class="mastery-gauge">
+            <div class="mastery-gauge__pct">${stats.overallPct}%</div>
+            <div class="mastery-gauge__label">Độ nắm vững</div>
           </div>
-          <button type="button" class="text-link-btn" data-reset-checklist="true">Đặt lại checklist</button>
+
+          <div class="mastery-hero__info">
+            <div class="mastery-hero__badges">
+              <span class="study-rank-badge study-rank-badge--${escapeHtml(stats.tier.tone)}">${escapeHtml(stats.tier.name)}</span>
+              <span class="study-forecast-chip">${escapeHtml(stats.tier.forecast)}</span>
+            </div>
+            <p class="mastery-hero__cheer">${escapeHtml(stats.tier.cheer)}</p>
+            <p class="mastery-hero__next">${nextStepHtml}</p>
+            <div class="mastery-hero__actions">
+              ${
+                stats.weakestChapter
+                  ? `<button type="button" class="primary-btn" data-jump-chapter="${stats.weakestChapter.id}">Ôn tiếp ${escapeHtml(stats.weakestChapter.tag)} (${stats.weakestChapter.pct}%) →</button>`
+                  : `<a href="./exam.html?exam=ck-102" class="primary-btn mastery-hero__exam-link">Vào Phòng Thi Thử SGU 102 →</a>`
+              }
+              <button type="button" class="tool-btn" data-jump-section="flashcards">
+                Luyện Flashcard (${stats.totalCards - stats.knownCount} thẻ chưa thuộc)
+              </button>
+              <button type="button" class="text-link-btn" data-reset-all-mastery="true">
+                Đặt lại toàn bộ tiến độ
+              </button>
+            </div>
+          </div>
         </div>
-        <div class="checklist-bar" aria-hidden="true">
-          <div class="checklist-bar__fill" style="width: ${pct}%"></div>
+
+        <div class="mastery-pillars">
+          <div class="mastery-pillar">
+            <div class="mastery-pillar__head">
+              <span>1. Kiến thức 6 chương (40%)</span>
+              <strong>${stats.doneSections}/${stats.totalSections} chuyên đề</strong>
+            </div>
+            <div class="checklist-bar" aria-hidden="true">
+              <div class="checklist-bar__fill" style="width: ${stats.secPct}%"></div>
+            </div>
+          </div>
+
+          <div class="mastery-pillar">
+            <div class="mastery-pillar__head">
+              <span>2. Checklist trọng tâm (35%)</span>
+              <strong>${stats.doneChecklist}/${stats.totalChecklist} mục</strong>
+            </div>
+            <div class="checklist-bar" aria-hidden="true">
+              <div class="checklist-bar__fill" style="width: ${stats.chkPct}%"></div>
+            </div>
+          </div>
+
+          <div class="mastery-pillar">
+            <div class="mastery-pillar__head">
+              <span>3. Flashcard bẫy &amp; từ khóa (25%)</span>
+              <strong>${stats.knownCount}/${stats.totalCards} thẻ</strong>
+            </div>
+            <div class="checklist-bar" aria-hidden="true">
+              <div class="checklist-bar__fill" style="width: ${stats.fcPct}%"></div>
+            </div>
+          </div>
         </div>
+      </section>
+
+      <!-- A. 6-CHAPTER MASTERY CHECKLIST MATRIX -->
+      <h3 class="guide-subhead">A. Checklist nắm vững theo từng Chương (Ch.1 – Ch.6 · 16 chuyên đề cốt lõi)</h3>
+      <div class="chapter-mastery-grid guide-block-gap">
+        ${stats.chapterStats
+          .map((ch) => {
+            const visibleItems = ch.items.filter(
+              (it) => !q || normalizeVi(`${ch.tag} ${ch.title} ${it.heading}`).includes(q)
+            );
+            if (q && visibleItems.length === 0) return "";
+            const isFull = ch.done === ch.total && ch.total > 0;
+            return `
+              <article class="chapter-mastery-card ${isFull ? "chapter-mastery-card--done" : ""}">
+                <div class="chapter-mastery-card__head">
+                  <div>
+                    <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
+                    <h4 class="chapter-mastery-card__title">${escapeHtml(ch.title)}</h4>
+                  </div>
+                  <span class="chapter-mastery-card__pct">${ch.pct}%</span>
+                </div>
+                <div class="checklist-bar" aria-hidden="true">
+                  <div class="checklist-bar__fill" style="width: ${ch.pct}%"></div>
+                </div>
+                <div class="chapter-mastery-card__items">
+                  ${visibleItems
+                    .map(
+                      (it) => `
+                      <label class="checklist-item ${it.done ? "checklist-item--done" : ""}">
+                        <input type="checkbox" data-sec-mastery="${it.id}" data-sec-chapter="${ch.id}" ${it.done ? "checked" : ""} />
+                        <span>${escapeHtml(it.heading)}</span>
+                      </label>
+                    `
+                    )
+                    .join("")}
+                </div>
+                <div class="chapter-mastery-card__foot">
+                  <button type="button" class="text-link-btn" data-jump-chapter="${ch.id}">
+                    Đọc chi tiết ${escapeHtml(ch.tag)} →
+                  </button>
+                  <button type="button" class="text-link-btn" data-toggle-chapter-all="${ch.id}">
+                    ${isFull ? "Bỏ tick cả chương" : "Tick nắm trọn chương"}
+                  </button>
+                </div>
+              </article>
+            `;
+          })
+          .join("")}
       </div>
 
+      <!-- B. 3-STAGE 26-ITEM EXAM CHECKLIST -->
+      <div class="checklist-head-row">
+        <h3 class="guide-subhead">B. Checklist ôn cấp tốc 3 chặng (26 mục trọng tâm &amp; 12 mốc vàng)</h3>
+        <button type="button" class="text-link-btn" data-reset-checklist="true">Đặt lại 26 mục cấp tốc</button>
+      </div>
       <div class="checklist-groups">
         ${groups
           .map((grp) => {
@@ -835,7 +1194,7 @@
                       const checked = Boolean(checklistState[it.id]);
                       return `
                         <label class="checklist-item ${checked ? "checklist-item--done" : ""}">
-                          <input type="checkbox" data-check-item="${escapeHtml(it.id)}" ${checked ? "checked" : ""} />
+                          <input type="checkbox" data-check-item="${escapeHtml(it.id)}" data-check-group="${escapeHtml(grp.title)}" ${checked ? "checked" : ""} />
                           <span>${escapeHtml(it.text)}</span>
                         </label>
                       `;
@@ -892,6 +1251,24 @@
       });
     });
 
+    document.querySelectorAll("[data-jump-section]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeSection = btn.getAttribute("data-jump-section") || "checklist";
+        window.history.replaceState(null, "", `#${activeSection}`);
+        if (activeSection === "flashcards" && fcDeck.length === 0) {
+          rebuildFlashcardDeck(false);
+        }
+        renderSection();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    if (el.cheerToastClose) {
+      el.cheerToastClose.addEventListener("click", () => {
+        if (el.cheerToast) el.cheerToast.hidden = true;
+      });
+    }
+
     el.searchInput.addEventListener("input", () => {
       searchQuery = el.searchInput.value;
       if (activeSection === "flashcards") {
@@ -916,6 +1293,63 @@
         el.mainContent.querySelectorAll("details.guide-chapter-card").forEach((d) => {
           d.open = shouldOpen;
         });
+        return;
+      }
+
+      const jumpSecBtn = event.target.closest("[data-jump-section]");
+      if (jumpSecBtn) {
+        activeSection = jumpSecBtn.getAttribute("data-jump-section") || "chapters";
+        window.history.replaceState(null, "", `#${activeSection}`);
+        if (activeSection === "flashcards" && fcDeck.length === 0) {
+          rebuildFlashcardDeck(false);
+        }
+        renderSection();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      const jumpChBtn = event.target.closest("[data-jump-chapter]");
+      if (jumpChBtn) {
+        chapterFilter = jumpChBtn.getAttribute("data-jump-chapter") || "all";
+        activeSection = "chapters";
+        window.history.replaceState(null, "", "#chapters");
+        renderSection();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      const toggleChAllBtn = event.target.closest("[data-toggle-chapter-all]");
+      if (toggleChAllBtn) {
+        const chId = toggleChAllBtn.getAttribute("data-toggle-chapter-all");
+        const ch = (GUIDE.chapters || []).find((c) => c.id === chId);
+        if (ch) {
+          const prevStats = computeMasteryStats();
+          const allChecked = ch.sections.every(
+            (_, idx) => Boolean(sectionMasteryState[`${ch.id}-s${idx + 1}`])
+          );
+          ch.sections.forEach((_, idx) => {
+            sectionMasteryState[`${ch.id}-s${idx + 1}`] = !allChecked;
+          });
+          saveSectionMastery();
+          const nextStats = computeMasteryStats();
+          if (!allChecked) {
+            checkAndCelebrate(prevStats, nextStats, { completedChapterTag: ch.tag });
+          }
+          renderSection();
+        }
+        return;
+      }
+
+      const resetAllBtn = event.target.closest("[data-reset-all-mastery]");
+      if (resetAllBtn) {
+        sectionMasteryState = {};
+        checklistState = {};
+        knownCards = {};
+        saveSectionMastery();
+        saveChecklist();
+        saveKnownCards();
+        rebuildFlashcardDeck(false);
+        renderSection();
         return;
       }
 
@@ -947,10 +1381,15 @@
           fcIndex = (fcIndex + 1) % fcDeck.length;
           fcFlipped = false;
         } else if (act === "toggle-known" && fcDeck[fcIndex]) {
+          const prevStats = computeMasteryStats();
           const cid = fcDeck[fcIndex].id;
+          const markingKnown = !knownCards[cid];
           if (knownCards[cid]) delete knownCards[cid];
           else knownCards[cid] = true;
           saveKnownCards();
+          if (markingKnown) {
+            checkAndCelebrate(prevStats, computeMasteryStats(), {});
+          }
         } else if (act === "shuffle") {
           rebuildFlashcardDeck(true);
         } else if (act === "reset") {
@@ -963,11 +1402,43 @@
     });
 
     el.mainContent.addEventListener("change", (event) => {
+      const secCb = event.target.closest("[data-sec-mastery]");
+      if (secCb) {
+        const prevStats = computeMasteryStats();
+        const secId = secCb.getAttribute("data-sec-mastery");
+        const chId = secCb.getAttribute("data-sec-chapter");
+        sectionMasteryState[secId] = Boolean(secCb.checked);
+        saveSectionMastery();
+        const nextStats = computeMasteryStats();
+        let completedChapterTag = null;
+        if (secCb.checked && chId) {
+          const chStat = nextStats.chapterStats.find((c) => c.id === chId);
+          const prevChStat = prevStats.chapterStats.find((c) => c.id === chId);
+          if (chStat && prevChStat && chStat.done === chStat.total && prevChStat.done < prevChStat.total) {
+            completedChapterTag = chStat.tag;
+          }
+        }
+        checkAndCelebrate(prevStats, nextStats, { completedChapterTag });
+        renderSection();
+        return;
+      }
+
       const cb = event.target.closest("[data-check-item]");
       if (!cb) return;
+      const prevStats = computeMasteryStats();
       const itemId = cb.getAttribute("data-check-item");
+      const grpTitle = cb.getAttribute("data-check-group");
       checklistState[itemId] = Boolean(cb.checked);
       saveChecklist();
+      const nextStats = computeMasteryStats();
+      let completedGroupTitle = null;
+      if (cb.checked && grpTitle) {
+        const grp = (GUIDE.checklistGroups || []).find((g) => g.title === grpTitle);
+        if (grp && grp.items.every((it) => Boolean(checklistState[it.id]))) {
+          completedGroupTitle = grp.title;
+        }
+      }
+      checkAndCelebrate(prevStats, nextStats, { completedGroupTitle });
       renderSection();
     });
 

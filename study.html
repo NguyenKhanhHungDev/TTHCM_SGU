@@ -87,15 +87,25 @@
       <aside class="study-sidebar" aria-label="Mục lục ôn tập">
         <div class="rail-card study-progress-card">
           <div class="rail-card__head">
-            <h2 class="rail-card__title">Tiến độ ôn thi của bạn</h2>
+            <h2 class="rail-card__title">Độ nắm vững của bạn</h2>
             <span class="rail-card__stat" id="sidebar-progress-pct">0%</span>
+          </div>
+          <div class="study-rank-row">
+            <span class="study-rank-badge" id="sidebar-rank-badge">Sẵn sàng xuất phát</span>
+            <span class="study-forecast-chip" id="sidebar-forecast-chip">Mục tiêu 9,0+</span>
           </div>
           <div class="checklist-bar" aria-hidden="true">
             <div class="checklist-bar__fill" id="sidebar-progress-bar" style="width: 0%"></div>
           </div>
           <p class="study-progress-card__meta" id="sidebar-progress-meta">
-            Đã thuộc 0 / 26 mục checklist · 0 thẻ Flashcard
+            0/16 chuyên đề · 0/26 checklist · 0/64 thẻ
           </p>
+          <p class="study-progress-card__cheer" id="sidebar-progress-cheer">
+            Bắt đầu từ dấu tick đầu tiên — mỗi mục nắm vững là thêm điểm chắc tay trên tờ đề SGU!
+          </p>
+          <button type="button" class="text-link-btn study-progress-card__link" data-jump-section="checklist">
+            Mở bảng Checklist nắm vững →
+          </button>
         </div>
 
         <nav class="rail-card study-nav-card" aria-label="Các khu vực học tập">
@@ -141,8 +151,8 @@
             <button type="button" class="study-nav-btn" data-study-section="checklist">
               <span class="study-nav-btn__num">06</span>
               <span class="study-nav-btn__body">
-                <strong>Checklist ôn cấp tốc</strong>
-                <small>3 chặng · 26 mục tự tick lưu tiến độ</small>
+                <strong>Checklist nắm vững &amp; Động lực</strong>
+                <small>Đo % nắm vững toàn môn · cổ vũ 9,0+</small>
               </span>
             </button>
           </div>
@@ -179,6 +189,15 @@
       </section>
     </div>
   </main>
+
+  <!-- Milestone Celebration Toast (hidden on print) -->
+  <div class="cheer-toast" id="study-cheer-toast" role="status" aria-live="polite" hidden>
+    <div class="cheer-toast__body">
+      <strong class="cheer-toast__title" id="cheer-toast-title"></strong>
+      <span class="cheer-toast__msg" id="cheer-toast-msg"></span>
+    </div>
+    <button type="button" class="cheer-toast__close" id="cheer-toast-close" aria-label="Đóng thông báo">×</button>
+  </div>
 
   <script src="./study-guide-data.js"></script>
   <script src="./study.js"></script>
