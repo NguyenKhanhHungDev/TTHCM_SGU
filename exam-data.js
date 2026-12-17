@@ -1672,7 +1672,7 @@ window.TTHCM_EXAM_BANK = {
           id: "ck306-r2",
           chapter: "Chương 2",
           passage:
-            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc. Sau khi hoàn thành căn bản việc bình định Việt Nam về mặt quân sự, thực dân Pháp bắt tay vào khai thác thuộc địa Việt Nam mạnh mẽ và từng bước biến nước ta từ một nước phong kiến thành nước thuộc địa và phong kiến dẫn tới có sự biến đổi về cơ cấu giai cấp, tầng lớp trong xã hội.",
+            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Như Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc. Sau khi hoàn thành căn bản việc bình định Việt Nam về mặt quân sự, thực dân Pháp bắt tay vào khai thác thuộc địa Việt Nam mạnh mẽ và từng bước biến nước ta từ một nước phong kiến thành nước thuộc địa và phong kiến dẫn tới có sự biến đổi về cơ cấu giai cấp, tầng lớp trong xã hội.",
           questions: [
             {
               id: "ck306-r2-q1",
@@ -4048,7 +4048,7 @@ window.TTHCM_EXAM_BANK = {
               ],
               correct: 0,
               explanation:
-                "Hồ Chí Minh nghiên cứu và trích dẫn trực tiếp Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791) ngay đầu Tuyên ngôn Độc lập 2/9/1945.",
+                "Hồ Chí Minh nghiên cứu và trích dẫn trực tiếp Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Cách mạng Pháp (thông qua 26/8/1789, ghi mở đầu Hiến pháp Pháp năm 1791 — mốc 1791 được Bác trích trong Tuyên ngôn Độc lập 2/9/1945).",
             },
             {
               id: "ck314-r1-q2",
@@ -4918,7 +4918,7 @@ window.TTHCM_EXAM_BANK = {
           id: "gk01-r1",
           chapter: "Chương 2",
           passage:
-            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc. Sau khi đã hoàn thành căn bản việc bình định Việt Nam về mặt quân sự, thực dân Pháp bắt tay vào khai thác thuộc địa Việt Nam một cách mạnh mẽ và từng bước biến nước ta từ một nước phong kiến thành nước thuộc địa và phong kiến dẫn tới có sự biến đổi về cơ cấu giai cấp, tầng lớp trong xã hội.",
+            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Như Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc. Sau khi đã hoàn thành căn bản việc bình định Việt Nam về mặt quân sự, thực dân Pháp bắt tay vào khai thác thuộc địa Việt Nam một cách mạnh mẽ và từng bước biến nước ta từ một nước phong kiến thành nước thuộc địa và phong kiến dẫn tới có sự biến đổi về cơ cấu giai cấp, tầng lớp trong xã hội.",
           questions: [
             {
               id: "gk01-r1-q1",
@@ -5396,7 +5396,7 @@ window.TTHCM_EXAM_BANK = {
           id: "gk03-r2",
           chapter: "Chương 2",
           passage:
-            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.",
+            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Như Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.",
           questions: [
             {
               id: "gk03-r2-q1",
@@ -5563,7 +5563,7 @@ window.TTHCM_EXAM_BANK = {
           id: "gk04-r1",
           chapter: "Chương 2",
           passage:
-            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.",
+            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Như Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.",
           questions: [
             {
               id: "gk04-r1-q1",
@@ -6042,7 +6042,7 @@ window.TTHCM_EXAM_BANK = {
           id: "gk06-r2",
           chapter: "Chương 2",
           passage:
-            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Thai Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.",
+            "Từ 1858 đến cuối thế kỉ XIX, các phong trào đấu tranh yêu nước chống Pháp xâm lược liên tục nổ ra. Ở miền Nam, có các cuộc khởi nghĩa của Trương Định, Nguyễn Trung Trực. Ở miền Trung, có các cuộc khởi nghĩa của Trần Tấn, Đặng Như Mai, của Phan Đình Phùng. Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v… Các cuộc khởi nghĩa, trong đó có những cuộc dưới ngọn cờ “Cần Vương” tức giúp vua cứu nước, tuy đều rất anh dũng, nhưng cuối cùng đều thất bại. Điều đó chứng tỏ nhân dân ta rất yêu nước, song giai cấp phong kiến và hệ tư tưởng của nó đã suy tàn, bất lực trước nhiệm vụ bảo vệ độc lập dân tộc.",
           questions: [
             {
               id: "gk06-r2-q1",
