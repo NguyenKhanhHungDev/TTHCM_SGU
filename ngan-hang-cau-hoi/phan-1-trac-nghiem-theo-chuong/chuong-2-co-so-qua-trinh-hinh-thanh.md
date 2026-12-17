@@ -1,6 +1,6 @@
 # Chương 2: Cơ sở, Quá trình hình thành và Phát triển Tư tưởng Hồ Chí Minh
 
-> **Thống kê:** 26 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 28 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -239,6 +239,24 @@
   - D. Bị bệnh hiểm nghèo
 - **Đáp án đúng:** **C**
 - **Giải thích:** Trích từ Giáo án CHUONG 2.PPT: giai đoạn 1930–1941 là thời kỳ vượt qua thử thách từ khuynh hướng giáo điều “tả khuynh” trong Quốc tế Cộng sản để giữ vững đường lối đúng đắn.
+
+### Câu 27: Nhân tố nào là động lực thúc đẩy Hồ Chí Minh đem hết tài năng và sức lực của mình để phục vụ cho sự nghiệp đấu tranh giải phóng dân tộc?
+- *Nguồn xuất hiện:* Kho bổ sung (Đề thật GK SGU (TTHCM 02 · thứ 2 – tiết 6,7 · Drive SGU))
+  - A. Quyền lợi dân tộc
+  - **B. Lòng yêu nước nồng nàn và sâu sắc** ✓
+  - C. Lợi ích cá nhân
+  - D. Quyền lợi của nhân dân lao động
+- **Đáp án đúng:** **B**
+- **Giải thích:** Trích nguyên văn Câu 3 đề thi thật Giữa kỳ SGU (mã TTHCM 02): lòng yêu nước nồng nàn và sâu sắc là động lực tinh thần mạnh mẽ nhất thúc đẩy Hồ Chí Minh cống hiến trọn đời cho sự nghiệp giải phóng dân tộc.
+
+### Câu 28: Ai là người soạn thảo “Luận cương chính trị” tháng 10/1930 của Đảng Cộng sản Đông Dương?
+- *Nguồn xuất hiện:* Kho bổ sung (Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU))
+  - A. Nguyễn Ái Quốc
+  - **B. Trần Phú** ✓
+  - C. Lê Hồng Phong
+  - D. Nguyễn Văn Cừ
+- **Đáp án đúng:** **B**
+- **Giải thích:** Phân biệt cặp mốc hay bẫy: Nguyễn Ái Quốc soạn thảo Cương lĩnh chính trị đầu tiên (2/1930), còn đồng chí Trần Phú (Tổng Bí thư đầu tiên) là người soạn thảo Luận cương chính trị tháng 10/1930.
 
 ---
 

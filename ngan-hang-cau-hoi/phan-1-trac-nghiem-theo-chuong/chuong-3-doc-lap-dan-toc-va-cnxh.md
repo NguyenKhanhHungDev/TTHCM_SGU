@@ -1,6 +1,6 @@
 # Chương 3: Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội
 
-> **Thống kê:** 25 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 26 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -230,6 +230,15 @@
   - D. Mâu thuẫn giữa yêu cầu của khoa học – công nghệ với tăng trưởng kinh tế và công bằng xã hội
 - **Đáp án đúng:** **A**
 - **Giải thích:** Trích nguyên văn câu hỏi từ Giáo án CHƯƠNG 3.ppt (01/2026): mâu thuẫn cơ bản của TKQĐ ở VN là giữa nhu cầu phát triển cao theo xu hướng tiến bộ và thực trạng kinh tế – xã hội quá thấp kém.
+
+### Câu 26: Theo tư tưởng Hồ Chí Minh, lực lượng xây dựng chủ nghĩa xã hội là ai?
+- *Nguồn xuất hiện:* Kho bổ sung (Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU))
+  - A. Riêng đội ngũ cán bộ quản lý nhà nước
+  - **B. Toàn thể nhân dân dưới sự lãnh đạo của Đảng Cộng sản** ✓
+  - C. Chỉ riêng giai cấp công nhân trong các nhà máy
+  - D. Các chuyên gia kinh tế nước ngoài
+- **Đáp án đúng:** **B**
+- **Giải thích:** Giáo trình TTHCM (2021) Chương 3 mục II.1.c khẳng định: Chủ nghĩa xã hội là công trình tập thể của nhân dân do chính toàn thể nhân dân xây dựng dưới sự lãnh đạo của Đảng Cộng sản.
 
 ---
 

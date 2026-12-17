@@ -6658,6 +6658,71 @@ window.TTHCM_EXAM_BANK = {
       explanation:
         "Trích từ Giáo án CHUONG 4.1 (1).ppt (11/2025): “Nhà nước do nhân dân” khẳng định quyền và nghĩa vụ hành động “Dân làm chủ” — nhân dân tổ chức, bầu cử, kiểm soát và xây dựng Nhà nước.",
     },
+    // --- Bổ sung 4 câu mới từ Drive SGU (đề giữa kì.zip & ÔN TẬP TƯ TƯỞNG HCM.docx) ---
+    {
+      id: "ext-drv-c2-1",
+      chapter: "Chương 2",
+      source: "Đề thật GK SGU (TTHCM 02 · thứ 2 – tiết 6,7 · Drive SGU)",
+      question:
+        "Nhân tố nào là động lực thúc đẩy Hồ Chí Minh đem hết tài năng và sức lực của mình để phục vụ cho sự nghiệp đấu tranh giải phóng dân tộc?",
+      options: [
+        "Quyền lợi dân tộc",
+        "Lòng yêu nước nồng nàn và sâu sắc",
+        "Lợi ích cá nhân",
+        "Quyền lợi của nhân dân lao động",
+      ],
+      correct: 1,
+      explanation:
+        "Trích nguyên văn Câu 3 đề thi thật Giữa kỳ SGU (mã TTHCM 02): lòng yêu nước nồng nàn và sâu sắc là động lực tinh thần mạnh mẽ nhất thúc đẩy Hồ Chí Minh cống hiến trọn đời cho sự nghiệp giải phóng dân tộc.",
+    },
+    {
+      id: "ext-drv-c2-2",
+      chapter: "Chương 2",
+      source: "Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU)",
+      question:
+        "Ai là người soạn thảo “Luận cương chính trị” tháng 10/1930 của Đảng Cộng sản Đông Dương?",
+      options: [
+        "Nguyễn Ái Quốc",
+        "Trần Phú",
+        "Lê Hồng Phong",
+        "Nguyễn Văn Cừ",
+      ],
+      correct: 1,
+      explanation:
+        "Phân biệt cặp mốc hay bẫy: Nguyễn Ái Quốc soạn thảo Cương lĩnh chính trị đầu tiên (2/1930), còn đồng chí Trần Phú (Tổng Bí thư đầu tiên) là người soạn thảo Luận cương chính trị tháng 10/1930.",
+    },
+    {
+      id: "ext-drv-c3-1",
+      chapter: "Chương 3",
+      source: "Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU)",
+      question:
+        "Theo tư tưởng Hồ Chí Minh, lực lượng xây dựng chủ nghĩa xã hội là ai?",
+      options: [
+        "Riêng đội ngũ cán bộ quản lý nhà nước",
+        "Toàn thể nhân dân dưới sự lãnh đạo của Đảng Cộng sản",
+        "Chỉ riêng giai cấp công nhân trong các nhà máy",
+        "Các chuyên gia kinh tế nước ngoài",
+      ],
+      correct: 1,
+      explanation:
+        "Giáo trình TTHCM (2021) Chương 3 mục II.1.c khẳng định: Chủ nghĩa xã hội là công trình tập thể của nhân dân do chính toàn thể nhân dân xây dựng dưới sự lãnh đạo của Đảng Cộng sản.",
+    },
+    {
+      id: "ext-drv-c4-1",
+      chapter: "Chương 4",
+      source: "Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU)",
+      question:
+        "Theo tư tưởng Hồ Chí Minh, Nhà nước Việt Nam mới mang bản chất của giai cấp nào?",
+      options: [
+        "Giai cấp nông dân",
+        "Giai cấp tư sản dân tộc",
+        "Giai cấp công nhân",
+        "Tầng lớp tiểu tư sản trí thức",
+      ],
+      correct: 2,
+      explanation:
+        "Nhà nước Việt Nam mới mang bản chất giai cấp công nhân (thể hiện qua sự lãnh đạo của Đảng, định hướng XHCN và nguyên tắc tập trung dân chủ), đồng thời thống nhất hài hòa với tính nhân dân và tính dân tộc.",
+    },
   ],
 
   extraReadingPassages: [],
@@ -6839,6 +6904,36 @@ window.TTHCM_EXAM_BANK = {
       ],
       sampleAnswer:
         "Kế thừa tư tưởng Hồ Chí Minh “Văn hóa soi đường cho quốc dân đi”, quan điểm khẳng định văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực phát triển mang ý nghĩa chiến lược sâu sắc. Văn hóa là nền tảng tinh thần bởi nó kết tinh hệ giá trị đạo đức, truyền thống yêu nước, nhân nghĩa nuôi dưỡng nhân cách con người Việt Nam. Văn hóa là mục tiêu vì mọi tăng trưởng kinh tế suy cho cùng đều hướng đến nâng cao đời sống tinh thần, đưa con người vươn tới chân – thiện – mỹ. Đồng thời, văn hóa là động lực trực tiếp khi khơi dậy khát vọng cống hiến, sáng tạo và tạo ra sức mạnh mềm thúc đẩy phát triển kinh tế – xã hội bền vững.\n\nNhìn vào thực tiễn hiện nay, nhiều sản phẩm âm nhạc, điện ảnh và du lịch di sản Việt Nam đang khai thác sáng tạo chất liệu truyền thống, tạo giá trị kinh tế lớn và quảng bá mạnh mẽ hình ảnh đất nước. Tuy nhiên, trên không gian mạng vẫn tồn tại tình trạng phát ngôn lệch chuẩn, nội dung phản cảm câu view làm xói mòn thuần phong mỹ tục. Là sinh viên, tôi ý thức giữ gìn văn hóa ứng xử văn minh cả ngoài đời lẫn trên mạng xã hội, ủng hộ các giá trị nghệ thuật chân chính và tích cực lan tỏa nét đẹp văn hóa dân tộc.",
+    },
+    {
+      id: "drive-c3-cnh-hdh-thuan-loi-kho-khan",
+      chapter: "Chương 3",
+      source: "Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU)",
+      title: "Ch.3 · Thuận lợi & khó khăn của CNH – HĐH ở Việt Nam hiện nay",
+      prompt:
+        "Anh/Chị hãy trình bày ngắn gọn những thuận lợi và khó khăn của Việt Nam trong quá trình công nghiệp hóa, hiện đại hóa hiện nay và nêu suy nghĩ, trách nhiệm của bản thân sinh viên (giới hạn trong 250 từ).",
+      rubric: [
+        {
+          id: "r1",
+          label:
+            "Phân tích rõ những THUẬN LỢI của Việt Nam hiện nay (ổn định chính trị, vai trò lãnh đạo của Đảng, hội nhập quốc tế sâu rộng, tiếp cận thành tựu CMCN 4.0 & chuyển đổi số, lực lượng lao động trẻ dồi dào).",
+          points: 0.75,
+        },
+        {
+          id: "r2",
+          label:
+            "Phân tích rõ những KHÓ KHĂN, thách thức hiện nay (xuất phát điểm kinh tế–công nghệ còn thấp, thiếu nhân lực chất lượng cao, nguy cơ tụt hậu & cạnh tranh quốc tế gay gắt, biến đổi khí hậu và ô nhiễm môi trường).",
+          points: 1.0,
+        },
+        {
+          id: "r3",
+          label:
+            "Nêu chính kiến cá nhân bám tinh thần tự lực tự cường của Hồ Chí Minh và trách nhiệm cụ thể của sinh viên (học chuyên môn, làm chủ công nghệ số, ngoại ngữ, tác phong công nghiệp) trong ~250 từ.",
+          points: 0.75,
+        },
+      ],
+      sampleAnswer:
+        "Vận dụng tư tưởng Hồ Chí Minh về xây dựng nền kinh tế phát triển cao với công – nông nghiệp hiện đại, công cuộc công nghiệp hóa, hiện đại hóa (CNH–HĐH) ở Việt Nam hiện nay đang đứng trước nhiều thuận lợi đan xen thách thức lớn. Về thuận lợi, nước ta giữ vững ổn định chính trị – xã hội dưới sự lãnh đạo của Đảng, hội nhập kinh tế quốc tế sâu rộng qua nhiều hiệp định thương mại tự do, có lực lượng lao động trẻ năng động và cơ hội đi tắt đón đầu thành tựu Cách mạng công nghiệp 4.0, chuyển đổi số, trí tuệ nhân tạo. Tuy nhiên, quá trình CNH–HĐH cũng đối mặt không ít khó khăn: xuất phát điểm cơ sở hạ tầng và năng lực công nghệ lõi còn hạn chế, tỷ lệ lao động qua đào tạo có trình độ chuyên môn cao và ngoại ngữ chưa đáp ứng yêu cầu, sức ép cạnh tranh toàn cầu gay gắt cùng thách thức biến đổi khí hậu và phát triển xanh. Thấm nhuần lời dạy của Hồ Chí Minh “Muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa”, tôi nhận thấy CNH–HĐH là con đường tất yếu để đất nước hùng cường. Là sinh viên, tôi tự xác định phải chủ động học đi đôi với hành, rèn luyện năng lực số, ngoại ngữ và tác phong công nghiệp chuyên nghiệp để trở thành nguồn nhân lực chất lượng cao đóng góp cho Tổ quốc.",
     },
   ],
 };

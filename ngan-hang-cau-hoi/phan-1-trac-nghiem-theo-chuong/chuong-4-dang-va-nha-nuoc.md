@@ -1,6 +1,6 @@
 # Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân
 
-> **Thống kê:** 19 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
+> **Thống kê:** 20 câu Trắc nghiệm 4 lựa chọn (A/B/C/D) + 6 câu Hỏi–Đáp ôn nhanh trọng tâm trích từ đề thi thật SGU, `ÔN TRẮC NGHIỆM (2).pdf` và `ÔN TẬP TƯ TƯỞNG HCM.pdf`.
 
 ---
 
@@ -176,6 +176,15 @@
   - D. Dân là chủ
 - **Đáp án đúng:** **B**
 - **Giải thích:** Trích từ Giáo án CHUONG 4.1 (1).ppt (11/2025): “Nhà nước do nhân dân” khẳng định quyền và nghĩa vụ hành động “Dân làm chủ” — nhân dân tổ chức, bầu cử, kiểm soát và xây dựng Nhà nước.
+
+### Câu 20: Theo tư tưởng Hồ Chí Minh, Nhà nước Việt Nam mới mang bản chất của giai cấp nào?
+- *Nguồn xuất hiện:* Kho bổ sung (Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU))
+  - A. Giai cấp nông dân
+  - B. Giai cấp tư sản dân tộc
+  - **C. Giai cấp công nhân** ✓
+  - D. Tầng lớp tiểu tư sản trí thức
+- **Đáp án đúng:** **C**
+- **Giải thích:** Nhà nước Việt Nam mới mang bản chất giai cấp công nhân (thể hiện qua sự lãnh đạo của Đảng, định hướng XHCN và nguyên tắc tập trung dân chủ), đồng thời thống nhất hài hòa với tính nhân dân và tính dân tộc.
 
 ---
 

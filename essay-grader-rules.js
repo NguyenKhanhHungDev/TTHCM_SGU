@@ -1329,4 +1329,59 @@ window.TTHCM_ESSAY_RULES = [
       },
     ],
   },
+
+  // 26. Drive Ôn tập — Thuận lợi & khó khăn của VN trong CNH – HĐH hiện nay
+  {
+    key: "Anh/Chị hãy trình bày ngắn gọn những thuận lợi và khó k",
+    questionType: "Phân tích 2 mặt (Thuận lợi & Khó khăn CNH–HĐH) + Trách nhiệm SV",
+    requiresExample: true,
+    requiresStudentLink: true,
+    topicCore: [
+      ["cong nghiep hoa", "hien dai hoa", "cnh", "hdh"],
+      ["thuan loi", "kho khan", "thach thuc"],
+    ],
+    wrongStance: [
+      "khong can cong nghiep hoa",
+      "bo qua cong nghiep hoa",
+      "tu bo hoi nhap",
+    ],
+    criteriaSpecs: [
+      {
+        subIdeas: [
+          {
+            label: "Phân tích rõ THUẬN LỢI của VN trong CNH–HĐH hiện nay (ổn định chính trị, hội nhập quốc tế, CMCN 4.0/chuyển đổi số, lực lượng lao động trẻ)",
+            weight: 1.0,
+            anyGroups: [
+              ["thuan loi", "co hoi"],
+              ["on dinh chinh tri", "hoi nhap", "4.0", "chuyen doi so", "cong nghe", "lao dong tre", "dang lanh dao", "fta"],
+            ],
+          },
+        ],
+      },
+      {
+        subIdeas: [
+          {
+            label: "Phân tích rõ KHÓ KHĂN, thách thức hiện nay (xuất phát điểm/hạ tầng/công nghệ lõi thấp, thiếu nhân lực chất lượng cao, cạnh tranh quốc tế, biến đổi khí hậu)",
+            weight: 1.0,
+            anyGroups: [
+              ["kho khan", "thach thuc", "han che"],
+              ["xuat phat diem", "ha tang", "cong nghe loi", "nhan luc", "chat luong cao", "tut hau", "canh tranh", "bien doi khi hau", "moi truong"],
+            ],
+          },
+        ],
+      },
+      {
+        subIdeas: [
+          {
+            label: "Nêu suy nghĩ bám TTHCM (tự lực tự cường, xây dựng con người XHCN) & hành động cụ thể của sinh viên (chuyên môn, ngoại ngữ, kỹ năng số, tác phong công nghiệp)",
+            weight: 1.0,
+            anyGroups: [
+              ["sinh vien", "ban than", "em"],
+              ["ho chi minh", "tu luc", "con nguoi", "ngoai ngu", "ky nang so", "cong nghe", "tac phong cong nghiep", "hoc di doi voi hanh", "ren luyen"],
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

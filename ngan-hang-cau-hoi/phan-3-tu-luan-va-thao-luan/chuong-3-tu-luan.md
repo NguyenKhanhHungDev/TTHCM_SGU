@@ -1,6 +1,6 @@
 # Phần 3 — Tự luận & Thảo luận Chương 3 (Độc lập dân tộc, CNXH, CNH–HĐH & Biển đảo)
 
-> **Thống kê:** 8 chủ đề tự luận trọng tâm (giới hạn thi thật ~250 từ, thang điểm 2,5 điểm/câu), kèm biểu điểm 3 tiêu chí và bài viết mẫu chuẩn cấu trúc SGU.
+> **Thống kê:** 9 chủ đề tự luận trọng tâm (giới hạn thi thật ~250 từ, thang điểm 2,5 điểm/câu), kèm biểu điểm 3 tiêu chí và bài viết mẫu chuẩn cấu trúc SGU.
 
 ---
 
@@ -153,3 +153,20 @@ Trước hết là thách thức về chất lượng nguồn nhân lực: tỷ 
 Con đường cách mạng “độc lập dân tộc gắn liền với chủ nghĩa xã hội” do Chủ tịch Hồ Chí Minh lựa chọn là một quyết định mang tầm vóc lịch sử, giải quyết triệt để cuộc khủng hoảng về đường lối cứu nước đầu thế kỷ XX. Dưới ánh sáng tư tưởng của Người, độc lập dân tộc là điều kiện tiên quyết để tiến lên chủ nghĩa xã hội; ngược lại, chỉ có chủ nghĩa xã hội mới bảo đảm giữ vững nền độc lập thật sự và mang lại cơm no, áo ấm, hạnh phúc bền vững cho mọi tầng lớp nhân dân.
 
 Thực tiễn lịch sử Việt Nam từ Cách mạng Tháng Tám 1945, đại thắng mùa Xuân 1975 đến gần 40 năm Đổi mới đã khẳng định sức sống mãnh liệt của con đường ấy: đất nước giữ vững ổn định chính trị, bảo vệ vững chắc chủ quyền, kinh tế phát triển năng động, đời sống nhân dân cải thiện rõ rệt và vị thế quốc tế ngày càng nâng cao. Với tư cách sinh viên hôm nay, tôi càng trân trọng giá trị của hòa bình và độc lập, quyết tâm học tập làm chủ khoa học – công nghệ, sống có lý tưởng và trách nhiệm để góp phần xây dựng nước Việt Nam ngày càng giàu mạnh, văn minh.
+
+---
+
+## Đề 9
+- **Nguồn:** Đề cương ÔN TẬP TƯ TƯỞNG HCM.docx (Drive SGU)
+
+**Đề bài:**
+> Anh/Chị hãy trình bày ngắn gọn những thuận lợi và khó khăn của Việt Nam trong quá trình công nghiệp hóa, hiện đại hóa hiện nay và nêu suy nghĩ, trách nhiệm của bản thân sinh viên (giới hạn trong 250 từ).
+
+**Biểu điểm & Dàn ý chấm chuẩn (2,5 điểm):**
+1. **(0,75đ)** Phân tích rõ những THUẬN LỢI của Việt Nam hiện nay (ổn định chính trị, vai trò lãnh đạo của Đảng, hội nhập quốc tế sâu rộng, tiếp cận thành tựu CMCN 4.0 & chuyển đổi số, lực lượng lao động trẻ dồi dào).
+2. **(1đ)** Phân tích rõ những KHÓ KHĂN, thách thức hiện nay (xuất phát điểm kinh tế–công nghệ còn thấp, thiếu nhân lực chất lượng cao, nguy cơ tụt hậu & cạnh tranh quốc tế gay gắt, biến đổi khí hậu và ô nhiễm môi trường).
+3. **(0,75đ)** Nêu chính kiến cá nhân bám tinh thần tự lực tự cường của Hồ Chí Minh và trách nhiệm cụ thể của sinh viên (học chuyên môn, làm chủ công nghệ số, ngoại ngữ, tác phong công nghiệp) trong ~250 từ.
+
+**Bài viết mẫu tham khảo (~220 từ):**
+
+Vận dụng tư tưởng Hồ Chí Minh về xây dựng nền kinh tế phát triển cao với công – nông nghiệp hiện đại, công cuộc công nghiệp hóa, hiện đại hóa (CNH–HĐH) ở Việt Nam hiện nay đang đứng trước nhiều thuận lợi đan xen thách thức lớn. Về thuận lợi, nước ta giữ vững ổn định chính trị – xã hội dưới sự lãnh đạo của Đảng, hội nhập kinh tế quốc tế sâu rộng qua nhiều hiệp định thương mại tự do, có lực lượng lao động trẻ năng động và cơ hội đi tắt đón đầu thành tựu Cách mạng công nghiệp 4.0, chuyển đổi số, trí tuệ nhân tạo. Tuy nhiên, quá trình CNH–HĐH cũng đối mặt không ít khó khăn: xuất phát điểm cơ sở hạ tầng và năng lực công nghệ lõi còn hạn chế, tỷ lệ lao động qua đào tạo có trình độ chuyên môn cao và ngoại ngữ chưa đáp ứng yêu cầu, sức ép cạnh tranh toàn cầu gay gắt cùng thách thức biến đổi khí hậu và phát triển xanh. Thấm nhuần lời dạy của Hồ Chí Minh “Muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa”, tôi nhận thấy CNH–HĐH là con đường tất yếu để đất nước hùng cường. Là sinh viên, tôi tự xác định phải chủ động học đi đôi với hành, rèn luyện năng lực số, ngoại ngữ và tác phong công nghiệp chuyên nghiệp để trở thành nguồn nhân lực chất lượng cao đóng góp cho Tổ quốc.

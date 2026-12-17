@@ -17,7 +17,7 @@
   const STORAGE_KEY_HISTORY = "sgu_tthcm_exam_history_v1";
 
   const TOTAL_SECTIONS = 16;
-  const TOTAL_MCQS = 123;
+  const TOTAL_MCQS = 127;
   const TOTAL_CHECKLIST = 26;
   const TOTAL_FLASHCARDS = 64;
 

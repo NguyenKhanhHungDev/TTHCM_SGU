@@ -6,10 +6,10 @@
 
 | Hạng mục | Số lượng | Thư mục / File |
 | :--- | :---: | :--- |
-| **Phần 1 — Trắc nghiệm 4 đáp án (theo 6 chương)** | **123 câu** | `phan-1-trac-nghiem-theo-chuong/` (6 file) |
+| **Phần 1 — Trắc nghiệm 4 đáp án (theo 6 chương)** | **127 câu** | `phan-1-trac-nghiem-theo-chuong/` (6 file) |
 | **Phần 1B — Hỏi–Đáp ôn nhanh trọng tâm** | **28 câu** | Kèm cuối mỗi file Chương 1–6 |
 | **Phần 2 — Bài đọc hiểu (đoạn trích + 3 câu/bài)** | **39 bộ (117 câu)** | `phan-2-doc-hieu-doan-van/` (3 file) |
-| **Phần 3 — Tự luận & Slide thảo luận (kèm Rubric + bài mẫu)** | **25 đề** | `phan-3-tu-luan-va-thao-luan/` (6 file) |
+| **Phần 3 — Tự luận & Slide thảo luận (kèm Rubric + bài mẫu)** | **26 đề** | `phan-3-tu-luan-va-thao-luan/` (6 file) |
 | **Bộ đề hoàn chỉnh chuẩn SGU (có nhãn nguồn & bảng đáp án)** | **23 đề** (3 CK thật + 13 CK mô phỏng + 7 GK thật) | `bo-de-thi-that-sgu/` (2 file) |
 
 ---
@@ -17,9 +17,9 @@
 ## 1. Phần 1: Trắc nghiệm khách quan & Ôn nhanh theo từng Chương
 
 - [Chương 1: Khái niệm, Đối tượng, Phương pháp nghiên cứu và Ý nghĩa học tập môn TTHCM](./phan-1-trac-nghiem-theo-chuong/chuong-1-khai-niem-doi-tuong-pp-nghien-cuu.md) — **20 câu TN** + **3 câu ôn nhanh**
-- [Chương 2: Cơ sở, Quá trình hình thành và Phát triển Tư tưởng Hồ Chí Minh](./phan-1-trac-nghiem-theo-chuong/chuong-2-co-so-qua-trinh-hinh-thanh.md) — **26 câu TN** + **6 câu ôn nhanh**
-- [Chương 3: Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội](./phan-1-trac-nghiem-theo-chuong/chuong-3-doc-lap-dan-toc-va-cnxh.md) — **25 câu TN** + **6 câu ôn nhanh**
-- [Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân](./phan-1-trac-nghiem-theo-chuong/chuong-4-dang-va-nha-nuoc.md) — **19 câu TN** + **6 câu ôn nhanh**
+- [Chương 2: Cơ sở, Quá trình hình thành và Phát triển Tư tưởng Hồ Chí Minh](./phan-1-trac-nghiem-theo-chuong/chuong-2-co-so-qua-trinh-hinh-thanh.md) — **28 câu TN** + **6 câu ôn nhanh**
+- [Chương 3: Tư tưởng Hồ Chí Minh về Độc lập dân tộc và Chủ nghĩa xã hội](./phan-1-trac-nghiem-theo-chuong/chuong-3-doc-lap-dan-toc-va-cnxh.md) — **26 câu TN** + **6 câu ôn nhanh**
+- [Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân](./phan-1-trac-nghiem-theo-chuong/chuong-4-dang-va-nha-nuoc.md) — **20 câu TN** + **6 câu ôn nhanh**
 - [Chương 5: Tư tưởng Hồ Chí Minh về Đại đoàn kết toàn dân tộc và Đoàn kết quốc tế](./phan-1-trac-nghiem-theo-chuong/chuong-5-dai-doan-ket-dan-toc-va-quoc-te.md) — **17 câu TN** + **4 câu ôn nhanh**
 - [Chương 6: Tư tưởng Hồ Chí Minh về Văn hóa, Đạo đức, Con người](./phan-1-trac-nghiem-theo-chuong/chuong-6-van-hoa-dao-duc-con-nguoi.md) — **16 câu TN** + **3 câu ôn nhanh**
 
@@ -33,7 +33,7 @@
 
 - [Phần 3 — Tự luận & Thảo luận Chương 1 (Ý nghĩa học tập môn TTHCM)](./phan-3-tu-luan-va-thao-luan/chuong-1-tu-luan.md) — **2 đề**
 - [Phần 3 — Tự luận & Thảo luận Chương 2 (Cơ sở hình thành & Nhân tố chủ quan)](./phan-3-tu-luan-va-thao-luan/chuong-2-tu-luan.md) — **2 đề**
-- [Phần 3 — Tự luận & Thảo luận Chương 3 (Độc lập dân tộc, CNXH, CNH–HĐH & Biển đảo)](./phan-3-tu-luan-va-thao-luan/chuong-3-tu-luan.md) — **8 đề**
+- [Phần 3 — Tự luận & Thảo luận Chương 3 (Độc lập dân tộc, CNXH, CNH–HĐH & Biển đảo)](./phan-3-tu-luan-va-thao-luan/chuong-3-tu-luan.md) — **9 đề**
 - [Phần 3 — Tự luận & Thảo luận Chương 4 (Đảng, Nhà nước, Đa đảng & Phòng chống tiêu cực)](./phan-3-tu-luan-va-thao-luan/chuong-4-tu-luan.md) — **5 đề**
 - [Phần 3 — Tự luận & Thảo luận Chương 5 (Đại đoàn kết & Sức mạnh thời đại)](./phan-3-tu-luan-va-thao-luan/chuong-5-tu-luan.md) — **1 đề**
 - [Phần 3 — Tự luận & Thảo luận Chương 6 (Văn hóa, UNESCO 1987, Thế hệ trẻ & Nguồn nhân lực)](./phan-3-tu-luan-va-thao-luan/chuong-6-tu-luan.md) — **7 đề**
