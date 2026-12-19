@@ -772,7 +772,7 @@
                     ${row
                       .map(
                         (cell, ci) =>
-                          `<td class="${ci === 0 ? "guide-data-table__lead" : ""}">${escapeHtml(cell).replace(/\n/g, "<br />")}</td>`
+                          `<td class="${ci === 0 ? "guide-data-table__lead" : ""}">${formatInlineRich(cell).replace(/\n/g, "<br />")}</td>`
                       )
                       .join("")}
                   </tr>
