@@ -19,7 +19,8 @@
   let activeTab = "chapters"; // chapters | practice | progress
   let chapterFilter = "ch1";
   let practiceMode = "mcq"; // mcq | reading | essay | cards
-  let fontMode = "normal"; // normal (16px) | large (18px)
+  let fontMode = "normal"; // normal (16.5px) | large (19px)
+  let recallMode = false; // true = hide key answer words for active recall
   let searchQuery = "";
 
   // Persisted mastery states
@@ -593,9 +594,12 @@
     );
 
     let html = escapeHtml(text);
-    // Restore highlighted key phrases as soft pastel markers
+    // Restore highlighted key phrases as calm bold keywords (clickable to reveal in recallMode)
     placeholders.forEach((p, idx) => {
-      html = html.replace(`@@HL${idx}@@`, `<mark class="mem-hl">${escapeHtml(p)}</mark>`);
+      html = html.replace(
+        `@@HL${idx}@@`,
+        `<mark class="mem-hl" tabindex="0" title="Bấm để xem khi đang bật Che từ khóa">${escapeHtml(p)}</mark>`
+      );
     });
     // Subtle accent for Vietnamese direct quotes “...”
     html = html.replace(/“([^”]+)”/g, '<span class="kb-quote">“$1”</span>');
@@ -606,10 +610,6 @@
     const raw = String(ch.memoryHook || "").trim();
     if (!raw) return "";
     const colonIdx = raw.indexOf(":");
-    const headTitle =
-      colonIdx > 0 && colonIdx < 60
-        ? raw.slice(0, colonIdx).trim()
-        : `Chốt nhanh ${ch.tag}`;
     const bodyText = colonIdx > 0 && colonIdx < 60 ? raw.slice(colonIdx + 1).trim() : raw;
 
     const bracketChunks = bodyText
@@ -619,23 +619,14 @@
 
     if (bracketChunks.length >= 2) {
       return `
-        <section class="mem-summary" aria-label="Tóm tắt nhớ nhanh">
-          <div class="mem-summary__head">
-            <span class="mem-summary__badge">NHỚ NHANH 30 GIÂY</span>
-            <strong class="mem-summary__title">${escapeHtml(headTitle)}</strong>
-          </div>
-          <ol class="mem-summary__list">
+        <section class="sn-summary" aria-label="Tóm gọn 30 giây">
+          <div class="sn-kicker">Tóm gọn 30 giây — Nhớ khung trước khi đọc kỹ</div>
+          <ol class="sn-summary__list">
             ${bracketChunks
               .map((chunk) => {
                 const m = chunk.match(/^\[(\d+)\]\s*(.*)$/);
-                const badge = m ? m[1] : "•";
                 const text = m ? m[2] : chunk;
-                return `
-                  <li>
-                    <span class="mem-summary__num">${escapeHtml(badge)}</span>
-                    <span class="mem-summary__text">${formatInlineRich(text)}</span>
-                  </li>
-                `;
+                return `<li>${formatInlineRich(text)}</li>`;
               })
               .join("")}
           </ol>
@@ -644,24 +635,17 @@
     }
 
     return `
-      <section class="mem-summary" aria-label="Tóm tắt nhớ nhanh">
-        <div class="mem-summary__head">
-          <span class="mem-summary__badge">NHỚ NHANH 30 GIÂY</span>
-          <strong class="mem-summary__title">${escapeHtml(headTitle)}</strong>
-        </div>
-        <p class="mem-summary__plain">${formatInlineRich(bodyText)}</p>
+      <section class="sn-summary" aria-label="Tóm gọn 30 giây">
+        <div class="sn-kicker">Tóm gọn 30 giây</div>
+        <p class="sn-summary__plain">${formatInlineRich(bodyText)}</p>
       </section>
     `;
   }
 
   function renderKnowledgeItemHtml(p) {
     let title = String(p.term || "").trim();
-    let tipTag = "";
-    const tagMatch = title.match(/\s*\[([^\]]+)\]\s*$/);
-    if (tagMatch) {
-      tipTag = tagMatch[1].trim();
-      title = title.slice(0, tagMatch.index).trim();
-    }
+    // Clean any bracketed secondary note cleanly into the heading without noisy orange pills
+    title = title.replace(/\s*\[([^\]]+)\]\s*$/, " — $1");
 
     const detailRaw = String(p.detail || "").trim();
     const lines = detailRaw
@@ -672,7 +656,7 @@
     let bodyHtml = "";
     if (lines.length > 1) {
       bodyHtml = `
-        <ul class="kb-sublist">
+        <ul class="sn-bullets">
           ${lines
             .map((line) => {
               const clean = line.replace(/^[•\-–]\s*/, "");
@@ -680,7 +664,7 @@
               if (cIdx > 0 && cIdx <= 54 && !clean.slice(0, cIdx).includes("“")) {
                 const lead = clean.slice(0, cIdx).trim();
                 const rest = clean.slice(cIdx + 1).trim();
-                return `<li><strong class="kb-lead">${formatInlineRich(lead)}:</strong> ${formatInlineRich(rest)}</li>`;
+                return `<li><strong class="sn-lead">${formatInlineRich(lead)}:</strong> ${formatInlineRich(rest)}</li>`;
               }
               return `<li>${formatInlineRich(clean)}</li>`;
             })
@@ -688,16 +672,13 @@
         </ul>
       `;
     } else {
-      bodyHtml = `<p class="kb-para">${formatInlineRich(detailRaw)}</p>`;
+      bodyHtml = `<p class="sn-para">${formatInlineRich(detailRaw)}</p>`;
     }
 
     return `
-      <div class="kb-row">
-        <div class="kb-row__head">
-          <h4 class="kb-row__title">${formatInlineRich(title)}</h4>
-          ${tipTag ? `<span class="kb-row__tip">${formatInlineRich(tipTag)}</span>` : ""}
-        </div>
-        <div class="kb-row__body">${bodyHtml}</div>
+      <div class="sn-item">
+        <h4 class="sn-item__title">${formatInlineRich(title)}</h4>
+        <div class="sn-item__body">${bodyHtml}</div>
       </div>
     `;
   }
@@ -705,22 +686,20 @@
   function renderAntiConfusionHtml(ch, chTraps) {
     if (!chTraps || chTraps.length === 0) return "";
     return `
-      <section class="diff-section" aria-label="Phân biệt để không nhầm lẫn">
-        <div class="diff-section__head">
-          <span class="diff-section__badge">ĐỪNG NHẦM LẪN</span>
-          <h3 class="diff-section__title">Phân biệt cặp khái niệm hay bẫy (${escapeHtml(ch.tag)})</h3>
-        </div>
-        <div class="diff-list">
+      <section class="sn-block" aria-label="Phân biệt để không nhầm lẫn">
+        <h3 class="sn-block__heading">Đừng nhầm lẫn (${escapeHtml(ch.tag)})</h3>
+        ${ch.watchOut ? `<p class="sn-watch-line">${formatInlineRich(ch.watchOut)}</p>` : ""}
+        <div class="sn-diff-list">
           ${chTraps
             .map(
               (t) => `
-              <div class="diff-card">
-                <div class="diff-card__versus">
-                  <span class="diff-pill diff-pill--a">${formatInlineRich(t.pairA)}</span>
-                  <span class="diff-neq" aria-hidden="true">≠</span>
-                  <span class="diff-pill diff-pill--b">${formatInlineRich(t.pairB)}</span>
+              <div class="sn-diff-row">
+                <div class="sn-diff-row__pair">
+                  <span class="sn-pair-a">${formatInlineRich(t.pairA)}</span>
+                  <span class="sn-pair-neq" aria-hidden="true">≠</span>
+                  <span class="sn-pair-b">${formatInlineRich(t.pairB)}</span>
                 </div>
-                <p class="diff-card__rule">${formatInlineRich(t.rule)}</p>
+                <p class="sn-diff-row__rule">${formatInlineRich(t.rule)}</p>
               </div>
             `
             )
@@ -733,24 +712,24 @@
   function renderMilestonesHtml(milestones) {
     if (!Array.isArray(milestones) || milestones.length === 0) return "";
     return `
-      <div class="ch-timeline-wrap">
-        <div class="ch-block-label">Mốc năm &amp; tác phẩm trọng tâm</div>
-        <div class="ch-timeline">
+      <section class="sn-block" aria-label="Mốc năm cần nhớ">
+        <h3 class="sn-block__heading">Mốc năm cần nhớ</h3>
+        <ul class="sn-dates">
           ${milestones
             .map((m) => {
               const parts = String(m).split(/\s+[—–-]\s+/);
               const date = parts[0] || "";
               const label = parts.slice(1).join(" — ") || "";
               return `
-                <div class="ch-milestone">
-                  <span class="ch-milestone__date">${escapeHtml(date)}</span>
-                  ${label ? `<span class="ch-milestone__label">${escapeHtml(label)}</span>` : ""}
-                </div>
+                <li>
+                  <span class="sn-date-yr">${escapeHtml(date)}</span>
+                  ${label ? `<span class="sn-date-txt">${escapeHtml(label)}</span>` : ""}
+                </li>
               `;
             })
             .join("")}
-        </div>
-      </div>
+        </ul>
+      </section>
     `;
   }
 
@@ -807,26 +786,21 @@
     const q = normalizeVi(searchQuery.trim());
 
     // -----------------------------------------------------------------------
-    // TAB 1: HỌC 6 CHƯƠNG (POLISHED COURSEBOOK LAYOUT)
+    // TAB 1: HỌC 6 CHƯƠNG (ULTRA-SIMPLE NOTEBOOK + ACTIVE RECALL)
     // -----------------------------------------------------------------------
     if (activeTab === "chapters") {
       const stepperHtml = `
-        <nav class="ch-stepper" aria-label="Chọn 1 trong 6 chương">
+        <nav class="sn-ch-nav" aria-label="Chọn 1 trong 6 chương">
           ${GUIDE.chapters
             .map((ch) => {
               const done = ch.sections.filter((_, i) => Boolean(sectionMastery[`${ch.id}-s${i + 1}`])).length;
               const total = ch.sections.length;
-              const pct = total > 0 ? Math.round((done / total) * 100) : 0;
               const full = done === total && total > 0;
               const isActive = chapterFilter === ch.id && !q;
               return `
-                <button type="button" class="ch-step ${isActive ? "ch-step--active" : ""} ${full ? "ch-step--done" : ""}" data-ch="${ch.id}">
-                  <div class="ch-step__top">
-                    <span class="ch-step__num">${escapeHtml(ch.tag.replace("Chương ", "Ch."))}</span>
-                    <span class="ch-step__status">${full ? "✓" : `${done}/${total}`}</span>
-                  </div>
-                  <span class="ch-step__sub">${escapeHtml(CHAPTER_SHORT_SUBS[ch.id] || ch.tag)}</span>
-                  <span class="ch-step__bar" aria-hidden="true"><span style="width:${pct}%"></span></span>
+                <button type="button" class="sn-ch-btn ${isActive ? "sn-ch-btn--active" : ""} ${full ? "sn-ch-btn--done" : ""}" data-ch="${ch.id}">
+                  <span>${escapeHtml(ch.tag.replace("Chương ", "Ch."))}</span>
+                  ${full ? '<span class="sn-ch-btn__ok">✓</span>' : ""}
                 </button>
               `;
             })
@@ -864,65 +838,67 @@
           const chTraps = (GUIDE.traps || []).filter((t) => t.chapter === ch.tag);
           const secDone = ch.sections.filter((_, i) => Boolean(sectionMastery[`${ch.id}-s${i + 1}`])).length;
           const secTotal = ch.sections.length;
-          const chPct = secTotal > 0 ? Math.round((secDone / secTotal) * 100) : 0;
           const allDone = secDone === secTotal && secTotal > 0;
 
           return `
-            <article class="study-chapter-clean ${fontMode === "large" ? "reader--large" : ""}">
-              <header class="ch-hero">
-                <div class="ch-hero__top">
-                  <div class="ch-hero__title-wrap">
-                    <span class="guide-chapter-badge">${escapeHtml(ch.tag)}</span>
-                    <h2 class="ch-hero__title">${escapeHtml(ch.title)}</h2>
-                  </div>
-                  <div class="ch-hero__meta">
-                    <div class="font-size-switch" role="group" aria-label="Cỡ chữ đọc lý thuyết">
-                      <button type="button" class="font-size-btn ${fontMode === "normal" ? "font-size-btn--active" : ""}" data-font-mode="normal">Chữ vừa</button>
-                      <button type="button" class="font-size-btn ${fontMode === "large" ? "font-size-btn--active" : ""}" data-font-mode="large">Chữ lớn</button>
-                    </div>
-                    <div class="guide-expand-controls">
-                      <span class="chapter-mastery-pill ${allDone ? "chapter-mastery-pill--done" : secDone > 0 ? "chapter-mastery-pill--partial" : ""}">
-                        ${allDone ? `✓ Đủ ${secDone}/${secTotal}` : `Đã vững ${secDone}/${secTotal}`}
-                      </span>
-                      <button type="button" class="text-link-btn" data-expand="open">Mở hết</button>
-                      <span class="guide-sep">·</span>
-                      <button type="button" class="text-link-btn" data-expand="close">Thu gọn</button>
-                    </div>
-                  </div>
+            <article class="sn-sheet ${fontMode === "large" ? "sn-sheet--large" : ""} ${recallMode ? "sn-sheet--recall" : ""}">
+              <header class="sn-head">
+                <div class="sn-head__main">
+                  <span class="sn-head__tag">${escapeHtml(ch.tag)} · ${secDone}/${secTotal} phần đã thuộc</span>
+                  <h2 class="sn-head__title">${escapeHtml(ch.title)}</h2>
                 </div>
-                <div class="ch-hero__bar" aria-hidden="true"><div style="width:${chPct}%"></div></div>
+                <div class="sn-head__tools">
+                  <button
+                    type="button"
+                    class="sn-tool-btn ${recallMode ? "sn-tool-btn--active" : ""}"
+                    data-toggle-recall="1"
+                    aria-pressed="${recallMode}"
+                    title="Che các từ khóa quan trọng để tự nhẩm lại, bấm vào từng chỗ mờ để xem đáp án"
+                  >
+                    ${recallMode ? "Hiện lại từ khóa" : "Che từ khóa (Tự nhẩm)"}
+                  </button>
+                  <button
+                    type="button"
+                    class="sn-tool-btn ${fontMode === "large" ? "sn-tool-btn--active" : ""}"
+                    data-toggle-font="1"
+                    aria-pressed="${fontMode === "large"}"
+                  >
+                    ${fontMode === "large" ? "Chữ lớn ✓" : "Chữ lớn"}
+                  </button>
+                </div>
               </header>
+
+              ${
+                recallMode
+                  ? `<p class="sn-recall-hint">Đang bật chế độ <strong>Tự nhẩm</strong>: đọc ý phía trước, tự nhẩm từ khóa bị che rồi <strong>bấm vào ô mờ</strong> để kiểm tra.</p>`
+                  : ""
+              }
 
               ${renderMemoryHookHtml(ch)}
 
-              <div class="reader-sections">
+              <div class="sn-sections">
                 ${ch.sections
                   .map((sec, sIdx) => {
                     const secId = `${ch.id}-s${sIdx + 1}`;
                     const checked = Boolean(sectionMastery[secId]);
                     return `
-                      <details class="reader-sec ${checked ? "reader-sec--mastered" : ""}" ${sIdx === 0 || Boolean(q) ? "open" : ""}>
-                        <summary class="reader-sec__summary">
-                          <span class="study-acc__left">
-                            ${CHEVRON_SVG}
-                            <span class="reader-sec__title">${escapeHtml(sec.heading)}</span>
-                          </span>
-                          <label class="sec-mastery-toggle ${checked ? "sec-mastery-toggle--done" : ""}" onclick="event.stopPropagation()">
+                      <section class="sn-sec">
+                        <div class="sn-sec__head">
+                          <h3 class="sn-sec__title">${escapeHtml(sec.heading)}</h3>
+                          <label class="sn-check ${checked ? "sn-check--done" : ""}">
                             <input type="checkbox" data-sec-mastery="${secId}" data-sec-chapter="${ch.id}" ${checked ? "checked" : ""} />
-                            <span>${checked ? "✓ Đã vững" : "Tick đã vững"}</span>
+                            <span>${checked ? "✓ Đã thuộc" : "Đã thuộc"}</span>
                           </label>
-                        </summary>
-                        <div class="reader-sec__body">
-                          ${
-                            sec.points && sec.points.length
-                              ? `<div class="kb-rows">
-                                  ${sec.points.map((p) => renderKnowledgeItemHtml(p)).join("")}
-                                </div>`
-                              : ""
-                          }
-                          ${renderTableHtml(sec.table)}
                         </div>
-                      </details>
+                        ${
+                          sec.points && sec.points.length
+                            ? `<div class="sn-items">
+                                ${sec.points.map((p) => renderKnowledgeItemHtml(p)).join("")}
+                              </div>`
+                            : ""
+                        }
+                        ${renderTableHtml(sec.table)}
+                      </section>
                     `;
                   })
                   .join("")}
@@ -935,35 +911,27 @@
               ${
                 ch.examAnchors && ch.examAnchors.length
                   ? `
-                <details class="study-extra-details" ${q ? "open" : ""}>
-                  <summary class="study-extra-details__sum">
-                    <span class="study-acc__left">
-                      ${CHEVRON_SVG}
-                      <span>Chi tiết đinh hay ra trực tiếp trong đề SGU (${ch.examAnchors.length} ý)</span>
-                    </span>
-                  </summary>
-                  <div class="study-extra-details__body">
-                    <ul class="kb-sublist">
-                      ${ch.examAnchors.map((a) => `<li>${formatInlineRich(a)}</li>`).join("")}
-                    </ul>
-                    <div class="guide-watchout"><strong>Cảnh báo rơi điểm:</strong> ${formatInlineRich(ch.watchOut)}</div>
-                  </div>
-                </details>
+                <section class="sn-block" aria-label="Ý hay ra trực tiếp trong đề SGU">
+                  <h3 class="sn-block__heading">Chốt nhanh câu hay ra đề SGU</h3>
+                  <ul class="sn-bullets">
+                    ${ch.examAnchors.map((a) => `<li>${formatInlineRich(a)}</li>`).join("")}
+                  </ul>
+                </section>
               `
                   : ""
               }
 
-              <footer class="chapter-complete-bar">
-                <button type="button" class="tool-btn ${allDone ? "fc-known-btn--active" : ""}" data-toggle-ch-all="${ch.id}">
-                  ${allDone ? `✓ Đã nắm trọn ${escapeHtml(ch.tag)}` : `Tick nắm trọn ${escapeHtml(ch.tag)}`}
+              <footer class="sn-footer">
+                <button type="button" class="sn-tool-btn ${allDone ? "sn-tool-btn--done" : ""}" data-toggle-ch-all="${ch.id}">
+                  ${allDone ? `✓ Đã thuộc trọn ${escapeHtml(ch.tag)}` : `Tick thuộc trọn ${escapeHtml(ch.tag)}`}
                 </button>
-                <div class="guide-expand-controls">
+                <div class="sn-footer__right">
                   <button type="button" class="primary-btn" data-practice-ch="${shortCh}">
                     Luyện ${chMcqCount} câu ${escapeHtml(ch.tag)} →
                   </button>
                   ${
                     nextCh
-                      ? `<button type="button" class="tool-btn" data-ch="${nextCh.id}">Sang ${escapeHtml(nextCh.tag)} →</button>`
+                      ? `<button type="button" class="sn-tool-btn" data-ch="${nextCh.id}">Sang ${escapeHtml(nextCh.tag)} →</button>`
                       : ""
                   }
                 </div>
@@ -1617,6 +1585,32 @@
         window.history.replaceState(null, "", "#chapters");
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      const toggleRecall = event.target.closest("[data-toggle-recall]");
+      if (toggleRecall) {
+        recallMode = !recallMode;
+        render();
+        return;
+      }
+
+      const toggleFont = event.target.closest("[data-toggle-font]");
+      if (toggleFont) {
+        fontMode = fontMode === "large" ? "normal" : "large";
+        try {
+          localStorage.setItem(STORAGE_KEY_FONT, fontMode);
+        } catch {
+          // ignore
+        }
+        render();
+        return;
+      }
+
+      // Click on a blurred keyword in Active Recall mode to reveal/hide it individually
+      const hlEl = event.target.closest(".mem-hl");
+      if (hlEl && recallMode) {
+        hlEl.classList.toggle("mem-hl--revealed");
         return;
       }
 
