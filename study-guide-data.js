@@ -793,6 +793,24 @@ window.TTHCM_STUDY_GUIDE = {
       rule: "Mẹo vần Giáo án Ch.4 (11/2025): Của → LÀ (địa vị làm chủ, quyền lực thuộc về dân); Do → LÀM (quyền và nghĩa vụ hành động: tổ chức, bầu cử, giám sát).",
     },
     {
+      chapter: "Chương 1",
+      pairA: "Đại hội VII (1991) vs IX (2001) vs XI (2011)",
+      pairB: "Dễ nhầm năm 'chính thức dùng' với năm 'hoàn chỉnh'",
+      rule: "ĐH VII (1991) = lần đầu CHÍNH THỨC dùng khái niệm & chọn làm nền tảng tư tưởng. ĐH IX (2001) = nêu định nghĩa có 3 nguồn gốc. ĐH XI (2011) = HOÀN CHỈNH định nghĩa chuẩn ('vận dụng và phát triển sáng tạo').",
+    },
+    {
+      chapter: "Chương 1",
+      pairA: "“Thầy bói xem voi” / “Tính bao quát”",
+      pairB: "“Lý luận suông” / “Thực tiễn mù quáng”",
+      rule: "Thấy 'Thầy bói xem voi' hoặc 'tính bao quát' → chọn QUAN ĐIỂM TOÀN DIỆN VÀ HỆ THỐNG. Thấy 'lý luận suông / mù quáng / chủ quan' → chọn THỐNG NHẤT LÝ LUẬN VÀ THỰC TIỄN.",
+    },
+    {
+      chapter: "Chương 1",
+      pairA: "Cơ sở phương pháp luận chung",
+      pairB: "3 Nhóm phương pháp nghiên cứu cụ thể",
+      rule: "Cơ sở PPL chung = Chủ nghĩa duy vật biện chứng & Chủ nghĩa duy vật lịch sử. Còn 3 nhóm PP cụ thể = Logic–lịch sử; Phân tích văn bản gắn thực tiễn; Chuyên ngành, liên ngành.",
+    },
+    {
       chapter: "Chương 2",
       pairA: "Bản án chế độ thực dân Pháp (1925)",
       pairB: "Đường cách mệnh (1927)",

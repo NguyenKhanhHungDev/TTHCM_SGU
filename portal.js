@@ -19,7 +19,7 @@
   const TOTAL_SECTIONS = 16;
   const TOTAL_MCQS = 127;
   const TOTAL_CHECKLIST = 26;
-  const TOTAL_FLASHCARDS = 64;
+  const TOTAL_FLASHCARDS = 67;
 
   function safeReadJson(key) {
     try {
