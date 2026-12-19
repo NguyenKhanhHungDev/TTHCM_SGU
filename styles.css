@@ -5099,7 +5099,7 @@ body.exam-in-progress .reading-group__meta {
 }
 
 .study-solo {
-  max-width: 900px;
+  max-width: 1060px;
   margin: 0 auto;
   padding: var(--space-5) var(--space-4) 64px;
   display: flex;
@@ -6213,6 +6213,186 @@ details[open] > summary .acc-chevron {
 }
 
 /* =====================================================================
+   PRACTICE 2-COLUMN LAYOUT + RIGHT-SIDE QUESTION & DONE TRACKER RAIL
+   ===================================================================== */
+.practice-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 256px;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.practice-layout > .quiz-card,
+.practice-layout > .fc-stage {
+  min-width: 0;
+  margin: 0;
+  max-width: none;
+}
+
+.practice-rail {
+  position: sticky;
+  top: 76px;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.practice-rail__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.practice-rail__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.practice-rail__count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.practice-done-btn {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet);
+  color: var(--color-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.practice-done-btn:hover {
+  border-color: var(--color-correct);
+  color: var(--color-correct);
+}
+
+.practice-done-btn--active {
+  background-color: var(--color-correct-soft);
+  border-color: var(--color-correct);
+  color: var(--color-correct);
+}
+
+.practice-rail__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding: 2px;
+}
+
+.pnav-num {
+  height: 34px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet);
+  color: var(--color-ink-soft);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.pnav-num:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.pnav-num--ok,
+.pnav-num--done {
+  background-color: var(--color-correct-soft);
+  border-color: var(--color-correct);
+  color: var(--color-correct);
+  font-weight: 700;
+}
+
+.pnav-num--err {
+  background-color: var(--color-pen-red-soft);
+  border-color: var(--color-pen-red);
+  color: var(--color-pen-red);
+  font-weight: 700;
+}
+
+.pnav-num--warn {
+  background-color: var(--color-warn-soft);
+  border-color: var(--color-warn);
+  color: var(--color-warn);
+  font-weight: 700;
+}
+
+.pnav-num--draft {
+  background-color: var(--color-pen-blue-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.pnav-num--active {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+  font-weight: 700;
+}
+
+.pnav-num--active:not(.pnav-num--ok):not(.pnav-num--done):not(.pnav-num--err):not(.pnav-num--warn) {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+.practice-rail__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.74rem;
+  color: var(--color-ink-muted);
+}
+
+.pnav-leg {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.pnav-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.pnav-dot--ok,
+.pnav-dot--done {
+  background-color: var(--color-correct);
+}
+
+.pnav-dot--err {
+  background-color: var(--color-pen-red);
+}
+
+.pnav-dot--warn {
+  background-color: var(--color-warn);
+}
+
+/* =====================================================================
    RESPONSIVE BREAKPOINTS (VERIFIED FOR 768 / 414 / 375 / 320 px)
    ===================================================================== */
 @media (max-width: 1060px) {
@@ -6243,6 +6423,19 @@ details[open] > summary .acc-chevron {
 }
 
 @media (max-width: 860px) {
+  .practice-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .practice-rail {
+    position: static;
+  }
+
+  .practice-rail__grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    max-height: 220px;
+  }
+
   .portal-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);

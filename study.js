@@ -6,6 +6,7 @@
   const STORAGE_KEY_FLASHCARDS = "sgu_tthcm_flashcards_known_v1";
   const STORAGE_KEY_QUIZ = "sgu_tthcm_study_quiz_v1";
   const STORAGE_KEY_READING = "sgu_tthcm_study_reading_v1";
+  const STORAGE_KEY_PRACTICE_DONE = "sgu_tthcm_practice_done_v1";
   const STORAGE_KEY_FONT = "sgu_tthcm_study_font_v1";
 
   const GUIDE = window.TTHCM_STUDY_GUIDE;
@@ -28,7 +29,8 @@
   let checklistState = {};
   let knownCards = {};
   let quizProgress = {}; // qKey -> { selected, correct }
-  let readingProgress = {}; // `${pKey}-${qIdx}` -> { selected, correct }
+  let readingProgress = {}; // `${pKey}` -> { picks, submitted }
+  let practiceDone = {}; // `mcq:${key}` | `reading:${key}` | `essay:${key}` -> true
 
   // Practice sub-states
   let quizFilter = "all"; // all | Ch.1..Ch.6 | wrong | unanswered
@@ -118,6 +120,7 @@
     knownCards = readStorage(STORAGE_KEY_FLASHCARDS);
     quizProgress = readStorage(STORAGE_KEY_QUIZ);
     readingProgress = readStorage(STORAGE_KEY_READING);
+    practiceDone = readStorage(STORAGE_KEY_PRACTICE_DONE);
     try {
       const savedFont = localStorage.getItem(STORAGE_KEY_FONT);
       if (savedFont === "large" || savedFont === "normal") fontMode = savedFont;
@@ -765,6 +768,57 @@
     `;
   }
 
+  function renderPracticeRailHtml({ mode, title, items, currentIndex, doneCount, totalCount, markKey, markDone, markLabel, legend }) {
+    return `
+      <aside class="practice-rail" aria-label="${escapeHtml(title)}">
+        <div class="practice-rail__head">
+          <strong class="practice-rail__title">${escapeHtml(title)}</strong>
+          <span class="practice-rail__count">${doneCount}/${totalCount} đã làm</span>
+        </div>
+
+        ${
+          markKey
+            ? `<button type="button" class="practice-done-btn ${markDone ? "practice-done-btn--active" : ""}" data-mark-done="${escapeHtml(markKey)}">
+                ${markDone ? `✓ Đã đánh dấu làm xong` : (markLabel || `Đánh dấu câu ${currentIndex + 1} đã làm`)}
+              </button>`
+            : ""
+        }
+
+        <div class="practice-rail__grid">
+          ${items
+            .map((it) => {
+              const cls = [
+                "pnav-num",
+                it.index === currentIndex ? "pnav-num--active" : "",
+                it.state ? `pnav-num--${it.state}` : "",
+              ]
+                .filter(Boolean)
+                .join(" ");
+              return `
+                <button
+                  type="button"
+                  class="${cls}"
+                  data-pjump="${mode}:${it.index}"
+                  title="${escapeHtml(it.title || `Câu ${it.num}`)}"
+                  aria-current="${it.index === currentIndex ? "true" : "false"}"
+                >${it.num}</button>
+              `;
+            })
+            .join("")}
+        </div>
+
+        <div class="practice-rail__legend">
+          ${legend
+            .map(
+              (l) =>
+                `<span class="pnav-leg"><i class="pnav-dot pnav-dot--${l.cls}" aria-hidden="true"></i>${escapeHtml(l.label)}</span>`
+            )
+            .join("")}
+        </div>
+      </aside>
+    `;
+  }
+
   function updateHeaderMastery() {
     const stats = computeMasteryStats();
     if (el.topPct) el.topPct.textContent = `${stats.overallPct}%`;
@@ -1017,57 +1071,88 @@
         const item = quizList[quizIndex];
         const rec = quizProgress[item.key];
         const letters = ["A", "B", "C", "D"];
+        const curMarkKey = `mcq:${item.key}`;
+        const curMarked = Boolean(practiceDone[curMarkKey]);
+
+        const mcqNavItems = quizList.map((qItem, idx) => {
+          const r = quizProgress[qItem.key];
+          const m = Boolean(practiceDone[`mcq:${qItem.key}`]);
+          let state = "";
+          if (r) state = r.correct ? "ok" : "err";
+          else if (m) state = "done";
+          return { index: idx, num: idx + 1, state, title: `Câu ${idx + 1} (${qItem.chapter})` };
+        });
+        const mcqListDone = mcqNavItems.filter((x) => x.state !== "").length;
+        const mcqRailHtml = renderPracticeRailHtml({
+          mode: "mcq",
+          title: "Mục lục câu hỏi",
+          items: mcqNavItems,
+          currentIndex: quizIndex,
+          doneCount: mcqListDone,
+          totalCount: quizList.length,
+          markKey: curMarkKey,
+          markDone: curMarked,
+          markLabel: `Đánh dấu câu ${quizIndex + 1} đã làm`,
+          legend: [
+            { cls: "ok", label: "Đúng" },
+            { cls: "err", label: "Sai" },
+            { cls: "done", label: "Đã đánh dấu" },
+          ],
+        });
 
         el.mainContent.innerHTML = `
           ${topBar}
-          <article class="quiz-card">
-            <div class="quiz-card__meta">
-              <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " · Ôn nhanh" : ""}</span>
-              <div class="fc-tags">
-                <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
-                <span class="auto-chip">${escapeHtml(item.source)}</span>
-              </div>
-            </div>
-
-            <h3 class="quiz-card__stem">${escapeHtml(item.question)}</h3>
-
-            <div class="quiz-options">
-              ${item.options
-                .map((opt, idx) => {
-                  let cls = "quiz-opt";
-                  if (rec) {
-                    if (idx === item.correct) cls += " quiz-opt--correct";
-                    else if (idx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
-                  }
-                  return `
-                    <button type="button" class="${cls}" data-qpick="${idx}" ${rec ? "disabled" : ""}>
-                      <span class="quiz-opt__letter">${letters[idx]}</span>
-                      <span class="quiz-opt__text">${escapeHtml(opt)}</span>
-                    </button>
-                  `;
-                })
-                .join("")}
-            </div>
-
-            ${
-              rec
-                ? `
-                <div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
-                  <div class="quiz-feedback__head">
-                    <strong>${rec.correct ? "✓ Chính xác!" : `✗ Sai — Đáp án đúng là ${letters[item.correct]}`}</strong>
-                    <button type="button" class="text-link-btn" data-qact="retry">Làm lại câu này</button>
-                  </div>
-                  ${item.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(item.explanation)}</p>` : ""}
+          <div class="practice-layout">
+            <article class="quiz-card">
+              <div class="quiz-card__meta">
+                <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " · Ôn nhanh" : ""}</span>
+                <div class="fc-tags">
+                  <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
+                  <span class="auto-chip">${escapeHtml(item.source)}</span>
                 </div>
-              `
-                : ""
-            }
+              </div>
 
-            <div class="fc-controls">
-              <button type="button" class="tool-btn" data-qact="prev">← Câu trước</button>
-              <button type="button" class="primary-btn" data-qact="next">Câu tiếp theo →</button>
-            </div>
-          </article>
+              <h3 class="quiz-card__stem">${escapeHtml(item.question)}</h3>
+
+              <div class="quiz-options">
+                ${item.options
+                  .map((opt, idx) => {
+                    let cls = "quiz-opt";
+                    if (rec) {
+                      if (idx === item.correct) cls += " quiz-opt--correct";
+                      else if (idx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
+                    }
+                    return `
+                      <button type="button" class="${cls}" data-qpick="${idx}" ${rec ? "disabled" : ""}>
+                        <span class="quiz-opt__letter">${letters[idx]}</span>
+                        <span class="quiz-opt__text">${escapeHtml(opt)}</span>
+                      </button>
+                    `;
+                  })
+                  .join("")}
+              </div>
+
+              ${
+                rec
+                  ? `
+                  <div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                    <div class="quiz-feedback__head">
+                      <strong>${rec.correct ? "✓ Chính xác!" : `✗ Sai — Đáp án đúng là ${letters[item.correct]}`}</strong>
+                      <button type="button" class="text-link-btn" data-qact="retry">Làm lại câu này</button>
+                    </div>
+                    ${item.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(item.explanation)}</p>` : ""}
+                  </div>
+                `
+                  : ""
+              }
+
+              <div class="fc-controls">
+                <button type="button" class="tool-btn" data-qact="prev">← Câu trước</button>
+                <button type="button" class="primary-btn" data-qact="next">Câu tiếp theo →</button>
+              </div>
+            </article>
+            ${mcqRailHtml}
+          </div>
         `;
         return;
       }
@@ -1112,105 +1197,143 @@
           ? r.questions.filter((rq, qi) => picks[qi] === rq.correct).length
           : 0;
 
+        const curReadMarkKey = `reading:${r.key}`;
+        const curReadMarked = Boolean(practiceDone[curReadMarkKey]);
+
+        const readNavItems = readingList.map((rItem, idx) => {
+          const st = readingProgress[rItem.key];
+          const m = Boolean(practiceDone[`reading:${rItem.key}`]);
+          let state = "";
+          if (st && st.submitted) {
+            const ok = rItem.questions.filter((rq, qi) => st.picks && st.picks[qi] === rq.correct).length;
+            state = ok === rItem.questions.length ? "ok" : "warn";
+          } else if (m) {
+            state = "done";
+          } else if (st && st.picks && Object.keys(st.picks).length > 0) {
+            state = "draft";
+          }
+          return { index: idx, num: idx + 1, state, title: `Bài đọc ${idx + 1} (${rItem.chapter})` };
+        });
+        const readDoneCount = readNavItems.filter((x) => x.state === "ok" || x.state === "warn" || x.state === "done").length;
+        const readRailHtml = renderPracticeRailHtml({
+          mode: "reading",
+          title: "Mục lục bài đọc",
+          items: readNavItems,
+          currentIndex: readingIndex,
+          doneCount: readDoneCount,
+          totalCount: readingList.length,
+          markKey: curReadMarkKey,
+          markDone: curReadMarked,
+          markLabel: `Đánh dấu bài ${readingIndex + 1} đã làm`,
+          legend: [
+            { cls: "ok", label: "Đúng hết" },
+            { cls: "warn", label: "Đã nộp" },
+            { cls: "done", label: "Đã đánh dấu" },
+          ],
+        });
+
         el.mainContent.innerHTML = `
           ${topBar}
-          <article class="quiz-card">
-            <div class="quiz-card__meta">
-              <span class="fc-counter">Bài đọc <strong>${readingIndex + 1}</strong> / ${readingList.length}</span>
-              <div class="fc-tags">
-                <span class="guide-chapter-badge">${escapeHtml(r.chapterFull)}</span>
-                ${
-                  submitted
-                    ? `<span class="auto-chip ${correctCount === totalQs ? "auto-chip--ok" : "auto-chip--warn"}">Kết quả: ${correctCount}/${totalQs}</span>`
-                    : `<span class="auto-chip">Đã chọn ${pickedCount}/${totalQs} câu</span>`
-                }
-              </div>
-            </div>
-
-            <blockquote class="practice-passage">${escapeHtml(r.passage)}</blockquote>
-
-            ${
-              submitted
-                ? `
-                <div class="reading-result-banner ${correctCount === totalQs ? "reading-result-banner--ok" : correctCount >= Math.ceil(totalQs / 2) ? "reading-result-banner--mid" : "reading-result-banner--err"}">
-                  <div>
-                    <strong>${
-                      correctCount === totalQs
-                        ? `✓ Xuất sắc! Bạn đúng trọn ${correctCount}/${totalQs} câu!`
-                        : `Kết quả bài đọc: Đúng ${correctCount}/${totalQs} câu`
-                    }</strong>
-                    <span>Xem đáp án đúng &amp; giải thích chi tiết từng câu bên dưới.</span>
-                  </div>
-                  <button type="button" class="tool-btn" data-ract="retry-one">Làm lại bài này</button>
+          <div class="practice-layout">
+            <article class="quiz-card">
+              <div class="quiz-card__meta">
+                <span class="fc-counter">Bài đọc <strong>${readingIndex + 1}</strong> / ${readingList.length}</span>
+                <div class="fc-tags">
+                  <span class="guide-chapter-badge">${escapeHtml(r.chapterFull)}</span>
+                  ${
+                    submitted
+                      ? `<span class="auto-chip ${correctCount === totalQs ? "auto-chip--ok" : "auto-chip--warn"}">Kết quả: ${correctCount}/${totalQs}</span>`
+                      : `<span class="auto-chip">Đã chọn ${pickedCount}/${totalQs} câu</span>`
+                  }
                 </div>
-              `
-                : ""
-            }
-
-            <div class="practice-reading-qs">
-              ${r.questions
-                .map((rq, qi) => {
-                  const chosen = picks[qi];
-                  const hasPick = chosen !== undefined;
-                  const isCorrect = submitted && chosen === rq.correct;
-                  return `
-                    <div class="practice-rq">
-                      <div class="practice-rq__head">
-                        <strong>Câu ${qi + 1}:</strong> ${escapeHtml(rq.question)}
-                      </div>
-                      <div class="quiz-options">
-                        ${(rq.options || [])
-                          .map((opt, oi) => {
-                            let cls = "quiz-opt";
-                            if (!submitted) {
-                              if (chosen === oi) cls += " quiz-opt--selected";
-                            } else {
-                              if (oi === rq.correct) cls += " quiz-opt--correct";
-                              else if (oi === chosen && !isCorrect) cls += " quiz-opt--wrong";
-                            }
-                            return `
-                              <button type="button" class="${cls}" data-rpick="${qi}:${oi}" ${submitted ? "disabled" : ""}>
-                                <span class="quiz-opt__letter">${letters[oi]}</span>
-                                <span class="quiz-opt__text">${escapeHtml(opt)}</span>
-                              </button>
-                            `;
-                          })
-                          .join("")}
-                      </div>
-                      ${
-                        submitted
-                          ? `<div class="quiz-feedback ${isCorrect ? "quiz-feedback--ok" : "quiz-feedback--err"}">
-                              <strong>${
-                                isCorrect
-                                  ? "✓ Chính xác!"
-                                  : hasPick
-                                    ? `✗ Chưa đúng — Đáp án đúng: ${letters[rq.correct]}`
-                                    : `✗ Chưa chọn — Đáp án đúng: ${letters[rq.correct]}`
-                              }</strong>
-                              ${rq.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(rq.explanation)}</p>` : ""}
-                            </div>`
-                          : ""
-                      }
-                    </div>
-                  `;
-                })
-                .join("")}
-            </div>
-
-            <div class="reading-submit-bar">
-              <button type="button" class="tool-btn" data-ract="prev">← Bài trước</button>
-              <div class="guide-expand-controls">
-                ${
-                  !submitted
-                    ? `<button type="button" class="primary-btn" data-ract="submit" ${pickedCount === 0 ? "disabled" : ""}>
-                        Nộp bài đọc (${pickedCount}/${totalQs})
-                      </button>`
-                    : `<button type="button" class="tool-btn" data-ract="retry-one">Làm lại bài này</button>
-                       <button type="button" class="primary-btn" data-ract="next">Bài đọc tiếp theo →</button>`
-                }
               </div>
-            </div>
-          </article>
+
+              <blockquote class="practice-passage">${escapeHtml(r.passage)}</blockquote>
+
+              ${
+                submitted
+                  ? `
+                  <div class="reading-result-banner ${correctCount === totalQs ? "reading-result-banner--ok" : correctCount >= Math.ceil(totalQs / 2) ? "reading-result-banner--mid" : "reading-result-banner--err"}">
+                    <div>
+                      <strong>${
+                        correctCount === totalQs
+                          ? `✓ Xuất sắc! Bạn đúng trọn ${correctCount}/${totalQs} câu!`
+                          : `Kết quả bài đọc: Đúng ${correctCount}/${totalQs} câu`
+                      }</strong>
+                      <span>Xem đáp án đúng &amp; giải thích chi tiết từng câu bên dưới.</span>
+                    </div>
+                    <button type="button" class="tool-btn" data-ract="retry-one">Làm lại bài này</button>
+                  </div>
+                `
+                  : ""
+              }
+
+              <div class="practice-reading-qs">
+                ${r.questions
+                  .map((rq, qi) => {
+                    const chosen = picks[qi];
+                    const hasPick = chosen !== undefined;
+                    const isCorrect = submitted && chosen === rq.correct;
+                    return `
+                      <div class="practice-rq">
+                        <div class="practice-rq__head">
+                          <strong>Câu ${qi + 1}:</strong> ${escapeHtml(rq.question)}
+                        </div>
+                        <div class="quiz-options">
+                          ${(rq.options || [])
+                            .map((opt, oi) => {
+                              let cls = "quiz-opt";
+                              if (!submitted) {
+                                if (chosen === oi) cls += " quiz-opt--selected";
+                              } else {
+                                if (oi === rq.correct) cls += " quiz-opt--correct";
+                                else if (oi === chosen && !isCorrect) cls += " quiz-opt--wrong";
+                              }
+                              return `
+                                <button type="button" class="${cls}" data-rpick="${qi}:${oi}" ${submitted ? "disabled" : ""}>
+                                  <span class="quiz-opt__letter">${letters[oi]}</span>
+                                  <span class="quiz-opt__text">${escapeHtml(opt)}</span>
+                                </button>
+                              `;
+                            })
+                            .join("")}
+                        </div>
+                        ${
+                          submitted
+                            ? `<div class="quiz-feedback ${isCorrect ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                                <strong>${
+                                  isCorrect
+                                    ? "✓ Chính xác!"
+                                    : hasPick
+                                      ? `✗ Chưa đúng — Đáp án đúng: ${letters[rq.correct]}`
+                                      : `✗ Chưa chọn — Đáp án đúng: ${letters[rq.correct]}`
+                                }</strong>
+                                ${rq.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(rq.explanation)}</p>` : ""}
+                              </div>`
+                            : ""
+                        }
+                      </div>
+                    `;
+                  })
+                  .join("")}
+              </div>
+
+              <div class="reading-submit-bar">
+                <button type="button" class="tool-btn" data-ract="prev">← Bài trước</button>
+                <div class="guide-expand-controls">
+                  ${
+                    !submitted
+                      ? `<button type="button" class="primary-btn" data-ract="submit" ${pickedCount === 0 ? "disabled" : ""}>
+                          Nộp bài đọc (${pickedCount}/${totalQs})
+                        </button>`
+                      : `<button type="button" class="tool-btn" data-ract="retry-one">Làm lại bài này</button>
+                         <button type="button" class="primary-btn" data-ract="next">Bài đọc tiếp theo →</button>`
+                  }
+                </div>
+              </div>
+            </article>
+            ${readRailHtml}
+          </div>
         `;
         return;
       }
@@ -1222,83 +1345,110 @@
         const cur = essays[essayIndex];
         const wCount = countWords(essayDraft);
 
+        const curEssayMarkKey = `essay:${cur.key}`;
+        const curEssayMarked = Boolean(practiceDone[curEssayMarkKey]);
+        const essayNavItems = essays.map((eItem, idx) => ({
+          index: idx,
+          num: idx + 1,
+          state: practiceDone[`essay:${eItem.key}`] ? "done" : "",
+          title: `Đề ${idx + 1} (${eItem.chapter})`,
+        }));
+        const essayDoneCount = essayNavItems.filter((x) => x.state === "done").length;
+        const essayRailHtml = renderPracticeRailHtml({
+          mode: "essay",
+          title: "Mục lục đề tự luận",
+          items: essayNavItems,
+          currentIndex: essayIndex,
+          doneCount: essayDoneCount,
+          totalCount: essays.length,
+          markKey: curEssayMarkKey,
+          markDone: curEssayMarked,
+          markLabel: `Đánh dấu đề ${essayIndex + 1} đã làm`,
+          legend: [
+            { cls: "done", label: "Đã làm" },
+          ],
+        });
+
         el.mainContent.innerHTML = `
           ${modeBar}
-          <article class="quiz-card">
-            <div class="quiz-card__meta">
-              <span class="fc-counter">Đề Tự luận <strong>${essayIndex + 1}</strong> / ${essays.length}</span>
-              <div class="guide-expand-controls">
-                <span class="guide-chapter-badge">${escapeHtml(cur.chapter)}</span>
-                <button type="button" class="text-link-btn" data-eact="random">Đổi đề ngẫu nhiên</button>
-              </div>
-            </div>
-
-            <div class="practice-essay-prompt">${escapeHtml(cur.prompt)}</div>
-
-            <div class="practice-essay-formula">
-              <strong>Khung ăn trọn 2,5đ (1 đoạn văn ≤ 250 từ):</strong>
-              1. Khẳng định mở đoạn (~35 từ) → 2. Trình bày 2–3 ý chính + 1 trích dẫn HCM (~140 từ) → 3. Liên hệ bản thân sinh viên &amp; chốt (~65 từ).
-            </div>
-
-            <div class="practice-essay-editor">
-              <textarea
-                id="practice-essay-input"
-                class="practice-essay-textarea"
-                rows="8"
-                placeholder="Gõ đoạn văn luyện tập của bạn tại đây (mục tiêu 180–250 từ, viết liền 1 đoạn)..."
-              >${escapeHtml(essayDraft)}</textarea>
-              <div class="practice-essay-bar">
-                <span class="fc-counter" id="practice-word-counter"><strong>${wCount}</strong> / 250 từ</span>
+          <div class="practice-layout">
+            <article class="quiz-card">
+              <div class="quiz-card__meta">
+                <span class="fc-counter">Đề Tự luận <strong>${essayIndex + 1}</strong> / ${essays.length}</span>
                 <div class="guide-expand-controls">
-                  <button type="button" class="tool-btn" data-eact="clear">Xóa nháp</button>
-                  <button type="button" class="primary-btn" data-eact="grade">Chấm thử ngay (9+)</button>
+                  <span class="guide-chapter-badge">${escapeHtml(cur.chapter)}</span>
+                  <button type="button" class="text-link-btn" data-eact="random">Đổi đề ngẫu nhiên</button>
                 </div>
               </div>
-            </div>
 
-            ${
-              essayResult
-                ? `
-                <div class="quiz-feedback ${essayResult.score >= 2.0 ? "quiz-feedback--ok" : "quiz-feedback--err"}">
-                  <div class="quiz-feedback__head">
-                    <strong>Điểm chấm thử: ${essayResult.score.toFixed(2).replace(".", ",")} / 2,50 điểm (${essayResult.words} từ)</strong>
+              <div class="practice-essay-prompt">${escapeHtml(cur.prompt)}</div>
+
+              <div class="practice-essay-formula">
+                <strong>Khung ăn trọn 2,5đ (1 đoạn văn ≤ 250 từ):</strong>
+                1. Khẳng định mở đoạn (~35 từ) → 2. Trình bày 2–3 ý chính + 1 trích dẫn HCM (~140 từ) → 3. Liên hệ bản thân sinh viên &amp; chốt (~65 từ).
+              </div>
+
+              <div class="practice-essay-editor">
+                <textarea
+                  id="practice-essay-input"
+                  class="practice-essay-textarea"
+                  rows="8"
+                  placeholder="Gõ đoạn văn luyện tập của bạn tại đây (mục tiêu 180–250 từ, viết liền 1 đoạn)..."
+                >${escapeHtml(essayDraft)}</textarea>
+                <div class="practice-essay-bar">
+                  <span class="fc-counter" id="practice-word-counter"><strong>${wCount}</strong> / 250 từ</span>
+                  <div class="guide-expand-controls">
+                    <button type="button" class="tool-btn" data-eact="clear">Xóa nháp</button>
+                    <button type="button" class="primary-btn" data-eact="grade">Chấm thử ngay (9+)</button>
                   </div>
-                  <p class="quiz-feedback__exp">${escapeHtml(essayResult.summary)}</p>
-                  ${
-                    essayResult.subResults.length
-                      ? `<div class="practice-subideas">
-                          ${essayResult.subResults
-                            .map(
-                              (s) =>
-                                `<span class="auto-chip ${s.status === "hit" ? "auto-chip--ok" : s.status === "partial" ? "auto-chip--warn" : "auto-chip--err"}">
-                                  ${s.status === "hit" ? "✓" : s.status === "partial" ? "~" : "✗"} ${escapeHtml(s.label)}
-                                </span>`
-                            )
-                            .join("")}
-                        </div>`
-                      : ""
-                  }
                 </div>
-              `
-                : ""
-            }
+              </div>
 
-            ${
-              cur.sampleAnswer
-                ? `
-                <details class="study-extra-details">
-                  <summary>Xem bài mẫu tham khảo (~220–240 từ)</summary>
-                  <p class="quiz-feedback__exp">${escapeHtml(cur.sampleAnswer)}</p>
-                </details>
-              `
-                : ""
-            }
+              ${
+                essayResult
+                  ? `
+                  <div class="quiz-feedback ${essayResult.score >= 2.0 ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                    <div class="quiz-feedback__head">
+                      <strong>Điểm chấm thử: ${essayResult.score.toFixed(2).replace(".", ",")} / 2,50 điểm (${essayResult.words} từ)</strong>
+                    </div>
+                    <p class="quiz-feedback__exp">${escapeHtml(essayResult.summary)}</p>
+                    ${
+                      essayResult.subResults.length
+                        ? `<div class="practice-subideas">
+                            ${essayResult.subResults
+                              .map(
+                                (s) =>
+                                  `<span class="auto-chip ${s.status === "hit" ? "auto-chip--ok" : s.status === "partial" ? "auto-chip--warn" : "auto-chip--err"}">
+                                    ${s.status === "hit" ? "✓" : s.status === "partial" ? "~" : "✗"} ${escapeHtml(s.label)}
+                                  </span>`
+                              )
+                              .join("")}
+                          </div>`
+                        : ""
+                    }
+                  </div>
+                `
+                  : ""
+              }
 
-            <div class="fc-controls">
-              <button type="button" class="tool-btn" data-eact="prev">← Đề trước</button>
-              <button type="button" class="primary-btn" data-eact="next">Đề tiếp theo →</button>
-            </div>
-          </article>
+              ${
+                cur.sampleAnswer
+                  ? `
+                  <details class="study-extra-details">
+                    <summary>Xem bài mẫu tham khảo (~220–240 từ)</summary>
+                    <p class="quiz-feedback__exp">${escapeHtml(cur.sampleAnswer)}</p>
+                  </details>
+                `
+                  : ""
+              }
+
+              <div class="fc-controls">
+                <button type="button" class="tool-btn" data-eact="prev">← Đề trước</button>
+                <button type="button" class="primary-btn" data-eact="next">Đề tiếp theo →</button>
+              </div>
+            </article>
+            ${essayRailHtml}
+          </div>
         `;
         return;
       }
@@ -1342,29 +1492,51 @@
       const card = fcDeck[fcIndex];
       const isKnown = Boolean(knownCards[card.id]);
 
+      const fcNavItems = fcDeck.map((cItem, idx) => ({
+        index: idx,
+        num: idx + 1,
+        state: knownCards[cItem.id] ? "ok" : "",
+        title: `Thẻ ${idx + 1} (${cItem.chapter})`,
+      }));
+      const fcDoneCount = fcNavItems.filter((x) => x.state === "ok").length;
+      const fcRailHtml = renderPracticeRailHtml({
+        mode: "cards",
+        title: "Mục lục thẻ",
+        items: fcNavItems,
+        currentIndex: fcIndex,
+        doneCount: fcDoneCount,
+        totalCount: fcDeck.length,
+        markKey: null,
+        markDone: false,
+        legend: [{ cls: "ok", label: "Đã thuộc" }],
+      });
+
       el.mainContent.innerHTML = `
         ${fcBar}
-        <div class="fc-stage">
-          <div class="fc-meta">
-            <span class="fc-counter">Thẻ <strong>${fcIndex + 1}</strong> / ${fcDeck.length}</span>
-            <div class="fc-tags">
-              <span class="guide-chapter-badge">${escapeHtml(card.chapter)}</span>
-              ${isKnown ? `<span class="auto-chip auto-chip--ok">✓ Đã thuộc</span>` : ""}
+        <div class="practice-layout">
+          <div class="fc-stage">
+            <div class="fc-meta">
+              <span class="fc-counter">Thẻ <strong>${fcIndex + 1}</strong> / ${fcDeck.length}</span>
+              <div class="fc-tags">
+                <span class="guide-chapter-badge">${escapeHtml(card.chapter)}</span>
+                ${isKnown ? `<span class="auto-chip auto-chip--ok">✓ Đã thuộc</span>` : ""}
+              </div>
+            </div>
+
+            <button type="button" class="fc-card ${fcFlipped ? "fc-card--flipped" : ""}" data-fcact="flip">
+              <div class="fc-card__face-label">${fcFlipped ? "ĐÁP ÁN CHUẨN SGU" : "BẤM HOẶC NHẤN SPACE ĐỂ LẬT"}</div>
+              <div class="fc-card__content">${fcFlipped ? escapeHtml(card.back) : escapeHtml(card.front)}</div>
+            </button>
+
+            <div class="fc-controls">
+              <button type="button" class="tool-btn" data-fcact="prev">← Trước</button>
+              <button type="button" class="tool-btn ${isKnown ? "fc-known-btn--active" : ""}" data-fcact="known">
+                ${isKnown ? "✓ Đã thuộc" : "Đánh dấu Đã thuộc"}
+              </button>
+              <button type="button" class="primary-btn" data-fcact="next">Tiếp →</button>
             </div>
           </div>
-
-          <button type="button" class="fc-card ${fcFlipped ? "fc-card--flipped" : ""}" data-fcact="flip">
-            <div class="fc-card__face-label">${fcFlipped ? "ĐÁP ÁN CHUẨN SGU" : "BẤM HOẶC NHẤN SPACE ĐỂ LẬT"}</div>
-            <div class="fc-card__content">${fcFlipped ? escapeHtml(card.back) : escapeHtml(card.front)}</div>
-          </button>
-
-          <div class="fc-controls">
-            <button type="button" class="tool-btn" data-fcact="prev">← Trước</button>
-            <button type="button" class="tool-btn ${isKnown ? "fc-known-btn--active" : ""}" data-fcact="known">
-              ${isKnown ? "✓ Đã thuộc" : "Đánh dấu Đã thuộc"}
-            </button>
-            <button type="button" class="primary-btn" data-fcact="next">Tiếp →</button>
-          </div>
+          ${fcRailHtml}
         </div>
       `;
       return;
@@ -1665,6 +1837,38 @@
         return;
       }
 
+      const pJumpBtn = event.target.closest("[data-pjump]");
+      if (pJumpBtn) {
+        const [mode, idxStr] = (pJumpBtn.getAttribute("data-pjump") || "").split(":");
+        const idx = Number(idxStr);
+        if (!Number.isNaN(idx) && idx >= 0) {
+          if (mode === "mcq" && idx < quizList.length) quizIndex = idx;
+          else if (mode === "reading" && idx < readingList.length) readingIndex = idx;
+          else if (mode === "essay" && idx < getAllEssays().length) {
+            essayIndex = idx;
+            essayDraft = "";
+            essayResult = null;
+          } else if (mode === "cards" && idx < fcDeck.length) {
+            fcIndex = idx;
+            fcFlipped = false;
+          }
+          render();
+        }
+        return;
+      }
+
+      const markDoneBtn = event.target.closest("[data-mark-done]");
+      if (markDoneBtn) {
+        const key = markDoneBtn.getAttribute("data-mark-done");
+        if (key) {
+          if (practiceDone[key]) delete practiceDone[key];
+          else practiceDone[key] = true;
+          writeStorage(STORAGE_KEY_PRACTICE_DONE, practiceDone);
+          render();
+        }
+        return;
+      }
+
       const pmodeBtn = event.target.closest("[data-pmode]");
       if (pmodeBtn) {
         practiceMode = pmodeBtn.getAttribute("data-pmode") || "mcq";
@@ -1798,6 +2002,10 @@
           essayResult = null;
         } else if (act === "grade" && essays[essayIndex]) {
           essayResult = gradePracticeEssay(essays[essayIndex], essayDraft);
+          if (essayResult && essayResult.words > 0) {
+            practiceDone[`essay:${essays[essayIndex].key}`] = true;
+            writeStorage(STORAGE_KEY_PRACTICE_DONE, practiceDone);
+          }
         }
         render();
         return;
@@ -1847,11 +2055,13 @@
         knownCards = {};
         quizProgress = {};
         readingProgress = {};
+        practiceDone = {};
         writeStorage(STORAGE_KEY_SECTIONS, sectionMastery);
         writeStorage(STORAGE_KEY_CHECKLIST, checklistState);
         writeStorage(STORAGE_KEY_FLASHCARDS, knownCards);
         writeStorage(STORAGE_KEY_QUIZ, quizProgress);
         writeStorage(STORAGE_KEY_READING, readingProgress);
+        writeStorage(STORAGE_KEY_PRACTICE_DONE, practiceDone);
         rebuildQuizList(false, false);
         rebuildFlashcardDeck(false);
         render();
