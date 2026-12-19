@@ -6296,6 +6296,7 @@ details[open] > summary .acc-chevron {
 }
 
 .pnav-num {
+  position: relative;
   height: 34px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
@@ -6309,6 +6310,25 @@ details[open] > summary .acc-chevron {
   align-items: center;
   justify-content: center;
   transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.pnav-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background-color: var(--color-pen-red);
+  color: var(--color-accent-contrast);
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 15px;
+  text-align: center;
+  pointer-events: none;
 }
 
 .pnav-num:hover {
@@ -6390,6 +6410,110 @@ details[open] > summary .acc-chevron {
 
 .pnav-dot--warn {
   background-color: var(--color-warn);
+}
+
+/* Mistake badges & right-rail weak-spot list */
+.tool-btn--warn {
+  border-color: var(--color-pen-red);
+  background-color: var(--color-pen-red-soft);
+  color: var(--color-pen-red);
+}
+
+.tool-btn--warn:hover {
+  background-color: var(--color-pen-red);
+  color: var(--color-accent-contrast);
+}
+
+.guide-pill--warn:not(.guide-pill--active) {
+  border-color: var(--color-pen-red);
+  color: var(--color-pen-red);
+}
+
+.mistake-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--color-pen-red);
+  background-color: var(--color-pen-red-soft);
+  color: var(--color-pen-red);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.mistake-chip__x {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 0.9rem;
+  line-height: 1;
+  padding: 0 2px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.mistake-chip__x:hover {
+  opacity: 1;
+}
+
+.practice-mistakes-box {
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.practice-mistakes-box__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--color-pen-red);
+}
+
+.practice-mistakes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pmistake-item {
+  width: 100%;
+  padding: 6px 9px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sheet);
+  color: var(--color-ink);
+  font-size: 0.78rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
+}
+
+.pmistake-item:hover {
+  border-color: var(--color-pen-red);
+  color: var(--color-pen-red);
+}
+
+.pmistake-item__name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pmistake-item__cnt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-pen-red);
+  flex-shrink: 0;
 }
 
 /* =====================================================================

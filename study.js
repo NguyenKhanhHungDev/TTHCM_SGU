@@ -7,6 +7,7 @@
   const STORAGE_KEY_QUIZ = "sgu_tthcm_study_quiz_v1";
   const STORAGE_KEY_READING = "sgu_tthcm_study_reading_v1";
   const STORAGE_KEY_PRACTICE_DONE = "sgu_tthcm_practice_done_v1";
+  const STORAGE_KEY_MISTAKES = "sgu_tthcm_study_mistakes_v1";
   const STORAGE_KEY_FONT = "sgu_tthcm_study_font_v1";
 
   const GUIDE = window.TTHCM_STUDY_GUIDE;
@@ -31,6 +32,7 @@
   let quizProgress = {}; // qKey -> { selected, correct }
   let readingProgress = {}; // `${pKey}` -> { picks, submitted }
   let practiceDone = {}; // `mcq:${key}` | `reading:${key}` | `essay:${key}` -> true
+  let mistakeLog = { mcq: {}, reading: {}, essay: {} }; // { [key]: { count, lastWrongAt, lastScore } }
 
   // Practice sub-states
   let quizFilter = "all"; // all | Ch.1..Ch.6 | wrong | unanswered
@@ -121,11 +123,49 @@
     quizProgress = readStorage(STORAGE_KEY_QUIZ);
     readingProgress = readStorage(STORAGE_KEY_READING);
     practiceDone = readStorage(STORAGE_KEY_PRACTICE_DONE);
+    const savedMistakes = readStorage(STORAGE_KEY_MISTAKES);
+    mistakeLog = {
+      mcq: (savedMistakes && savedMistakes.mcq) || {},
+      reading: (savedMistakes && savedMistakes.reading) || {},
+      essay: (savedMistakes && savedMistakes.essay) || {},
+    };
+    // Backfill from existing wrong answers if mistakeLog.mcq is still empty
+    Object.keys(quizProgress || {}).forEach((k) => {
+      if (quizProgress[k] && !quizProgress[k].correct && !mistakeLog.mcq[k]) {
+        mistakeLog.mcq[k] = { count: 1, lastWrongAt: Date.now() };
+      }
+    });
     try {
       const savedFont = localStorage.getItem(STORAGE_KEY_FONT);
       if (savedFont === "large" || savedFont === "normal") fontMode = savedFont;
     } catch {
       // ignore
+    }
+  }
+
+  function getMistakeEntry(kind, key) {
+    return (mistakeLog[kind] && mistakeLog[kind][key]) || null;
+  }
+
+  function getMistakeCount(kind, key) {
+    const e = getMistakeEntry(kind, key);
+    return e ? Number(e.count) || 0 : 0;
+  }
+
+  function recordMistake(kind, key, extra) {
+    if (!mistakeLog[kind]) mistakeLog[kind] = {};
+    const prev = mistakeLog[kind][key] || { count: 0 };
+    mistakeLog[kind][key] = Object.assign({}, prev, extra || {}, {
+      count: (Number(prev.count) || 0) + 1,
+      lastWrongAt: Date.now(),
+    });
+    writeStorage(STORAGE_KEY_MISTAKES, mistakeLog);
+  }
+
+  function clearMistake(kind, key) {
+    if (mistakeLog[kind] && mistakeLog[kind][key]) {
+      delete mistakeLog[kind][key];
+      writeStorage(STORAGE_KEY_MISTAKES, mistakeLog);
     }
   }
 
@@ -243,6 +283,7 @@
     let list = getAllMcqs().filter((it) => {
       const rec = quizProgress[it.key];
       if (quizFilter === "wrong" && (!rec || rec.correct)) return false;
+      if (quizFilter === "frequent" && getMistakeCount("mcq", it.key) <= 0) return false;
       if (quizFilter === "unanswered" && rec) return false;
       if (quizFilter.startsWith("Ch.") && it.chapter !== quizFilter) return false;
       if (q) {
@@ -250,6 +291,9 @@
       }
       return true;
     });
+    if (quizFilter === "frequent" && !shouldShuffle) {
+      list.sort((a, b) => getMistakeCount("mcq", b.key) - getMistakeCount("mcq", a.key));
+    }
     if (shouldShuffle) list = shuffleArray(list);
     if (limit10 && list.length > 10) list = list.slice(0, 10);
     quizList = list;
@@ -258,7 +302,8 @@
 
   function rebuildReadingList() {
     const q = normalizeVi(searchQuery.trim());
-    readingList = getAllReadings().filter((r) => {
+    let list = getAllReadings().filter((r) => {
+      if (readingFilter === "mistakes" && getMistakeCount("reading", r.key) <= 0) return false;
       if (readingFilter.startsWith("Ch.") && r.chapter !== readingFilter) return false;
       if (q) {
         const qText = r.questions.map((x) => `${x.question} ${x.options.join(" ")}`).join(" ");
@@ -266,6 +311,10 @@
       }
       return true;
     });
+    if (readingFilter === "mistakes") {
+      list.sort((a, b) => getMistakeCount("reading", b.key) - getMistakeCount("reading", a.key));
+    }
+    readingList = list;
     readingIndex = 0;
   }
 
@@ -768,7 +817,21 @@
     `;
   }
 
-  function renderPracticeRailHtml({ mode, title, items, currentIndex, doneCount, totalCount, markKey, markDone, markLabel, legend }) {
+  function renderPracticeRailHtml({
+    mode,
+    title,
+    items,
+    currentIndex,
+    doneCount,
+    totalCount,
+    markKey,
+    markDone,
+    markLabel,
+    legend,
+    mistakes,
+    redrillBtn,
+  }) {
+    const topMistakes = Array.isArray(mistakes) ? mistakes.slice(0, 6) : [];
     return `
       <aside class="practice-rail" aria-label="${escapeHtml(title)}">
         <div class="practice-rail__head">
@@ -791,6 +854,7 @@
                 "pnav-num",
                 it.index === currentIndex ? "pnav-num--active" : "",
                 it.state ? `pnav-num--${it.state}` : "",
+                it.wrongCount > 0 ? "pnav-num--has-mistake" : "",
               ]
                 .filter(Boolean)
                 .join(" ");
@@ -799,9 +863,12 @@
                   type="button"
                   class="${cls}"
                   data-pjump="${mode}:${it.index}"
-                  title="${escapeHtml(it.title || `Câu ${it.num}`)}"
+                  title="${escapeHtml(it.title || `Câu ${it.num}`)}${it.wrongCount > 0 ? ` · Hay sai (${it.wrongCount} lần)` : ""}"
                   aria-current="${it.index === currentIndex ? "true" : "false"}"
-                >${it.num}</button>
+                >
+                  <span>${it.num}</span>
+                  ${it.wrongCount > 0 ? `<em class="pnav-badge">${it.wrongCount}</em>` : ""}
+                </button>
               `;
             })
             .join("")}
@@ -815,6 +882,35 @@
             )
             .join("")}
         </div>
+
+        ${
+          topMistakes.length > 0
+            ? `
+            <div class="practice-mistakes-box">
+              <div class="practice-mistakes-box__head">
+                <strong>Hay sai (${mistakes.length})</strong>
+                ${
+                  redrillBtn
+                    ? `<button type="button" class="text-link-btn" ${redrillBtn.attr}="${redrillBtn.val}">${escapeHtml(redrillBtn.label)}</button>`
+                    : ""
+                }
+              </div>
+              <div class="practice-mistakes-list">
+                ${topMistakes
+                  .map(
+                    (m) => `
+                    <button type="button" class="pmistake-item" data-pjump="${mode}:${m.index}" title="${escapeHtml(m.tooltip || m.label)}">
+                      <span class="pmistake-item__name">${escapeHtml(m.label)}</span>
+                      <span class="pmistake-item__cnt">${escapeHtml(m.countText)}</span>
+                    </button>
+                  `
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+            : ""
+        }
       </aside>
     `;
   }
@@ -1026,11 +1122,13 @@
         const done = all.filter((x) => Boolean(quizProgress[x.key])).length;
         const ok = all.filter((x) => quizProgress[x.key] && quizProgress[x.key].correct).length;
         const wrong = done - ok;
+        const frequentCount = all.filter((x) => getMistakeCount("mcq", x.key) > 0).length;
 
         const filters = [
           { id: "all", label: `Tất cả (${all.length})` },
           { id: "unanswered", label: `Chưa làm (${all.length - done})` },
-          { id: "wrong", label: `Làm sai (${wrong})` },
+          { id: "frequent", label: `Hay sai (${frequentCount})` },
+          { id: "wrong", label: `Đang sai (${wrong})` },
           { id: "Ch.1", label: "Ch.1" },
           { id: "Ch.2", label: "Ch.2" },
           { id: "Ch.3", label: "Ch.3" },
@@ -1042,8 +1140,13 @@
         const topBar = `
           ${modeBar}
           <div class="practice-mini-bar">
-            <span>Đã đúng <strong>${ok}/${all.length}</strong> câu${wrong > 0 ? ` · <em>${wrong} câu sai</em>` : ""}</span>
+            <span>Đã đúng <strong>${ok}/${all.length}</strong> câu${frequentCount > 0 ? ` · <em>${frequentCount} câu hay sai</em>` : ""}</span>
             <div class="guide-expand-controls">
+              ${
+                frequentCount > 0
+                  ? `<button type="button" class="tool-btn tool-btn--warn" data-qact="drill-mistakes">Ôn lại câu hay sai (${frequentCount})</button>`
+                  : ""
+              }
               <button type="button" class="tool-btn" data-qact="drill10">Ôn nhanh 10 câu</button>
               <button type="button" class="text-link-btn" data-qact="shuffle">Trộn</button>
               <span class="guide-sep">·</span>
@@ -1055,7 +1158,7 @@
               ${filters
                 .map(
                   (f) =>
-                    `<button type="button" class="guide-pill ${quizFilter === f.id && !quizLimit10 ? "guide-pill--active" : ""}" data-qfilter="${f.id}">${escapeHtml(f.label)}</button>`
+                    `<button type="button" class="guide-pill ${quizFilter === f.id && !quizLimit10 ? "guide-pill--active" : ""} ${f.id === "frequent" && frequentCount > 0 ? "guide-pill--warn" : ""}" data-qfilter="${f.id}">${escapeHtml(f.label)}</button>`
                 )
                 .join("")}
             </div>
@@ -1064,7 +1167,8 @@
 
         if (quizList.length === 0) {
           el.mainContent.innerHTML =
-            topBar + `<div class="guide-empty">Không có câu hỏi nào trong bộ lọc này${quizFilter === "wrong" ? " — tuyệt vời, chưa có câu sai!" : "."}</div>`;
+            topBar +
+            `<div class="guide-empty">Không có câu hỏi nào trong bộ lọc này${quizFilter === "wrong" || quizFilter === "frequent" ? " — tuyệt vời, chưa có câu hay sai!" : "."}</div>`;
           return;
         }
         if (quizIndex >= quizList.length) quizIndex = 0;
@@ -1073,16 +1177,27 @@
         const letters = ["A", "B", "C", "D"];
         const curMarkKey = `mcq:${item.key}`;
         const curMarked = Boolean(practiceDone[curMarkKey]);
+        const curWrongCount = getMistakeCount("mcq", item.key);
 
         const mcqNavItems = quizList.map((qItem, idx) => {
           const r = quizProgress[qItem.key];
           const m = Boolean(practiceDone[`mcq:${qItem.key}`]);
+          const wc = getMistakeCount("mcq", qItem.key);
           let state = "";
           if (r) state = r.correct ? "ok" : "err";
           else if (m) state = "done";
-          return { index: idx, num: idx + 1, state, title: `Câu ${idx + 1} (${qItem.chapter})` };
+          return { index: idx, num: idx + 1, state, wrongCount: wc, title: `Câu ${idx + 1} (${qItem.chapter})` };
         });
         const mcqListDone = mcqNavItems.filter((x) => x.state !== "").length;
+        const mcqMistakes = mcqNavItems
+          .filter((x) => x.wrongCount > 0)
+          .sort((a, b) => b.wrongCount - a.wrongCount)
+          .map((x) => ({
+            index: x.index,
+            label: `Câu ${x.num} · ${quizList[x.index].chapter}`,
+            countText: `Sai ${x.wrongCount}×`,
+            tooltip: quizList[x.index].question,
+          }));
         const mcqRailHtml = renderPracticeRailHtml({
           mode: "mcq",
           title: "Mục lục câu hỏi",
@@ -1098,6 +1213,8 @@
             { cls: "err", label: "Sai" },
             { cls: "done", label: "Đã đánh dấu" },
           ],
+          mistakes: mcqMistakes,
+          redrillBtn: frequentCount > 0 ? { attr: "data-qact", val: "drill-mistakes", label: "Ôn lại hết" } : null,
         });
 
         el.mainContent.innerHTML = `
@@ -1105,8 +1222,13 @@
           <div class="practice-layout">
             <article class="quiz-card">
               <div class="quiz-card__meta">
-                <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " · Ôn nhanh" : ""}</span>
+                <span class="fc-counter">Câu <strong>${quizIndex + 1}</strong> / ${quizList.length}${quizLimit10 ? " · Ôn nhanh" : quizFilter === "frequent" ? " · Ôn câu hay sai" : ""}</span>
                 <div class="fc-tags">
+                  ${
+                    curWrongCount > 0
+                      ? `<span class="mistake-chip">Hay sai · ${curWrongCount} lần <button type="button" class="mistake-chip__x" data-clear-mistake="mcq:${escapeHtml(item.key)}" title="Bỏ đánh dấu hay sai">×</button></span>`
+                      : ""
+                  }
                   <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
                   <span class="auto-chip">${escapeHtml(item.source)}</span>
                 </div>
@@ -1137,8 +1259,21 @@
                   ? `
                   <div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
                     <div class="quiz-feedback__head">
-                      <strong>${rec.correct ? "✓ Chính xác!" : `✗ Sai — Đáp án đúng là ${letters[item.correct]}`}</strong>
-                      <button type="button" class="text-link-btn" data-qact="retry">Làm lại câu này</button>
+                      <strong>${
+                        rec.correct
+                          ? curWrongCount > 0
+                            ? `✓ Chính xác! Đã sửa được câu từng sai ${curWrongCount} lần`
+                            : "✓ Chính xác!"
+                          : `✗ Sai (${curWrongCount} lần) — Đáp án đúng là ${letters[item.correct]}`
+                      }</strong>
+                      <div class="guide-expand-controls">
+                        ${
+                          rec.correct && curWrongCount > 0
+                            ? `<button type="button" class="text-link-btn" data-clear-mistake="mcq:${escapeHtml(item.key)}">Đã thuộc (bỏ khỏi hay sai)</button><span class="guide-sep">·</span>`
+                            : ""
+                        }
+                        <button type="button" class="text-link-btn" data-qact="retry">Làm lại câu này</button>
+                      </div>
                     </div>
                     ${item.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(item.explanation)}</p>` : ""}
                   </div>
@@ -1159,7 +1294,17 @@
 
       // 2B. READING PASSAGES PRACTICE (34 PASSAGES · SELECT ALL THEN SUBMIT)
       if (practiceMode === "reading") {
-        const filters = ["all", "Ch.1", "Ch.2", "Ch.3", "Ch.4", "Ch.5", "Ch.6"];
+        const readMistakeTotal = getAllReadings().filter((x) => getMistakeCount("reading", x.key) > 0).length;
+        const filters = [
+          { id: "all", label: `Tất cả (${getAllReadings().length} bài)` },
+          { id: "mistakes", label: `Bài hay sai (${readMistakeTotal})` },
+          { id: "Ch.1", label: "Ch.1" },
+          { id: "Ch.2", label: "Ch.2" },
+          { id: "Ch.3", label: "Ch.3" },
+          { id: "Ch.4", label: "Ch.4" },
+          { id: "Ch.5", label: "Ch.5" },
+          { id: "Ch.6", label: "Ch.6" },
+        ];
         const topBar = `
           ${modeBar}
           <div class="guide-subbar">
@@ -1167,11 +1312,18 @@
               ${filters
                 .map(
                   (f) =>
-                    `<button type="button" class="guide-pill ${readingFilter === f ? "guide-pill--active" : ""}" data-rfilter="${f}">${f === "all" ? `Tất cả (${getAllReadings().length} bài)` : f}</button>`
+                    `<button type="button" class="guide-pill ${readingFilter === f.id ? "guide-pill--active" : ""} ${f.id === "mistakes" && readMistakeTotal > 0 ? "guide-pill--warn" : ""}" data-rfilter="${f.id}">${escapeHtml(f.label)}</button>`
                 )
                 .join("")}
             </div>
-            <button type="button" class="text-link-btn" data-ract="reset">Đặt lại tất cả</button>
+            <div class="guide-expand-controls">
+              ${
+                readMistakeTotal > 0
+                  ? `<button type="button" class="tool-btn tool-btn--warn" data-ract="drill-mistakes">Ôn bài hay sai (${readMistakeTotal})</button>`
+                  : ""
+              }
+              <button type="button" class="text-link-btn" data-ract="reset">Đặt lại tất cả</button>
+            </div>
           </div>
         `;
 
@@ -1199,10 +1351,12 @@
 
         const curReadMarkKey = `reading:${r.key}`;
         const curReadMarked = Boolean(practiceDone[curReadMarkKey]);
+        const curReadWrong = getMistakeCount("reading", r.key);
 
         const readNavItems = readingList.map((rItem, idx) => {
           const st = readingProgress[rItem.key];
           const m = Boolean(practiceDone[`reading:${rItem.key}`]);
+          const wc = getMistakeCount("reading", rItem.key);
           let state = "";
           if (st && st.submitted) {
             const ok = rItem.questions.filter((rq, qi) => st.picks && st.picks[qi] === rq.correct).length;
@@ -1212,9 +1366,17 @@
           } else if (st && st.picks && Object.keys(st.picks).length > 0) {
             state = "draft";
           }
-          return { index: idx, num: idx + 1, state, title: `Bài đọc ${idx + 1} (${rItem.chapter})` };
+          return { index: idx, num: idx + 1, state, wrongCount: wc, title: `Bài đọc ${idx + 1} (${rItem.chapter})` };
         });
         const readDoneCount = readNavItems.filter((x) => x.state === "ok" || x.state === "warn" || x.state === "done").length;
+        const readMistakes = readNavItems
+          .filter((x) => x.wrongCount > 0)
+          .sort((a, b) => b.wrongCount - a.wrongCount)
+          .map((x) => ({
+            index: x.index,
+            label: `Bài ${x.num} · ${readingList[x.index].chapter}`,
+            countText: `Sai ${x.wrongCount}×`,
+          }));
         const readRailHtml = renderPracticeRailHtml({
           mode: "reading",
           title: "Mục lục bài đọc",
@@ -1227,9 +1389,11 @@
           markLabel: `Đánh dấu bài ${readingIndex + 1} đã làm`,
           legend: [
             { cls: "ok", label: "Đúng hết" },
-            { cls: "warn", label: "Đã nộp" },
+            { cls: "warn", label: "Còn sai" },
             { cls: "done", label: "Đã đánh dấu" },
           ],
+          mistakes: readMistakes,
+          redrillBtn: readMistakeTotal > 0 ? { attr: "data-ract", val: "drill-mistakes", label: "Ôn lại hết" } : null,
         });
 
         el.mainContent.innerHTML = `
@@ -1239,6 +1403,11 @@
               <div class="quiz-card__meta">
                 <span class="fc-counter">Bài đọc <strong>${readingIndex + 1}</strong> / ${readingList.length}</span>
                 <div class="fc-tags">
+                  ${
+                    curReadWrong > 0
+                      ? `<span class="mistake-chip">Hay sai · ${curReadWrong} lần <button type="button" class="mistake-chip__x" data-clear-mistake="reading:${escapeHtml(r.key)}" title="Bỏ đánh dấu hay sai">×</button></span>`
+                      : ""
+                  }
                   <span class="guide-chapter-badge">${escapeHtml(r.chapterFull)}</span>
                   ${
                     submitted
@@ -1347,13 +1516,26 @@
 
         const curEssayMarkKey = `essay:${cur.key}`;
         const curEssayMarked = Boolean(practiceDone[curEssayMarkKey]);
-        const essayNavItems = essays.map((eItem, idx) => ({
-          index: idx,
-          num: idx + 1,
-          state: practiceDone[`essay:${eItem.key}`] ? "done" : "",
-          title: `Đề ${idx + 1} (${eItem.chapter})`,
-        }));
-        const essayDoneCount = essayNavItems.filter((x) => x.state === "done").length;
+        const curEssayWrong = getMistakeCount("essay", cur.key);
+        const essayNavItems = essays.map((eItem, idx) => {
+          const wc = getMistakeCount("essay", eItem.key);
+          return {
+            index: idx,
+            num: idx + 1,
+            state: wc > 0 ? "warn" : practiceDone[`essay:${eItem.key}`] ? "done" : "",
+            wrongCount: wc,
+            title: `Đề ${idx + 1} (${eItem.chapter})`,
+          };
+        });
+        const essayDoneCount = essayNavItems.filter((x) => x.state === "done" || x.state === "warn").length;
+        const essayMistakes = essayNavItems
+          .filter((x) => x.wrongCount > 0)
+          .sort((a, b) => b.wrongCount - a.wrongCount)
+          .map((x) => ({
+            index: x.index,
+            label: `Đề ${x.num} · ${essays[x.index].chapter}`,
+            countText: `< 2,0đ (${x.wrongCount}×)`,
+          }));
         const essayRailHtml = renderPracticeRailHtml({
           mode: "essay",
           title: "Mục lục đề tự luận",
@@ -1365,8 +1547,10 @@
           markDone: curEssayMarked,
           markLabel: `Đánh dấu đề ${essayIndex + 1} đã làm`,
           legend: [
-            { cls: "done", label: "Đã làm" },
+            { cls: "done", label: "Đã làm tốt" },
+            { cls: "warn", label: "Cần viết lại" },
           ],
+          mistakes: essayMistakes,
         });
 
         el.mainContent.innerHTML = `
@@ -1376,6 +1560,11 @@
               <div class="quiz-card__meta">
                 <span class="fc-counter">Đề Tự luận <strong>${essayIndex + 1}</strong> / ${essays.length}</span>
                 <div class="guide-expand-controls">
+                  ${
+                    curEssayWrong > 0
+                      ? `<span class="mistake-chip">Cần luyện lại (< 2,0đ) <button type="button" class="mistake-chip__x" data-clear-mistake="essay:${escapeHtml(cur.key)}" title="Bỏ đánh dấu">×</button></span>`
+                      : ""
+                  }
                   <span class="guide-chapter-badge">${escapeHtml(cur.chapter)}</span>
                   <button type="button" class="text-link-btn" data-eact="random">Đổi đề ngẫu nhiên</button>
                 </div>
@@ -1869,6 +2058,21 @@
         return;
       }
 
+      const clearMistakeBtn = event.target.closest("[data-clear-mistake]");
+      if (clearMistakeBtn) {
+        const raw = clearMistakeBtn.getAttribute("data-clear-mistake") || "";
+        const colonIdx = raw.indexOf(":");
+        if (colonIdx > 0) {
+          const kind = raw.slice(0, colonIdx);
+          const key = raw.slice(colonIdx + 1);
+          clearMistake(kind, key);
+          if (kind === "mcq" && quizFilter === "frequent") rebuildQuizList(false, false);
+          if (kind === "reading" && readingFilter === "mistakes") rebuildReadingList();
+          render();
+        }
+        return;
+      }
+
       const pmodeBtn = event.target.closest("[data-pmode]");
       if (pmodeBtn) {
         practiceMode = pmodeBtn.getAttribute("data-pmode") || "mcq";
@@ -1891,9 +2095,11 @@
         const prev = computeMasteryStats();
         const chosen = Number(qPickBtn.getAttribute("data-qpick"));
         const item = quizList[quizIndex];
-        quizProgress[item.key] = { selected: chosen, correct: chosen === item.correct };
+        const isCorrect = chosen === item.correct;
+        quizProgress[item.key] = { selected: chosen, correct: isCorrect };
         writeStorage(STORAGE_KEY_QUIZ, quizProgress);
-        if (chosen === item.correct) checkCelebrate(prev, computeMasteryStats(), {});
+        if (!isCorrect) recordMistake("mcq", item.key);
+        else checkCelebrate(prev, computeMasteryStats(), {});
         render();
         return;
       }
@@ -1908,6 +2114,15 @@
           quizFilter = "all";
           quizLimit10 = true;
           rebuildQuizList(true, true);
+        } else if (act === "drill-mistakes") {
+          // Clear current answer state on mistake questions so user can re-answer fresh while keeping mistake counts!
+          Object.keys(mistakeLog.mcq || {}).forEach((k) => {
+            if (getMistakeCount("mcq", k) > 0) delete quizProgress[k];
+          });
+          writeStorage(STORAGE_KEY_QUIZ, quizProgress);
+          quizFilter = "frequent";
+          quizLimit10 = false;
+          rebuildQuizList(false, false);
         } else if (act === "retry" && quizList[quizIndex]) {
           delete quizProgress[quizList[quizIndex].key];
           writeStorage(STORAGE_KEY_QUIZ, quizProgress);
@@ -1968,7 +2183,16 @@
           const ok = r.questions.filter((rq, qi) => cur.picks[qi] === rq.correct).length;
           if (ok === r.questions.length && r.questions.length > 0) {
             showToast(`Tuyệt vời! Đúng trọn ${ok}/${r.questions.length} câu!`, "Kỹ năng đọc hiểu Phần 2 của bạn đang cực kỳ chắc tay!");
+          } else {
+            recordMistake("reading", r.key, { lastScore: `${ok}/${r.questions.length}` });
           }
+        } else if (act === "drill-mistakes") {
+          Object.keys(mistakeLog.reading || {}).forEach((k) => {
+            if (getMistakeCount("reading", k) > 0) delete readingProgress[k];
+          });
+          writeStorage(STORAGE_KEY_READING, readingProgress);
+          readingFilter = "mistakes";
+          rebuildReadingList();
         } else if (act === "retry-one" && r) {
           delete readingProgress[r.key];
           writeStorage(STORAGE_KEY_READING, readingProgress);
@@ -2005,6 +2229,11 @@
           if (essayResult && essayResult.words > 0) {
             practiceDone[`essay:${essays[essayIndex].key}`] = true;
             writeStorage(STORAGE_KEY_PRACTICE_DONE, practiceDone);
+            if (essayResult.score < 2.0) {
+              recordMistake("essay", essays[essayIndex].key, { lastScore: essayResult.score });
+            } else {
+              clearMistake("essay", essays[essayIndex].key);
+            }
           }
         }
         render();
@@ -2056,12 +2285,14 @@
         quizProgress = {};
         readingProgress = {};
         practiceDone = {};
+        mistakeLog = { mcq: {}, reading: {}, essay: {} };
         writeStorage(STORAGE_KEY_SECTIONS, sectionMastery);
         writeStorage(STORAGE_KEY_CHECKLIST, checklistState);
         writeStorage(STORAGE_KEY_FLASHCARDS, knownCards);
         writeStorage(STORAGE_KEY_QUIZ, quizProgress);
         writeStorage(STORAGE_KEY_READING, readingProgress);
         writeStorage(STORAGE_KEY_PRACTICE_DONE, practiceDone);
+        writeStorage(STORAGE_KEY_MISTAKES, mistakeLog);
         rebuildQuizList(false, false);
         rebuildFlashcardDeck(false);
         render();
