@@ -1012,7 +1012,7 @@
         return;
       }
 
-      // 2B. READING PASSAGES PRACTICE (34 PASSAGES · PART 2 SGU)
+      // 2B. READING PASSAGES PRACTICE (34 PASSAGES · SELECT ALL THEN SUBMIT)
       if (practiceMode === "reading") {
         const filters = ["all", "Ch.1", "Ch.2", "Ch.3", "Ch.4", "Ch.5", "Ch.6"];
         const topBar = `
@@ -1026,7 +1026,7 @@
                 )
                 .join("")}
             </div>
-            <button type="button" class="text-link-btn" data-ract="reset">Làm lại bài đọc</button>
+            <button type="button" class="text-link-btn" data-ract="reset">Đặt lại tất cả</button>
           </div>
         `;
 
@@ -1038,6 +1038,20 @@
         const r = readingList[readingIndex];
         const letters = ["A", "B", "C", "D"];
 
+        // Per-passage state: { picks: { [qi]: oi }, submitted: boolean }
+        const rawState = readingProgress[r.key];
+        const pState =
+          rawState && typeof rawState === "object" && rawState.picks
+            ? rawState
+            : { picks: {}, submitted: false };
+        const picks = pState.picks || {};
+        const submitted = Boolean(pState.submitted);
+        const totalQs = r.questions.length;
+        const pickedCount = r.questions.filter((_, qi) => picks[qi] !== undefined).length;
+        const correctCount = submitted
+          ? r.questions.filter((rq, qi) => picks[qi] === rq.correct).length
+          : 0;
+
         el.mainContent.innerHTML = `
           ${topBar}
           <article class="quiz-card">
@@ -1045,17 +1059,40 @@
               <span class="fc-counter">Bài đọc <strong>${readingIndex + 1}</strong> / ${readingList.length}</span>
               <div class="fc-tags">
                 <span class="guide-chapter-badge">${escapeHtml(r.chapterFull)}</span>
-                <span class="auto-chip">${escapeHtml(r.source)}</span>
+                ${
+                  submitted
+                    ? `<span class="auto-chip ${correctCount === totalQs ? "auto-chip--ok" : "auto-chip--warn"}">Kết quả: ${correctCount}/${totalQs}</span>`
+                    : `<span class="auto-chip">Đã chọn ${pickedCount}/${totalQs} câu</span>`
+                }
               </div>
             </div>
 
             <blockquote class="practice-passage">${escapeHtml(r.passage)}</blockquote>
 
+            ${
+              submitted
+                ? `
+                <div class="reading-result-banner ${correctCount === totalQs ? "reading-result-banner--ok" : correctCount >= Math.ceil(totalQs / 2) ? "reading-result-banner--mid" : "reading-result-banner--err"}">
+                  <div>
+                    <strong>${
+                      correctCount === totalQs
+                        ? `✓ Xuất sắc! Bạn đúng trọn ${correctCount}/${totalQs} câu!`
+                        : `Kết quả bài đọc: Đúng ${correctCount}/${totalQs} câu`
+                    }</strong>
+                    <span>Xem đáp án đúng &amp; giải thích chi tiết từng câu bên dưới.</span>
+                  </div>
+                  <button type="button" class="tool-btn" data-ract="retry-one">Làm lại bài này</button>
+                </div>
+              `
+                : ""
+            }
+
             <div class="practice-reading-qs">
               ${r.questions
                 .map((rq, qi) => {
-                  const rKey = `${r.key}-${qi}`;
-                  const rec = readingProgress[rKey];
+                  const chosen = picks[qi];
+                  const hasPick = chosen !== undefined;
+                  const isCorrect = submitted && chosen === rq.correct;
                   return `
                     <div class="practice-rq">
                       <div class="practice-rq__head">
@@ -1065,12 +1102,14 @@
                         ${(rq.options || [])
                           .map((opt, oi) => {
                             let cls = "quiz-opt";
-                            if (rec) {
+                            if (!submitted) {
+                              if (chosen === oi) cls += " quiz-opt--selected";
+                            } else {
                               if (oi === rq.correct) cls += " quiz-opt--correct";
-                              else if (oi === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
+                              else if (oi === chosen && !isCorrect) cls += " quiz-opt--wrong";
                             }
                             return `
-                              <button type="button" class="${cls}" data-rpick="${qi}:${oi}" ${rec ? "disabled" : ""}>
+                              <button type="button" class="${cls}" data-rpick="${qi}:${oi}" ${submitted ? "disabled" : ""}>
                                 <span class="quiz-opt__letter">${letters[oi]}</span>
                                 <span class="quiz-opt__text">${escapeHtml(opt)}</span>
                               </button>
@@ -1079,9 +1118,15 @@
                           .join("")}
                       </div>
                       ${
-                        rec
-                          ? `<div class="quiz-feedback ${rec.correct ? "quiz-feedback--ok" : "quiz-feedback--err"}">
-                              <strong>${rec.correct ? "✓ Chính xác!" : `✗ Đáp án đúng: ${letters[rq.correct]}`}</strong>
+                        submitted
+                          ? `<div class="quiz-feedback ${isCorrect ? "quiz-feedback--ok" : "quiz-feedback--err"}">
+                              <strong>${
+                                isCorrect
+                                  ? "✓ Chính xác!"
+                                  : hasPick
+                                    ? `✗ Chưa đúng — Đáp án đúng: ${letters[rq.correct]}`
+                                    : `✗ Chưa chọn — Đáp án đúng: ${letters[rq.correct]}`
+                              }</strong>
                               ${rq.explanation ? `<p class="quiz-feedback__exp">${escapeHtml(rq.explanation)}</p>` : ""}
                             </div>`
                           : ""
@@ -1092,9 +1137,18 @@
                 .join("")}
             </div>
 
-            <div class="fc-controls">
+            <div class="reading-submit-bar">
               <button type="button" class="tool-btn" data-ract="prev">← Bài trước</button>
-              <button type="button" class="primary-btn" data-ract="next">Bài đọc tiếp theo →</button>
+              <div class="guide-expand-controls">
+                ${
+                  !submitted
+                    ? `<button type="button" class="primary-btn" data-ract="submit" ${pickedCount === 0 ? "disabled" : ""}>
+                        Nộp bài đọc (${pickedCount}/${totalQs})
+                      </button>`
+                    : `<button type="button" class="tool-btn" data-ract="retry-one">Làm lại bài này</button>
+                       <button type="button" class="primary-btn" data-ract="next">Bài đọc tiếp theo →</button>`
+                }
+              </div>
             </div>
           </article>
         `;
@@ -1580,9 +1634,13 @@
         const qi = Number(qiStr);
         const oi = Number(oiStr);
         const r = readingList[readingIndex];
-        const rq = r.questions[qi];
-        if (rq) {
-          readingProgress[`${r.key}-${qi}`] = { selected: oi, correct: oi === rq.correct };
+        const prev =
+          readingProgress[r.key] && readingProgress[r.key].picks
+            ? readingProgress[r.key]
+            : { picks: {}, submitted: false };
+        if (!prev.submitted && r.questions[qi]) {
+          prev.picks[qi] = oi;
+          readingProgress[r.key] = prev;
           writeStorage(STORAGE_KEY_READING, readingProgress);
           render();
         }
@@ -1592,9 +1650,27 @@
       const rActBtn = event.target.closest("[data-ract]");
       if (rActBtn) {
         const act = rActBtn.getAttribute("data-ract");
-        if (act === "prev" && readingList.length) readingIndex = (readingIndex - 1 + readingList.length) % readingList.length;
-        else if (act === "next" && readingList.length) readingIndex = (readingIndex + 1) % readingList.length;
-        else if (act === "reset") {
+        const r = readingList[readingIndex];
+        if (act === "prev" && readingList.length) {
+          readingIndex = (readingIndex - 1 + readingList.length) % readingList.length;
+        } else if (act === "next" && readingList.length) {
+          readingIndex = (readingIndex + 1) % readingList.length;
+        } else if (act === "submit" && r) {
+          const cur =
+            readingProgress[r.key] && readingProgress[r.key].picks
+              ? readingProgress[r.key]
+              : { picks: {}, submitted: false };
+          cur.submitted = true;
+          readingProgress[r.key] = cur;
+          writeStorage(STORAGE_KEY_READING, readingProgress);
+          const ok = r.questions.filter((rq, qi) => cur.picks[qi] === rq.correct).length;
+          if (ok === r.questions.length && r.questions.length > 0) {
+            showToast(`Tuyệt vời! Đúng trọn ${ok}/${r.questions.length} câu!`, "Kỹ năng đọc hiểu Phần 2 của bạn đang cực kỳ chắc tay!");
+          }
+        } else if (act === "retry-one" && r) {
+          delete readingProgress[r.key];
+          writeStorage(STORAGE_KEY_READING, readingProgress);
+        } else if (act === "reset") {
           readingProgress = {};
           writeStorage(STORAGE_KEY_READING, readingProgress);
         }
