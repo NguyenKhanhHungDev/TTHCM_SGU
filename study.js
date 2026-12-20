@@ -56,9 +56,13 @@
   let fcFlipped = false;
 
   let toastTimer = null;
+  let latestRailTitle = "";
+  let latestRailInnerHtml = "";
 
   const el = {
     searchInput: document.getElementById("study-page-search"),
+    searchWrap: document.getElementById("study-search-wrap"),
+    mobileSearchToggle: document.getElementById("mobile-search-toggle"),
     mainContent: document.getElementById("study-main-content"),
     topPct: document.getElementById("top-mastery-pct"),
     topRank: document.getElementById("top-mastery-rank"),
@@ -67,6 +71,9 @@
     cheerToastMsg: document.getElementById("cheer-toast-msg"),
     cheerToastClose: document.getElementById("cheer-toast-close"),
     mobileDock: document.getElementById("mobile-study-dock"),
+    mobileDrawer: document.getElementById("mobile-rail-drawer"),
+    mobileDrawerTitle: document.getElementById("mobile-drawer-title"),
+    mobileDrawerBody: document.getElementById("mobile-drawer-body"),
   };
 
   // =========================================================================
@@ -851,7 +858,7 @@
                     ${row
                       .map(
                         (cell, ci) =>
-                          `<td class="${ci === 0 ? "guide-data-table__lead" : ""}">${formatInlineRich(cell).replace(/\n/g, "<br />")}</td>`
+                          `<td class="${ci === 0 ? "guide-data-table__lead" : ""}" data-label="${escapeHtml((tbl.headers && tbl.headers[ci]) || "")}">${formatInlineRich(cell).replace(/\n/g, "<br />")}</td>`
                       )
                       .join("")}
                   </tr>
@@ -880,8 +887,7 @@
     redrillBtn,
   }) {
     const topMistakes = Array.isArray(mistakes) ? mistakes.slice(0, 6) : [];
-    return `
-      <aside class="practice-rail" id="practice-rail-anchor" aria-label="${escapeHtml(title)}">
+    const innerHtml = `
         <div class="practice-rail__head">
           <strong class="practice-rail__title">${escapeHtml(title)}</strong>
           <span class="practice-rail__count">${doneCount}/${totalCount} đã làm</span>
@@ -959,8 +965,32 @@
           `
             : ""
         }
+    `;
+    latestRailTitle = title;
+    latestRailInnerHtml = innerHtml;
+    if (el.mobileDrawer && !el.mobileDrawer.hidden && el.mobileDrawerBody) {
+      if (el.mobileDrawerTitle) el.mobileDrawerTitle.textContent = title;
+      el.mobileDrawerBody.innerHTML = innerHtml;
+    }
+    return `
+      <aside class="practice-rail" id="practice-rail-anchor" aria-label="${escapeHtml(title)}">
+        ${innerHtml}
       </aside>
     `;
+  }
+
+  function openMobileDrawer() {
+    if (!el.mobileDrawer || !latestRailInnerHtml) return;
+    if (el.mobileDrawerTitle) el.mobileDrawerTitle.textContent = latestRailTitle || "Mục lục";
+    if (el.mobileDrawerBody) el.mobileDrawerBody.innerHTML = latestRailInnerHtml;
+    el.mobileDrawer.hidden = false;
+    if (document.body && document.body.classList) document.body.classList.add("drawer-open");
+  }
+
+  function closeMobileDrawer() {
+    if (!el.mobileDrawer) return;
+    el.mobileDrawer.hidden = true;
+    if (document.body && document.body.classList) document.body.classList.remove("drawer-open");
   }
 
   function updateHeaderMastery() {
@@ -2153,14 +2183,31 @@
     });
 
     document.addEventListener("click", (event) => {
+      const closeDrawer = event.target.closest("[data-close-drawer]");
+      if (closeDrawer) {
+        closeMobileDrawer();
+        return;
+      }
+
       const tabBtn = event.target.closest("[data-study-tab]");
       if (tabBtn) {
         activeTab = tabBtn.getAttribute("data-study-tab") || "chapters";
+        closeMobileDrawer();
         window.history.replaceState(null, "", `#${activeTab}`);
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     });
+
+    if (el.mobileSearchToggle && el.searchWrap) {
+      el.mobileSearchToggle.addEventListener("click", () => {
+        const isOpen = el.searchWrap.classList.toggle("study-solo__search--open");
+        el.mobileSearchToggle.setAttribute("aria-expanded", String(isOpen));
+        if (isOpen && el.searchInput && typeof el.searchInput.focus === "function") {
+          el.searchInput.focus();
+        }
+      });
+    }
 
     if (el.cheerToastClose) {
       el.cheerToastClose.addEventListener("click", () => {
@@ -2190,9 +2237,14 @@
     const handleActionClick = (event) => {
       const scrollRailBtn = event.target.closest("[data-scroll-rail]");
       if (scrollRailBtn) {
-        const rail = document.getElementById("practice-rail-anchor");
-        if (rail && typeof rail.scrollIntoView === "function") {
-          rail.scrollIntoView({ behavior: "smooth", block: "start" });
+        const isMobile = typeof window.innerWidth === "number" ? window.innerWidth <= 860 : true;
+        if (isMobile && el.mobileDrawer && latestRailInnerHtml) {
+          openMobileDrawer();
+        } else {
+          const rail = document.getElementById("practice-rail-anchor");
+          if (rail && typeof rail.scrollIntoView === "function") {
+            rail.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
         }
         return;
       }
@@ -2309,6 +2361,7 @@
             fcIndex = idx;
             fcFlipped = false;
           }
+          closeMobileDrawer();
           render();
           scrollPracticeCardIntoView();
         }
@@ -2587,6 +2640,46 @@
     if (el.mobileDock) {
       el.mobileDock.addEventListener("click", handleActionClick);
     }
+    if (el.mobileDrawer) {
+      el.mobileDrawer.addEventListener("click", (event) => {
+        if (event.target.closest("[data-qact='drill-mistakes']") || event.target.closest("[data-ract='drill-mistakes']")) {
+          closeMobileDrawer();
+        }
+        handleActionClick(event);
+      });
+    }
+
+    // Touch swipe left/right on Flashcards for effortless phone drilling
+    let touchStartX = 0;
+    let touchStartY = 0;
+    el.mainContent.addEventListener(
+      "touchstart",
+      (event) => {
+        if (activeTab !== "practice" || practiceMode !== "cards") return;
+        const t = event.touches && event.touches[0];
+        if (!t) return;
+        touchStartX = t.clientX;
+        touchStartY = t.clientY;
+      },
+      { passive: true }
+    );
+    el.mainContent.addEventListener(
+      "touchend",
+      (event) => {
+        if (activeTab !== "practice" || practiceMode !== "cards" || fcDeck.length === 0) return;
+        const t = event.changedTouches && event.changedTouches[0];
+        if (!t) return;
+        const dx = t.clientX - touchStartX;
+        const dy = t.clientY - touchStartY;
+        if (Math.abs(dx) >= 56 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) fcIndex = (fcIndex + 1) % fcDeck.length;
+          else fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
+          fcFlipped = false;
+          render();
+        }
+      },
+      { passive: true }
+    );
 
     el.mainContent.addEventListener("change", (event) => {
       const secCb = event.target.closest("[data-sec-mastery]");
@@ -2618,8 +2711,12 @@
       }
     });
 
-    // Keyboard shortcuts for Flashcards
+    // Keyboard shortcuts for Flashcards & Drawer Escape
     document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && el.mobileDrawer && !el.mobileDrawer.hidden) {
+        closeMobileDrawer();
+        return;
+      }
       if (activeTab !== "practice" || practiceMode !== "cards" || fcDeck.length === 0) return;
       if (document.activeElement === el.searchInput) return;
       if (event.code === "Space") {

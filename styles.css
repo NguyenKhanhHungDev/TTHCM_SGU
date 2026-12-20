@@ -6467,6 +6467,108 @@ details[open] > summary .acc-chevron {
   }
 }
 
+/* Right actions wrapper + mobile icon button + slide-up index drawer */
+.site-nav__right-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mobile-icon-btn {
+  display: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.mobile-icon-btn[aria-expanded="true"] {
+  border-color: var(--color-accent);
+  background-color: var(--color-pen-blue-soft);
+  color: var(--color-accent);
+}
+
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.mobile-drawer__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.48);
+}
+
+.mobile-drawer__sheet {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 560px;
+  max-height: 78vh;
+  background-color: var(--color-sheet);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  animation: sheetSlideUp 180ms ease-out;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(28px);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.mobile-drawer__handle {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: var(--color-border);
+  margin: 10px auto 4px;
+  flex-shrink: 0;
+}
+
+.mobile-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 16px 10px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.96rem;
+  color: var(--color-ink);
+}
+
+.mobile-drawer__body {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 14px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+body.drawer-open {
+  overflow: hidden;
+}
+
 /* Pinned inline controls above explanation + mobile bottom thumb dock */
 .fc-controls--pinned {
   margin-top: 2px;
@@ -6582,14 +6684,20 @@ details[open] > summary .acc-chevron {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .practice-rail {
-    position: static;
+  /* Inline rail is moved into slide-up drawer on mobile/tablet so pages stay short & focused */
+  .practice-layout > .practice-rail {
+    display: none;
   }
 
-  .practice-rail__grid {
-    grid-template-columns: repeat(7, minmax(0, 1fr));
-    max-height: 240px;
-    padding: 7px 6px 5px;
+  .mobile-drawer .practice-rail__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    max-height: 44vh;
+    padding: 6px 5px 4px;
+  }
+
+  .mobile-drawer .pnav-num {
+    height: 40px;
+    font-size: 0.86rem;
   }
 
   .portal-grid {
@@ -6672,38 +6780,52 @@ details[open] > summary .acc-chevron {
     font-size: 16px;
   }
 
+  /* Compact SINGLE-ROW app-style header on phones */
+  .mobile-icon-btn {
+    display: inline-flex;
+  }
+
   .site-nav__inner {
-    flex-wrap: wrap;
-    padding: 8px var(--space-3);
+    flex-wrap: nowrap;
+    padding: 7px 12px;
     gap: 8px;
+    min-height: 48px;
   }
 
   .site-nav__brand {
-    order: 1;
+    flex-shrink: 0;
   }
 
-  .top-mastery-pill {
-    order: 2;
-    margin-left: auto;
+  .site-nav__badge {
+    padding: 3px 7px;
+    font-size: 0.68rem;
   }
 
   .site-nav__tabs {
-    order: 3;
-    flex: 1 1 100%;
-    width: 100%;
-  }
-
-  .site-nav__tools {
-    order: 4;
-    flex: 1 1 100%;
-    width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 3px;
+    gap: 2px;
   }
 
   .site-nav__tab {
     flex: 1 1 50%;
-    padding: 8px 10px;
-    font-size: 0.84rem;
+    padding: 5px 6px;
+    font-size: 0.76rem;
     text-align: center;
+  }
+
+  .site-nav__right-actions {
+    gap: 6px;
+  }
+
+  .top-mastery-pill {
+    padding: 4px 8px;
+    font-size: 0.76rem;
+  }
+
+  .site-nav__tools {
+    display: none;
   }
 
   .portal-card {
@@ -6771,19 +6893,6 @@ details[open] > summary .acc-chevron {
 
   .study-canvas {
     padding: var(--space-4);
-  }
-
-  .subview-switch {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
-  }
-
-  .subview-switch__btn {
-    width: 100%;
-    padding: 9px 8px;
-    font-size: 0.82rem;
-    text-align: center;
   }
 
   .practice-rail__grid {
@@ -6900,31 +7009,76 @@ details[open] > summary .acc-chevron {
     font-size: 0.88rem;
   }
 
+  /* Full-width edge-to-edge crisp white surface on phones (zero nested box waste!) */
+  body.study-page {
+    background-color: var(--color-sheet);
+  }
+
   .study-solo {
-    padding: var(--space-3) var(--space-2) 48px;
+    padding: 0 0 24px;
+    gap: 0;
+  }
+
+  .study-solo__bar {
+    padding: 8px 12px 6px;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    gap: 8px;
   }
 
   .study-solo__canvas {
-    padding: var(--space-3);
-    border-radius: var(--radius-md);
+    padding: 12px 14px 20px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background-color: var(--color-sheet);
   }
 
   .study-main-tabs {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     width: 100%;
+    padding: 3px;
   }
 
   .study-main-tab {
-    padding: 8px 6px;
+    padding: 7px 5px;
     font-size: 0.78rem;
     text-align: center;
     line-height: 1.25;
   }
 
   .study-solo__search {
+    display: none;
     max-width: none;
     flex: 1 1 100%;
+  }
+
+  .study-solo__search.study-solo__search--open {
+    display: block;
+  }
+
+  /* Single-row swipeable practice mode switch (replaces bulky 2x2 grid) */
+  .subview-switch {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    width: 100%;
+    gap: 4px;
+    margin-bottom: 10px;
+  }
+
+  .subview-switch::-webkit-scrollbar {
+    display: none;
+  }
+
+  .subview-switch__btn {
+    flex: 0 0 auto;
+    padding: 7px 12px;
+    font-size: 0.8rem;
+    white-space: nowrap;
   }
 
   .top-mastery-pill span:last-child {
@@ -6935,16 +7089,35 @@ details[open] > summary .acc-chevron {
     align-items: flex-start;
   }
 
+  /* Flat airy mobile quiz card (no outer card frame stealing side width) */
   .quiz-card {
-    padding: var(--space-4) var(--space-3);
+    padding: 12px 0 8px;
+    border: 0;
+    border-top: 0;
+    border-radius: 0;
+    background-color: transparent;
+    gap: 14px;
   }
 
   .quiz-opt {
-    padding: 11px 12px;
-    font-size: 0.94rem;
+    padding: 12px 13px;
+    font-size: 0.96rem;
+    line-height: 1.5;
   }
 
-  .practice-mini-bar,
+  .practice-mini-bar {
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    gap: 6px;
+    font-size: 0.82rem;
+  }
+
+  .practice-mini-bar .guide-expand-controls {
+    width: 100%;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
   .reading-submit-bar,
   .chapter-complete-bar,
   .practice-essay-bar {
@@ -6952,7 +7125,6 @@ details[open] > summary .acc-chevron {
     align-items: stretch;
   }
 
-  .practice-mini-bar .guide-expand-controls,
   .reading-submit-bar .guide-expand-controls,
   .chapter-complete-bar .guide-expand-controls,
   .practice-essay-bar .guide-expand-controls {
@@ -7050,6 +7222,75 @@ details[open] > summary .acc-chevron {
 
   .kw-card__arrow {
     display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  /* Convert wide chapter tables into clean vertical reading cards on phones (ZERO horizontal scroll!) */
+  .study-chapter-clean .trap-table-wrap {
+    border: 0;
+    background: transparent;
+    overflow: visible;
+  }
+
+  .study-chapter-clean .trap-table,
+  .study-chapter-clean .trap-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .study-chapter-clean .trap-table thead {
+    display: none;
+  }
+
+  .study-chapter-clean .trap-table tr {
+    display: block;
+    margin-bottom: 10px;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+  }
+
+  .study-chapter-clean .trap-table tr:last-child {
+    margin-bottom: 0;
+  }
+
+  .study-chapter-clean .trap-table td {
+    display: block;
+    padding: 4px 0;
+    border: 0;
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  .study-chapter-clean .trap-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--color-ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-bottom: 1px;
+  }
+
+  .study-chapter-clean .trap-table td.guide-data-table__lead {
+    padding-top: 0;
+    padding-bottom: 6px;
+    margin-bottom: 6px;
+    border-bottom: 1px dashed var(--color-border);
+    color: var(--color-accent);
+    font-weight: 700;
+  }
+
+  .study-chapter-clean .trap-table td.guide-data-table__lead::before {
+    display: none;
+  }
+
+  .reader--large .trap-table td {
+    font-size: 1.06rem;
+    line-height: 1.72;
   }
 }
 
@@ -7189,6 +7430,8 @@ details[open] > summary .acc-chevron {
   .cheer-toast,
   .mobile-study-dock,
   .mobile-jump-rail-btn,
+  .mobile-drawer,
+  .mobile-icon-btn,
   .highlighter-notice,
   .essay-topic-picker,
   .essay-meter,

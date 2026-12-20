@@ -10,7 +10,7 @@
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=20261220b" />
+  <link rel="stylesheet" href="./styles.css?v=20261220c" />
 </head>
 <body class="study-page">
   <!-- SINGLE CLEAN STICKY HEADER -->
@@ -29,11 +29,19 @@
         </a>
       </nav>
 
-      <button type="button" id="top-mastery-pill" class="top-mastery-pill" data-study-tab="progress" title="Xem tiến độ nắm vững & cổ vũ học tập">
-        <span class="top-mastery-pill__dot" aria-hidden="true"></span>
-        <strong id="top-mastery-pct">0%</strong>
-        <span id="top-mastery-rank">Sẵn sàng</span>
-      </button>
+      <div class="site-nav__right-actions">
+        <button type="button" id="mobile-search-toggle" class="mobile-icon-btn" aria-label="Tìm kiếm" aria-expanded="false" aria-controls="study-search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+            <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button type="button" id="top-mastery-pill" class="top-mastery-pill" data-study-tab="progress" title="Xem tiến độ nắm vững & cổ vũ học tập">
+          <span class="top-mastery-pill__dot" aria-hidden="true"></span>
+          <strong id="top-mastery-pct">0%</strong>
+          <span id="top-mastery-rank">Sẵn sàng</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -52,13 +60,13 @@
         </button>
       </nav>
 
-      <label class="study-solo__search" for="study-page-search">
+      <label class="study-solo__search" id="study-search-wrap" for="study-page-search">
         <span class="sr-only">Tìm nhanh</span>
         <input
           type="search"
           id="study-page-search"
           class="guide-search-input"
-          placeholder="Tìm nhanh..."
+          placeholder="Tìm nhanh câu hỏi, khái niệm, mốc năm..."
           autocomplete="off"
         />
       </label>
@@ -69,6 +77,19 @@
 
   <!-- Mobile Fixed Bottom Action Dock (shown only on phone/tablet <= 860px) -->
   <nav id="mobile-study-dock" class="mobile-study-dock" aria-label="Điều khiển nhanh trên điện thoại" hidden></nav>
+
+  <!-- Mobile Slide-up Sheet for Question Index & Frequent Mistakes -->
+  <div id="mobile-rail-drawer" class="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Mục lục câu hỏi và danh sách hay sai">
+    <div class="mobile-drawer__backdrop" data-close-drawer="1"></div>
+    <div class="mobile-drawer__sheet">
+      <div class="mobile-drawer__handle" aria-hidden="true"></div>
+      <div class="mobile-drawer__head">
+        <strong id="mobile-drawer-title">Mục lục</strong>
+        <button type="button" class="icon-close-btn" data-close-drawer="1" aria-label="Đóng mục lục">×</button>
+      </div>
+      <div class="mobile-drawer__body" id="mobile-drawer-body"></div>
+    </div>
+  </div>
 
   <!-- Milestone Celebration Toast -->
   <div class="cheer-toast" id="study-cheer-toast" role="status" aria-live="polite" hidden>
@@ -82,6 +103,6 @@
   <script src="./exam-data.js?v=20261217b"></script>
   <script src="./essay-grader-rules.js?v=20261217b"></script>
   <script src="./study-guide-data.js?v=20261219h"></script>
-  <script src="./study.js?v=20261220b"></script>
+  <script src="./study.js?v=20261220c"></script>
 </body>
 </html>
