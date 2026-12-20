@@ -66,6 +66,7 @@
     cheerToastTitle: document.getElementById("cheer-toast-title"),
     cheerToastMsg: document.getElementById("cheer-toast-msg"),
     cheerToastClose: document.getElementById("cheer-toast-close"),
+    mobileDock: document.getElementById("mobile-study-dock"),
   };
 
   // =========================================================================
@@ -880,7 +881,7 @@
   }) {
     const topMistakes = Array.isArray(mistakes) ? mistakes.slice(0, 6) : [];
     return `
-      <aside class="practice-rail" aria-label="${escapeHtml(title)}">
+      <aside class="practice-rail" id="practice-rail-anchor" aria-label="${escapeHtml(title)}">
         <div class="practice-rail__head">
           <strong class="practice-rail__title">${escapeHtml(title)}</strong>
           <span class="practice-rail__count">${doneCount}/${totalCount} đã làm</span>
@@ -968,10 +969,153 @@
     if (el.topRank) el.topRank.textContent = stats.tier.name;
   }
 
+  function scrollActiveFilterPill() {
+    if (!el.mainContent || typeof el.mainContent.querySelectorAll !== "function") return;
+    el.mainContent.querySelectorAll(".guide-chapter-pills .guide-pill--active").forEach((pill) => {
+      if (pill && typeof pill.scrollIntoView === "function") {
+        try {
+          pill.scrollIntoView({ behavior: "auto", inline: "nearest", block: "nearest" });
+        } catch {
+          // ignore older engines
+        }
+      }
+    });
+  }
+
+  function scrollPracticeCardIntoView() {
+    if (!el.mainContent || typeof el.mainContent.querySelector !== "function") return;
+    const card = el.mainContent.querySelector(".practice-layout > .quiz-card, .practice-layout > .fc-stage");
+    if (!card || typeof card.getBoundingClientRect !== "function") return;
+    const rect = card.getBoundingClientRect();
+    if (rect.top < 12 || rect.top > window.innerHeight * 0.6) {
+      if (typeof card.scrollIntoView === "function") {
+        card.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  }
+
+  function updateMobileDock() {
+    const dock = el.mobileDock;
+    if (!dock) return;
+    const setVisible = (visible, html) => {
+      dock.hidden = !visible;
+      if (visible) dock.innerHTML = html;
+      if (document.body && document.body.classList) {
+        document.body.classList.toggle("has-mobile-dock", visible);
+      }
+    };
+
+    if (activeTab === "chapters") {
+      const idx = GUIDE.chapters.findIndex((c) => c.id === chapterFilter);
+      const prevCh = idx > 0 ? GUIDE.chapters[idx - 1] : null;
+      const nextCh = idx >= 0 && idx < GUIDE.chapters.length - 1 ? GUIDE.chapters[idx + 1] : null;
+      setVisible(
+        true,
+        `
+        <button type="button" class="mdock-btn" ${prevCh ? `data-ch="${prevCh.id}"` : "disabled"}>
+          ← ${prevCh ? escapeHtml(prevCh.tag.replace("Chương ", "Ch.")) : "Đầu"}
+        </button>
+        <button type="button" class="mdock-btn mdock-btn--mid ${recallMode ? "mdock-btn--active" : ""}" data-toggle-recall="1" aria-pressed="${recallMode}">
+          ${recallMode ? "Hiện từ khóa" : "Che từ khóa"}
+        </button>
+        <button type="button" class="mdock-btn mdock-btn--primary" ${nextCh ? `data-ch="${nextCh.id}"` : "disabled"}>
+          ${nextCh ? `${escapeHtml(nextCh.tag.replace("Chương ", "Ch."))} →` : "Hết"}
+        </button>
+      `
+      );
+      return;
+    }
+
+    if (activeTab === "practice") {
+      if (practiceMode === "mcq" && quizList.length > 0) {
+        const cur = quizList[quizIndex];
+        const curMarked = Boolean(cur && practiceDone[`mcq:${cur.key}`]);
+        setVisible(
+          true,
+          `
+          <button type="button" class="mdock-btn" data-qact="prev" aria-label="Câu trước">←</button>
+          <button type="button" class="mdock-btn mdock-btn--mid" data-scroll-rail="1">
+            Câu <strong>${quizIndex + 1}/${quizList.length}</strong>${curMarked ? " ✓" : ""}
+          </button>
+          <button type="button" class="mdock-btn mdock-btn--primary" data-qact="next">Tiếp →</button>
+        `
+        );
+        return;
+      }
+
+      if (practiceMode === "reading" && readingList.length > 0) {
+        const r = readingList[readingIndex];
+        const st = r && readingProgress[r.key];
+        const submitted = Boolean(st && st.submitted);
+        const picks = (st && st.picks) || {};
+        const pickedCount = r ? r.questions.filter((_, qi) => picks[qi] !== undefined).length : 0;
+        const totalQs = r ? r.questions.length : 0;
+        setVisible(
+          true,
+          `
+          <button type="button" class="mdock-btn" data-ract="prev" aria-label="Bài trước">←</button>
+          <button type="button" class="mdock-btn mdock-btn--mid" data-scroll-rail="1">
+            Bài <strong>${readingIndex + 1}/${readingList.length}</strong>
+          </button>
+          ${
+            !submitted
+              ? `<button type="button" class="mdock-btn mdock-btn--primary" data-ract="submit" ${pickedCount === 0 ? "disabled" : ""}>Nộp (${pickedCount}/${totalQs})</button>`
+              : `<button type="button" class="mdock-btn mdock-btn--primary" data-ract="next">Bài tiếp →</button>`
+          }
+        `
+        );
+        return;
+      }
+
+      if (practiceMode === "essay" && essayList.length > 0) {
+        const canGrade = !essayResult && countWords(essayDraft) > 0;
+        setVisible(
+          true,
+          `
+          <button type="button" class="mdock-btn" data-eact="prev" aria-label="Đề trước">←</button>
+          <button type="button" class="mdock-btn mdock-btn--mid" data-scroll-rail="1">
+            Đề <strong>${essayIndex + 1}/${essayList.length}</strong>
+          </button>
+          ${
+            canGrade
+              ? `<button type="button" class="mdock-btn mdock-btn--primary" data-eact="grade">Chấm thử</button>`
+              : `<button type="button" class="mdock-btn mdock-btn--primary" data-eact="next">Đề tiếp →</button>`
+          }
+        `
+        );
+        return;
+      }
+
+      if (practiceMode === "cards" && fcDeck.length > 0) {
+        const card = fcDeck[fcIndex];
+        const isKnown = Boolean(card && knownCards[card.id]);
+        setVisible(
+          true,
+          `
+          <button type="button" class="mdock-btn" data-fcact="prev" aria-label="Thẻ trước">←</button>
+          <button type="button" class="mdock-btn mdock-btn--mid ${isKnown ? "mdock-btn--ok" : ""}" data-fcact="known">
+            ${isKnown ? "✓ Đã thuộc" : "Đã thuộc"}
+          </button>
+          <button type="button" class="mdock-btn mdock-btn--primary" data-fcact="next">Tiếp →</button>
+        `
+        );
+        return;
+      }
+    }
+
+    setVisible(false, "");
+  }
+
   // =========================================================================
   // MAIN RENDER (3 CLEAN TABS)
   // =========================================================================
   function render() {
+    renderBody();
+    updateMobileDock();
+    scrollActiveFilterPill();
+  }
+
+  function renderBody() {
     updateHeaderMastery();
 
     document.querySelectorAll(".study-main-tab").forEach((btn) => {
@@ -1301,11 +1445,12 @@
                 <div class="fc-tags">
                   ${
                     curWrongCount > 0
-                      ? `<span class="mistake-chip">Hay sai · ${curWrongCount} lần <button type="button" class="mistake-chip__x" data-clear-mistake="mcq:${escapeHtml(item.key)}" title="Bỏ đánh dấu hay sai">×</button></span>`
+                      ? `<span class="mistake-chip">Hay sai · ${curWrongCount}× <button type="button" class="mistake-chip__x" data-clear-mistake="mcq:${escapeHtml(item.key)}" title="Bỏ đánh dấu hay sai">×</button></span>`
                       : ""
                   }
                   <span class="guide-chapter-badge">${escapeHtml(item.chapterFull)}</span>
-                  <span class="auto-chip">${escapeHtml(item.source)}</span>
+                  <span class="auto-chip quiz-source-chip">${escapeHtml(item.source)}</span>
+                  <button type="button" class="mobile-jump-rail-btn" data-scroll-rail="1">Mục lục ↓</button>
                 </div>
               </div>
 
@@ -1327,6 +1472,14 @@
                     `;
                   })
                   .join("")}
+              </div>
+
+              <div class="fc-controls fc-controls--pinned">
+                <button type="button" class="tool-btn" data-qact="prev">← Câu trước</button>
+                <button type="button" class="tool-btn fc-mark-inline ${curMarked ? "fc-known-btn--active" : ""}" data-mark-done="${escapeHtml(curMarkKey)}">
+                  ${curMarked ? "✓ Đã làm" : "Đánh dấu"}
+                </button>
+                <button type="button" class="primary-btn" data-qact="next">Câu tiếp theo →</button>
               </div>
 
               ${
@@ -1355,11 +1508,6 @@
                 `
                   : ""
               }
-
-              <div class="fc-controls">
-                <button type="button" class="tool-btn" data-qact="prev">← Câu trước</button>
-                <button type="button" class="primary-btn" data-qact="next">Câu tiếp theo →</button>
-              </div>
             </article>
             ${mcqRailHtml}
           </div>
@@ -2035,10 +2183,20 @@
         essayDraft = event.target.value;
         const counter = document.getElementById("practice-word-counter");
         if (counter) counter.innerHTML = `<strong>${countWords(essayDraft)}</strong> / 250 từ`;
+        if (activeTab === "practice" && practiceMode === "essay") updateMobileDock();
       }
     });
 
-    el.mainContent.addEventListener("click", (event) => {
+    const handleActionClick = (event) => {
+      const scrollRailBtn = event.target.closest("[data-scroll-rail]");
+      if (scrollRailBtn) {
+        const rail = document.getElementById("practice-rail-anchor");
+        if (rail && typeof rail.scrollIntoView === "function") {
+          rail.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        return;
+      }
+
       const chBtn = event.target.closest("[data-ch]");
       if (chBtn) {
         chapterFilter = chBtn.getAttribute("data-ch") || "ch1";
@@ -2152,6 +2310,7 @@
             fcFlipped = false;
           }
           render();
+          scrollPracticeCardIntoView();
         }
         return;
       }
@@ -2218,6 +2377,7 @@
       const qActBtn = event.target.closest("[data-qact]");
       if (qActBtn) {
         const act = qActBtn.getAttribute("data-qact");
+        const moved = act === "prev" || act === "next" || act === "shuffle" || act === "drill10" || act === "drill-mistakes";
         if (act === "prev" && quizList.length) quizIndex = (quizIndex - 1 + quizList.length) % quizList.length;
         else if (act === "next" && quizList.length) quizIndex = (quizIndex + 1) % quizList.length;
         else if (act === "shuffle") rebuildQuizList(true, quizLimit10);
@@ -2244,6 +2404,7 @@
           rebuildQuizList(false, false);
         }
         render();
+        if (moved) scrollPracticeCardIntoView();
         return;
       }
 
@@ -2312,6 +2473,7 @@
           writeStorage(STORAGE_KEY_READING, readingProgress);
         }
         render();
+        if (act === "prev" || act === "next" || act === "drill-mistakes") scrollPracticeCardIntoView();
         return;
       }
 
@@ -2356,6 +2518,7 @@
           }
         }
         render();
+        if (act === "prev" || act === "next" || act === "random") scrollPracticeCardIntoView();
         return;
       }
 
@@ -2418,7 +2581,12 @@
         rebuildFlashcardDeck(false);
         render();
       }
-    });
+    };
+
+    el.mainContent.addEventListener("click", handleActionClick);
+    if (el.mobileDock) {
+      el.mobileDock.addEventListener("click", handleActionClick);
+    }
 
     el.mainContent.addEventListener("change", (event) => {
       const secCb = event.target.closest("[data-sec-mastery]");

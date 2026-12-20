@@ -6467,7 +6467,117 @@ details[open] > summary .acc-chevron {
   }
 }
 
+/* Pinned inline controls above explanation + mobile bottom thumb dock */
+.fc-controls--pinned {
+  margin-top: 2px;
+  padding: 10px 0 4px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.fc-controls--pinned .fc-mark-inline {
+  justify-self: center;
+}
+
+.mobile-jump-rail-btn {
+  display: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-sheet);
+  color: var(--color-accent);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mobile-study-dock {
+  display: none;
+}
+
 @media (max-width: 860px) {
+  .mobile-study-dock {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1.15fr);
+    gap: 8px;
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom, 0px));
+    background-color: var(--color-sheet);
+    border-top: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sheet);
+  }
+
+  body.study-page.has-mobile-dock {
+    padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+  }
+
+  body.study-page.has-mobile-dock .cheer-toast {
+    bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .mdock-btn {
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .mdock-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  .mdock-btn--mid {
+    background-color: var(--color-sheet);
+    color: var(--color-ink-soft);
+    font-weight: 600;
+  }
+
+  .mdock-btn--mid strong {
+    font-family: var(--font-mono);
+    color: var(--color-ink);
+  }
+
+  .mdock-btn--active {
+    background-color: var(--color-pen-blue-soft);
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  .mdock-btn--ok {
+    background-color: var(--color-correct-soft);
+    border-color: var(--color-correct);
+    color: var(--color-correct);
+  }
+
+  .mdock-btn--primary {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-accent-contrast);
+  }
+
+  .mobile-jump-rail-btn {
+    display: inline-flex;
+    align-items: center;
+  }
+
   .practice-layout {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -6496,6 +6606,62 @@ details[open] > summary .acc-chevron {
 @media (max-width: 768px) {
   body {
     overflow-x: clip;
+  }
+
+  /* Un-stick tall 2-row header on phones to free permanent vertical reading space */
+  .site-nav--sticky {
+    position: static;
+  }
+
+  /* Single-row horizontal swipeable filter pills instead of 3 wrapped rows */
+  .guide-subbar {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .guide-chapter-pills {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    padding: 2px 2px 6px;
+    margin-bottom: var(--space-2);
+  }
+
+  .guide-chapter-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .guide-pill {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  /* Keep inline MCQ controls compact & thumb-friendly above explanation */
+  .fc-controls--pinned {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.25fr);
+    gap: 6px;
+  }
+
+  .fc-controls--pinned .tool-btn,
+  .fc-controls--pinned .primary-btn {
+    min-height: 42px;
+    padding: 6px 10px;
+    font-size: 0.84rem;
+    justify-content: center;
+  }
+
+  .quiz-opt {
+    min-height: 48px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .quiz-opt:active:not(:disabled) {
+    transform: scale(0.99);
+    background-color: var(--color-pen-blue-soft);
   }
 
   /* Prevent iOS Safari auto-zoom on form inputs */
@@ -6887,6 +7053,51 @@ details[open] > summary .acc-chevron {
   }
 }
 
+@media (max-width: 600px) {
+  .ch-stepper {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 5px;
+    margin-bottom: var(--space-3);
+  }
+
+  .ch-step {
+    padding: 7px 4px 9px;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .ch-step__top {
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+  }
+
+  .ch-step__num {
+    font-size: 0.78rem;
+  }
+
+  .ch-step__status {
+    font-size: 0.68rem;
+  }
+
+  .ch-step__sub {
+    display: none;
+  }
+
+  .quiz-source-chip {
+    display: none;
+  }
+
+  .study-solo__bar {
+    gap: 8px;
+  }
+
+  .quiz-card__stem {
+    font-size: 1.02rem;
+    line-height: 1.5;
+  }
+}
+
 @media (max-width: 480px) {
   .practice-rail__grid {
     grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -6976,6 +7187,8 @@ details[open] > summary .acc-chevron {
   .sec-mastery-toggle,
   .chapter-complete-bar,
   .cheer-toast,
+  .mobile-study-dock,
+  .mobile-jump-rail-btn,
   .highlighter-notice,
   .essay-topic-picker,
   .essay-meter,
