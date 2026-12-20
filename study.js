@@ -288,6 +288,20 @@
     return [...kwCards, ...trapCards];
   }
 
+  function buildOptionOrder(options, shouldShuffle) {
+    const idxs = (options || []).map((_, i) => i);
+    if (!shouldShuffle || idxs.length <= 1) return idxs;
+    // Keep "Tất cả đều đúng / Cả A, B, C đều đúng" pinned at the bottom if present
+    const lastIdx = idxs.length - 1;
+    const lastText = normalizeVi(options[lastIdx] || "");
+    const pinLast =
+      /tat ca|ca a\s*,?\s*b|ca ba|ca 3|deu dung|deu sai|cac phuong an tren/.test(lastText);
+    if (pinLast) {
+      return [...shuffleArray(idxs.slice(0, lastIdx)), lastIdx];
+    }
+    return shuffleArray(idxs);
+  }
+
   function rebuildQuizList(shouldShuffle, limit10) {
     const q = normalizeVi(searchQuery.trim());
     let list = getAllMcqs().filter((it) => {
@@ -306,7 +320,7 @@
     }
     if (shouldShuffle) list = shuffleArray(list);
     if (limit10 && list.length > 10) list = list.slice(0, 10);
-    quizList = list;
+    quizList = list.map((it) => Object.assign({}, it, { optionOrder: buildOptionOrder(it.options, shouldShuffle) }));
     quizIndex = 0;
   }
 
@@ -1397,7 +1411,7 @@
                   : ""
               }
               <button type="button" class="tool-btn" data-qact="drill10">Ôn nhanh 10 câu</button>
-              <button type="button" class="text-link-btn" data-qact="shuffle">Trộn</button>
+              <button type="button" class="text-link-btn" data-qact="shuffle" title="Trộn thứ tự câu hỏi và tráo luôn vị trí đáp án A/B/C/D">Trộn câu &amp; đáp án</button>
               <span class="guide-sep">·</span>
               <button type="button" class="text-link-btn" data-qact="reset">Làm lại</button>
             </div>
@@ -1424,6 +1438,10 @@
         const item = quizList[quizIndex];
         const rec = quizProgress[item.key];
         const letters = ["A", "B", "C", "D"];
+        const optOrder = Array.isArray(item.optionOrder) && item.optionOrder.length === item.options.length
+          ? item.optionOrder
+          : item.options.map((_, i) => i);
+        const correctDisplayIdx = Math.max(0, optOrder.indexOf(item.correct));
         const curMarkKey = `mcq:${item.key}`;
         const curMarked = Boolean(practiceDone[curMarkKey]);
         const curWrongCount = getMistakeCount("mcq", item.key);
@@ -1487,16 +1505,17 @@
               <h3 class="quiz-card__stem">${escapeHtml(item.question)}</h3>
 
               <div class="quiz-options">
-                ${item.options
-                  .map((opt, idx) => {
+                ${optOrder
+                  .map((origIdx, displayIdx) => {
+                    const opt = item.options[origIdx];
                     let cls = "quiz-opt";
                     if (rec) {
-                      if (idx === item.correct) cls += " quiz-opt--correct";
-                      else if (idx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
+                      if (origIdx === item.correct) cls += " quiz-opt--correct";
+                      else if (origIdx === rec.selected && !rec.correct) cls += " quiz-opt--wrong";
                     }
                     return `
-                      <button type="button" class="${cls}" data-qpick="${idx}" ${rec ? "disabled" : ""}>
-                        <span class="quiz-opt__letter">${letters[idx]}</span>
+                      <button type="button" class="${cls}" data-qpick="${origIdx}" ${rec ? "disabled" : ""}>
+                        <span class="quiz-opt__letter">${letters[displayIdx]}</span>
                         <span class="quiz-opt__text">${escapeHtml(opt)}</span>
                       </button>
                     `;
@@ -1522,7 +1541,7 @@
                           ? curWrongCount > 0
                             ? `✓ Chính xác! Đã sửa được câu từng sai ${curWrongCount} lần`
                             : "✓ Chính xác!"
-                          : `✗ Sai (${curWrongCount} lần) — Đáp án đúng là ${letters[item.correct]}`
+                          : `✗ Sai (${curWrongCount} lần) — Đáp án đúng là ${letters[correctDisplayIdx]}`
                       }</strong>
                       <div class="guide-expand-controls">
                         ${
@@ -2446,7 +2465,7 @@
           writeStorage(STORAGE_KEY_QUIZ, quizProgress);
           quizFilter = "frequent";
           quizLimit10 = false;
-          rebuildQuizList(false, false);
+          rebuildQuizList(true, false);
         } else if (act === "retry" && quizList[quizIndex]) {
           delete quizProgress[quizList[quizIndex].key];
           writeStorage(STORAGE_KEY_QUIZ, quizProgress);
