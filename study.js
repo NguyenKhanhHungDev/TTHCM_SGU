@@ -44,6 +44,8 @@
   let readingList = [];
   let readingIndex = 0;
 
+  let essayFilter = "all"; // all | mistakes | Ch.1..Ch.6
+  let essayList = [];
   let essayIndex = 0;
   let essayDraft = "";
   let essayResult = null;
@@ -316,6 +318,26 @@
     }
     readingList = list;
     readingIndex = 0;
+  }
+
+  function rebuildEssayList() {
+    const q = normalizeVi(searchQuery.trim());
+    let list = getAllEssays().filter((e) => {
+      const shortCh = String(e.chapter || "").replace("Chương ", "Ch.");
+      if (essayFilter === "mistakes" && getMistakeCount("essay", e.key) <= 0) return false;
+      if (essayFilter.startsWith("Ch.") && shortCh !== essayFilter) return false;
+      if (q) {
+        return normalizeVi(`${e.chapter} ${e.prompt} ${e.sampleAnswer || ""}`).includes(q);
+      }
+      return true;
+    });
+    if (essayFilter === "mistakes") {
+      list.sort((a, b) => getMistakeCount("essay", b.key) - getMistakeCount("essay", a.key));
+    }
+    essayList = list;
+    essayIndex = 0;
+    essayDraft = "";
+    essayResult = null;
   }
 
   function rebuildFlashcardDeck(shouldShuffle) {
@@ -1560,9 +1582,43 @@
         return;
       }
 
-      // 2C. ESSAY 250-WORD PRACTICE (25 PROMPTS WITH INSTANT 9+ GRADER)
+      // 2C. ESSAY 250-WORD PRACTICE (26 PROMPTS · FILTER BY CHAPTER + INSTANT 9+ GRADER)
       if (practiceMode === "essay") {
-        const essays = getAllEssays();
+        const allEssays = getAllEssays();
+        const essayMistakeTotal = allEssays.filter((x) => getMistakeCount("essay", x.key) > 0).length;
+        const countByCh = (chShort) =>
+          allEssays.filter((x) => String(x.chapter || "").replace("Chương ", "Ch.") === chShort).length;
+        const essayFilters = [
+          { id: "all", label: `Tất cả (${allEssays.length} đề)` },
+          { id: "mistakes", label: `Cần luyện lại (${essayMistakeTotal})` },
+          { id: "Ch.1", label: `Ch.1 (${countByCh("Ch.1")})` },
+          { id: "Ch.2", label: `Ch.2 (${countByCh("Ch.2")})` },
+          { id: "Ch.3", label: `Ch.3 (${countByCh("Ch.3")})` },
+          { id: "Ch.4", label: `Ch.4 (${countByCh("Ch.4")})` },
+          { id: "Ch.5", label: `Ch.5 (${countByCh("Ch.5")})` },
+          { id: "Ch.6", label: `Ch.6 (${countByCh("Ch.6")})` },
+        ];
+        const essayTopBar = `
+          ${modeBar}
+          <div class="guide-subbar">
+            <div class="guide-chapter-pills">
+              ${essayFilters
+                .map(
+                  (f) =>
+                    `<button type="button" class="guide-pill ${essayFilter === f.id ? "guide-pill--active" : ""} ${f.id === "mistakes" && essayMistakeTotal > 0 ? "guide-pill--warn" : ""}" data-efilter="${f.id}">${escapeHtml(f.label)}</button>`
+                )
+                .join("")}
+            </div>
+          </div>
+        `;
+
+        const essays = essayList;
+        if (essays.length === 0) {
+          el.mainContent.innerHTML =
+            essayTopBar +
+            `<div class="guide-empty">Không có đề tự luận nào trong bộ lọc này${essayFilter === "mistakes" ? " — tuyệt vời, chưa có đề nào dưới 2,0đ!" : "."}</div>`;
+          return;
+        }
         if (essayIndex >= essays.length) essayIndex = 0;
         const cur = essays[essayIndex];
         const wCount = countWords(essayDraft);
@@ -1607,7 +1663,7 @@
         });
 
         el.mainContent.innerHTML = `
-          ${modeBar}
+          ${essayTopBar}
           <div class="practice-layout">
             <article class="quiz-card">
               <div class="quiz-card__meta">
@@ -1969,6 +2025,7 @@
       quizLimit10 = false;
       rebuildQuizList(false, false);
       rebuildReadingList();
+      rebuildEssayList();
       rebuildFlashcardDeck(false);
       render();
     });
@@ -2086,7 +2143,7 @@
         if (!Number.isNaN(idx) && idx >= 0) {
           if (mode === "mcq" && idx < quizList.length) quizIndex = idx;
           else if (mode === "reading" && idx < readingList.length) readingIndex = idx;
-          else if (mode === "essay" && idx < getAllEssays().length) {
+          else if (mode === "essay" && idx < essayList.length) {
             essayIndex = idx;
             essayDraft = "";
             essayResult = null;
@@ -2121,6 +2178,7 @@
           clearMistake(kind, key);
           if (kind === "mcq" && quizFilter === "frequent") rebuildQuizList(false, false);
           if (kind === "reading" && readingFilter === "mistakes") rebuildReadingList();
+          if (kind === "essay" && essayFilter === "mistakes") rebuildEssayList();
           render();
         }
         return;
@@ -2258,9 +2316,17 @@
       }
 
       // Essay controls
+      const eFilterBtn = event.target.closest("[data-efilter]");
+      if (eFilterBtn) {
+        essayFilter = eFilterBtn.getAttribute("data-efilter") || "all";
+        rebuildEssayList();
+        render();
+        return;
+      }
+
       const eActBtn = event.target.closest("[data-eact]");
       if (eActBtn) {
-        const essays = getAllEssays();
+        const essays = essayList;
         const act = eActBtn.getAttribute("data-eact");
         if (act === "prev" && essays.length) {
           essayIndex = (essayIndex - 1 + essays.length) % essays.length;
@@ -2347,6 +2413,8 @@
         writeStorage(STORAGE_KEY_PRACTICE_DONE, practiceDone);
         writeStorage(STORAGE_KEY_MISTAKES, mistakeLog);
         rebuildQuizList(false, false);
+        rebuildReadingList();
+        rebuildEssayList();
         rebuildFlashcardDeck(false);
         render();
       }
@@ -2407,6 +2475,7 @@
     syncFromHash();
     rebuildQuizList(false, false);
     rebuildReadingList();
+    rebuildEssayList();
     rebuildFlashcardDeck(false);
     bindEvents();
     render();
