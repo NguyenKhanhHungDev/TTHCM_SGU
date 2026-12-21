@@ -830,6 +830,68 @@
     `;
   }
 
+  function renderQuotesAndExamplesHtml(ch) {
+    const quotes = Array.isArray(ch.quotes) ? ch.quotes : [];
+    const examples = Array.isArray(ch.examples) ? ch.examples : [];
+    if (quotes.length === 0 && examples.length === 0) return "";
+    return `
+      <section class="ch-qe-section" aria-label="Trích dẫn của Bác và ví dụ áp dụng vào đề thi">
+        ${
+          quotes.length
+            ? `
+            <div class="ch-qe-group">
+              <div class="ch-qe-head">
+                <span class="ch-qe-badge ch-qe-badge--quote">TRÍCH DẪN CỦA BÁC</span>
+                <h3 class="ch-qe-title">Câu trích chuẩn để lắp vào đề (${escapeHtml(ch.tag)})</h3>
+              </div>
+              <div class="ch-quotes-list">
+                ${quotes
+                  .map(
+                    (qt) => `
+                    <figure class="ch-quote-card">
+                      <blockquote class="ch-quote-card__text">“${escapeHtml(qt.text)}”</blockquote>
+                      <figcaption class="ch-quote-card__meta">
+                        <span class="ch-quote-card__src">${escapeHtml(qt.source)}</span>
+                        <span class="ch-quote-card__use"><strong>Dùng cho đề:</strong> ${formatInlineRich(qt.useFor)}</span>
+                      </figcaption>
+                    </figure>
+                  `
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+            : ""
+        }
+        ${
+          examples.length
+            ? `
+            <div class="ch-qe-group">
+              <div class="ch-qe-head">
+                <span class="ch-qe-badge ch-qe-badge--example">VÍ DỤ ÁP DỤNG</span>
+                <h3 class="ch-qe-title">Ví dụ thực tế rõ ràng cho từng dạng đề (${escapeHtml(ch.tag)})</h3>
+              </div>
+              <div class="ch-examples-list">
+                ${examples
+                  .map(
+                    (ex) => `
+                    <div class="ch-example-card">
+                      <div class="ch-example-card__type">${escapeHtml(ex.promptType)}</div>
+                      <p class="ch-example-card__body"><strong>Ví dụ:</strong> ${formatInlineRich(ex.example)}</p>
+                      <p class="ch-example-card__apply"><strong>Cách lắp vào bài:</strong> ${formatInlineRich(ex.apply)}</p>
+                    </div>
+                  `
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+            : ""
+        }
+      </section>
+    `;
+  }
+
   function renderMilestonesHtml(milestones) {
     if (!Array.isArray(milestones) || milestones.length === 0) return "";
     return `
@@ -1310,6 +1372,8 @@
               </div>
 
               ${renderAntiConfusionHtml(ch, chTraps)}
+
+              ${renderQuotesAndExamplesHtml(ch)}
 
               ${renderMilestonesHtml(ch.milestones)}
 
